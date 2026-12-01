@@ -75,7 +75,13 @@ Zusatz zu Regel 2 (2026-11-16): Videos bis 15 s erreichen im Mittel 175 Konten, 
 - Layout ab 2026-11-13: Texte in der sicheren Zone (oberhalb des unteren Drittels, rechts Abstand), weil YouTube dort Titel/Buttons überlagert.
 - Uhrzeit: wird ab jetzt gelernt (Fenster 7, 12, 16, 19, 21 Uhr; Videos erscheinen per Zeitplan zur gewählten Stunde).
 
+- Einbruch seit 24.11. (Stand 2026-12-01): Marshmallow-Geschichte 101 Aufrufe, Marmelade-Geschichte 22, Oktopus (echtes Video) 13 – vorher 550–800 je Short.
+  Zwei gezeichnete Geschichten in Folge, danach 5 Tage Pause. Vermutung: gezeichnete Geschichten passen auf YouTube schlecht (wie Folien-/Foto-Videos)
+  und das Kanal-Signal hat gelitten. → Im Test: Gorilla (Geschichte) vs. Saturn/Fangschreckenkrebs (echte Videos) diese Woche vergleichen;
+  bleiben Geschichten unter 150 Aufrufen, auf YouTube nur noch echte Videos hochladen.
+
 ## Verlauf
+- 2026-12-01: Wochenauswertung nach Pause. Instagram: 28 Posts, Median 123 Konten, Follower 5 (+0). Bester neuer Post „Kältester Ort auf der ISS“ 736 Konten, 13,7 s Wiedergabe. Geschichten auf Instagram 99–119 Konten, aber lange Wiedergabe (9–10 s). YouTube: Einbruch auf 13–101 Aufrufe (siehe YouTube). Ziele für 08.12. sind so kaum erreichbar.
 - 2026-12-01: Nutzer: 3 Instagram-Posts pro Tag (vorher 2). slot.js POSTS_PER_DAY = 3, drei beste Fenster, mind. 2 h Abstand. Täglich 1 Geschichte + 2 Fakten-Videos. Bei der Auswertung am 08.12. prüfen, ob die Reichweite pro Post durch die höhere Menge sinkt.
 - 2026-11-18: Video „Claude + Higgsfield bauen einen YouTube-Kanal“ (AI Mentors) ausgewertet (Wunsch des Nutzers). Übernommen: Regel 2 neu = schnelle Bildwechsel (3–5 s). Schon erfüllt: KI-Kennzeichnung bei YouTube (containsSyntheticMedia), Formate statt Inhalte von Vorbildern übernehmen, Wissens-Nische, eigenes Skript je Video. Nicht übernommen: Higgsfield/NexLev (kostenpflichtig, Affiliate). Hinweis: YouTube-Partnerprogramm ab 01.02.2027 strenger (Shorts 20 Mio. Aufrufe/90 Tage oder 8.000 Std. Langvideo, je 1.000 Abos).
 - 2026-11-18: Erste erzählte Posts (Venus 152 Konten, Ø 8,3 s geschaut; Schwarzes Loch 122 Konten nach 1 Tag, 6,0 s) – noch unter den stummen Videos der Vorwoche (196–294), aber erst 1–2 Tage alt. Venus hält mit 8,3 s am längsten von allen bisherigen Reels. YouTube: mittags-Shorts nur 0,15× des Medians (4 Shorts) → YouTube-Uhrzeitwahl meidet mittags schon. Test heute: Aussage- statt Frage-Titel (frage-titel-ohne), Fotomontage statt Simulation.
