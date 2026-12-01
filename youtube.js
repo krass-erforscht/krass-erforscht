@@ -89,7 +89,7 @@ function hashtags(post, extra = []) {
 // Beschreibung für Shorts: Text des Posts ohne Hashtag-Zeile, Video-/Musiknachweis, Abo-Hinweis, Hashtags am Ende
 function shortDescription(post, { musicFile, withVideo }) {
   const music = fs.existsSync(musicFile) ? JSON.parse(fs.readFileSync(musicFile)).credit : '';
-  const body = post.caption.replace(/\n#[^\n]*$/s, '').trim();
+  const body = post.caption.replace(/\n#[^\n]*$/s, '').replace(/\n*💬[^\n]*QUELLE[^\n]*/g, '').trim();   // Auf YouTube gibt es keine DMs
   const video = withVideo && post.video ? `${post.video.symbolisch ? 'Symbolvideo' : 'Video'}: ${post.video.credit} (${post.video.license})` : '';
   return [body, [video, music].filter(Boolean).join('\n'), ABO, hashtags(post, ['#Shorts'])].filter(Boolean).join('\n\n');
 }

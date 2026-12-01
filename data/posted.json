@@ -600,5 +600,14 @@
     "sourceUrl": "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
     "mediaId": "18115373393232248",
     "format": "video"
+  },
+  {
+    "id": "2026-11-26-gorilla",
+    "postedAt": "2026-12-01T11:18:00.411Z",
+    "topic": "kurios",
+    "tone": "staunen",
+    "sourceUrl": "https://www.scientificamerican.com/article/how-blind-are-we/",
+    "mediaId": "18131491270845460",
+    "format": "video"
   }
 ]
