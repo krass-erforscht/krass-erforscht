@@ -1,15 +1,16 @@
 {
-  "datum": "2026-12-01T11:18:07.919Z",
+  "datum": "2026-12-01T11:18:46.568Z",
   "hinweise": [
-    "Format: „video“ erreicht im Mittel 152 Konten, „bilder“ nur 13 (17 bzw. 3 Posts).",
-    "Thema: „geschichte“ erreicht im Mittel 1.988,5 Konten, „natur“ nur 58 (2 bzw. 2 Posts).",
+    "Format: „video“ erreicht im Mittel 151 Konten, „bilder“ nur 13 (20 bzw. 3 Posts).",
+    "Thema: „geschichte“ erreicht im Mittel 1.997 Konten, „natur“ nur 58 (2 bzw. 2 Posts).",
     "Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „witzig“ nur 107 (5 bzw. 6 Posts).",
-    "Uhrzeit: „20 Uhr“ erreicht im Mittel 203,5 Konten, „7 Uhr“ nur 44 (4 bzw. 5 Posts).",
-    "Wochentag: „Sa“ erreicht im Mittel 2.004 Konten, „Di“ nur 60 (2 bzw. 5 Posts).",
+    "Uhrzeit: „20 Uhr“ erreicht im Mittel 203,5 Konten, „7 Uhr“ nur 44 (6 bzw. 5 Posts).",
+    "Wochentag: „Sa“ erreicht im Mittel 2.012,5 Konten, „Di“ nur 103 (2 bzw. 6 Posts).",
     "Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 107 (8 bzw. 8 Posts).",
+    "Getestete Regel (Feld „test“ im Post): „schnelle-schnitte“ erreicht im Mittel 183,5 Konten, „geschichte“ nur 109 (4 bzw. 2 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,7 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.6617647058823529,
+  "watchCorr": 0.675954592363261,
   "vergleich": [
     {
       "merkmal": "format",
@@ -17,11 +18,11 @@
       "gruppen": [
         {
           "wert": "video",
-          "posts": 17,
-          "reichweite": 152,
-          "likes_pro_1000": 8.677119805145379,
-          "teilen_speichern_pro_1000": 1.0656112041406607,
-          "wiedergabe_s": 6.04
+          "posts": 20,
+          "reichweite": 151,
+          "likes_pro_1000": 8.559388991308928,
+          "teilen_speichern_pro_1000": 1.3168290755859888,
+          "wiedergabe_s": 6.0489999999999995
         },
         {
           "wert": "zusammen",
@@ -48,10 +49,10 @@
         {
           "wert": "geschichte",
           "posts": 2,
-          "reichweite": 1988.5,
-          "likes_pro_1000": 9.554940910233844,
-          "teilen_speichern_pro_1000": 1.760120693990445,
-          "wiedergabe_s": 6.4495
+          "reichweite": 1997,
+          "likes_pro_1000": 9.514271407110666,
+          "teilen_speichern_pro_1000": 1.7526289434151228,
+          "wiedergabe_s": 6.4445
         },
         {
           "wert": "technik",
@@ -62,28 +63,28 @@
           "wiedergabe_s": 6.7985
         },
         {
-          "wert": "tiere",
-          "posts": 5,
-          "reichweite": 150,
-          "likes_pro_1000": 9.067357512953366,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 7.416
+          "wert": "weltraum",
+          "posts": 10,
+          "reichweite": 138,
+          "likes_pro_1000": 12.474012474012476,
+          "teilen_speichern_pro_1000": 1.5592515592515594,
+          "wiedergabe_s": 5.5855
         },
         {
-          "wert": "weltraum",
-          "posts": 9,
-          "reichweite": 124,
-          "likes_pro_1000": 13.468013468013467,
+          "wert": "tiere",
+          "posts": 6,
+          "reichweite": 131,
+          "likes_pro_1000": 7.900677200902935,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.201
+          "wiedergabe_s": 6.04
         },
         {
           "wert": "kurios",
-          "posts": 3,
-          "reichweite": 124,
-          "likes_pro_1000": 22.435897435897434,
+          "posts": 4,
+          "reichweite": 121.5,
+          "likes_pro_1000": 14.893617021276597,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.828
+          "wiedergabe_s": 7.0265
         },
         {
           "wert": "koerper",
@@ -117,11 +118,11 @@
         },
         {
           "wert": "staunen",
-          "posts": 14,
-          "reichweite": 137,
-          "likes_pro_1000": 8.76424189307625,
-          "teilen_speichern_pro_1000": 1.2269938650306749,
-          "wiedergabe_s": 6.032500000000001
+          "posts": 17,
+          "reichweite": 124,
+          "likes_pro_1000": 8.61812778603269,
+          "teilen_speichern_pro_1000": 1.4858841010401187,
+          "wiedergabe_s": 6.04
         },
         {
           "wert": "witzig",
@@ -140,17 +141,17 @@
         {
           "wert": "16 Uhr",
           "posts": 1,
-          "reichweite": 215,
-          "likes_pro_1000": 4.651162790697675,
+          "reichweite": 217,
+          "likes_pro_1000": 4.608294930875576,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 9.573
+          "wiedergabe_s": 9.666
         },
         {
           "wert": "20 Uhr",
-          "posts": 4,
+          "posts": 6,
           "reichweite": 203.5,
-          "likes_pro_1000": 1.2048192771084338,
-          "teilen_speichern_pro_1000": 0,
+          "likes_pro_1000": 5.363528009535161,
+          "teilen_speichern_pro_1000": 1.7878426698450536,
           "wiedergabe_s": 5.6205
         },
         {
@@ -179,18 +180,18 @@
         },
         {
           "wert": "18 Uhr",
-          "posts": 4,
+          "posts": 5,
           "reichweite": 107,
-          "likes_pro_1000": 39.88603988603989,
+          "likes_pro_1000": 29.787234042553195,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.1385
+          "wiedergabe_s": 4.552
         },
         {
           "wert": "7 Uhr",
           "posts": 5,
           "reichweite": 44,
-          "likes_pro_1000": 10.25390625,
-          "teilen_speichern_pro_1000": 1.708984375,
+          "likes_pro_1000": 10.115606936416185,
+          "teilen_speichern_pro_1000": 1.6859344894026975,
           "wiedergabe_s": 3.657
         },
         {
@@ -210,10 +211,10 @@
         {
           "wert": "Sa",
           "posts": 2,
-          "reichweite": 2004,
-          "likes_pro_1000": 9.231536926147704,
-          "teilen_speichern_pro_1000": 1.746506986027944,
-          "wiedergabe_s": 5.833
+          "reichweite": 2012.5,
+          "likes_pro_1000": 9.192546583850932,
+          "teilen_speichern_pro_1000": 1.7391304347826089,
+          "wiedergabe_s": 5.827999999999999
         },
         {
           "wert": "Fr",
@@ -235,7 +236,7 @@
           "wert": "Mo",
           "posts": 4,
           "reichweite": 138,
-          "likes_pro_1000": 13.377926421404682,
+          "likes_pro_1000": 13.333333333333334,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 6.842499999999999
         },
@@ -249,19 +250,19 @@
         },
         {
           "wert": "Mi",
-          "posts": 4,
-          "reichweite": 125,
-          "likes_pro_1000": 18.01801801801802,
+          "posts": 6,
+          "reichweite": 120.5,
+          "likes_pro_1000": 11.851851851851851,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 3.8890000000000002
         },
         {
           "wert": "Di",
-          "posts": 5,
-          "reichweite": 60,
-          "likes_pro_1000": 26.143790849673202,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.260999999999999
+          "posts": 6,
+          "reichweite": 103,
+          "likes_pro_1000": 14.801110083256244,
+          "teilen_speichern_pro_1000": 2.7752081406105455,
+          "wiedergabe_s": 5.97
         }
       ]
     },
@@ -271,18 +272,18 @@
       "gruppen": [
         {
           "wert": "kurz (≤45 Zeichen)",
-          "posts": 10,
-          "reichweite": 126,
-          "likes_pro_1000": 14.011799410029498,
+          "posts": 11,
+          "reichweite": 124,
+          "likes_pro_1000": 12.549537648612946,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.201
+          "wiedergabe_s": 5.6205
         },
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 15,
-          "reichweite": 107,
-          "likes_pro_1000": 10.989010989010989,
-          "teilen_speichern_pro_1000": 1.2406947890818858,
+          "posts": 17,
+          "reichweite": 112,
+          "likes_pro_1000": 10.754340144415425,
+          "teilen_speichern_pro_1000": 1.5363343063450607,
           "wiedergabe_s": 5.193
         }
       ]
@@ -295,17 +296,17 @@
           "wert": "mit Zahl",
           "posts": 4,
           "reichweite": 151.5,
-          "likes_pro_1000": 8.916323731138545,
-          "teilen_speichern_pro_1000": 1.6003657978966621,
+          "likes_pro_1000": 8.88180368936461,
+          "teilen_speichern_pro_1000": 1.5941698929628787,
           "wiedergabe_s": 5.528
         },
         {
           "wert": "ohne Zahl",
-          "posts": 21,
-          "reichweite": 124,
-          "likes_pro_1000": 16.00609756097561,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.196999999999999
+          "posts": 24,
+          "reichweite": 123,
+          "likes_pro_1000": 13.766519823788546,
+          "teilen_speichern_pro_1000": 0.8259911894273128,
+          "wiedergabe_s": 5.201
         }
       ]
     },
@@ -315,11 +316,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 21,
-          "reichweite": 124,
-          "likes_pro_1000": 10.884562317951863,
-          "teilen_speichern_pro_1000": 1.0731258623332822,
-          "wiedergabe_s": 5.196999999999999
+          "posts": 24,
+          "reichweite": 123,
+          "likes_pro_1000": 10.466348701642818,
+          "teilen_speichern_pro_1000": 1.3248542660307365,
+          "wiedergabe_s": 5.201
         },
         {
           "wert": "Frage",
@@ -339,16 +340,16 @@
           "wert": "bis 15 s",
           "posts": 8,
           "reichweite": 185.5,
-          "likes_pro_1000": 8.847855356799386,
-          "teilen_speichern_pro_1000": 1.3464127716868628,
+          "likes_pro_1000": 8.819018404907975,
+          "teilen_speichern_pro_1000": 1.3420245398773007,
           "wiedergabe_s": 5.196999999999999
         },
         {
           "wert": "über 25 s",
-          "posts": 5,
+          "posts": 7,
           "reichweite": 150,
-          "likes_pro_1000": 2.6212319790301444,
-          "teilen_speichern_pro_1000": 0,
+          "likes_pro_1000": 6.199628022318661,
+          "teilen_speichern_pro_1000": 1.8598884066955983,
           "wiedergabe_s": 8.792
         },
         {
@@ -367,10 +368,10 @@
       "gruppen": [
         {
           "wert": "echtes Video",
-          "posts": 15,
+          "posts": 17,
           "reichweite": 152,
-          "likes_pro_1000": 9.75531744762514,
-          "teilen_speichern_pro_1000": 1.1194626579241964,
+          "likes_pro_1000": 9.691011235955058,
+          "teilen_speichern_pro_1000": 1.4044943820224718,
           "wiedergabe_s": 6.025
         },
         {
@@ -405,11 +406,11 @@
         },
         {
           "wert": "schnelle-schnitte",
-          "posts": 2,
-          "reichweite": 182.5,
-          "likes_pro_1000": 2.73972602739726,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 9.182500000000001
+          "posts": 4,
+          "reichweite": 183.5,
+          "likes_pro_1000": 7.407407407407407,
+          "teilen_speichern_pro_1000": 2.4691358024691357,
+          "wiedergabe_s": 9.229
         },
         {
           "wert": "kurzes-video",
@@ -445,11 +446,11 @@
         },
         {
           "wert": "geschichte",
-          "posts": 1,
-          "reichweite": 60,
-          "likes_pro_1000": 16.666666666666668,
+          "posts": 2,
+          "reichweite": 109,
+          "likes_pro_1000": 4.587155963302752,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 10.453
+          "wiedergabe_s": 9.8
         }
       ]
     }
@@ -778,18 +779,18 @@
       "videolaenge": "bis 15 s",
       "test": null,
       "symbolvideo": "echtes Video",
-      "reichweite": 3964,
-      "aufrufe": 5348,
+      "reichweite": 3981,
+      "aufrufe": 5368,
       "likes": 34,
       "kommentare": 2,
       "shares": 4,
       "saves": 3,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 9.174,
-      "wiedergabe_anteil": 0.6326896551724137,
-      "likes_pro_1000": 8.577194752774973,
-      "teilen_speichern_pro_1000": 1.7658930373360242
+      "wiedergabe_s": 9.164,
+      "wiedergabe_anteil": 0.632,
+      "likes_pro_1000": 8.540567696558654,
+      "teilen_speichern_pro_1000": 1.7583521728208993
     },
     {
       "id": "2026-11-08-asteroid-atombombe",
@@ -1114,17 +1115,17 @@
       "videolaenge": "über 25 s",
       "test": "schnelle-schnitte",
       "symbolvideo": "echtes Video",
-      "reichweite": 215,
-      "aufrufe": 230,
+      "reichweite": 217,
+      "aufrufe": 232,
       "likes": 1,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 9.573,
-      "wiedergabe_anteil": 0.239325,
-      "likes_pro_1000": 4.651162790697675,
+      "wiedergabe_s": 9.666,
+      "wiedergabe_anteil": 0.24165,
+      "likes_pro_1000": 4.608294930875576,
       "teilen_speichern_pro_1000": 0
     },
     {
@@ -1142,17 +1143,101 @@
       "videolaenge": null,
       "test": "geschichte",
       "symbolvideo": null,
-      "reichweite": 60,
-      "aufrufe": 65,
+      "reichweite": 99,
+      "aufrufe": 104,
       "likes": 1,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 10.453,
+      "wiedergabe_s": 9.225,
       "wiedergabe_anteil": null,
-      "likes_pro_1000": 16.666666666666668,
+      "likes_pro_1000": 10.101010101010102,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-11-20-kaeltester-ort",
+      "datum": "2026-11-24",
+      "titel": "Der kälteste bekannte Ort im Universum ist auf der ISS 🤯",
+      "format": "video",
+      "thema": "weltraum",
+      "ton": "staunen",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "Di",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "schnelle-schnitte",
+      "symbolvideo": "echtes Video",
+      "reichweite": 736,
+      "aufrufe": 848,
+      "likes": 8,
+      "kommentare": 0,
+      "shares": 1,
+      "saves": 2,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 13.726,
+      "wiedergabe_anteil": 0.3268095238095238,
+      "likes_pro_1000": 10.869565217391305,
+      "teilen_speichern_pro_1000": 4.076086956521739
+    },
+    {
+      "id": "2026-11-25-marmelade",
+      "datum": "2026-11-25",
+      "titel": "Mehr Auswahl, weniger gekauft 🤯",
+      "format": "video",
+      "thema": "kurios",
+      "ton": "staunen",
+      "uhrzeit": "18 Uhr",
+      "wochentag": "Mi",
+      "ueberschrift": "kurz (≤45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": null,
+      "test": "geschichte",
+      "symbolvideo": null,
+      "reichweite": 119,
+      "aufrufe": 127,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 10.375,
+      "wiedergabe_anteil": null,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-11-25-oktopus",
+      "datum": "2026-11-25",
+      "titel": "Dieses Tier hat drei Herzen und blaues Blut 🤯",
+      "format": "video",
+      "thema": "tiere",
+      "ton": "staunen",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "Mi",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "schnelle-schnitte",
+      "symbolvideo": "echtes Video",
+      "reichweite": 112,
+      "aufrufe": 120,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 3.151,
+      "wiedergabe_anteil": 0.08292105263157894,
+      "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }
   ]

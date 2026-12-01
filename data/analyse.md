@@ -1,23 +1,24 @@
 # Algorithmus-Analyse (2026-12-01)
 
-25 Posts ausgewertet (mind. 1 Tag alt). Follower: 5.
-Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
+28 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
+Gesamtreichweite: 8.023 Konten, Median pro Post: 123.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Format: „video“ erreicht im Mittel 152 Konten, „bilder“ nur 13 (17 bzw. 3 Posts).
-- Thema: „geschichte“ erreicht im Mittel 1.988,5 Konten, „natur“ nur 58 (2 bzw. 2 Posts).
+- Format: „video“ erreicht im Mittel 151 Konten, „bilder“ nur 13 (20 bzw. 3 Posts).
+- Thema: „geschichte“ erreicht im Mittel 1.997 Konten, „natur“ nur 58 (2 bzw. 2 Posts).
 - Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „witzig“ nur 107 (5 bzw. 6 Posts).
-- Uhrzeit: „20 Uhr“ erreicht im Mittel 203,5 Konten, „7 Uhr“ nur 44 (4 bzw. 5 Posts).
-- Wochentag: „Sa“ erreicht im Mittel 2.004 Konten, „Di“ nur 60 (2 bzw. 5 Posts).
+- Uhrzeit: „20 Uhr“ erreicht im Mittel 203,5 Konten, „7 Uhr“ nur 44 (6 bzw. 5 Posts).
+- Wochentag: „Sa“ erreicht im Mittel 2.012,5 Konten, „Di“ nur 103 (2 bzw. 6 Posts).
 - Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 107 (8 bzw. 8 Posts).
+- Getestete Regel (Feld „test“ im Post): „schnelle-schnitte“ erreicht im Mittel 183,5 Konten, „geschichte“ nur 109 (4 bzw. 2 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,7 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
 
-- **In diesem Dino-Knochen steckt Blut – 115 Millionen Jahre alt** (2026-11-07, video, geschichte/staunen, 7 Uhr): 3964 Konten, 34 Likes, 4 Shares, 3 Saves, Ø 9,2 s geschaut
+- **In diesem Dino-Knochen steckt Blut – 115 Millionen Jahre alt** (2026-11-07, video, geschichte/staunen, 7 Uhr): 3981 Konten, 34 Likes, 4 Shares, 3 Saves, Ø 9,2 s geschaut
+- **Der kälteste bekannte Ort im Universum ist auf der ISS 🤯** (2026-11-24, video, weltraum/staunen, 20 Uhr): 736 Konten, 8 Likes, 1 Shares, 2 Saves, Ø 13,7 s geschaut
 - **Krähen entscheiden doppelt so schnell wie wir** (2026-11-13, video, tiere/staunen, 20 Uhr): 295 Konten, 0 Likes, 0 Shares, 0 Saves, Ø 6 s geschaut
-- **Könnte eine Atomexplosion die Erde vor einem Asteroiden retten?** (2026-11-08, video, weltraum/staunen, 12 Uhr): 234 Konten, 3 Likes, 0 Shares, 0 Saves, Ø 6 s geschaut
 
 ## Flop 3
 
@@ -31,7 +32,7 @@ Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| video | 17 | 152 | 8,7 | 1,1 | 6 |
+| video | 20 | 151 | 8,6 | 1,3 | 6 |
 | zusammen | 5 | 107 | 35,8 | 0 | 3 |
 | bilder | 3 | 13 | 263,2 | 0 | 3,7 |
 
@@ -39,11 +40,11 @@ Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| geschichte | 2 | 1.988,5 | 9,6 | 1,8 | 6,4 |
+| geschichte | 2 | 1.997 | 9,5 | 1,8 | 6,4 |
 | technik | 2 | 211 | 9,5 | 0 | 6,8 |
-| tiere | 5 | 150 | 9,1 | 0 | 7,4 |
-| weltraum | 9 | 124 | 13,5 | 0 | 5,2 |
-| kurios | 3 | 124 | 22,4 | 0 | 4,8 |
+| weltraum | 10 | 138 | 12,5 | 1,6 | 5,6 |
+| tiere | 6 | 131 | 7,9 | 0 | 6 |
+| kurios | 4 | 121,5 | 14,9 | 0 | 7 |
 | koerper | 2 | 105,5 | 23,7 | 0 | 3,7 |
 | natur | 2 | 58 | 34,5 | 0 | 2,6 |
 
@@ -52,53 +53,53 @@ Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | nuetzlich | 5 | 175 | 16,1 | 0 | 4,6 |
-| staunen | 14 | 137 | 8,8 | 1,2 | 6 |
+| staunen | 17 | 124 | 8,6 | 1,5 | 6 |
 | witzig | 6 | 107 | 37,1 | 0 | 3,7 |
 
 ### Uhrzeit
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| 16 Uhr | 1 | 215 | 4,7 | 0 | 9,6 |
-| 20 Uhr | 4 | 203,5 | 1,2 | 0 | 5,6 |
+| 16 Uhr | 1 | 217 | 4,6 | 0 | 9,7 |
+| 20 Uhr | 6 | 203,5 | 5,4 | 1,8 | 5,6 |
 | 21 Uhr | 1 | 152 | 0 | 0 | 8,9 |
 | 17 Uhr | 1 | 150 | 0 | 0 | 8,8 |
 | 12 Uhr | 8 | 123 | 16,7 | 0 | 5,6 |
-| 18 Uhr | 4 | 107 | 39,9 | 0 | 4,1 |
-| 7 Uhr | 5 | 44 | 10,3 | 1,7 | 3,7 |
+| 18 Uhr | 5 | 107 | 29,8 | 0 | 4,6 |
+| 7 Uhr | 5 | 44 | 10,1 | 1,7 | 3,7 |
 | 15 Uhr | 1 | 6 | 500 | 0 | – |
 
 ### Wochentag
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Sa | 2 | 2.004 | 9,2 | 1,7 | 5,8 |
+| Sa | 2 | 2.012,5 | 9,2 | 1,7 | 5,8 |
 | Fr | 3 | 226 | 15 | 0 | 6 |
 | So | 3 | 211 | 10,9 | 0 | 5,2 |
-| Mo | 4 | 138 | 13,4 | 0 | 6,8 |
+| Mo | 4 | 138 | 13,3 | 0 | 6,8 |
 | Do | 4 | 128 | 10,8 | 0 | 5,8 |
-| Mi | 4 | 125 | 18 | 0 | 3,9 |
-| Di | 5 | 60 | 26,1 | 0 | 5,3 |
+| Mi | 6 | 120,5 | 11,9 | 0 | 3,9 |
+| Di | 6 | 103 | 14,8 | 2,8 | 6 |
 
 ### Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| kurz (≤45 Zeichen) | 10 | 126 | 14 | 0 | 5,2 |
-| lang (>45 Zeichen) | 15 | 107 | 11 | 1,2 | 5,2 |
+| kurz (≤45 Zeichen) | 11 | 124 | 12,5 | 0 | 5,6 |
+| lang (>45 Zeichen) | 17 | 112 | 10,8 | 1,5 | 5,2 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | mit Zahl | 4 | 151,5 | 8,9 | 1,6 | 5,5 |
-| ohne Zahl | 21 | 124 | 16 | 0 | 5,2 |
+| ohne Zahl | 24 | 123 | 13,8 | 0,8 | 5,2 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 21 | 124 | 10,9 | 1,1 | 5,2 |
+| Aussage | 24 | 123 | 10,5 | 1,3 | 5,2 |
 | Frage | 4 | 114 | 21,1 | 0 | 5,2 |
 
 ### Videolänge
@@ -106,14 +107,14 @@ Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | bis 15 s | 8 | 185,5 | 8,8 | 1,3 | 5,2 |
-| über 25 s | 5 | 150 | 2,6 | 0 | 8,8 |
+| über 25 s | 7 | 150 | 6,2 | 1,9 | 8,8 |
 | 16–25 s | 8 | 107 | 23,5 | 0 | 4,1 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| echtes Video | 15 | 152 | 9,8 | 1,1 | 6 |
+| echtes Video | 17 | 152 | 9,7 | 1,4 | 6 |
 | Symbolvideo | 6 | 107 | 13,9 | 0 | 4,5 |
 
 ### Getestete Regel (Feld „test“ im Post)
@@ -122,12 +123,12 @@ Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
 |---|---|---|---|---|---|
 | teilen-anreiz | 1 | 295 | 0 | 0 | 6 |
 | zahl-im-titel | 1 | 196 | 0 | 0 | 6,5 |
-| schnelle-schnitte | 2 | 182,5 | 2,7 | 0 | 9,2 |
+| schnelle-schnitte | 4 | 183,5 | 7,4 | 2,5 | 9,2 |
 | kurzes-video | 2 | 169,5 | 2,9 | 0 | 3,9 |
 | erzaehlt-30s | 1 | 152 | 0 | 0 | 8,9 |
 | frage-titel | 1 | 124 | 0 | 0 | 6 |
 | frage-titel-ohne | 1 | 122 | 8,2 | 0 | 6,1 |
-| geschichte | 1 | 60 | 16,7 | 0 | 10,5 |
+| geschichte | 2 | 109 | 4,6 | 0 | 9,8 |
 
 ## Alle Posts
 
@@ -144,7 +145,7 @@ Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
 | 2026-11-04 | Ein versteckter Stern pflügt durch Beteigeuze | video | 175 | 195 | 3 | 0 | 0 | – | 4,1 s | 29 % |
 | 2026-11-05 | Warum steuert deine linke Hirnhälfte deine re | video | 104 | 111 | 3 | 0 | 0 | – | 4,5 s | 20 % |
 | 2026-11-06 | Stau im All: So voll ist es um die Erde | video | 226 | 272 | 4 | 0 | 0 | – | 7,1 s | 39 % |
-| 2026-11-07 | In diesem Dino-Knochen steckt Blut – 115 Mill | video | 3964 | 5348 | 34 | 4 | 3 | – | 9,2 s | 63 % |
+| 2026-11-07 | In diesem Dino-Knochen steckt Blut – 115 Mill | video | 3981 | 5368 | 34 | 4 | 3 | – | 9,2 s | 63 % |
 | 2026-11-08 | Könnte eine Atomexplosion die Erde vor einem  | video | 234 | 261 | 3 | 0 | 0 | – | 6 s | 25 % |
 | 2026-11-09 | Wir Menschen atmen 2 Milliarden Tonnen CO₂ au | zusammen | 107 | 5 | 2 | 0 | 0 | 0 | 3 s | – |
 | 2026-11-10 | Europa war kein dunkler Urwald | zusammen | 9 | 6 | 1 | 0 | 0 | 0 | 1,5 s | – |
@@ -156,8 +157,11 @@ Gesamtreichweite: 6.998 Konten, Median pro Post: 124.
 | 2026-11-17 | Was passiert, wenn du in ein Schwarzes Loch f | video | 124 | 128 | 0 | 0 | 0 | – | 6 s | 13 % |
 | 2026-11-18 | Auf dem Mars sind Sonnenuntergänge blau 🤯 | video | 122 | 134 | 1 | 0 | 0 | – | 6,1 s | 14 % |
 | 2026-11-19 | Dieses winzige Tier überlebt sogar das Weltal | video | 150 | 162 | 0 | 0 | 0 | – | 8,8 s | 23 % |
-| 2026-11-23 | Dieser winzige Krebs knallt lauter als ein Pi | video | 215 | 230 | 1 | 0 | 0 | – | 9,6 s | 24 % |
-| 2026-11-24 | Der Marshmallow-Test hatte einen Haken 😳 | video | 60 | 65 | 1 | 0 | 0 | – | 10,5 s | – |
+| 2026-11-23 | Dieser winzige Krebs knallt lauter als ein Pi | video | 217 | 232 | 1 | 0 | 0 | – | 9,7 s | 24 % |
+| 2026-11-24 | Der Marshmallow-Test hatte einen Haken 😳 | video | 99 | 104 | 1 | 0 | 0 | – | 9,2 s | – |
+| 2026-11-24 | Der kälteste bekannte Ort im Universum ist au | video | 736 | 848 | 8 | 1 | 2 | – | 13,7 s | 33 % |
+| 2026-11-25 | Mehr Auswahl, weniger gekauft 🤯 | video | 119 | 127 | 0 | 0 | 0 | – | 10,4 s | – |
+| 2026-11-25 | Dieses Tier hat drei Herzen und blaues Blut � | video | 112 | 120 | 0 | 0 | 0 | – | 3,2 s | 8 % |
 
 ## YouTube
 
