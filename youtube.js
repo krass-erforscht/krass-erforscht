@@ -225,6 +225,18 @@ const ptDay = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/
     if (d.thumbnail && fs.existsSync(d.thumbnail)) await thumbnail(token, v.id, d.thumbnail);
     log({ id: d.id, type: 'doku', videoId: v.id, privacy: v.status?.privacyStatus, publishAt, publishedAt: publishAt || new Date().toISOString() });
     console.log(`Doku hochgeladen: https://youtu.be/${v.id} (${publishAt ? 'erscheint ' + new Date(publishAt).toLocaleString('de-DE', { timeZone: 'Europe/Berlin' }) : 'Status: ' + v.status?.privacyStatus})`);
+  } else if (mode === 'verschieben') {
+    // Geplanten Short auf den nächsten freien Platz legen (z. B. wenn er zu dicht an einem anderen liegt): node youtube.js verschieben <post-id>
+    const d = done.find(x => x.id === file && x.type === 'short' && x.privacy === 'private' && x.publishAt);
+    if (!d) { console.error('Kein geplanter Short zu ' + file); process.exit(1); }
+    const when = nextFreeTime(done.filter(x => x !== d));
+    if (!when) { console.error('Kein freier Platz'); process.exit(1); }
+    const r = await fetch(`${API}/videos?part=status`, { method: 'PUT', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: d.videoId, status: { privacyStatus: 'private', publishAt: when.publishAt, selfDeclaredMadeForKids: false, containsSyntheticMedia: true } }) });
+    if (!r.ok) { console.error('Fehler', r.status, (await r.text()).slice(0, 300)); process.exit(1); }
+    Object.assign(d, { publishAt: when.publishAt, publishedAt: when.publishAt, ytSlot: when.slot });
+    fs.writeFileSync(LOG, JSON.stringify(done, null, 2));
+    console.log(`${d.id} verschoben: erscheint ${new Date(when.publishAt).toLocaleString('de-DE', { timeZone: 'Europe/Berlin' })} (${when.slot})`);
   } else if (mode === 'statistik') {
     // Aufrufe, Likes und Kommentare aller eigenen Videos holen und in data/youtube.json speichern
     for (let i = 0; i < done.length; i += 50) {
@@ -235,7 +247,9 @@ const ptDay = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/
       for (const it of r.items || []) {
         const d = done.find(x => x.videoId === it.id);
         d.stats = { views: +it.statistics.viewCount || 0, likes: +it.statistics.likeCount || 0, comments: +it.statistics.commentCount || 0 };
-        d.privacy = it.status.privacyStatus; d.publishedAt = it.snippet.publishedAt; d.statsAt = new Date().toISOString();
+        d.privacy = it.status.privacyStatus;
+        // Geplante Shorts: zählt die Freischalt-Zeit, nicht die Upload-Zeit (sonst landen zwei Shorts zu dicht beieinander, Fehler 01.12.)
+        d.publishedAt = it.status.publishAt || d.publishAt || it.snippet.publishedAt; d.statsAt = new Date().toISOString();
       }
     }
     fs.writeFileSync(LOG, JSON.stringify(done, null, 2));
