@@ -620,5 +620,15 @@
       "comments": 0
     },
     "statsAt": "2026-12-01T17:19:04.039Z"
+  },
+  {
+    "id": "2026-12-01-fangschreckenkrebs",
+    "type": "short",
+    "videoId": "3PNNqd12mGM",
+    "privacy": "private",
+    "publishAt": "2026-12-02T20:00:00.000Z",
+    "publishedAt": "2026-12-02T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-01T19:49:03.646Z"
   }
 ]

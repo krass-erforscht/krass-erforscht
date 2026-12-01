@@ -662,5 +662,14 @@
     "sourceUrl": "https://science.nasa.gov/saturn/facts/",
     "mediaId": "18134131531898264",
     "format": "video"
+  },
+  {
+    "id": "2026-12-01-fangschreckenkrebs",
+    "postedAt": "2026-12-01T19:48:54.820Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+    "mediaId": "18150545731577172",
+    "format": "video"
   }
 ]
