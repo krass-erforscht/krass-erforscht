@@ -15,9 +15,10 @@ Die einzige feste Arbeitsregel ist, Reichweite (Aufrufe, Likes, Follower/Abos) z
 erst analysieren, dann ändern, in `data/strategie.md` begründen. Bestehen bleiben nur die Grundregeln, deren Bruch Sperren/Löschungen
 riskiert: kostenlos, nur frei lizenzierte Inhalte mit Nachweis, Fakten aus echten Quellen, ehrlich über KI, nur offizielle Schnittstellen, Sicherheitsregeln.
 
-**Menge (Test seit 24.11.):** täglich **zwei** Videos bauen (eine „Geschichte“ + ein Fakten-Video). Instagram: 2 Posts pro Tag im besten und
-zweitbesten Fenster (`slot.js` entscheidet, mind. 2 h Abstand). YouTube: bis zu 3 Shorts pro Tag mit 4 h Abstand (`youtube.js`).
-Den jeweils zweiten Post rechtzeitig vorbereiten (im Lauf davor), Warteschlange `data/warteschlange.md` nutzen.
+**Menge (Nutzer, 01.12.):** täglich **drei** Videos bauen (eine „Geschichte“ + zwei Fakten-Videos). Instagram: 3 Posts pro Tag in den
+drei besten Fenstern (`slot.js` entscheidet, `POSTS_PER_DAY = 3`, mind. 2 h Abstand). YouTube: bis zu 3 Shorts pro Tag mit 4 h Abstand (`youtube.js`).
+Die nächsten Posts rechtzeitig vorbereiten (im Lauf davor), Warteschlange `data/warteschlange.md` nutzen. Wird ein Fenster frei, ohne dass ein
+fertiger Post da ist, lieber den Post sorgfältig bauen und etwas später posten als Qualität (Stimme, Fakten) zu opfern.
 
 ## Richtung (vom Nutzer festgelegt, 2026-11-16) – gilt für jeden Post
 
