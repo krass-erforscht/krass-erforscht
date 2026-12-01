@@ -1,6 +1,9 @@
 {
-  "datum": "26.11.2026",
-  "fenster": "spaet",
-  "grund": "beste Reichweite",
-  "zweites": "abends"
+  "datum": "1.12.2026",
+  "fenster": "morgens",
+  "grund": "zum Weiterlernen",
+  "weitere": [
+    "spaet",
+    "abends"
+  ]
 }
