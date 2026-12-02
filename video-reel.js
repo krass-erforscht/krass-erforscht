@@ -165,8 +165,15 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   for (const [tag, L] of Object.entries(LAYOUTS)) await overlays(page, L, post, captions, tmp, tag);
   await browser.close();
 
-  const m = JSON.parse(execFileSync('node', ['--max-http-header-size=262144', 'music.js', post.tone || 'staunen', String(Math.ceil(v.duration))],
-    { env: process.env, stdio: ['ignore', 'pipe', 'inherit'] }).toString());
+  // Feste Musik möglich ("musik": "Cattails" → music/files/incompetech-Kevin_MacLeod-Cattails.mp3), weil die automatische
+  // Auswahl manchmal Unpassendes liefert (02.12.: „Kitchen Noise“ unter einem Tier-Video)
+  const fixed = v.musik && `music/files/incompetech-Kevin_MacLeod-${v.musik.replace(/ /g, '_')}.mp3`;
+  const m = fixed && fs.existsSync(fixed)
+    ? { file: fixed, seconds: +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', fixed]).toString(),
+        title: v.musik, artist: 'Kevin MacLeod', source: 'incompetech', license: 'CC BY 4.0',
+        credit: `Musik: „${v.musik}“ von Kevin MacLeod (incompetech), CC BY 4.0` }
+    : JSON.parse(execFileSync('node', ['--max-http-header-size=262144', 'music.js', post.tone || 'staunen', String(Math.ceil(v.duration))],
+      { env: process.env, stdio: ['ignore', 'pipe', 'inherit'] }).toString());
   const music = { file: m.file, start: m.seconds > v.duration + 30 ? Math.min(15, Math.round(m.seconds * 0.1)) : 0 };
   fs.writeFileSync(path.join(dir, 'video-music.json'), JSON.stringify({ title: m.title, artist: m.artist, source: m.source, license: m.license, credit: m.credit }, null, 2));
 

@@ -29,3 +29,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-11-26: Stimmprüfung erkennt Zahlwörter mit „Komma“, „km“ und Bindestrich-Wörter richtig (weniger Fehlalarme, falsche Fassungen werden nicht mehr bevorzugt).
 - 2026-12-01: slot.js erlaubt bis zu 3 Instagram-Posts pro Tag (Wunsch des Nutzers); Memo speichert jetzt alle weiteren Fenster des Tages.
 - 2026-12-01: youtube.js: geplante Shorts zählen mit ihrer Freischalt-Zeit (vorher Upload-Zeit → Gorilla und Saturn nur 2 h auseinander); neuer Befehl `verschieben <post-id>`.
+- 2026-12-02: video-reel.js: feste Musik per "musik" im Video-Feld (z. B. "Day of Chaos"), weil die Automatik „Kitchen Noise“ unter ein Tier-Video legte.
