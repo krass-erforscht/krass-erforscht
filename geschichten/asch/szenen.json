@@ -1,0 +1,454 @@
+{
+ "titel": "Das berühmte Gruppenzwang-Experiment wird oft falsch verstanden 🤯",
+ "post": "2026-12-02-asch",
+ "thema": "hell",
+ "hook": "Würdest du der Gruppe\nfolgen – auch falsch?",
+ "quelle": "Jetten & Hornsey: The line between conformity and resistance, The Psychologist (British Psychological Society); Swarthmore College: 1951 Psychologist Solomon Asch's Famous Experiments",
+ "musik": "music/files/incompetech-Kevin_MacLeod-Cattails.mp3",
+ "musikNachweis": "Musik: „Cattails“ von Kevin MacLeod (incompetech), CC BY 4.0",
+ "musikLautstaerke": 0.09,
+ "szenen": [
+  {
+   "ab": 0,
+   "els": [
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1420,
+     "h": 720,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "frage",
+     "x": 850,
+     "y": 560,
+     "rein": 0.4
+    }
+   ]
+  },
+  {
+   "ab": 1,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 420,
+     "t": "1951",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "linien",
+     "x": 540,
+     "y": 760,
+     "rein": 0.4
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 540,
+     "y": 1450,
+     "h": 440,
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 2,
+   "els": [
+    {
+     "typ": "linien",
+     "x": 540,
+     "y": 820,
+     "s": 1.35
+    }
+   ]
+  },
+  {
+   "ab": 3,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 420,
+     "t": "Welche ist\ngleich lang?",
+     "gr": 70
+    },
+    {
+     "typ": "linien",
+     "x": 540,
+     "y": 880,
+     "s": 1.2,
+     "markiert": "B",
+     "farbe": [
+      90,
+      200,
+      120
+     ],
+     "rein": 0.0
+    },
+    {
+     "typ": "haken",
+     "x": 800,
+     "y": 1300,
+     "rein": 0.6
+    }
+   ]
+  },
+  {
+   "ab": 4,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 560,
+     "t": "alle eingeweiht",
+     "gr": 76,
+     "farbe": [
+      240,
+      140,
+      60
+     ],
+     "rein": 0.3
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 130,
+     "y": 1420,
+     "h": 360
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 330,
+     "y": 1420,
+     "h": 360
+    },
+    {
+     "typ": "figur",
+     "name": "zeigend",
+     "x": 540,
+     "y": 1420,
+     "h": 360
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 750,
+     "y": 1420,
+     "h": 360,
+     "spiegeln": true
+    },
+    {
+     "typ": "figur",
+     "name": "forscherin",
+     "x": 950,
+     "y": 1420,
+     "h": 360,
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "ab": 5,
+   "els": [
+    {
+     "typ": "linien",
+     "x": 540,
+     "y": 700,
+     "markiert": "A",
+     "farbe": [
+      230,
+      80,
+      80
+     ],
+     "rein": 0.0
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 130,
+     "y": 1420,
+     "h": 340,
+     "gesicht": "spricht"
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 330,
+     "y": 1420,
+     "h": 340,
+     "gesicht": "spricht"
+    },
+    {
+     "typ": "figur",
+     "name": "zeigend",
+     "x": 540,
+     "y": 1420,
+     "h": 340,
+     "gesicht": "spricht"
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 750,
+     "y": 1420,
+     "h": 340,
+     "gesicht": "spricht",
+     "spiegeln": true
+    },
+    {
+     "typ": "figur",
+     "name": "forscherin",
+     "x": 950,
+     "y": 1420,
+     "h": 340,
+     "gesicht": "spricht",
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "ab": 6,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 520,
+     "t": "3 von 4",
+     "gr": 130,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 680,
+     "t": "machten mit",
+     "gr": 60,
+     "rein": 0.3
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 540,
+     "y": 1440,
+     "h": 620,
+     "gesicht": "traurig"
+    }
+   ]
+  },
+  {
+   "ab": 7,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 480,
+     "t": "allein:",
+     "gr": 60
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 640,
+     "t": "< 1 % Fehler",
+     "gr": 96,
+     "farbe": [
+      90,
+      200,
+      120
+     ],
+     "rein": 0.3
+    },
+    {
+     "typ": "figur",
+     "name": "sitzend",
+     "x": 540,
+     "y": 1440,
+     "h": 560,
+     "gesicht": "froh"
+    }
+   ]
+  },
+  {
+   "ab": 8,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 470,
+     "t": "Herdentrieb?",
+     "gr": 90,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "gruppe",
+     "x": 540,
+     "y": 900,
+     "n": 14,
+     "farbe": [
+      240,
+      140,
+      60
+     ],
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "ab": 9,
+   "els": [
+    {
+     "typ": "figur",
+     "name": "forscherin",
+     "x": 360,
+     "y": 1440,
+     "h": 700,
+     "spricht": true
+    },
+    {
+     "typ": "frage",
+     "x": 800,
+     "y": 640,
+     "rein": 0.4
+    }
+   ]
+  },
+  {
+   "ab": 10,
+   "els": [
+    {
+     "typ": "balken",
+     "x": 540,
+     "y": 1280,
+     "h": 620,
+     "max": 2,
+     "fmt": "{:.0f}×",
+     "werte": [
+      [
+       "mitgemacht",
+       1,
+       [
+        230,
+        80,
+        80
+       ]
+      ],
+      [
+       "widersprochen",
+       2,
+       [
+        90,
+        200,
+        120
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 11,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 470,
+     "t": "1 von 4:\nimmer ehrlich",
+     "gr": 76,
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 420,
+     "y": 1440,
+     "h": 640,
+     "gesicht": "froh"
+    },
+    {
+     "typ": "haken",
+     "x": 820,
+     "y": 900,
+     "s": 1.3,
+     "rein": 0.5
+    }
+   ]
+  },
+  {
+   "ab": 12,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 480,
+     "t": "Meistens bleiben\nwir uns treu",
+     "gr": 72
+    },
+    {
+     "typ": "figur",
+     "name": "zeigend",
+     "x": 540,
+     "y": 1440,
+     "h": 680,
+     "gesicht": "froh"
+    }
+   ]
+  },
+  {
+   "ab": 13,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 470,
+     "t": "Und du?",
+     "gr": 100,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1440,
+     "h": 700,
+     "spricht": false
+    }
+   ]
+  },
+  {
+   "ab": 14,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 820,
+     "t": "Hättest du\nwidersprochen?",
+     "gr": 80
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-02-zitteraal",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "schnelle-schnitte",
+ "source": {
+  "name": "Cornell University (CALS News, 10.09.2019): Scientists shocked to discover two new species of electric eel (de Santana et al., Nature Communications)",
+  "url": "https://cals.cornell.edu/news/2019/09/scientists-shocked-discover-two-new-species-of-electric-eel"
+ },
+ "image": {
+  "file": "images/2026-12-02-zitteraal.jpg",
+  "credit": "Steven G. Johnson / Wikimedia Commons",
+  "short": "Foto: Steven G. Johnson, CC BY-SA 3.0",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Electric-eel.jpg"
+ },
+ "video": {
+  "file": "videos/2026-12-02-zitteraal.mp4",
+  "start": 0,
+  "duration": 35,
+  "credit": "Fotos: Steven G. Johnson (CC BY-SA 3.0) via Wikimedia Commons; Sheelagh Halsey (CC BY), Lucas Mantelo Cruz (CC BY), Andrew J. Crawford (CC0) via iNaturalist",
+  "short": "Fotos: Wikimedia Commons, iNaturalist (CC BY/BY-SA/CC0)",
+  "license": "CC BY-SA 3.0, CC BY, CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Electric-eel.jpg",
+  "symbolisch": false,
+  "headline": "Dieser Fisch erzeugt **860 Volt** 😱",
+  "captions": [
+   "**860 Volt** 😱",
+   "Benannt nach **Volta**",
+   "Rekord unter allen **Lebewesen**",
+   "Steckdose: **230 Volt**",
+   "**250 Jahre** nur eine Art?",
+   "**2019**: zwei neue Arten",
+   "Schwach: orientieren · stark: **jagen**",
+   "Traust du dich? 👇"
+  ],
+  "voice": [
+   "Dieser Fisch erzeugt achthundertsechzig Volt.",
+   "Das ist der Zitteraal Electrophorus voltai, benannt nach dem Physiker Volta.",
+   "Mehr Strom erzeugt kein anderes bekanntes Lebewesen.",
+   "Eine Steckdose bei uns hat zweihundertdreißig Volt.",
+   "Zweihundertfünfzig Jahre lang dachte man, es gibt nur eine Art Zitteraal.",
+   "Erst zweitausendneunzehn entdeckten Forschende zwei neue Arten.",
+   "Mit schwachem Strom orientieren sie sich im dunklen Wasser, mit starkem Strom jagen sie.",
+   "Traust du dich in diesen Fluss, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Dieser Fisch erzeugt 860 Volt.",
+   "Das ist der Zitteraal Electrophorus voltai, benannt nach dem Physiker Volta.",
+   "Mehr Strom erzeugt kein anderes bekanntes Lebewesen.",
+   "Eine Steckdose bei uns hat 230 Volt.",
+   "250 Jahre lang dachte man, es gibt nur eine Art Zitteraal.",
+   "Erst 2019 entdeckten Forschende zwei neue Arten.",
+   "Mit schwachem Strom orientieren sie sich im dunklen Wasser, mit starkem Strom jagen sie.",
+   "Traust du dich in diesen Fluss, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dieser Fisch erzeugt **860 Volt** 😱"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Dieser Zitteraal erzeugt 860 Volt! 😱 Electrophorus voltai, 2019 entdeckt und nach Alessandro Volta benannt, liefert laut Cornell University die höchste Spannung, die je bei einem Lebewesen gemessen wurde. Lange dachte man, es gebe nur eine Art Zitteraal – jetzt sind es drei. Mit schwachem Strom orientieren sie sich im trüben Wasser, mit starkem jagen sie.\n\nTraust du dich in diesen Fluss – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Cornell University (de Santana et al., Nature Communications 2019) · Text und Stimme mit KI erstellt\nFotos: Steven G. Johnson (CC BY-SA 3.0) via Wikimedia Commons; Sheelagh Halsey (CC BY), Lucas Mantelo Cruz (CC BY), Andrew J. Crawford (CC0) via iNaturalist\n#zitteraal #tiere #amazonas #strom #wissenschaft"
+}

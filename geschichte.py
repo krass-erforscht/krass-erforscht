@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test)
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -226,6 +226,26 @@ def handy(dr, x, y, s, e, p):
     dr.rounded_rectangle((x - 80 * s, y - 155 * s, x + 80 * s, y + 150 * s), 14 * s, fill=(110, 180, 245))
     for i in range(4): dr.rounded_rectangle((x - 60 * s, y - 130 * s + i * 70 * s, x + 60 * s, y - 80 * s + i * 70 * s), 8 * s, fill=(240, 245, 250))
 
+def linien(dr, x, y, s, e, p):
+    """Asch-Linientest: links Karte mit Vergleichslinie, rechts Karte mit A, B, C (B ist gleich lang).
+    markiert: "A"/"B"/"C" → Buchstabe farbig umkreist (farbe), erscheint ab rein."""
+    pal = (250, 248, 242); edge = (40, 40, 44)
+    cw, ch = 200 * s, 380 * s
+    lx, rx = x - 230 * s, x + 110 * s
+    dr.rounded_rectangle((lx - cw / 2, y - ch / 2, lx + cw / 2, y + ch / 2), 18 * s, fill=pal, outline=edge, width=int(5 * s))
+    dr.rounded_rectangle((rx - 190 * s, y - ch / 2, rx + 190 * s, y + ch / 2), 18 * s, fill=pal, outline=edge, width=int(5 * s))
+    base = y + ch / 2 - 80 * s
+    dr.line((lx, base, lx, base - 220 * s), fill=edge, width=int(14 * s))
+    for i, (lab, L) in enumerate([('A', 150), ('B', 220), ('C', 290)]):
+        bx = rx + (i - 1) * 115 * s
+        top = base - L * s * ease(p * 3 - i * 0.2)
+        dr.line((bx, base, bx, top), fill=edge, width=int(14 * s))
+        dr.text((bx, base + 45 * s), lab, font=font(46 * s), fill=edge, anchor='mm')
+    m = e.get('markiert')
+    if m:
+        i = 'ABC'.index(m); bx = rx + (i - 1) * 115 * s
+        dr.ellipse((bx - 38 * s, base + 8 * s, bx + 38 * s, base + 84 * s), outline=tuple(e.get('farbe', ORANGE)), width=int(8 * s))
+
 # Open-Peeps-Figur (assets/figuren/<name>-<gesicht>.png, CC0): Füße bei (x, y), Höhe h; spricht=true → Mund bewegt sich,
 # solange die Stimme spricht; blinzelt alle paar Sekunden. gesicht: neutral | froh | traurig | staunen; spiegeln=true
 FIG = {}
@@ -245,7 +265,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []
