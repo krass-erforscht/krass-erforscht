@@ -49,7 +49,8 @@ mit überraschender Wendung (Psychologie, Tiere, Weltall, Physik); keine Gesundh
 3. `python3 geschichte.py geschichten/<name>/szenen.json` (Instagram) und `… short` (YouTube) → landet in `out/<post-id>/`.
    Standbild-Bogen ansehen (nichts ragt in die Untertitel, Texte nicht abgeschnitten), Ton mit Whisper abhören.
 4. Post-Datei wie `posts/2026-11-24-marshmallow.json` (`"art": "geschichte"`, `"test": "geschichte"`), dann wie gewohnt
-   `node publish.js … --video` und `node youtube.js reels …`. Caption: „Text, Stimme und Animation mit KI erstellt“, Musiknachweis automatisch.
+   `node publish.js … --video`. **Nicht auf YouTube hochladen** (seit 02.12.: gezeichnete Geschichten 22–101 Aufrufe, Gorilla 32 in 23 h;
+   echte Videos am selben Tag 244–363 in wenigen Stunden, siehe `data/strategie.md`). Caption: „Text, Stimme und Animation mit KI erstellt“, Musiknachweis automatisch.
 
 ## Ablauf
 
@@ -179,8 +180,7 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
     `data/youtube.json` committen und pushen. Kommt der Status „private“ zurück, den Nutzer einmalig bitten, es in YouTube Studio auf „Öffentlich“ zu stellen.
     Zeigt die Analyse, dass etwas auf YouTube dauerhaft kaum Aufrufe bringt (Art, Uhrzeit, Abstand), anpassen und in `data/strategie.md` begründen.
 10c. **Kurz-Doku für YouTube – PAUSIERT seit 2026-11-24** (Dokus brachten nur 4–5 Aufrufe; Entscheidung mit Nutzer).
-    Stattdessen samstags eine zusätzliche **Geschichte nur für YouTube** bauen (Format „Geschichte“, `node youtube.js reels` mit eigener Post-Datei ohne Instagram-Post),
-    damit an möglichst vielen Tagen 2 Shorts erscheinen. Alte Doku-Anleitung zum Nachlesen:
+    (Die samstägliche „Geschichte nur für YouTube“ ist seit 02.12. gestrichen – Geschichten laufen auf YouTube nicht. Auf YouTube nur echte Fakten-Videos.) Alte Doku-Anleitung zum Nachlesen:
     - Thema: der Post der letzten 14 Tage mit der höchsten Reichweite (`data/posted.json`), der noch keine Doku hat (`data/youtube.json`, type „doku“).
     - Originalquelle nochmal ganz lesen, Drehbuch `doku/<id>.json` nach dem Muster von `doku/dino-blut.json` schreiben: 8–10 Abschnitte, ca. 3 Minuten,
       ruhiger Doku-Ton, nur Fakten aus der Quelle, 4–6 Abschnitte mit `kapitel` (YouTube-Kapitel, der erste Abschnitt immer), 5 passende `hashtags`, Zahlen ausschreiben, sehr kurze Sätze (1–3 Wörter) mit dem Nachbarsatz verbinden, letzte Zeile eine Frage an die Zuschauer.

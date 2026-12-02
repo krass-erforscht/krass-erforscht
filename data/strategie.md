@@ -79,8 +79,11 @@ Zusatz zu Regel 2 (2026-11-16): Videos bis 15 s erreichen im Mittel 175 Konten, 
   Zwei gezeichnete Geschichten in Folge, danach 5 Tage Pause. Vermutung: gezeichnete Geschichten passen auf YouTube schlecht (wie Folien-/Foto-Videos)
   und das Kanal-Signal hat gelitten. → Im Test: Gorilla (Geschichte) vs. Saturn/Fangschreckenkrebs (echte Videos) diese Woche vergleichen;
   bleiben Geschichten unter 150 Aufrufen, auf YouTube nur noch echte Videos hochladen.
+- 2026-12-02 entschieden: Gorilla-Geschichte 32 Aufrufe nach 23 h, Saturn 363 nach 6 h, Zitteraal 244 nach 2 h.
+  → Geschichten nur noch auf Instagram, auf YouTube nur Fakten-Videos (Asch-Geschichte nicht hochgeladen).
 
 ## Verlauf
+- 2026-12-02: YouTube: gezeichnete Geschichten werden nicht mehr hochgeladen (32 vs. 244–363 Aufrufe der echten Videos); samstägliche YouTube-Geschichte gestrichen.
 - 2026-12-01: Wochenauswertung nach Pause. Instagram: 28 Posts, Median 123 Konten, Follower 5 (+0). Bester neuer Post „Kältester Ort auf der ISS“ 736 Konten, 13,7 s Wiedergabe. Geschichten auf Instagram 99–119 Konten, aber lange Wiedergabe (9–10 s). YouTube: Einbruch auf 13–101 Aufrufe (siehe YouTube). Ziele für 08.12. sind so kaum erreichbar.
 - 2026-12-01: Nutzer: 3 Instagram-Posts pro Tag (vorher 2). slot.js POSTS_PER_DAY = 3, drei beste Fenster, mind. 2 h Abstand. Täglich 1 Geschichte + 2 Fakten-Videos. Bei der Auswertung am 08.12. prüfen, ob die Reichweite pro Post durch die höhere Menge sinkt.
 - 2026-11-18: Video „Claude + Higgsfield bauen einen YouTube-Kanal“ (AI Mentors) ausgewertet (Wunsch des Nutzers). Übernommen: Regel 2 neu = schnelle Bildwechsel (3–5 s). Schon erfüllt: KI-Kennzeichnung bei YouTube (containsSyntheticMedia), Formate statt Inhalte von Vorbildern übernehmen, Wissens-Nische, eigenes Skript je Video. Nicht übernommen: Higgsfield/NexLev (kostenpflichtig, Affiliate). Hinweis: YouTube-Partnerprogramm ab 01.02.2027 strenger (Shorts 20 Mio. Aufrufe/90 Tage oder 8.000 Std. Langvideo, je 1.000 Abos).
