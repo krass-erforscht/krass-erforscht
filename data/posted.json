@@ -671,5 +671,14 @@
     "sourceUrl": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
     "mediaId": "18150545731577172",
     "format": "video"
+  },
+  {
+    "id": "2026-12-02-zitteraal",
+    "postedAt": "2026-12-02T11:19:19.666Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://cals.cornell.edu/news/2019/09/scientists-shocked-discover-two-new-species-of-electric-eel",
+    "mediaId": "17919758670499558",
+    "format": "video"
   }
 ]
