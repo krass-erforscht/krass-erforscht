@@ -65,7 +65,7 @@
      "typ": "linien",
      "x": 540,
      "y": 820,
-     "s": 1.35
+     "s": 1.1
     }
    ]
   },
@@ -119,36 +119,29 @@
     {
      "typ": "figur",
      "name": "person",
-     "x": 130,
+     "x": 250,
      "y": 1420,
      "h": 360
     },
     {
      "typ": "figur",
      "name": "mann",
-     "x": 330,
+     "x": 430,
      "y": 1420,
      "h": 360
     },
     {
      "typ": "figur",
      "name": "zeigend",
-     "x": 540,
-     "y": 1420,
-     "h": 360
-    },
-    {
-     "typ": "figur",
-     "name": "entspannt",
-     "x": 750,
+     "x": 650,
      "y": 1420,
      "h": 360,
      "spiegeln": true
     },
     {
      "typ": "figur",
-     "name": "forscherin",
-     "x": 950,
+     "name": "entspannt",
+     "x": 830,
      "y": 1420,
      "h": 360,
      "spiegeln": true
@@ -173,7 +166,7 @@
     {
      "typ": "figur",
      "name": "person",
-     "x": 130,
+     "x": 250,
      "y": 1420,
      "h": 340,
      "gesicht": "spricht"
@@ -181,7 +174,7 @@
     {
      "typ": "figur",
      "name": "mann",
-     "x": 330,
+     "x": 430,
      "y": 1420,
      "h": 340,
      "gesicht": "spricht"
@@ -189,15 +182,7 @@
     {
      "typ": "figur",
      "name": "zeigend",
-     "x": 540,
-     "y": 1420,
-     "h": 340,
-     "gesicht": "spricht"
-    },
-    {
-     "typ": "figur",
-     "name": "entspannt",
-     "x": 750,
+     "x": 650,
      "y": 1420,
      "h": 340,
      "gesicht": "spricht",
@@ -205,8 +190,8 @@
     },
     {
      "typ": "figur",
-     "name": "forscherin",
-     "x": 950,
+     "name": "entspannt",
+     "x": 830,
      "y": 1420,
      "h": 340,
      "gesicht": "spricht",
@@ -334,13 +319,13 @@
     {
      "typ": "balken",
      "x": 540,
-     "y": 1280,
-     "h": 620,
+     "y": 1180,
+     "h": 560,
      "max": 2,
      "fmt": "{:.0f}×",
      "werte": [
       [
-       "mitgemacht",
+       "mit",
        1,
        [
         230,
@@ -349,7 +334,7 @@
        ]
       ],
       [
-       "widersprochen",
+       "dagegen",
        2,
        [
         90,

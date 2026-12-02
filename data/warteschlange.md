@@ -4,3 +4,4 @@ Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <da
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 
 - 2026-12-02 (mittags, 12:15): posts/2026-12-02-zitteraal.json (Fakten-Video)
+- 2026-12-02 (abends, 18:15): posts/2026-12-02-asch.json (Geschichte)
