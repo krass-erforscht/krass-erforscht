@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-02-neutronenstern",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "schnelle-schnitte",
+ "source": {
+  "name": "NASA Science: Neutron Stars Are Weird!",
+  "url": "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/"
+ },
+ "image": {
+  "file": "images/2026-12-02-neutronenstern.jpg",
+  "credit": "NASA/GSFC",
+  "short": "Animation: NASA/GSFC, gemeinfrei",
+  "license": "Public domain",
+  "page": "https://images.nasa.gov/details/GSFC_20181010_FERMI_m13058_Pulsar4K"
+ },
+ "video": {
+  "file": "videos/2026-12-02-neutronenstern.mp4",
+  "start": 0,
+  "duration": 37,
+  "musik": "The Descent",
+  "credit": "Animation: NASA/GSFC (gemeinfrei); Krebsnebel: ESA/Webb, NASA & CSA (CC BY 4.0)",
+  "short": "Animation: NASA/GSFC · Krebsnebel: ESA/Webb (CC BY 4.0)",
+  "license": "Public domain / CC BY 4.0",
+  "page": "https://images.nasa.gov/details/GSFC_20181010_FERMI_m13058_Pulsar4K",
+  "symbolisch": false,
+  "headline": "Ein Stück Zucker von diesem Stern wiegt so viel wie ein **Berg** 🤯",
+  "captions": [
+   "So schwer wie ein **Berg** 🤯",
+   "**Neutronenstern**: Rest einer Supernova",
+   "**2 Sonnen** – so groß wie eine Stadt",
+   "Ein Stückchen: **1 Milliarde Tonnen**",
+   "Und er **dreht sich** …",
+   "**43.000×** pro Minute",
+   "Doppelt so schnell wie ein **Mixer**",
+   "Gewicht oder Tempo? 👇"
+  ],
+  "voice": [
+   "Ein Stück Zucker aus diesem Stern würde so viel wiegen wie ein ganzer Berg.",
+   "Das ist ein Neutronenstern, der Rest einer Supernova.",
+   "Bis zu doppelt so viel Masse wie unsere Sonne, zusammengepresst in eine Kugel so groß wie eine Stadt.",
+   "Darum wiegt schon so ein kleines Stück rund eine Milliarde Tonnen.",
+   "Und manche drehen sich irre schnell.",
+   "Der schnellste bekannte dreht sich dreiundvierzigtausend Mal pro Minute.",
+   "Das ist doppelt so schnell wie ein Mixer.",
+   "Was ist verrückter, das Gewicht oder das Tempo? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Ein Stück Zucker aus diesem Stern würde so viel wiegen wie ein ganzer Berg.",
+   "Das ist ein Neutronenstern, der Rest einer Supernova.",
+   "Bis zu doppelt so viel Masse wie unsere Sonne, zusammengepresst in eine Kugel so groß wie eine Stadt.",
+   "Darum wiegt schon so ein kleines Stück rund 1 Milliarde Tonnen.",
+   "Und manche drehen sich irre schnell.",
+   "Der schnellste bekannte dreht sich 43.000 Mal pro Minute.",
+   "Das ist doppelt so schnell wie ein Mixer.",
+   "Was ist verrückter, das Gewicht oder das Tempo? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Ein Stück Zucker von diesem Stern wiegt so viel wie ein **Berg** 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Ein Neutronenstern ist so dicht, dass ein Stück Zucker davon auf der Erde rund eine Milliarde Tonnen wiegen würde – so viel wie ein Berg! 🤯 Laut NASA steckt in ihm bis zu doppelt so viel Masse wie in unserer Sonne, zusammengepresst auf die Größe einer Stadt. Der schnellste bekannte Pulsar dreht sich 43.000 Mal pro Minute – doppelt so schnell wie ein Küchenmixer.\n\nWas ist verrückter: das Gewicht oder das Tempo? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA Science („Neutron Stars Are Weird!“) · Text und Stimme mit KI erstellt\nAnimation: NASA/GSFC (gemeinfrei) · Krebsnebel: ESA/Webb, NASA & CSA (CC BY 4.0)\n#neutronenstern #weltall #astronomie #pulsar #wissenschaft"
+}
