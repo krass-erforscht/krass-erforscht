@@ -678,5 +678,15 @@
     "publishedAt": "2026-12-03T11:00:00.000Z",
     "ytSlot": "mittags",
     "uploadedAt": "2026-12-03T07:17:47.921Z"
+  },
+  {
+    "id": "2026-12-03-iss",
+    "type": "short",
+    "videoId": "ooDhiTcs-2s",
+    "privacy": "private",
+    "publishAt": "2026-12-04T20:00:00.000Z",
+    "publishedAt": "2026-12-04T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-03T17:21:53.555Z"
   }
 ]
