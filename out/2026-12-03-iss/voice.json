@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Auf der ISS geht die Sonne sechzehn Mal am Tag auf.",
+  "start": 0.0,
+  "end": 3.6,
+  "score": 0.9
+ },
+ {
+  "text": "Die Raumstation umrundet die Erde etwa alle neunzig Minuten.",
+  "start": 4.05,
+  "end": 8.73,
+  "score": 1.0
+ },
+ {
+  "text": "Dabei rast sie mit rund acht Kilometern pro Sekunde um unseren Planeten.",
+  "start": 9.18,
+  "end": 14.5,
+  "score": 1.0
+ },
+ {
+  "text": "Kaum ist es unter dir dunkel geworden,",
+  "start": 14.95,
+  "end": 17.71,
+  "score": 1.0
+ },
+ {
+  "text": "geht schon wieder die Sonne auf.",
+  "start": 18.16,
+  "end": 20.36,
+  "score": 1.0
+ },
+ {
+  "text": "Sechzehn Sonnenaufgänge und sechzehn Sonnenuntergänge, jeden Tag.",
+  "start": 20.81,
+  "end": 25.61,
+  "score": 1.0
+ },
+ {
+  "text": "Würdest du das gerne mal sehen, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft.",
+  "start": 26.06,
+  "end": 31.82,
+  "score": 1.0
+ }
+]
