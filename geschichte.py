@@ -276,7 +276,7 @@ def schimpanse(dr, x, y, s, e, p):
     else:
         dr.line([(x + m * 125 * s, y - 260 * s), (x + m * 170 * s, y - 130 * s), (x + m * 120 * s, y - 40 * s)], fill=B, width=int(58 * s), joint='curve')
 
-ZPOS = [(-190, -95), (150, -110), (-40, 10), (200, 85), (-170, 100), (40, -120), (110, 20), (-90, -20), (0, 105)]
+ZPOS = [(-190, -110), (170, -120), (-60, -10), (210, 80), (-200, 110), (30, -130), (120, 10), (-170, 0), (0, 110)]
 def touchscreen(dr, x, y, s, e, p):
     """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
     getippt: 0–1 → ab da werden die Quadrate der Reihe nach angetippt (grüner Rand)."""
