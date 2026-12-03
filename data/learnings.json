@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-01T11:18:46.477Z",
+  "aktualisiert": "2026-12-03T06:46:53.915Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -37,10 +37,10 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:18",
-      "posts": 4,
-      "punkte": 2.18,
-      "reichweite": 114,
+      "gruppe": "thema:weltraum",
+      "posts": 11,
+      "punkte": 1.9,
+      "reichweite": 198,
       "follower": 0
     },
     {
@@ -51,20 +51,6 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:weltraum",
-      "posts": 9,
-      "punkte": 1.81,
-      "reichweite": 212,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:12",
-      "posts": 8,
-      "punkte": 1.76,
-      "reichweite": 150,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:geschichte",
       "posts": 1,
       "punkte": 1.76,
@@ -72,24 +58,52 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:kurios",
-      "posts": 4,
-      "punkte": 1.46,
-      "reichweite": 118,
+      "gruppe": "uhrzeit:18",
+      "posts": 6,
+      "punkte": 1.56,
+      "reichweite": 122,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:12",
+      "posts": 10,
+      "punkte": 1.41,
+      "reichweite": 145,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:20",
+      "posts": 8,
+      "punkte": 1.38,
+      "reichweite": 244,
       "follower": 0
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 15,
-      "punkte": 1.19,
-      "reichweite": 447,
+      "posts": 21,
+      "punkte": 1.23,
+      "reichweite": 357,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 20,
-      "punkte": 1.05,
-      "reichweite": 380,
+      "posts": 26,
+      "punkte": 1.12,
+      "reichweite": 323,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:tiere",
+      "posts": 7,
+      "punkte": 0.97,
+      "reichweite": 163,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:kurios",
+      "posts": 6,
+      "punkte": 0.97,
+      "reichweite": 121,
       "follower": 0
     },
     {
@@ -97,20 +111,6 @@
       "posts": 2,
       "punkte": 0.88,
       "reichweite": 211,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:tiere",
-      "posts": 5,
-      "punkte": 0.66,
-      "reichweite": 176,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:20",
-      "posts": 6,
-      "punkte": 0.61,
-      "reichweite": 280,
       "follower": 0
     },
     {

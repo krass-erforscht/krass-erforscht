@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-03-iss",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "schnelle-schnitte",
+ "source": {
+  "name": "NASA: Space Station Facts and Figures",
+  "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+ },
+ "image": {
+  "file": "images/2026-12-03-iss.jpg",
+  "credit": "NASA",
+  "short": "Video: NASA, gemeinfrei",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Time-lapse_Earth_Flyover_from_NASA_Astronaut_in_Space.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-03-iss.mp4",
+  "start": 0,
+  "duration": 42,
+  "musik": "Colorless Aura",
+  "credit": "Aufnahmen von der ISS: NASA (gemeinfrei, via Wikimedia Commons); Nachtaufnahmen: ESA/NASA – Alexander Gerst (CC BY-SA 3.0 IGO, via Wikimedia Commons)",
+  "short": "Video: NASA (gemeinfrei) · ESA/NASA–A. Gerst (CC BY-SA 3.0 IGO)",
+  "license": "Public domain / CC BY-SA 3.0 IGO",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Gerst%E2%80%99s_Earth_timelapses_(2017_reissue)_ESA380570.webm",
+  "symbolisch": false,
+  "headline": "Auf der ISS geht die Sonne **16-mal** am Tag auf 😳",
+  "captions": [
+   "**16 Sonnenaufgänge** am Tag 😳",
+   "Einmal um die Erde: **90 Minuten**",
+   "**8 Kilometer** pro Sekunde",
+   "Kaum ist es **Nacht** …",
+   "… ist schon wieder **Morgen** 🌅",
+   "**16×** Sonnenaufgang, **16×** Sonnenuntergang",
+   "Würdest du mitfliegen? 👇"
+  ],
+  "voice": [
+   "Auf der ISS geht die Sonne sechzehn Mal am Tag auf.",
+   "Die Raumstation umrundet die Erde etwa alle neunzig Minuten.",
+   "Dabei rast sie mit rund acht Kilometern pro Sekunde um unseren Planeten.",
+   "Kaum ist es unter dir dunkel geworden,",
+   "geht schon wieder die Sonne auf.",
+   "Sechzehn Sonnenaufgänge und sechzehn Sonnenuntergänge, jeden Tag.",
+   "Würdest du das gerne mal sehen, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Auf der ISS geht die Sonne 16 Mal am Tag auf.",
+   "Die Raumstation umrundet die Erde etwa alle 90 Minuten.",
+   "Dabei rast sie mit rund 8 Kilometern pro Sekunde um unseren Planeten.",
+   "Kaum ist es unter dir dunkel geworden,",
+   "geht schon wieder die Sonne auf.",
+   "16 Sonnenaufgänge und 16 Sonnenuntergänge, jeden Tag.",
+   "Würdest du das gerne mal sehen, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Auf der ISS geht die Sonne **16-mal** am Tag auf 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Auf der ISS geht die Sonne 16-mal am Tag auf 😳 Laut NASA umrundet die Raumstation die Erde etwa alle 90 Minuten und ist dabei rund 8 Kilometer pro Sekunde schnell – in 24 Stunden erlebt die Crew so 16 Sonnenaufgänge und 16 Sonnenuntergänge.\n\nWürdest du das gerne mal sehen – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA („Space Station Facts and Figures“) · Text und Stimme mit KI erstellt\nVideo: NASA (gemeinfrei, via Wikimedia Commons) · Nachtaufnahmen: ESA/NASA – Alexander Gerst (CC BY-SA 3.0 IGO, via Wikimedia Commons)\n#iss #raumstation #weltall #astronaut #wissenschaft"
+}

@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test)
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -246,6 +246,57 @@ def linien(dr, x, y, s, e, p):
         i = 'ABC'.index(m); bx = rx + (i - 1) * 115 * s
         dr.ellipse((bx - 38 * s, base + 8 * s, bx + 38 * s, base + 84 * s), outline=tuple(e.get('farbe', ORANGE)), width=int(8 * s))
 
+def schimpanse(dr, x, y, s, e, p):
+    """Sitzender Schimpanse, Unterkante bei (x, y); tippt=true → rechter Arm zeigt nach rechts oben (auf einen Bildschirm);
+    jung=true → kleiner Kopf-Körper-Unterschied (Kind); spiegeln=true → tippt nach links."""
+    B, B2, F, o = (92, 64, 46), (70, 48, 34), (222, 190, 160), (40, 40, 44)
+    m = -1 if e.get('spiegeln') else 1
+    dr.ellipse((x - 150 * s, y - 330 * s, x + 150 * s, y), fill=B)                                    # Rumpf
+    dr.ellipse((x - 70 * s, y - 250 * s, x + 70 * s, y - 60 * s), fill=(120, 90, 68))                 # Bauch
+    for sx in (-1, 1): dr.ellipse((x + sx * 110 * s - 70 * s, y - 70 * s, x + sx * 110 * s + 70 * s, y + 10 * s), fill=B2)  # Füße
+    hy = y - 400 * s
+    for sx in (-1, 1): dr.ellipse((x + sx * 105 * s - 38 * s, hy - 40 * s, x + sx * 105 * s + 38 * s, hy + 40 * s), fill=F, outline=B, width=int(10 * s))  # Ohren
+    dr.ellipse((x - 105 * s, hy - 110 * s, x + 105 * s, hy + 95 * s), fill=B)                          # Kopf
+    dr.ellipse((x - 75 * s, hy - 70 * s, x + 75 * s, hy + 85 * s), fill=F)                             # Gesicht
+    dr.rounded_rectangle((x - 78 * s, hy - 62 * s, x + 78 * s, hy - 38 * s), 12 * s, fill=(160, 120, 95))  # Brauenwulst
+    blink = (NOW + x * 0.01) % 3.1 < 0.12
+    for dx in (-30, 30):
+        if blink: dr.line((x + dx * s - 11 * s, hy - 15 * s, x + dx * s + 11 * s, hy - 15 * s), fill=(20, 20, 20), width=int(5 * s))
+        else: dr.ellipse((x + dx * s - 11 * s, hy - 27 * s, x + dx * s + 11 * s, hy - 4 * s), fill=(30, 22, 18))
+    dr.ellipse((x - 55 * s, hy + 15 * s, x + 55 * s, hy + 80 * s), fill=(235, 208, 180))               # Schnauze
+    for dx in (-12, 12): dr.ellipse((x + dx * s - 5 * s, hy + 25 * s, x + dx * s + 5 * s, hy + 35 * s), fill=(70, 50, 40))
+    dr.arc((x - 28 * s, hy + 38 * s, x + 28 * s, hy + 68 * s), 15, 165, fill=(70, 45, 35), width=int(5 * s))
+    # Arme
+    dr.line([(x - m * 125 * s, y - 260 * s), (x - m * 170 * s, y - 130 * s), (x - m * 120 * s, y - 40 * s)], fill=B, width=int(58 * s), joint='curve')
+    if e.get('tippt'):
+        reach = ease(p * 3)
+        hx, hy2 = x + m * (170 + 130 * reach) * s, y - (260 + 120 * reach) * s
+        dr.line([(x + m * 125 * s, y - 260 * s), (x + m * 210 * s, y - 280 * s), (hx, hy2)], fill=B, width=int(58 * s), joint='curve')
+        dr.ellipse((hx - 30 * s, hy2 - 30 * s, hx + 30 * s, hy2 + 30 * s), fill=B2)
+    else:
+        dr.line([(x + m * 125 * s, y - 260 * s), (x + m * 170 * s, y - 130 * s), (x + m * 120 * s, y - 40 * s)], fill=B, width=int(58 * s), joint='curve')
+
+ZPOS = [(-190, -95), (150, -110), (-40, 10), (200, 85), (-170, 100), (40, -120), (110, 20), (-90, -20), (0, 105)]
+def touchscreen(dr, x, y, s, e, p):
+    """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
+    getippt: 0–1 → ab da werden die Quadrate der Reihe nach angetippt (grüner Rand)."""
+    w, h = 560 * s, 390 * s
+    dr.rounded_rectangle((x - w / 2 - 18 * s, y - h / 2 - 18 * s, x + w / 2 + 18 * s, y + h / 2 + 18 * s), 20 * s, fill=(40, 40, 44))
+    dr.rectangle((x - w / 2, y - h / 2, x + w / 2, y + h / 2), fill=(15, 18, 24))
+    dr.rectangle((x - 50 * s, y + h / 2 + 18 * s, x + 50 * s, y + h / 2 + 60 * s), fill=(40, 40, 44))
+    zs = e.get('zahlen', [2, 3, 5, 8, 9]); mk = e.get('maske'); gt = e.get('getippt')
+    shown = min(len(zs), int(ease(p * 4) * len(zs) + 0.999)) if e.get('nacheinander') else len(zs)
+    for i, z in enumerate(zs[:shown]):
+        dx, dy = ZPOS[(z - 1) % len(ZPOS)]
+        cx, cy = x + dx * s * 1.1, y + dy * s * 1.1
+        if mk is not None and p >= mk:
+            col = (255, 255, 255)
+            n_tip = 0 if gt is None or p < gt else int((p - gt) / max(0.01, 1 - gt) * len(zs) * 1.3) + 1
+            dr.rectangle((cx - 34 * s, cy - 34 * s, cx + 34 * s, cy + 34 * s), fill=col,
+                         outline=GREEN if i < n_tip else col, width=int(8 * s))
+        else:
+            dr.text((cx, cy), str(z), font=font(78 * s), fill=WHITE, anchor='mm')
+
 # Open-Peeps-Figur (assets/figuren/<name>-<gesicht>.png, CC0): Füße bei (x, y), Höhe h; spricht=true → Mund bewegt sich,
 # solange die Stimme spricht; blinzelt alle paar Sekunden. gesicht: neutral | froh | traurig | staunen; spiegeln=true
 FIG = {}
@@ -265,7 +316,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []

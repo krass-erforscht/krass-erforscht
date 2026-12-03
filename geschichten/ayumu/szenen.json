@@ -1,0 +1,706 @@
+{
+ "titel": "Ein Schimpanse schlug Studierende im Gedächtnistest – doch dann 🤯",
+ "post": "2026-12-03-ayumu",
+ "thema": "hell",
+ "hook": "Schlägt ein Schimpanse\ndein Gedächtnis?",
+ "quelle": "Inoue & Matsuzawa (2007): Working memory of numerals in chimpanzees, Current Biology 17(23); Silberberg & Kearns (2009), Animal Cognition",
+ "musik": "music/files/incompetech-Kevin_MacLeod-Cattails.mp3",
+ "musikNachweis": "Musik: „Cattails“ von Kevin MacLeod (incompetech), CC BY 4.0",
+ "musikLautstaerke": 0.09,
+ "szenen": [
+  {
+   "ab": 0,
+   "els": [
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1450,
+     "s": 1.3
+    },
+    {
+     "typ": "frage",
+     "x": 860,
+     "y": 480,
+     "rein": 0.4
+    }
+   ]
+  },
+  {
+   "ab": 1,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Ayumu",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1450,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "ab": 2,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "Universität Kyoto\nJapan",
+     "gr": 70
+    },
+    {
+     "typ": "figur",
+     "name": "forscherin",
+     "x": 300,
+     "y": 1480,
+     "h": 620
+    },
+    {
+     "typ": "schimpanse",
+     "x": 760,
+     "y": 1450,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "ab": 3,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 420,
+     "t": "1 2 3 4 5\n6 7 8 9",
+     "gr": 90,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1450,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "ab": 4,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Der Test",
+     "gr": 100,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "touchscreen",
+     "x": 540,
+     "y": 800,
+     "zahlen": [
+      2,
+      3,
+      5,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 5,
+   "els": [
+    {
+     "typ": "touchscreen",
+     "x": 540,
+     "y": 650,
+     "zahlen": [
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "nacheinander": true
+    },
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1480,
+     "s": 0.8,
+     "tippt": false
+    }
+   ]
+  },
+  {
+   "ab": 6,
+   "els": [
+    {
+     "typ": "touchscreen",
+     "x": 540,
+     "y": 650,
+     "zahlen": [
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "maske": 0.25
+    },
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1480,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "ab": 7,
+   "els": [
+    {
+     "typ": "touchscreen",
+     "x": 540,
+     "y": 650,
+     "zahlen": [
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "maske": 0,
+     "getippt": 0.15
+    },
+    {
+     "typ": "schimpanse",
+     "x": 380,
+     "y": 1480,
+     "s": 0.8,
+     "tippt": true
+    }
+   ]
+  },
+  {
+   "ab": 8,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "0,21 Sekunden",
+     "gr": 90,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "touchscreen",
+     "x": 540,
+     "y": 750,
+     "zahlen": [
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "maske": 0.45
+    }
+   ]
+  },
+  {
+   "ab": 9,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "zu kurz für\ndie Augen",
+     "gr": 80
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1480,
+     "h": 700,
+     "gesicht": "staunen"
+    }
+   ]
+  },
+  {
+   "ab": 10,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "9 Studierende",
+     "gr": 80,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "gruppe",
+     "x": 540,
+     "y": 900,
+     "n": 9,
+     "farbe": [
+      90,
+      170,
+      235
+     ],
+     "s": 1.4
+    }
+   ]
+  },
+  {
+   "ab": 11,
+   "els": [
+    {
+     "typ": "balken",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "max": 100,
+     "fmt": "{:.0f} %",
+     "werte": [
+      [
+       "länger",
+       80,
+       [
+        90,
+        170,
+        235
+       ]
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Menschen",
+     "gr": 70
+    }
+   ]
+  },
+  {
+   "ab": 12,
+   "els": [
+    {
+     "typ": "balken",
+     "x": 540,
+     "y": 1250,
+     "h": 600,
+     "max": 100,
+     "fmt": "{:.0f} %",
+     "werte": [
+      [
+       "länger",
+       80,
+       [
+        90,
+        170,
+        235
+       ]
+      ],
+      [
+       "0,21 s",
+       40,
+       [
+        230,
+        80,
+        80
+       ]
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Menschen",
+     "gr": 70
+    }
+   ]
+  },
+  {
+   "ab": 13,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Ayumu: fast\ngleich gut",
+     "gr": 80,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1450,
+     "s": 1.1
+    },
+    {
+     "typ": "haken",
+     "x": 850,
+     "y": 700,
+     "rein": 0.3,
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "ab": 14,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "schneller und\ngenauer",
+     "gr": 80,
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1450,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "ab": 15,
+   "els": [
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 540,
+     "y": 1480,
+     "h": 680,
+     "spricht": true
+    },
+    {
+     "typ": "frage",
+     "x": 850,
+     "y": 500,
+     "rein": 0.3
+    }
+   ]
+  },
+  {
+   "ab": 16,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "lange geübt",
+     "gr": 90,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "schimpanse",
+     "x": 380,
+     "y": 1450,
+     "s": 0.9
+    },
+    {
+     "typ": "uhr",
+     "x": 800,
+     "y": 800,
+     "von": 0,
+     "bis": 55,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "ab": 17,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "nur 1 Testrunde",
+     "gr": 80,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1480,
+     "h": 680,
+     "gesicht": "neutral"
+    }
+   ]
+  },
+  {
+   "ab": 18,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Menschen üben",
+     "gr": 80
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 300,
+     "y": 1480,
+     "h": 560
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 780,
+     "y": 1480,
+     "h": 560
+    },
+    {
+     "typ": "touchscreen",
+     "x": 540,
+     "y": 800,
+     "zahlen": [
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "maske": 0,
+     "getippt": 0.2,
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "ab": 19,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "= Ayumu",
+     "gr": 110,
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 230,
+     "y": 1480,
+     "h": 520,
+     "gesicht": "froh"
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1480,
+     "h": 520,
+     "gesicht": "froh"
+    },
+    {
+     "typ": "schimpanse",
+     "x": 850,
+     "y": 1450,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "ab": 20,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 700,
+     "t": "Trotzdem …",
+     "gr": 100,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 21,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Junge > Mütter",
+     "gr": 85,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "schimpanse",
+     "x": 330,
+     "y": 1450,
+     "s": 1.1
+    },
+    {
+     "typ": "schimpanse",
+     "x": 780,
+     "y": 1450,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "ab": 22,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Bildgedächtnis",
+     "gr": 85,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "kind",
+     "x": 540,
+     "y": 1150,
+     "s": 2.2,
+     "mund": "froh"
+    }
+   ]
+  },
+  {
+   "ab": 23,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "… lässt nach",
+     "gr": 85
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 540,
+     "y": 1480,
+     "h": 700,
+     "gesicht": "neutral"
+    }
+   ]
+  },
+  {
+   "ab": 24,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Und du?",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1480,
+     "h": 700,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "frage",
+     "x": 860,
+     "y": 620,
+     "rein": 0.4
+    }
+   ]
+  },
+  {
+   "ab": 25,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "Genie oder\nTraining?",
+     "gr": 100,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "schimpanse",
+     "x": 540,
+     "y": 1450,
+     "s": 1.1
+    }
+   ]
+  }
+ ]
+}

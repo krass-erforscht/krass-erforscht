@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-03-mond",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "zahl-im-titel",
+ "source": {
+  "name": "NASA: Laser Beams Reflected Between Earth and Moon Boost Science",
+  "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+ },
+ "image": {
+  "file": "images/2026-12-03-mond.jpg",
+  "credit": "NASA's Scientific Visualization Studio",
+  "short": "Animation: NASA SVS, gemeinfrei",
+  "license": "Public domain",
+  "page": "https://svs.gsfc.nasa.gov/5416/"
+ },
+ "video": {
+  "file": "videos/2026-12-03-mond.mp4",
+  "start": 0,
+  "duration": 37,
+  "musik": "The Descent",
+  "credit": "Mond-Animation: NASA's Scientific Visualization Studio (gemeinfrei); Apollo-Aufnahmen: NASA/MSFC (gemeinfrei)",
+  "short": "Animation: NASA SVS · Apollo: NASA/MSFC (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://images.nasa.gov/details/Dennis Harris NGLR",
+  "symbolisch": false,
+  "headline": "Der Mond haut ab: jedes Jahr **3,8 cm** weiter weg 😳",
+  "captions": [
+   "Der Mond **haut ab** 😳",
+   "**3,8 cm** pro Jahr",
+   "So schnell wie **Fingernägel** wachsen",
+   "**1969**: Apollo 11 stellt Spiegel auf",
+   "Laser **zum Mond** und zurück",
+   "Nur **2,5 Sekunden**",
+   "Genau auf **wenige Millimeter**",
+   "Hättest du's gewusst? 👇"
+  ],
+  "voice": [
+   "Der Mond läuft uns davon, und das kann man messen.",
+   "Jedes Jahr wird der Abstand zur Erde rund drei Komma acht Zentimeter größer.",
+   "Das ist ungefähr so schnell, wie deine Fingernägel wachsen.",
+   "Woher wir das wissen? Die Crew von Apollo elf hat neunzehnhundertneunundsechzig einen Spiegel auf dem Mond aufgestellt.",
+   "Bis heute schießen Forschende Laserstrahlen darauf.",
+   "Das Licht braucht hin und zurück nur etwa zweieinhalb Sekunden.",
+   "So messen sie den Abstand auf wenige Millimeter genau.",
+   "Hättest du das gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Der Mond läuft uns davon, und das kann man messen.",
+   "Jedes Jahr wird der Abstand zur Erde rund 3,8 Zentimeter größer.",
+   "Das ist ungefähr so schnell, wie deine Fingernägel wachsen.",
+   "Woher wir das wissen? Die Crew von Apollo 11 hat 1969 einen Spiegel auf dem Mond aufgestellt.",
+   "Bis heute schießen Forschende Laserstrahlen darauf.",
+   "Das Licht braucht hin und zurück nur etwa 2,5 Sekunden.",
+   "So messen sie den Abstand auf wenige Millimeter genau.",
+   "Hättest du das gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Der Mond haut ab: jedes Jahr **3,8 cm** weiter weg 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Der Mond entfernt sich jedes Jahr rund 3,8 Zentimeter von der Erde – ungefähr so schnell, wie Fingernägel wachsen 😳 Das weiß man so genau, weil die Apollo-11-Crew 1969 einen Spiegel auf dem Mond aufgestellt hat. Bis heute schicken Forschende Laserpulse dorthin: Hin und zurück braucht das Licht etwa 2,5 Sekunden, der Abstand lässt sich so auf wenige Millimeter genau messen (NASA).\n\nHättest du das gewusst – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA („Laser Beams Reflected Between Earth and Moon Boost Science“) · Text und Stimme mit KI erstellt\nMond-Animation: NASA's Scientific Visualization Studio (gemeinfrei) · Apollo-Aufnahmen: NASA/MSFC (gemeinfrei)\n#mond #weltall #apollo11 #astronomie #wissenschaft"
+}
