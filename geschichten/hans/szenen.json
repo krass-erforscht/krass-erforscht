@@ -1,0 +1,705 @@
+{
+ "titel": "Dieses Pferd konnte angeblich rechnen – die Wahrheit ist noch verrückter 🤯",
+ "post": "2026-12-04-hans",
+ "thema": "hell",
+ "hook": "Kann ein Pferd\nrechnen?",
+ "quelle": "Oskar Pfungst: Clever Hans (The Horse of Mr. von Osten), 1911 (dt. Original 1907); Beran (2012), Frontiers in Psychology",
+ "musik": "music/files/incompetech-Kevin_MacLeod-Cattails.mp3",
+ "musikNachweis": "Musik: „Cattails“ von Kevin MacLeod (incompetech), CC BY 4.0",
+ "musikLautstaerke": 0.09,
+ "szenen": [
+  {
+   "ab": 0,
+   "els": [
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1450,
+     "s": 1.1
+    },
+    {
+     "typ": "frage",
+     "x": 880,
+     "y": 520,
+     "rein": 0.3
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "2 + 3 = ?",
+     "gr": 90,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 1,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 360,
+     "t": "Berlin, 1904",
+     "gr": 90,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 370,
+     "y": 1450,
+     "s": 0.9
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 860,
+     "y": 1480,
+     "h": 560
+    }
+   ]
+  },
+  {
+   "ab": 2,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 360,
+     "t": "Der Kluge Hans",
+     "gr": 90,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1450,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "ab": 3,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 360,
+     "t": "3 × 4 = ?",
+     "gr": 90
+    },
+    {
+     "typ": "pferd",
+     "x": 370,
+     "y": 1450,
+     "s": 0.9,
+     "klopft": true
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 860,
+     "y": 1480,
+     "h": 560,
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 4,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 360,
+     "t": "× und ÷",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1450,
+     "s": 1.0,
+     "klopft": true
+    }
+   ]
+  },
+  {
+   "ab": 5,
+   "els": [
+    {
+     "typ": "gruppe",
+     "x": 540,
+     "y": 700,
+     "n": 14,
+     "farbe": [
+      90,
+      170,
+      235
+     ],
+     "s": 1.3
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1480,
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "ab": 6,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 360,
+     "t": "13 Männer prüfen",
+     "gr": 80
+    },
+    {
+     "typ": "gruppe",
+     "x": 540,
+     "y": 800,
+     "n": 13,
+     "farbe": [
+      240,
+      140,
+      60
+     ],
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "ab": 7,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "kein Betrug",
+     "gr": 100,
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "haken",
+     "x": 540,
+     "y": 850,
+     "s": 2.0
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1480,
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "ab": 8,
+   "els": [
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 540,
+     "y": 1480,
+     "h": 700,
+     "spricht": true
+    },
+    {
+     "typ": "frage",
+     "x": 850,
+     "y": 560,
+     "rein": 0.3
+    }
+   ]
+  },
+  {
+   "ab": 9,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "Niemand kennt\ndie Antwort?",
+     "gr": 85,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 300,
+     "y": 1480,
+     "h": 560,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "pferd",
+     "x": 700,
+     "y": 1480,
+     "s": 0.65
+    }
+   ]
+  },
+  {
+   "ab": 10,
+   "els": [
+    {
+     "typ": "karte",
+     "t": "?",
+     "x": 380,
+     "y": 620,
+     "s": 1.2,
+     "verdeckt": true
+    },
+    {
+     "typ": "karte",
+     "t": "7",
+     "x": 700,
+     "y": 620,
+     "s": 1.2
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1480,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "ab": 11,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Fragesteller weiß es",
+     "gr": 65
+    },
+    {
+     "typ": "balken",
+     "x": 540,
+     "y": 1300,
+     "h": 620,
+     "max": 100,
+     "fmt": "{:.0f} %",
+     "werte": [
+      [
+       "weiß es",
+       98,
+       [
+        90,
+        200,
+        120
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 12,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Richtige Antworten",
+     "gr": 65
+    },
+    {
+     "typ": "balken",
+     "x": 540,
+     "y": 1300,
+     "h": 620,
+     "max": 100,
+     "fmt": "{:.0f} %",
+     "werte": [
+      [
+       "weiß es",
+       98,
+       [
+        90,
+        200,
+        120
+       ]
+      ],
+      [
+       "weiß es nicht",
+       8,
+       [
+        230,
+        80,
+        80
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 13,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 360,
+     "t": "Scheuklappen",
+     "gr": 90,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1450,
+     "s": 1.1,
+     "scheuklappen": true
+    }
+   ]
+  },
+  {
+   "ab": 14,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Richtige Antworten",
+     "gr": 65
+    },
+    {
+     "typ": "balken",
+     "x": 540,
+     "y": 1300,
+     "h": 620,
+     "max": 100,
+     "fmt": "{:.0f} %",
+     "werte": [
+      [
+       "sieht",
+       89,
+       [
+        90,
+        200,
+        120
+       ]
+      ],
+      [
+       "sieht nicht",
+       6,
+       [
+        230,
+        80,
+        80
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 15,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Rechnen? Nein.",
+     "gr": 90,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "kreuz",
+     "x": 540,
+     "y": 700,
+     "s": 1.5
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1480,
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "ab": 16,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Er liest Menschen",
+     "gr": 85,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 370,
+     "y": 1450,
+     "s": 0.9
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 860,
+     "y": 1480,
+     "h": 560
+    }
+   ]
+  },
+  {
+   "ab": 17,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "leicht nach vorn …",
+     "gr": 75
+    },
+    {
+     "typ": "pferd",
+     "x": 380,
+     "y": 1450,
+     "s": 0.9
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 860,
+     "y": 1480,
+     "h": 560,
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "ab": 18,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "klopf, klopf, klopf",
+     "gr": 75,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 380,
+     "y": 1450,
+     "s": 0.9,
+     "klopft": true
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 860,
+     "y": 1480,
+     "h": 560
+    }
+   ]
+  },
+  {
+   "ab": 19,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "… Kopf hoch",
+     "gr": 75
+    },
+    {
+     "typ": "pferd",
+     "x": 380,
+     "y": 1450,
+     "s": 0.9,
+     "klopft": true
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 860,
+     "y": 1480,
+     "h": 560,
+     "gesicht": "froh"
+    }
+   ]
+  },
+  {
+   "ab": 20,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 360,
+     "t": "Stopp!",
+     "gr": 110,
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 380,
+     "y": 1450,
+     "s": 0.9
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 860,
+     "y": 1480,
+     "h": 560,
+     "gesicht": "froh"
+    }
+   ]
+  },
+  {
+   "ab": 21,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "ohne Absicht",
+     "gr": 90
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 540,
+     "y": 1480,
+     "h": 700,
+     "gesicht": "staunen"
+    }
+   ]
+  },
+  {
+   "ab": 22,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "Antwort unbekannt\n= faire Prüfung",
+     "gr": 70,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "forscherin",
+     "x": 540,
+     "y": 1480,
+     "h": 700,
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 23,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 380,
+     "t": "Und du?",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1480,
+     "h": 700,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "frage",
+     "x": 860,
+     "y": 620,
+     "rein": 0.4
+    }
+   ]
+  },
+  {
+   "ab": 24,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "Schwindler\noder Genie?",
+     "gr": 100,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "pferd",
+     "x": 480,
+     "y": 1450,
+     "s": 1.1
+    }
+   ]
+  }
+ ]
+}

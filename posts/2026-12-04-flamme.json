@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-04-flamme",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "schnelle-schnitte",
+ "source": {
+  "name": "NASA: Advanced Combustion via Microgravity Experiments (ACME) – Candle Flames; NASA: Studying Combustion and Fire Safety",
+  "url": "https://science.nasa.gov/image-detail/candle-flames-3"
+ },
+ "image": {
+  "file": "images/2026-12-04-flamme.jpg",
+  "credit": "NASA/GRC",
+  "short": "Video: NASA, gemeinfrei",
+  "license": "Public domain",
+  "page": "https://images.nasa.gov/details/GRC-2020-CM-0167.3"
+ },
+ "video": {
+  "file": "videos/2026-12-04-flamme.mp4",
+  "start": 0,
+  "duration": 30,
+  "musik": "Colorless Aura",
+  "credit": "Aufnahmen: NASA/GRC (gemeinfrei, „Advanced Combustion via Microgravity Experiments“); NASA Johnson (gemeinfrei, via Wikimedia Commons)",
+  "short": "Video: NASA/GRC · NASA Johnson (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazing_Flame_Comes_to_Life_in_Space_Station_Microgravity_Combustion_Science.webm",
+  "symbolisch": false,
+  "headline": "Im All wird eine Flamme zur **Kugel** 🤯",
+  "captions": [
+   "Flamme im All = **Kugel** 🤯",
+   "Auf der Erde: **Tropfenform**",
+   "Heiße Gase **steigen auf**",
+   "Auf der ISS: **kein Auftrieb**",
+   "Die Flamme wird **rund**",
+   "**Blau** statt gelb – ohne Ruß",
+   "Hättest du's gewusst? 👇"
+  ],
+  "voice": [
+   "Zündest du im All eine Flamme an, wird sie zur Kugel.",
+   "Auf der Erde sieht eine Kerzenflamme aus wie ein Tropfen.",
+   "Denn heiße Gase steigen nach oben, und kühlere Luft strömt von unten nach.",
+   "Auf der Raumstation passiert das nicht.",
+   "Darum wird die Flamme rund, oft sogar kugelförmig.",
+   "Und sie leuchtet blau statt gelb, weil kein Ruß zur Spitze getragen wird.",
+   "Hättest du das gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Zündest du im All eine Flamme an, wird sie zur Kugel.",
+   "Auf der Erde sieht eine Kerzenflamme aus wie ein Tropfen.",
+   "Denn heiße Gase steigen nach oben, und kühlere Luft strömt von unten nach.",
+   "Auf der Raumstation passiert das nicht.",
+   "Darum wird die Flamme rund, oft sogar kugelförmig.",
+   "Und sie leuchtet blau statt gelb, weil kein Ruß zur Spitze getragen wird.",
+   "Hättest du das gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Im All wird eine Flamme zur **Kugel** 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Eine Flamme im All wird zur Kugel 🤯 Auf der Erde steigen heiße Gase nach oben und kühlere Luft strömt von unten nach – deshalb hat eine Kerzenflamme ihre Tropfenform und ihre gelbe Spitze aus glühendem Ruß. Auf der Raumstation fehlt dieser Auftrieb: Laut NASA werden Flammen dort rund oder sogar kugelförmig, rußfrei und blau.\n\nHättest du das gewusst – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA (ACME „Candle Flames“; „Studying Combustion and Fire Safety“) · Text und Stimme mit KI erstellt\nVideo: NASA/GRC und NASA Johnson (gemeinfrei, via images.nasa.gov und Wikimedia Commons)\n#flamme #physik #weltall #iss #wissenschaft"
+}

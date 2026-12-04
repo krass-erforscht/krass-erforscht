@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-04-kolibri",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "zahl-im-titel",
+ "source": {
+  "name": "Smithsonian Magazine (National Museum of Natural History): Four Reasons Why There Is More to the Hummingbird Than Meets the Eye; Audubon: 10 Fun Facts About the Ruby-throated Hummingbird",
+  "url": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2022/09/02/four-reasons-why-there-is-more-to-hummingbirds-than-meets-the-eye/"
+ },
+ "image": {
+  "file": "images/2026-12-04-kolibri.jpg",
+  "credit": "Charles J. Sharp",
+  "short": "Foto: Charles J. Sharp, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anna%27s_hummingbird_(Calypte_anna)_male_in_flight_Campbell_River.jpg"
+ },
+ "video": {
+  "file": "videos/2026-12-04-kolibri.mp4",
+  "start": 0,
+  "duration": 36,
+  "musik": "Cattails",
+  "credit": "Videos: Dennis.insect.filmer (CC BY-SA 4.0, via Wikimedia Commons); Fotos: Charles J. Sharp (CC BY-SA 4.0, via Wikimedia Commons), Dario Taraborelli (CC0, via iNaturalist)",
+  "short": "Video: Dennis.insect.filmer (CC BY-SA 4.0) · Fotos: C. J. Sharp (CC BY-SA 4.0), D. Taraborelli (CC0)",
+  "license": "CC BY-SA 4.0 / CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Annas_hummingbird_feeding.webm",
+  "symbolisch": false,
+  "headline": "Das Herz dieses Vogels schlägt **1.200-mal** pro Minute 😱",
+  "captions": [
+   "**1.200** Herzschläge pro Minute 😱",
+   "Riesiger **Energiebedarf**",
+   "Fressen etwa alle **15 Minuten**",
+   "Täglich **½ Körpergewicht** an Futter",
+   "Flügel: rund **50-mal pro Sekunde**",
+   "Nachts: **Starre** 💤",
+   "Herz oder Hunger? 👇"
+  ],
+  "voice": [
+   "Das Herz dieses kleinen Vogels schlägt bis zu tausendzweihundert Mal pro Minute.",
+   "Kolibris haben einen riesigen Energiebedarf.",
+   "Etwa alle fünfzehn Minuten müssen sie fressen.",
+   "Jeden Tag mindestens die Hälfte ihres Körpergewichts, an Nektar und Insekten.",
+   "Manche Arten schlagen beim Schweben rund fünfzig Mal pro Sekunde mit den Flügeln.",
+   "Und nachts? Da fallen sie in eine Starre, eine Art kurzer Winterschlaf.",
+   "Was ist verrückter, das Herz oder der Hunger? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Das Herz dieses kleinen Vogels schlägt bis zu 1.200 Mal pro Minute.",
+   "Kolibris haben einen riesigen Energiebedarf.",
+   "Etwa alle 15 Minuten müssen sie fressen.",
+   "Jeden Tag mindestens die Hälfte ihres Körpergewichts, an Nektar und Insekten.",
+   "Manche Arten schlagen beim Schweben rund 50 Mal pro Sekunde mit den Flügeln.",
+   "Und nachts? Da fallen sie in eine Starre, eine Art kurzer Winterschlaf.",
+   "Was ist verrückter, das Herz oder der Hunger? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Das Herz dieses Vogels schlägt **1.200-mal** pro Minute 😱"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Das Herz eines Kolibris schlägt bis zu 1.200-mal pro Minute 😱 Laut Smithsonian müssen die winzigen Vögel etwa alle 15 Minuten fressen – jeden Tag mindestens die Hälfte ihres Körpergewichts an Nektar und Insekten. Beim Schweben schlagen manche Arten rund 50-mal pro Sekunde mit den Flügeln (Audubon). Nachts fallen sie in eine Starre, eine Art kurzen Winterschlaf.\n\nWas ist verrückter: das Herz oder der Hunger? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: Smithsonian Magazine (National Museum of Natural History), Audubon · Text und Stimme mit KI erstellt\nVideos: Dennis.insect.filmer (CC BY-SA 4.0, via Wikimedia Commons) · Fotos: Charles J. Sharp (CC BY-SA 4.0, via Wikimedia Commons), Dario Taraborelli (CC0, via iNaturalist)\n#kolibri #vögel #tiere #natur #wissenschaft"
+}

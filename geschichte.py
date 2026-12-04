@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -276,6 +276,52 @@ def schimpanse(dr, x, y, s, e, p):
     else:
         dr.line([(x + m * 125 * s, y - 260 * s), (x + m * 170 * s, y - 130 * s), (x + m * 120 * s, y - 40 * s)], fill=B, width=int(58 * s), joint='curve')
 
+def pferd(dr, x, y, s, e, p):
+    """Pferd von der Seite (schaut nach rechts, spiegeln=true → links), Hufe bei y. klopft=true → rechter Vorderhuf klopft;
+    scheuklappen=true → schwarze Klappe am Auge; nickt=true → Kopf bewegt sich leicht."""
+    m = -1 if e.get('spiegeln') else 1
+    B, D, MN, o = (165, 110, 70), (130, 85, 52), (70, 45, 30), (60, 40, 28)
+    X = lambda dx: x + m * dx * s
+    by = y - 250 * s
+    # Beine (hinten zuerst, dann vorne); Vorderbein rechts klopft
+    tap = (abs(math.sin(NOW * 7)) * 60 * s) if e.get('klopft') else 0
+    for dx, lift, col in ((-120, 0, D), (-90, 0, B), (95, 0, D), (130, tap, B)):
+        dr.rounded_rectangle((min(X(dx - 16), X(dx + 16)), by + 40 * s - lift, max(X(dx - 16), X(dx + 16)), y - lift), 10 * s, fill=col)
+        dr.rectangle((min(X(dx - 18), X(dx + 18)), y - 22 * s - lift, max(X(dx - 18), X(dx + 18)), y - lift), fill=(50, 40, 35))
+    # Schweif
+    dr.line([(X(-190), by - 40 * s), (X(-235), by + 40 * s), (X(-225), by + 150 * s)], fill=MN, width=int(26 * s), joint='curve')
+    # Rumpf
+    dr.ellipse((min(X(-200), X(190)), by - 90 * s, max(X(-200), X(190)), by + 90 * s), fill=B)
+    # Hals
+    nod = math.sin(NOW * 2.2) * 10 * s if e.get('nickt', True) else 0
+    hx, hy = X(250), by - 260 * s + nod
+    dr.polygon([(X(110), by - 60 * s), (X(190), by + 10 * s), (X(275), hy + 20 * s), (X(205), hy - 30 * s)], fill=B)
+    dr.line([(X(120), by - 70 * s), (X(215), hy - 40 * s)], fill=MN, width=int(24 * s))   # Mähne
+    # Kopf (länglich, nach unten vorne), etwas größer gezeichnet
+    k = 1.4
+    H = lambda dx, dy: (X(205 + (dx - 205) * k), hy + dy * k * s)
+    dr.polygon([H(205, -40), H(270, -55), H(345, 55), H(325, 95), H(275, 90), H(215, 20)], fill=B)
+    (a1, b1), (a2, b2) = H(290, 50), H(350, 100)
+    dr.ellipse((min(a1, a2), b1, max(a1, a2), b2), fill=(150, 98, 62))   # Maul
+    dr.polygon([H(220, -40), H(235, -95), H(255, -45)], fill=D)            # Ohr
+    ex, ey = H(262, -5)
+    if e.get('scheuklappen'):
+        (a1, b1), (a2, b2) = H(235, -30), H(292, 26)
+        dr.rounded_rectangle((min(a1, a2), b1, max(a1, a2), b2), 8 * s, fill=(30, 30, 34))
+    else:
+        dr.ellipse((ex - 12 * s, ey - 12 * s, ex + 12 * s, ey + 12 * s), fill=(30, 25, 20))
+    nx, ny = H(322, 73)
+    dr.ellipse((nx - 6 * s, ny - 6 * s, nx + 6 * s, ny + 6 * s), fill=(60, 40, 30))                 # Nüster
+
+def karte(dr, x, y, s, e, p):
+    """Spielkarte/Tafel mit Zahl oder Text (t); verdeckt=true → Rückseite mit Muster."""
+    w, h = 170 * s, 240 * s
+    dr.rounded_rectangle((x - w / 2, y - h / 2, x + w / 2, y + h / 2), 18 * s, fill=(250, 248, 242), outline=(40, 40, 44), width=int(6 * s))
+    if e.get('verdeckt'):
+        dr.rounded_rectangle((x - w / 2 + 16 * s, y - h / 2 + 16 * s, x + w / 2 - 16 * s, y + h / 2 - 16 * s), 10 * s, fill=tuple(e.get('farbe', BLUE)))
+    else:
+        dr.text((x, y), str(e.get('t', '7')), font=font(110 * s), fill=tuple(e.get('farbe', INK)), anchor='mm')
+
 ZPOS = [(-190, -110), (170, -120), (-60, -10), (210, 80), (-200, 110), (30, -130), (120, 10), (-170, 0), (0, 110)]
 def touchscreen(dr, x, y, s, e, p):
     """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
@@ -316,7 +362,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []
