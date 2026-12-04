@@ -822,5 +822,14 @@
     "sourceUrl": "https://science.nasa.gov/image-detail/candle-flames-3",
     "mediaId": "17900913603615405",
     "format": "video"
+  },
+  {
+    "id": "2026-12-04-kolibri",
+    "postedAt": "2026-12-04T17:19:42.049Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2022/09/02/four-reasons-why-there-is-more-to-hummingbirds-than-meets-the-eye/",
+    "mediaId": "17917891164285127",
+    "format": "video"
   }
 ]
