@@ -32,3 +32,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-02: video-reel.js: feste Musik per "musik" im Video-Feld (z. B. "Day of Chaos"), weil die Automatik „Kitchen Noise“ unter ein Tier-Video legte.
 - 2026-12-03: geschichte.py: neue Bausteine `schimpanse` (sitzend, tippt optional) und `touchscreen` (Zahlen → weiße Quadrate → angetippt) für Tier- und Experiment-Geschichten; mit Ayumu-Geschichte getestet.
 - 2026-12-04: geschichte.py: neue Bausteine `pferd` (klopft, Scheuklappen) und `karte` (Zahl/verdeckt); mit der Hans-Geschichte getestet. Hintergrund-Sprachaufnahmen brauchen bei parallelen Läufen >30 min → lange Aufnahmen mit längerem Zeitlimit starten.
+- 2026-12-05: Neue Geschichten-Bausteine `trichter` (Pech-Tropfen mit wachsendem/fallendem Tropfen, Becherglas, Glasglocke), `hammer` (Schlag mit Splittern), `kamera` (Aufnahme-Punkt, aus-schaltbar) und `dunkel` (Stromausfall) für Physik-Experimente.
