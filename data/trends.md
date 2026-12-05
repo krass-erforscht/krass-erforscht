@@ -1,34 +1,35 @@
-# Trends deutscher Wissens-Shorts (letzte 7 Tage, Stand 2026-12-04)
+# Trends deutscher Wissens-Shorts (letzte 7 Tage, Stand 2026-12-05)
 
-210 deutschsprachige Shorts ausgewertet, davon die 40 meistgesehenen genauer.
+226 deutschsprachige Shorts ausgewertet, davon die 40 meistgesehenen genauer.
 
-- Länge der Top 40: Median 28 s
-- Titel: 53 % mit Emoji, 30 % Frage, 23 % Zahl/Liste
+- Länge der Top 40: Median 34.5 s
+- Titel: 53 % mit Emoji, 18 % Frage, 25 % Zahl/Liste
 
 ## Angesagteste Themen (Aufrufe der Top 40)
 
-- tiere: 11 Videos, 810.880 Aufrufe
-- physik: 6 Videos, 712.428 Aufrufe
-- natur: 12 Videos, 375.848 Aufrufe
-- weltraum: 5 Videos, 244.385 Aufrufe
-- geschichte: 1 Videos, 86.227 Aufrufe
-- sonstiges: 2 Videos, 85.037 Aufrufe
-- koerper: 3 Videos, 71.297 Aufrufe
+- physik: 9 Videos, 1.170.523 Aufrufe
+- natur: 11 Videos, 954.130 Aufrufe
+- tiere: 10 Videos, 816.045 Aufrufe
+- sonstiges: 4 Videos, 171.410 Aufrufe
+- geschichte: 2 Videos, 161.089 Aufrufe
+- koerper: 2 Videos, 60.204 Aufrufe
+- weltraum: 1 Videos, 37.506 Aufrufe
+- technik: 1 Videos, 24.192 Aufrufe
 
 ## Top 15 Beispiele
 
-- 343.762 Aufrufe · 43 s · tiere · „Spinnenseide vs. Stahl – was ist stärker?“ (Gedankenraum)
-- 251.019 Aufrufe · 11 s · tiere · „Wie lange leben Tiere wirklich? (Platz 1 ist UNGLAUBLICH!) 🐢🐋“ (Sprüche & Bilder)
-- 204.279 Aufrufe · 74 s · physik · „Er steckte seinen Kopf in einen Teilchenbeschleuniger“ (Querschnitt)
-- 196.142 Aufrufe · 21 s · physik · „Warum Peter Parker dieses Physik-Rätsel sofort lösen konnte!“ (React Doc.)
-- 179.524 Aufrufe · 130 s · physik · „Warum Gleise früher Lücken hatten“ (corneille Conte)
-- 98.921 Aufrufe · 20 s · natur · „😂 Dieser Luftballon war NICHT das, was alle dachten!“ (WissenKurz)
-- 94.016 Aufrufe · 75 s · weltraum · „Wie schnell ist Licht wirklich? Reise eines Lichtstrahls durchs Weltall“ (Wissen ist Macht)
-- 86.227 Aufrufe · 67 s · geschichte · „😱 Vom Marvel-Superstar ins Gefängnis – Wesley Snipes' wahre Geschichte! 🔥“ (Doch die Wahrheit)
-- 84.914 Aufrufe · 65 s · weltraum · „Was passiert, wenn man in ein schwarzes Loch fällt? 💔“ (BrainCompact)
-- 59.742 Aufrufe · 67 s · sonstiges · „👀 Kann man über nicht-newtonsche Flüssigkeit RENNEN?! 🏃‍♂️💥“ (Doch die Wahrheit)
-- 50.041 Aufrufe · 101 s · tiere · „PiA® - Physik im Advent 2026 - Aufgabe 01“ (Physik im Advent)
-- 48.892 Aufrufe · 29 s · physik · „Wie diese Schüler mit Physik ein Rennen gewannen“ (Wissensspur)
-- 48.090 Aufrufe · 22 s · natur · „Die Schüler freuten sich viel zu früh! 😂“ (F@ktenFunke)
-- 46.100 Aufrufe · 34 s · physik · „Physik-Momente, die keinen Sinn ergeben“ (Mehr WannaBe )
-- 40.109 Aufrufe · 25 s · natur · „Niemand glaubt, dass dieses Bild gemalt wurde! 😱“ (F@ktenFunke)
+- 528.057 Aufrufe · 21 s · natur · „Diese Schraube macht Dachkonstruktionen stabiler!“ (WissenKurz)
+- 299.544 Aufrufe · 35 s · physik · „Krasse Physik-Momente im Ranking – Was passiert bei Platz 1?! ⚡🔥“ (RastaBenji (Official Youtube))
+- 283.375 Aufrufe · 141 s · tiere · „Diese 5 Tiere sind wandelnde Fehlkonstruktionen der Natur“ (Tierwissen)
+- 251.712 Aufrufe · 11 s · tiere · „Wie lange leben Tiere wirklich? (Platz 1 ist UNGLAUBLICH!) 🐢🐋“ (Sprüche & Bilder)
+- 226.420 Aufrufe · 74 s · physik · „Er steckte seinen Kopf in einen Teilchenbeschleuniger“ (Querschnitt)
+- 201.749 Aufrufe · 21 s · physik · „Warum Peter Parker dieses Physik-Rätsel sofort lösen konnte!“ (React Doc.)
+- 201.684 Aufrufe · 130 s · physik · „Warum Gleise früher Lücken hatten“ (corneille Conte)
+- 112.129 Aufrufe · 20 s · natur · „😂 Dieser Luftballon war NICHT das, was alle dachten!“ (WissenKurz)
+- 87.845 Aufrufe · 67 s · geschichte · „😱 Vom Marvel-Superstar ins Gefängnis – Wesley Snipes' wahre Geschichte! 🔥“ (Doch die Wahrheit)
+- 79.139 Aufrufe · 23 s · natur · „Dieses Paar dekorierte seine Hochzeitstorte selbst! 😍“ (WissenKurz)
+- 73.244 Aufrufe · 59 s · geschichte · „DIE 5 VERBOTENSTEN TORJUBEL IM FUSSBALL!“ (MP.GAVI_30)
+- 67.624 Aufrufe · 57 s · physik · „ANDERE PHYSIK VS DIE LETZTE!?!...😭 (Reaction)“ (Opa Rico Shorts)
+- 61.328 Aufrufe · 67 s · sonstiges · „👀 Kann man über nicht-newtonsche Flüssigkeit RENNEN?! 🏃‍♂️💥“ (Doch die Wahrheit)
+- 59.105 Aufrufe · 25 s · natur · „Niemand glaubt, dass dieses Bild gemalt wurde! 😱“ (F@ktenFunke)
+- 54.272 Aufrufe · 95 s · sonstiges · „Doppelspaltexperiment einfach erklärt – Völlig unlogisch?!“ (Quantenphysik-XY)

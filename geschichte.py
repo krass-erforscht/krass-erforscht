@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -322,6 +322,70 @@ def karte(dr, x, y, s, e, p):
     else:
         dr.text((x, y), str(e.get('t', '7')), font=font(110 * s), fill=tuple(e.get('farbe', INK)), anchor='mm')
 
+PECH = (30, 26, 24)
+def trichter(dr, x, y, s, e, p):
+    """Pech-Tropfen-Versuch: Stativ mit Trichter voller Pech, darunter ein Becherglas (Unterkante bei y).
+    tropfen: 0–1 Größe des hängenden Tropfens (wachsen=true → wächst während der Szene); faellt: 0–1 → ab da fällt er;
+    unten: Zahl der Tropfen im Glas; glocke=true → Glasglocke darüber; offen=false → Trichter unten noch zu."""
+    gl = (120, 160, 190)
+    dr.rectangle((x - 230 * s, y - 14 * s, x + 230 * s, y + 10 * s), fill=(110, 90, 70))                  # Fuß
+    dr.rectangle((x - 210 * s, y - 760 * s, x - 196 * s, y - 14 * s), fill=(110, 110, 115))               # Stange
+    dr.rectangle((x - 210 * s, y - 610 * s, x - 40 * s, y - 596 * s), fill=(110, 110, 115))               # Arm
+    top, mid, bot = y - 720 * s, y - 560 * s, y - 470 * s
+    dr.polygon([(x - 150 * s, top), (x + 150 * s, top), (x + 14 * s, mid), (x - 14 * s, mid)], fill=PECH, outline=gl, width=int(6 * s))
+    dr.rectangle((x - 14 * s, mid, x + 14 * s, bot), fill=PECH if e.get('offen', True) else (200, 200, 200), outline=gl, width=int(4 * s))
+    by0 = y - 240 * s                                                                                    # Becherglas
+    dr.rectangle((x - 110 * s, by0, x + 110 * s, y - 14 * s), outline=gl, width=int(6 * s))
+    for i in range(e.get('unten', 0)):
+        cx = x + ((i % 4) - 1.5) * 46 * s; cy = y - 40 * s - (i // 4) * 40 * s
+        dr.ellipse((cx - 26 * s, cy - 20 * s, cx + 26 * s, cy + 22 * s), fill=PECH)
+    t = e.get('tropfen', 0)
+    if e.get('wachsen'): t = t + (1 - t) * ease(p * 1.1)
+    fa = e.get('faellt')
+    dy = 0
+    if fa is not None and p >= fa:
+        dy = min(1, ((p - fa) / max(0.05, 1 - fa)) ** 2 * 3) * (by0 - bot + 170 * s)
+    if t > 0.02:
+        r = 34 * s * t
+        if dy == 0: dr.polygon([(x - 12 * s, bot), (x + 12 * s, bot), (x + r * .8, bot + 40 * s * t), (x - r * .8, bot + 40 * s * t)], fill=PECH)
+        cy = bot + 40 * s * t + r * .6 + dy
+        if cy < y - 40 * s: dr.ellipse((x - r, cy - r, x + r, cy + r), fill=PECH)
+    if e.get('glocke'):
+        dr.arc((x - 260 * s, y - 900 * s, x + 260 * s, y - 380 * s), 180, 360, fill=gl, width=int(6 * s))
+        dr.line((x - 260 * s, y - 640 * s, x - 260 * s, y - 14 * s), fill=gl, width=int(6 * s))
+        dr.line((x + 260 * s, y - 640 * s, x + 260 * s, y - 14 * s), fill=gl, width=int(6 * s))
+
+def hammer(dr, x, y, s, e, p):
+    """Hammer schlägt auf einen Pechbrocken (Brocken-Mitte bei x, y); danach zerspringt er in Splitter."""
+    hit = e.get('schlag', 0.35)
+    k = ease(p / hit) if p < hit else 1
+    a = math.radians(-70 + 70 * k)                                    # Drehung um den Griff-Endpunkt rechts
+    px, py = x + 330 * s, y - 40 * s
+    def R(dx, dy): return (px + dx * math.cos(a) - dy * math.sin(a), py + dx * math.sin(a) + dy * math.cos(a))
+    if p < hit:
+        dr.polygon([(x - 120 * s, y + 40 * s), (x - 90 * s, y - 50 * s), (x + 40 * s, y - 70 * s), (x + 120 * s, y + 40 * s)], fill=PECH)
+    else:
+        q = ease((p - hit) * 4)
+        for i, (dx, dy) in enumerate([(-1, -1), (1, -1.3), (-1.4, .2), (1.5, .1), (.2, -1.6), (-.4, .4), (.6, .5)]):
+            cx, cy = x + dx * 120 * s * q, y + dy * 110 * s * q + 30 * s
+            sz = (38 - i * 3) * s
+            dr.polygon([(cx - sz, cy + sz * .6), (cx - sz * .3, cy - sz), (cx + sz, cy - sz * .2), (cx + sz * .5, cy + sz * .8)], fill=PECH)
+    dr.polygon([R(0, -14 * s), R(-300 * s, -14 * s), R(-300 * s, 14 * s), R(0, 14 * s)], fill=(160, 110, 60))
+    dr.polygon([R(-280 * s, -60 * s), R(-370 * s, -60 * s), R(-370 * s, 60 * s), R(-280 * s, 60 * s)], fill=(120, 124, 132))
+
+def kamera(dr, x, y, s, e, p):
+    """Videokamera auf Stativ (Füße bei y); aus: 0–1 → ab da aus (kein roter Punkt, dunkles Objektiv)."""
+    off = e.get('aus') is not None and p >= e['aus']
+    for dx in (-90, 0, 90): dr.line((x, y - 220 * s, x + dx * s, y), fill=(90, 90, 95), width=int(10 * s))
+    dr.rounded_rectangle((x - 130 * s, y - 360 * s, x + 110 * s, y - 220 * s), 18 * s, fill=(60, 62, 68))
+    dr.polygon([(x - 130 * s, y - 330 * s), (x - 200 * s, y - 370 * s), (x - 200 * s, y - 210 * s), (x - 130 * s, y - 250 * s)], fill=(45, 47, 52))
+    dr.ellipse((x - 225 * s, y - 330 * s, x - 175 * s, y - 250 * s), fill=(20, 20, 24) if off else (90, 150, 210))
+    if not off and int(NOW * 2) % 2 == 0: dr.ellipse((x + 60 * s, y - 345 * s, x + 90 * s, y - 315 * s), fill=RED)
+
+def dunkel(dr, x, y, s, e, p):
+    """Stromausfall: ab ab (0–1) wird das Bild oberhalb der Untertitel dunkel."""
+    if p >= e.get('ab', 0.4): dr.rectangle((0, 0, W, SUB_TOP - 20), fill=(18, 18, 22))
+
 ZPOS = [(-190, -110), (170, -120), (-60, -10), (210, 80), (-200, 110), (30, -130), (120, 10), (-170, 0), (0, 110)]
 def touchscreen(dr, x, y, s, e, p):
     """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
@@ -362,7 +426,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []

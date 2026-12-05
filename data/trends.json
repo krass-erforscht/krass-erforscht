@@ -1,57 +1,80 @@
 {
-  "datum": "2026-12-04T06:46:56.327Z",
+  "datum": "2026-12-05T06:47:00.456Z",
   "themen": [
     {
-      "thema": "tiere",
-      "videos": 11,
-      "aufrufe": 810880
-    },
-    {
       "thema": "physik",
-      "videos": 6,
-      "aufrufe": 712428
+      "videos": 9,
+      "aufrufe": 1170523
     },
     {
       "thema": "natur",
-      "videos": 12,
-      "aufrufe": 375848
+      "videos": 11,
+      "aufrufe": 954130
     },
     {
-      "thema": "weltraum",
-      "videos": 5,
-      "aufrufe": 244385
-    },
-    {
-      "thema": "geschichte",
-      "videos": 1,
-      "aufrufe": 86227
+      "thema": "tiere",
+      "videos": 10,
+      "aufrufe": 816045
     },
     {
       "thema": "sonstiges",
+      "videos": 4,
+      "aufrufe": 171410
+    },
+    {
+      "thema": "geschichte",
       "videos": 2,
-      "aufrufe": 85037
+      "aufrufe": 161089
     },
     {
       "thema": "koerper",
-      "videos": 3,
-      "aufrufe": 71297
+      "videos": 2,
+      "aufrufe": 60204
+    },
+    {
+      "thema": "weltraum",
+      "videos": 1,
+      "aufrufe": 37506
+    },
+    {
+      "thema": "technik",
+      "videos": 1,
+      "aufrufe": 24192
     }
   ],
   "top": [
     {
-      "title": "Spinnenseide vs. Stahl – was ist stärker?",
-      "channel": "Gedankenraum",
-      "views": 343762,
-      "likes": 2420,
-      "s": 43,
-      "id": "XkjKb8hLaV8",
+      "title": "Diese Schraube macht Dachkonstruktionen stabiler!",
+      "channel": "WissenKurz",
+      "views": 528057,
+      "likes": 1042,
+      "s": 21,
+      "id": "fa2xtOPUL6Y",
+      "topic": "natur"
+    },
+    {
+      "title": "Krasse Physik-Momente im Ranking – Was passiert bei Platz 1?! ⚡🔥 #funny #memes #prank #shorts",
+      "channel": "RastaBenji (Official Youtube)",
+      "views": 299544,
+      "likes": 2503,
+      "s": 35,
+      "id": "mMxcRMzICxM",
+      "topic": "physik"
+    },
+    {
+      "title": "Diese 5 Tiere sind wandelnde Fehlkonstruktionen der Natur #Tiere",
+      "channel": "Tierwissen",
+      "views": 283375,
+      "likes": 3502,
+      "s": 141,
+      "id": "c7ZRM_45j08",
       "topic": "tiere"
     },
     {
       "title": "Wie lange leben Tiere wirklich? (Platz 1 ist UNGLAUBLICH!) 🐢🐋 #shorts",
       "channel": "Sprüche & Bilder",
-      "views": 251019,
-      "likes": 317,
+      "views": 251712,
+      "likes": 319,
       "s": 11,
       "id": "WIA7RgDTThU",
       "topic": "tiere"
@@ -59,8 +82,8 @@
     {
       "title": "Er steckte seinen Kopf in einen Teilchenbeschleuniger",
       "channel": "Querschnitt",
-      "views": 204279,
-      "likes": 1591,
+      "views": 226420,
+      "likes": 1755,
       "s": 74,
       "id": "0qiumR2ZWRM",
       "topic": "physik"
@@ -68,8 +91,8 @@
     {
       "title": "Warum Peter Parker dieses Physik-Rätsel sofort lösen konnte!",
       "channel": "React Doc.",
-      "views": 196142,
-      "likes": 2962,
+      "views": 201749,
+      "likes": 3057,
       "s": 21,
       "id": "yEFRYmaA_3M",
       "topic": "physik"
@@ -77,8 +100,8 @@
     {
       "title": "Warum Gleise früher Lücken hatten",
       "channel": "corneille Conte",
-      "views": 179524,
-      "likes": 1870,
+      "views": 201684,
+      "likes": 2023,
       "s": 130,
       "id": "1VIZRz_kv4s",
       "topic": "physik"
@@ -86,52 +109,88 @@
     {
       "title": "😂 Dieser Luftballon war NICHT das, was alle dachten!",
       "channel": "WissenKurz",
-      "views": 98921,
-      "likes": 187,
+      "views": 112129,
+      "likes": 199,
       "s": 20,
       "id": "2iXlsdRQDLw",
       "topic": "natur"
     },
     {
-      "title": "Wie schnell ist Licht wirklich? Reise eines Lichtstrahls durchs Weltall",
-      "channel": "Wissen ist Macht",
-      "views": 94016,
-      "likes": 1723,
-      "s": 75,
-      "id": "kWOj-W_DZkA",
-      "topic": "weltraum"
-    },
-    {
       "title": "😱 Vom Marvel-Superstar ins Gefängnis – Wesley Snipes' wahre Geschichte! 🔥 #shorts",
       "channel": "Doch die Wahrheit",
-      "views": 86227,
-      "likes": 1638,
+      "views": 87845,
+      "likes": 1653,
       "s": 67,
       "id": "YGI3RcoxTBM",
       "topic": "geschichte"
     },
     {
-      "title": "Was passiert, wenn man in ein schwarzes Loch fällt? 💔",
-      "channel": "BrainCompact",
-      "views": 84914,
-      "likes": 2291,
-      "s": 65,
-      "id": "ugcXLetMv9o",
-      "topic": "weltraum"
+      "title": "Dieses Paar dekorierte seine Hochzeitstorte selbst! 😍",
+      "channel": "WissenKurz",
+      "views": 79139,
+      "likes": 448,
+      "s": 23,
+      "id": "YrM7cKk0yTI",
+      "topic": "natur"
+    },
+    {
+      "title": "DIE 5 VERBOTENSTEN TORJUBEL IM FUSSBALL! #Fußball #Torjubel #CristianoRonaldo #JamieVardy",
+      "channel": "MP.GAVI_30",
+      "views": 73244,
+      "likes": 979,
+      "s": 59,
+      "id": "IaN4hvHiRDM",
+      "topic": "geschichte"
+    },
+    {
+      "title": "ANDERE PHYSIK VS DIE LETZTE!?!...😭 (Reaction) #minecraftshorts",
+      "channel": "Opa Rico Shorts",
+      "views": 67624,
+      "likes": 1155,
+      "s": 57,
+      "id": "Gr4YINVsyw4",
+      "topic": "physik"
     },
     {
       "title": "👀 Kann man über nicht-newtonsche Flüssigkeit RENNEN?! 🏃‍♂️💥 #shorts",
       "channel": "Doch die Wahrheit",
-      "views": 59742,
-      "likes": 642,
+      "views": 61328,
+      "likes": 647,
       "s": 67,
       "id": "YMZCSQDjR7w",
       "topic": "sonstiges"
     },
     {
+      "title": "Niemand glaubt, dass dieses Bild gemalt wurde! 😱",
+      "channel": "F@ktenFunke",
+      "views": 59105,
+      "likes": 535,
+      "s": 25,
+      "id": "Qu3EF9um4lU",
+      "topic": "natur"
+    },
+    {
+      "title": "Doppelspaltexperiment einfach erklärt – Völlig unlogisch?!",
+      "channel": "Quantenphysik-XY",
+      "views": 54272,
+      "likes": 0,
+      "s": 95,
+      "id": "4EA46bTCxKA",
+      "topic": "sonstiges"
+    },
+    {
+      "title": "Physik-Momente, die keinen Sinn ergeben",
+      "channel": "Mehr WannaBe ",
+      "views": 51571,
+      "likes": 467,
+      "s": 34,
+      "id": "f7tywPa37L8",
+      "topic": "physik"
+    },
+    {
       "title": "PiA® - Physik im Advent 2026 - Aufgabe 01",
       "channel": "Physik im Advent",
-      "views": 50041,
+      "views": 51049,
       "likes": 38,
       "s": 101,
       "id": "62LyFpzP1qg",
@@ -140,8 +199,8 @@
     {
       "title": "Wie diese Schüler mit Physik ein Rennen gewannen",
       "channel": "Wissensspur",
-      "views": 48892,
-      "likes": 224,
+      "views": 49555,
+      "likes": 225,
       "s": 29,
       "id": "M1bfb_h1Cms",
       "topic": "physik"
@@ -149,52 +208,61 @@
     {
       "title": "Die Schüler freuten sich viel zu früh! 😂",
       "channel": "F@ktenFunke",
-      "views": 48090,
-      "likes": 620,
+      "views": 47874,
+      "likes": 622,
       "s": 22,
       "id": "A4KPSXghtPk",
       "topic": "natur"
     },
     {
-      "title": "Physik-Momente, die keinen Sinn ergeben",
-      "channel": "Mehr WannaBe ",
-      "views": 46100,
-      "likes": 427,
-      "s": 34,
-      "id": "f7tywPa37L8",
-      "topic": "physik"
+      "title": "So wäre dein Alltag, wenn du mit Tieren sprechen könntest 🐋 #Wissen #Tiere #Tiersprache",
+      "channel": "AntonsFakten",
+      "views": 40623,
+      "likes": 825,
+      "s": 65,
+      "id": "g2cIYRQkVdo",
+      "topic": "tiere"
     },
     {
-      "title": "Niemand glaubt, dass dieses Bild gemalt wurde! 😱",
-      "channel": "F@ktenFunke",
-      "views": 40109,
-      "likes": 384,
-      "s": 25,
-      "id": "Qu3EF9um4lU",
-      "topic": "natur"
-    },
-    {
-      "title": "Krasse Physik-Momente im Ranking – Was passiert bei Platz 1?! ⚡🔥 #funny #memes #prank #shorts",
-      "channel": "RastaBenji (Official Youtube)",
-      "views": 37491,
-      "likes": 782,
-      "s": 35,
-      "id": "mMxcRMzICxM",
+      "title": "Drei Jets zerbrechen in der Luft- deshalb sind Fenster rund. #animation #deutsch #physik #wusstestdu",
+      "channel": "qvyron",
+      "views": 39468,
+      "likes": 575,
+      "s": 70,
+      "id": "9QHG-T6w0vU",
       "topic": "physik"
     },
     {
       "title": "Wie alt wärst du auf jedem Planeten? 🪐🎂 #shorts",
       "channel": "Lumo",
-      "views": 36337,
-      "likes": 235,
+      "views": 37506,
+      "likes": 239,
       "s": 18,
       "id": "W-9mr3WySWc",
       "topic": "weltraum"
     },
     {
+      "title": "PiA® - Physik im Advent 2026 - Aufgabe 03",
+      "channel": "Physik im Advent",
+      "views": 36683,
+      "likes": 32,
+      "s": 72,
+      "id": "s246hV3oABU",
+      "topic": "tiere"
+    },
+    {
+      "title": "👀 So sehen Tiere die Welt – unglaublich, was sie wahrnehmen! 😱 #Tiere #Wissen #Fakten",
+      "channel": "Fakten König",
+      "views": 36537,
+      "likes": 388,
+      "s": 25,
+      "id": "vEvoY3fB1tY",
+      "topic": "tiere"
+    },
+    {
       "title": "PiA® - Physik im Advent 2026 - Aufgabe 02",
       "channel": "Physik im Advent",
-      "views": 34902,
+      "views": 35883,
       "likes": 31,
       "s": 77,
       "id": "JtVhiUpCLcI",
@@ -203,34 +271,52 @@
     {
       "title": "Shorts und Reels zerstören dein Gedächtnis und Gehirn #deutsch #physik #wissen #trending",
       "channel": "Tim Vollert",
-      "views": 34181,
-      "likes": 1851,
+      "views": 35306,
+      "likes": 1876,
       "s": 109,
       "id": "_BUUmmmjMKE",
       "topic": "koerper"
     },
     {
-      "title": "PiA® - Physik im Advent 2026 - Aufgabe 03",
+      "title": "Dieser geniale Physik-Trick entfernt Baumstümpfe viel einfacher! 🌳😱 #shorts",
+      "channel": "NextLevel Leben",
+      "views": 32908,
+      "likes": 152,
+      "s": 12,
+      "id": "xl1-qmSNBME",
+      "topic": "physik"
+    },
+    {
+      "title": "PiA® - Physik im Advent 2026 - Aufgabe 04",
       "channel": "Physik im Advent",
-      "views": 33200,
-      "likes": 30,
-      "s": 72,
-      "id": "s246hV3oABU",
+      "views": 30484,
+      "likes": 21,
+      "s": 108,
+      "id": "eg4pQjqZPKI",
       "topic": "tiere"
     },
     {
-      "title": "Kein Meer zwischen Deutschland und England?",
-      "channel": "wissen_erde",
-      "views": 29580,
-      "likes": 161,
-      "s": 11,
-      "id": "tb0hnJc2SUE",
-      "topic": "natur"
+      "title": "Dieser 2,29m Basketball-Riese lässt selbst Shaq winzig aussehen! 😱🏀 #shorts",
+      "channel": "Doch die Wahrheit",
+      "views": 28823,
+      "likes": 246,
+      "s": 34,
+      "id": "KrFGSwGqKRs",
+      "topic": "sonstiges"
+    },
+    {
+      "title": "Spaghetti brechen fast nie in zwei Teile",
+      "channel": "Auf dem Papier",
+      "views": 26987,
+      "likes": 365,
+      "s": 60,
+      "id": "eoOLWcmigVo",
+      "topic": "sonstiges"
     },
     {
       "title": "🥇 Warum beißen Olympiasieger in ihre Goldmedaillen",
       "channel": "WissenKurz",
-      "views": 26603,
+      "views": 26672,
       "likes": 124,
       "s": 19,
       "id": "llPDXEyPx_w",
@@ -239,61 +325,52 @@
     {
       "title": "Wie alt wäre dein Hund auf jedem Planeten? 🐶🪐 #shorts",
       "channel": "Lumo",
-      "views": 25299,
-      "likes": 277,
+      "views": 26264,
+      "likes": 278,
       "s": 21,
       "id": "XPw6DASgmxk",
       "topic": "tiere"
     },
     {
-      "title": "Dieser 2,29m Basketball-Riese lässt selbst Shaq winzig aussehen! 😱🏀 #shorts",
-      "channel": "Doch die Wahrheit",
-      "views": 25295,
-      "likes": 223,
-      "s": 34,
-      "id": "KrFGSwGqKRs",
-      "topic": "sonstiges"
-    },
-    {
       "title": "Wie macht diese Physik sinn 💀",
       "channel": "Emilio",
-      "views": 24558,
-      "likes": 672,
+      "views": 24898,
+      "likes": 680,
       "s": 58,
       "id": "mmzcMONcb90",
       "topic": "koerper"
     },
     {
-      "title": "Dieser Job ist schlimmer, als du denkst",
-      "channel": "WissenKurz",
-      "views": 24538,
-      "likes": 117,
-      "s": 21,
-      "id": "9B2SUeHvWD8",
-      "topic": "natur"
-    },
-    {
-      "title": "Dieses kleine Gadget kann Motorradfahrern das Leben retten!",
-      "channel": "WissenKurz",
-      "views": 22954,
-      "likes": 190,
-      "s": 16,
-      "id": "1K95CouUKL4",
-      "topic": "natur"
+      "title": "Eine geniale Erfindung, die Wasser ohne Feuer kocht",
+      "channel": "Querschnitt",
+      "views": 24192,
+      "likes": 742,
+      "s": 94,
+      "id": "UJuk7mFXWX8",
+      "topic": "technik"
     },
     {
       "title": "PiA® - Physik im Advent 2026 - Lösung 01",
       "channel": "Physik im Advent",
-      "views": 21241,
+      "views": 23435,
       "likes": 16,
       "s": 96,
       "id": "dTmKnT_qklk",
       "topic": "tiere"
     },
     {
+      "title": "Dieses kleine Gadget kann Motorradfahrern das Leben retten!",
+      "channel": "WissenKurz",
+      "views": 23392,
+      "likes": 191,
+      "s": 16,
+      "id": "1K95CouUKL4",
+      "topic": "natur"
+    },
+    {
       "title": "Warum du niemals einen Pinguin berühren solltest! 🐧",
       "channel": "WissenKurz",
-      "views": 20261,
+      "views": 20404,
       "likes": 222,
       "s": 19,
       "id": "Fz-EPIXVfrw",
@@ -302,101 +379,29 @@
     {
       "title": "Deshalb solltest du niemals die Rolls-Royce-Figur stehlen! 😱",
       "channel": "WissenKurz",
-      "views": 19471,
-      "likes": 67,
+      "views": 19603,
+      "likes": 68,
       "s": 24,
       "id": "pqgVMLhGv-k",
       "topic": "natur"
     },
     {
-      "title": "Wie schnell müsstest du über Wasser rennen? 🤯",
-      "channel": "SportAkte",
-      "views": 17683,
-      "likes": 271,
-      "s": 31,
-      "id": "ChNQcvimUOs",
-      "topic": "weltraum"
-    },
-    {
       "title": "Dieser Ohrenreiniger ist genial! 😳",
       "channel": "WissenKurz",
-      "views": 16786,
-      "likes": 42,
+      "views": 19052,
+      "likes": 44,
       "s": 19,
       "id": "mObDspJMKjM",
       "topic": "natur"
     },
     {
-      "title": "Diese LED reinigt deine Toilette ganz automatisch",
+      "title": "😂 Dieser Verkäufer hat den Kunden komplett reingelegt!",
       "channel": "WissenKurz",
-      "views": 16130,
-      "likes": 63,
-      "s": 19,
-      "id": "lornx57e194",
-      "topic": "natur"
-    },
-    {
-      "title": "PiA® - Physik im Advent 2026 - Lösung 02",
-      "channel": "Physik im Advent",
-      "views": 14042,
-      "likes": 5,
-      "s": 122,
-      "id": "6KD9KfkoPxM",
-      "topic": "tiere"
-    },
-    {
-      "title": "Wie lange bräuchtest du zu Fuß um jeden Planeten? 🚶🪐 #shorts",
-      "channel": "Lumo",
-      "views": 13731,
-      "likes": 122,
-      "s": 19,
-      "id": "Fzr9JTrhk2w",
-      "topic": "tiere"
-    },
-    {
-      "title": "9 unglaubliche Fähigkeiten deines Körpers, die dich überraschen! 😱🧠 | FitFakten",
-      "channel": "Fit Fakten",
-      "views": 12558,
-      "likes": 19,
-      "s": 5,
-      "id": "NVlp9yncrVs",
-      "topic": "koerper"
-    },
-    {
-      "title": "In Vietnam wird Schlamm zu Dachziegeln – unglaublich!",
-      "channel": "KurzFakten",
-      "views": 12531,
-      "likes": 24,
-      "s": 34,
-      "id": "Ojc-hvGC0ls",
-      "topic": "tiere"
-    },
-    {
-      "title": "Dieses Mini-Bücherregal baut Stress auf eine verrückte Weise ab",
-      "channel": "WissenKurz",
-      "views": 12405,
-      "likes": 67,
-      "s": 27,
-      "id": "49VT7Uo-xtc",
-      "topic": "natur"
-    },
-    {
-      "title": "Wie alt wäre deine Oma auf jedem Planeten? 👵🪐 #shorts",
-      "channel": "Lumo",
-      "views": 11435,
-      "likes": 119,
+      "views": 18703,
+      "likes": 257,
       "s": 20,
-      "id": "WhYyaJdD4Bw",
-      "topic": "weltraum"
-    },
-    {
-      "title": "👀 So sehen Tiere die Welt – unglaublich, was sie wahrnehmen! 😱 #Tiere #Wissen #Fakten",
-      "channel": "Fakten König",
-      "views": 11112,
-      "likes": 161,
-      "s": 25,
-      "id": "vEvoY3fB1tY",
-      "topic": "tiere"
+      "id": "Jj_pCs1o0Xw",
+      "topic": "natur"
     }
   ]
 }

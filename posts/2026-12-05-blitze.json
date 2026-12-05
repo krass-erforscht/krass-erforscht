@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-05-blitze",
+ "category": "Natur",
+ "topic": "natur",
+ "tone": "staunen",
+ "format": "video",
+ "test": "frage-titel",
+ "source": {
+  "name": "NASA ScienceCasts: Observing Lightning from the International Space Station",
+  "url": "https://images.nasa.gov/details/311_ScienceCasts-observing-lightning-ISS"
+ },
+ "image": {
+  "file": "images/2026-12-05-blitze.jpg",
+  "credit": "NASA",
+  "short": "Video: NASA, gemeinfrei",
+  "license": "Public domain",
+  "page": "https://images.nasa.gov/details/311_ScienceCasts-observing-lightning-ISS"
+ },
+ "video": {
+  "file": "videos/2026-12-05-blitze.mp4",
+  "start": 0,
+  "duration": 32,
+  "credit": "Aufnahmen und Animation: NASA (ScienceCasts „Observing Lightning from the International Space Station“, gemeinfrei)",
+  "short": "Video: NASA (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://images.nasa.gov/details/311_ScienceCasts-observing-lightning-ISS",
+  "symbolisch": false,
+  "headline": "Warum schießen diese Blitze **nach oben**? 😱",
+  "captions": [
+   "Blitze, die **nach oben** schießen 😱",
+   "Vom Boden aus: **unsichtbar**",
+   "Von der **Raumstation** aus sichtbar",
+   "**Rot, blau** oder sogar **grün**",
+   "Namen wie aus einem **Fantasy-Roman**",
+   "**Blaue Jets**, **rote Kobolde**, **Elfen**",
+   "Gemessen von der **ISS** aus",
+   "Hättest du's gewusst? 👇"
+  ],
+  "voice": [
+   "Manche Blitze schießen nicht nach unten, sondern nach oben, Richtung Weltall.",
+   "Vom Boden aus sieht man so etwas nicht.",
+   "Doch von der Raumstation aus kann man sie über den Gewitterwolken entdecken.",
+   "Und sie leuchten rot, blau oder sogar grün.",
+   "Ihre Namen klingen wie aus einem Fantasy-Roman.",
+   "Blaue Jets, rote Kobolde und Elfen.",
+   "Mit Messgeräten auf der Raumstation erforschen NASA und ESA diese Lichtblitze, auch um Unwetter besser vorherzusagen.",
+   "Hättest du davon gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Manche Blitze schießen nicht nach unten, sondern nach oben, Richtung Weltall.",
+   "Vom Boden aus sieht man so etwas nicht.",
+   "Doch von der Raumstation aus kann man sie über den Gewitterwolken entdecken.",
+   "Und sie leuchten rot, blau oder sogar grün.",
+   "Ihre Namen klingen wie aus einem Fantasy-Roman.",
+   "Blaue Jets, rote Kobolde und Elfen.",
+   "Mit Messgeräten auf der Raumstation erforschen NASA und ESA diese Lichtblitze, auch um Unwetter besser vorherzusagen.",
+   "Hättest du davon gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Natur",
+   "title": "Warum schießen diese Blitze **nach oben**? 😱"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Blitze, die nach oben schießen 😱 Über manchen Gewittern zucken Lichtblitze nicht zum Boden, sondern nach oben – rot, blau oder sogar grün. Vom Boden aus sieht man so etwas kaum, von der Raumstation aus schon. Forschende nennen sie „transiente Leuchterscheinungen“ (TLEs), einzeln heißen sie Blue Jets, Red Sprites, Halos oder Elves. NASA und ESA messen sie mit Instrumenten auf der ISS – auch, um Unwetter besser vorherzusagen.\n\nHättest du davon gewusst – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA ScienceCasts „Observing Lightning from the International Space Station“ · Text und Stimme mit KI erstellt\nVideo: NASA (gemeinfrei, via images.nasa.gov)\n#blitze #gewitter #wetter #iss #wissenschaft"
+}

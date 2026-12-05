@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-05-sonne",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "zahl-im-titel",
+ "source": {
+  "name": "NASA Scientific Visualization Studio: Origin of Light; Smithsonian National Air and Space Museum: How long does it take light from the Sun to get to Earth?",
+  "url": "https://svs.gsfc.nasa.gov/11084"
+ },
+ "image": {
+  "file": "images/2026-12-05-sonne.jpg",
+  "credit": "NASA/SDO",
+  "short": "Video: NASA, gemeinfrei",
+  "license": "Public domain",
+  "page": "https://images.nasa.gov/details/GSFC_20150211_SDO_m11742_Year5"
+ },
+ "video": {
+  "file": "videos/2026-12-05-sonne.mp4",
+  "start": 0,
+  "duration": 34,
+  "credit": "Aufnahmen: NASA/Goddard/SDO („SDO: Year 5“, gemeinfrei); Animation: NASA/Goddard Scientific Visualization Studio („Origin of Light“, gemeinfrei)",
+  "short": "Video: NASA/SDO · NASA Goddard SVS (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://images.nasa.gov/details/GSFC_20150211_SDO_m11742_Year5",
+  "symbolisch": false,
+  "headline": "Dein Sonnenlicht ist **40.000 Jahre** alt 🤯",
+  "captions": [
+   "Sonnenlicht ist **uralt** 🤯",
+   "Sonne → Erde: **8 Min 20 s**",
+   "**150 Millionen** Kilometer",
+   "Vorher: **gefangen** im Inneren",
+   "**Geschluckt** und neu ausgesendet",
+   "**40.000 Jahre** lang",
+   "Du siehst die Sonne von **vor 8 Minuten**",
+   "Hättest du's gewusst? 👇"
+  ],
+  "voice": [
+   "Das Sonnenlicht auf deiner Haut ist viel älter, als du denkst.",
+   "Von der Sonne bis zu uns braucht es nur acht Minuten und zwanzig Sekunden.",
+   "Dabei legt es rund hundertfünfzig Millionen Kilometer zurück.",
+   "Doch vorher steckt es tief im Inneren der Sonne fest.",
+   "Dort wird es immer wieder geschluckt und neu ausgesendet.",
+   "Laut NASA dauert diese Reise bis zur Oberfläche vierzigtausend Jahre.",
+   "Und wenn du in den Himmel schaust, siehst du die Sonne so, wie sie vor acht Minuten war.",
+   "Hättest du das gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Das Sonnenlicht auf deiner Haut ist viel älter, als du denkst.",
+   "Von der Sonne bis zu uns braucht es nur 8 Minuten und 20 Sekunden.",
+   "Dabei legt es rund 150 Millionen Kilometer zurück.",
+   "Doch vorher steckt es tief im Inneren der Sonne fest.",
+   "Dort wird es immer wieder geschluckt und neu ausgesendet.",
+   "Laut NASA dauert diese Reise bis zur Oberfläche 40.000 Jahre.",
+   "Und wenn du in den Himmel schaust, siehst du die Sonne so, wie sie vor 8 Minuten war.",
+   "Hättest du das gewusst, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Dein Sonnenlicht ist **40.000 Jahre** alt 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Das Sonnenlicht auf deiner Haut ist älter, als du denkst 🤯 Von der Sonne bis zur Erde braucht Licht nur etwa 8 Minuten und 20 Sekunden für rund 150 Millionen Kilometer. Doch vorher steckt es im Inneren der Sonne fest: Laut NASA wird es dort rund 40.000 Jahre lang immer wieder von Atomen geschluckt und neu ausgesendet, bis es die Oberfläche erreicht.\n\nHättest du das gewusst – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: NASA Scientific Visualization Studio („Origin of Light“) · Smithsonian National Air and Space Museum · Text und Stimme mit KI erstellt\nVideo: NASA/Goddard/SDO und NASA Goddard Scientific Visualization Studio (gemeinfrei)\n#sonne #sonnenlicht #weltall #astronomie #wissenschaft"
+}

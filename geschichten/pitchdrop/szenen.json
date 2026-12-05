@@ -1,0 +1,703 @@
+{
+ "titel": "Seit fast 100 Jahren wartet die Welt auf diesen Tropfen 😳",
+ "post": "2026-12-05-pitchdrop",
+ "thema": "hell",
+ "hook": "Das langsamste\nExperiment der Welt",
+ "quelle": "University of Queensland: The Pitch Drop Experiment (School of Mathematics and Physics, Physics Museum); UQ News: Explainer – the pitch drop experiment (2014)",
+ "musik": "music/files/incompetech-Kevin_MacLeod-Cattails.mp3",
+ "musikNachweis": "Musik: „Cattails“ von Kevin MacLeod (incompetech), CC BY 4.0",
+ "musikLautstaerke": 0.09,
+ "szenen": [
+  {
+   "ab": 0,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 320,
+     "t": "Das langsamste\nExperiment der Welt",
+     "gr": 66,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.5,
+     "wachsen": true,
+     "unten": 8,
+     "glocke": true
+    }
+   ]
+  },
+  {
+   "ab": 1,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Australien, 1927",
+     "gr": 86,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 640,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0,
+     "offen": false,
+     "unten": 0
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 250,
+     "y": 1480,
+     "h": 600,
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 2,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Pech",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "hammer",
+     "x": 540,
+     "y": 1000,
+     "s": 1.0,
+     "schlag": 2.0
+    }
+   ]
+  },
+  {
+   "ab": 3,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Fest?",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "hammer",
+     "x": 540,
+     "y": 1000,
+     "s": 1.0,
+     "schlag": 0.35
+    }
+   ]
+  },
+  {
+   "ab": 4,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Eigentlich: flüssig!",
+     "gr": 72,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 640,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0,
+     "offen": false,
+     "unten": 0
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 250,
+     "y": 1480,
+     "h": 600,
+     "gesicht": "froh",
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 5,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "1930",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.0,
+     "unten": 0,
+     "offen": true
+    }
+   ]
+  },
+  {
+   "ab": 6,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Warten …",
+     "gr": 86,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.05,
+     "wachsen": true,
+     "unten": 0
+    },
+    {
+     "typ": "uhr",
+     "x": 880,
+     "y": 700,
+     "s": 0.9,
+     "von": 0,
+     "bis": 180
+    }
+   ]
+  },
+  {
+   "ab": 7,
+   "els": [
+    {
+     "typ": "zaehler",
+     "x": 540,
+     "y": 400,
+     "s": 1.2,
+     "titel": "Erster Tropfen nach",
+     "von": 0,
+     "bis": 8,
+     "einheit": " Jahren",
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.9,
+     "faellt": 0.45,
+     "unten": 0
+    }
+   ]
+  },
+  {
+   "ab": 8,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "100.000.000.000×",
+     "gr": 70,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 440,
+     "t": "zähflüssiger als Wasser",
+     "gr": 50,
+     "farbe": [
+      38,
+      38,
+      44
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.4,
+     "unten": 1
+    }
+   ]
+  },
+  {
+   "ab": 9,
+   "els": [
+    {
+     "typ": "zaehler",
+     "x": 540,
+     "y": 400,
+     "s": 1.2,
+     "titel": "Gefallene Tropfen",
+     "von": 1,
+     "bis": 9,
+     "einheit": "",
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.6,
+     "unten": 9
+    }
+   ]
+  },
+  {
+   "ab": 10,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Doch …",
+     "gr": 110,
+     "farbe": [
+      190,
+      110,
+      235
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.7,
+     "unten": 9
+    },
+    {
+     "typ": "frage",
+     "x": 880,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "ab": 11,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Hat ihn jemand\nfallen sehen?",
+     "gr": 72,
+     "farbe": [
+      190,
+      110,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 250,
+     "y": 1480,
+     "h": 600,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "trichter",
+     "x": 680,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.8,
+     "unten": 9
+    }
+   ]
+  },
+  {
+   "ab": 12,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Nein. Noch nie.",
+     "gr": 96,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.8,
+     "unten": 9
+    },
+    {
+     "typ": "kreuz",
+     "x": 880,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "ab": 13,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 300,
+     "t": "Heute: hängt",
+     "gr": 70,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "Morgen: unten",
+     "gr": 70,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 1.0,
+     "faellt": 0.55,
+     "unten": 8
+    }
+   ]
+  },
+  {
+   "ab": 14,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Jahr 2000",
+     "gr": 100,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "kamera",
+     "x": 820,
+     "y": 1480,
+     "s": 1.0
+    },
+    {
+     "typ": "trichter",
+     "x": 380,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.9,
+     "unten": 7
+    }
+   ]
+  },
+  {
+   "ab": 15,
+   "els": [
+    {
+     "typ": "dunkel",
+     "ab": 0.4
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Stromausfall!",
+     "gr": 100,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "kamera",
+     "x": 820,
+     "y": 1480,
+     "s": 1.0,
+     "aus": 0.35
+    },
+    {
+     "typ": "trichter",
+     "x": 380,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 1.0,
+     "faellt": 0.6,
+     "unten": 7
+    }
+   ]
+  },
+  {
+   "ab": 16,
+   "els": [
+    {
+     "typ": "zaehler",
+     "x": 540,
+     "y": 400,
+     "s": 1.2,
+     "titel": "John Mainstone wachte",
+     "von": 0,
+     "bis": 52,
+     "einheit": " Jahre",
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 280,
+     "y": 1480,
+     "h": 600
+    },
+    {
+     "typ": "trichter",
+     "x": 700,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.5,
+     "unten": 8
+    }
+   ]
+  },
+  {
+   "ab": 17,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "… und sah keinen Tropfen",
+     "gr": 54,
+     "farbe": [
+      38,
+      38,
+      44
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 280,
+     "y": 1480,
+     "h": 600,
+     "gesicht": "traurig"
+    },
+    {
+     "typ": "trichter",
+     "x": 700,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.6,
+     "unten": 8
+    }
+   ]
+  },
+  {
+   "ab": 18,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 280,
+     "t": "Livekamera",
+     "gr": 90,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 400,
+     "t": "~160 Länder",
+     "gr": 70,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "kamera",
+     "x": 820,
+     "y": 1480,
+     "s": 1.0
+    },
+    {
+     "typ": "trichter",
+     "x": 380,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.7,
+     "unten": 9
+    }
+   ]
+  },
+  {
+   "ab": 19,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Tropfen Nr. 10?",
+     "gr": 96,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.8,
+     "wachsen": true,
+     "unten": 9,
+     "glocke": true
+    },
+    {
+     "typ": "frage",
+     "x": 900,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "ab": 20,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Und du?",
+     "gr": 110,
+     "farbe": [
+      190,
+      110,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 540,
+     "y": 1480,
+     "h": 760,
+     "gesicht": "neutral"
+    }
+   ]
+  },
+  {
+   "ab": 21,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Zuschauen\noder langweilig?",
+     "gr": 84,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "trichter",
+     "x": 540,
+     "y": 1480,
+     "s": 1.15,
+     "tropfen": 0.9,
+     "unten": 9,
+     "glocke": true
+    }
+   ]
+  }
+ ]
+}
