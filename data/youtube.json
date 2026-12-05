@@ -742,5 +742,15 @@
     "publishedAt": "2026-12-05T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-05T11:20:33.710Z"
+  },
+  {
+    "id": "2026-12-05-blitze",
+    "type": "short",
+    "videoId": "fGT0xDT9q6U",
+    "privacy": "private",
+    "publishAt": "2026-12-05T20:00:00.000Z",
+    "publishedAt": "2026-12-05T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-05T17:20:19.419Z"
   }
 ]

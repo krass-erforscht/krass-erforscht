@@ -4,5 +4,4 @@ Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <da
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 
 
-- abends (5.12.): posts/2026-12-05-blitze.json (`--video`, danach YouTube)
 - spaet (5.12.): posts/2026-12-05-pitchdrop.json (`--video`, Geschichte – NICHT auf YouTube)

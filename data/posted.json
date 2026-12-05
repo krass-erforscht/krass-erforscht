@@ -882,5 +882,14 @@
     "sourceUrl": "https://svs.gsfc.nasa.gov/11084",
     "mediaId": "18085417319342435",
     "format": "video"
+  },
+  {
+    "id": "2026-12-05-blitze",
+    "postedAt": "2026-12-05T17:20:09.243Z",
+    "topic": "natur",
+    "tone": "staunen",
+    "sourceUrl": "https://images.nasa.gov/details/311_ScienceCasts-observing-lightning-ISS",
+    "mediaId": "17929726842206021",
+    "format": "video"
   }
 ]
