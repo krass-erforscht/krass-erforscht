@@ -891,5 +891,14 @@
     "sourceUrl": "https://images.nasa.gov/details/311_ScienceCasts-observing-lightning-ISS",
     "mediaId": "17929726842206021",
     "format": "video"
+  },
+  {
+    "id": "2026-12-05-pitchdrop",
+    "postedAt": "2026-12-05T19:49:05.910Z",
+    "topic": "kurios",
+    "tone": "staunen",
+    "sourceUrl": "https://smp.uq.edu.au/node/32",
+    "mediaId": "18082272377451885",
+    "format": "video"
   }
 ]
