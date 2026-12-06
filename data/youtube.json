@@ -774,5 +774,15 @@
     "publishedAt": "2026-12-06T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-06T11:19:44.598Z"
+  },
+  {
+    "id": "2026-12-06-wasser",
+    "type": "short",
+    "videoId": "fimP70K3xPQ",
+    "privacy": "private",
+    "publishAt": "2026-12-06T20:00:00.000Z",
+    "publishedAt": "2026-12-06T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-06T17:20:25.213Z"
   }
 ]
