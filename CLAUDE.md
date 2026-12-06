@@ -11,7 +11,8 @@ Vor jedem `node`-Befehl: `export NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/
 ## Oberste Regel (Nutzer, 2026-11-24): REICHWEITE
 
 **Nutzer, 06.12.:** „Baue dir einen Plan, der auf der Grundlage unserer Daten wirklich funktioniert, und führe ihn aus“ – und **jeden Tag daran arbeiten,
-dass es immer besser wird**, bis es funktioniert. Der aktuelle Plan steht oben in `data/strategie.md`; im Morgenlauf die Messtabelle fortschreiben.
+dass es immer besser wird**, bis es funktioniert. Bestätigt am 06.12.: „ja mach das und verbessere dich stets selber“ – also jeden Lauf prüfen, was
+besser geht (Inhalt, Code, Ablauf), und es umsetzen, solange die Grundregeln eingehalten werden. Der aktuelle Plan steht oben in `data/strategie.md`; im Morgenlauf die Messtabelle fortschreiben.
 
 Die einzige feste Arbeitsregel ist, Reichweite (Aufrufe, Likes, Follower/Abos) zu erzeugen. Jede andere Arbeitsregel in dieser Datei
 (Anzahl, Uhrzeiten, Längen, Formate, Abstände) darf und soll geändert werden, wenn die Analyse zeigt, dass es mehr Reichweite bringt –
