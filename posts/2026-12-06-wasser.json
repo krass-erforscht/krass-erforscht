@@ -19,7 +19,7 @@
  "video": {
   "file": "videos/2026-12-06-wasser.mp4",
   "start": 0,
-  "duration": 34,
+  "duration": 40,
   "credit": "Aufnahmen: NASA Johnson („Liquid Ping Pong in Space“, „Moving Water in Space“, gemeinfrei, via Wikimedia Commons); NASA/JSC („Fluids on the Space Station“, gemeinfrei)",
   "short": "Video: NASA (gemeinfrei)",
   "license": "Public domain",
@@ -55,7 +55,8 @@
    "Der Wasserball war mehr als 100-mal so groß wie ein Regentropfen.",
    "Aber Vorsicht: Je größer der Tropfen, desto leichter zerplatzt er.",
    "Würdest du mitspielen, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
-  ]
+  ],
+  "musik": "Colorless Aura"
  },
  "slides": [
   {
