@@ -951,5 +951,14 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquid_Ping_Pong_in_Space_-_RED_4K.webm",
     "mediaId": "17946869829375548",
     "format": "video"
+  },
+  {
+    "id": "2026-12-06-erde",
+    "postedAt": "2026-12-06T19:49:49.696Z",
+    "topic": "geschichte",
+    "tone": "staunen",
+    "sourceUrl": "https://www.lindahall.org/about/news/scientist-of-the-day/eratosthenes-of-cyrene",
+    "mediaId": "18117798086127211",
+    "format": "video"
   }
 ]
