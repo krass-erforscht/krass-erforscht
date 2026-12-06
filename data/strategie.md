@@ -4,6 +4,36 @@ Lebendes Dokument. Wird nach jeder Analyse (`node analyse.js`) aktualisiert.
 Status: **bestätigt** (immer anwenden) · **im Test** (abwechselnd anwenden und vergleichen) · **verworfen**.
 Höchstens 6 Regeln. Eine Regel gilt erst als bestätigt, wenn sie in mindestens 3 Posts mit und 3 ohne getestet wurde und klar besser ist.
 
+## PLAN AB 07.12. (Nutzer: „Plan, der auf Grundlage unserer Daten wirklich funktioniert“ – täglich weiter verbessern)
+
+**Ausgangslage 06.12.:** Instagram 5 Follower (seit 10.11. +0), Median 124 Konten/Post, kaum geteilt/gespeichert.
+YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18.700 Aufrufe gesamt.
+
+**Was die Daten sagen (40 Instagram-Posts):**
+1. Zuschau-Anteil ↔ Reichweite: Rangkorrelation **0,7** – der stärkste Zusammenhang überhaupt. Bester Post (Dino-Blut, 3.981 Konten) hatte **63 %**,
+   ISS-Kälte (736) 33 %. Unsere 35–40-s-Videos seit 01.12. liegen bei nur **11–29 %**.
+2. Videos **bis 15 s**: Median 185 Konten; 16–25 s: 107; über 25 s: 134. Kurze, fertig geschaute Videos verbreiten sich am weitesten.
+3. 3 Posts/Tag statt 1: Reichweite pro Post nur leicht gesunken (≈ 150 → ≈ 135), Gesamtreichweite fast verdreifacht → **3 pro Tag beibehalten**
+   (mehr Lose für einen viralen Treffer wie Dino-Blut).
+4. Geschichten (80–100 s): Ø 10 s geschaut, Reichweite wie Fakten-Videos (≈ 130), Aufwand doppelt. → kürzer machen statt streichen.
+5. YouTube: volle 30–40-s-Fassungen laufen gut und steigen (Median ≈ 650); 16 und 21 Uhr bringen die meisten Aufrufe → **nicht anfassen**.
+
+**Maßnahmen (umgesetzt ab 07.12.):**
+- **A. Zwei Fassungen aus einer Aufnahme:** Instagram bekommt nur die ersten 4 Sätze (Feld `video.kurz: 4`, ca. 12–18 s), YouTube die volle Fassung.
+  Die ersten 4 Sätze müssen allein eine runde Mini-Geschichte sein: Satz 1 = stärkste Aussage/Rätsel, Satz 2–3 = Auflösung mit Zahl,
+  Satz 4 = Pointe, die zum Anfang zurückführt (Schleife → Wiederholungen zählen als Wiedergabe). Folge-Aufruf nicht sprechen, steht in der Caption.
+- **B. Geschichten 45–55 s** (12–15 kurze Sätze statt 20–25), gleicher Aufbau, Wendung spätestens bei Sekunde 15.
+- **C. Erstes Bild = stärkstes Bild** (Bewegung, Nahaufnahme), nie Titel- oder Schwarzbild am Anfang.
+- **D. Themen nach Treffer-Muster:** „Das gibt's wirklich?“-Fakt mit echtem Video (wie Dino-Blut, ISS-Kälte, Flamme) bevorzugen.
+
+**Messung (täglich im Morgenlauf, Tabelle unten fortschreiben):** Zuschau-Anteil und Reichweite jedes Posts gegen Ausgangswert (Anteil ≈ 20 %, Reichweite ≈ 125).
+**Prüfpunkt 10.12.** (nach ≥ 6 kurzen Reels): Median-Reichweite > 160 **oder** Zuschau-Anteil > 40 % → „kurz“ bestätigt, weiter optimieren
+(z. B. 3 vs. 4 Sätze). Sonst: zurück auf volle Länge und nächste Hypothese (Themenwahl/Hook). Jeden Tag höchstens eine Sache zusätzlich ändern.
+
+| Datum | Post | Länge IG | Zuschau-Anteil | Reichweite | Notiz |
+|---|---|---|---|---|---|
+| bis 06.12. | Ausgangswert (35–40 s) | 35–40 s | 11–29 % | ≈ 125 | |
+
 ## Was Instagram laut Fachseiten 2026 belohnt (Montags-Recherche)
 - 2026-11-16: Keine bestätigte Änderung im November. Mosseri nennt für 2026 „Originalität“ als Ranking-Ziel; Aggregatoren (nur fremde Clips) werden abgewertet, Wasserzeichen anderer Apps schaden. → Unsere erzählten, selbst geschnittenen Videos passen; keine fremden Wasserzeichen.
 - Teilen per Direktnachricht, Speichern und Wiedergabezeit zählen mehr als Likes.
@@ -83,6 +113,7 @@ Zusatz zu Regel 2 (2026-11-16): Videos bis 15 s erreichen im Mittel 175 Konten, 
   → Geschichten nur noch auf Instagram, auf YouTube nur Fakten-Videos (Asch-Geschichte nicht hochgeladen).
 
 ## Verlauf
+- 2026-12-06: Neuer Plan (siehe oben): Instagram-Fassung kurz (4 Sätze, 12–18 s) wegen Korrelation Zuschau-Anteil/Reichweite 0,7; YouTube unverändert lang; Geschichten 45–55 s; Prüfpunkt 10.12.
 - 2026-12-02: YouTube: gezeichnete Geschichten werden nicht mehr hochgeladen (32 vs. 244–363 Aufrufe der echten Videos); samstägliche YouTube-Geschichte gestrichen.
 - 2026-12-01: Wochenauswertung nach Pause. Instagram: 28 Posts, Median 123 Konten, Follower 5 (+0). Bester neuer Post „Kältester Ort auf der ISS“ 736 Konten, 13,7 s Wiedergabe. Geschichten auf Instagram 99–119 Konten, aber lange Wiedergabe (9–10 s). YouTube: Einbruch auf 13–101 Aufrufe (siehe YouTube). Ziele für 08.12. sind so kaum erreichbar.
 - 2026-12-01: Nutzer: 3 Instagram-Posts pro Tag (vorher 2). slot.js POSTS_PER_DAY = 3, drei beste Fenster, mind. 2 h Abstand. Täglich 1 Geschichte + 2 Fakten-Videos. Bei der Auswertung am 08.12. prüfen, ob die Reichweite pro Post durch die höhere Menge sinkt.

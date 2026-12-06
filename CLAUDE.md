@@ -10,6 +10,9 @@ Vor jedem `node`-Befehl: `export NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/
 
 ## Oberste Regel (Nutzer, 2026-11-24): REICHWEITE
 
+**Nutzer, 06.12.:** „Baue dir einen Plan, der auf der Grundlage unserer Daten wirklich funktioniert, und führe ihn aus“ – und **jeden Tag daran arbeiten,
+dass es immer besser wird**, bis es funktioniert. Der aktuelle Plan steht oben in `data/strategie.md`; im Morgenlauf die Messtabelle fortschreiben.
+
 Die einzige feste Arbeitsregel ist, Reichweite (Aufrufe, Likes, Follower/Abos) zu erzeugen. Jede andere Arbeitsregel in dieser Datei
 (Anzahl, Uhrzeiten, Längen, Formate, Abstände) darf und soll geändert werden, wenn die Analyse zeigt, dass es mehr Reichweite bringt –
 erst analysieren, dann ändern, in `data/strategie.md` begründen. Bestehen bleiben nur die Grundregeln, deren Bruch Sperren/Löschungen
@@ -24,7 +27,10 @@ fertiger Post da ist, lieber den Post sorgfältig bauen und etwas später posten
 
 Ziel ist und bleibt **Reichweite, Likes und Follower** – Scheitern ist keine Option. Wir gehen **komplett** in die Richtung der erfolgreichen
 deutschen Wissens-Shorts (siehe `data/strategie.md`, Abschnitt „Vorbilder“, und täglich `data/trends.md`), nicht im Wechsel:
-- **Immer ein Video mit Sprecherstimme** (Format `video`, Feld `video.voice`), **25–45 Sekunden**, Stimme ab Sekunde 0, Tempo 1,2.
+- **Immer ein Video mit Sprecherstimme** (Format `video`, Feld `video.voice`), Stimme ab Sekunde 0, Tempo 1,2.
+  **Ab 07.12. (Plan, siehe `data/strategie.md` „PLAN AB 07.12.“):** 7–8 Sätze für YouTube (30–40 s), aber `"kurz": 4` in `video` →
+  Instagram bekommt nur die ersten 4 Sätze (12–18 s). Diese 4 Sätze müssen allein funktionieren (Aussage/Rätsel → Auflösung mit Zahl → Pointe,
+  die zum Anfang zurückführt). Erstes Bild = stärkstes, bewegtes Bild.
   Mehrere Szenen mit `node clips.js videos/<id>.mp4 "<datei>|<start>|<dauer>" …` zusammensetzen (Videos und Fotos gemischt möglich).
 - **Thema nach Trend:** was laut `data/trends.md` gerade die meisten Aufrufe holt (oft Tiere, Physik-Rätsel, Weltall, „Was wäre wenn …?“).
   Neben aktuellen News sind **zeitlose Wow-Fakten** ausdrücklich erlaubt und erwünscht – aber immer aus einer seriösen Quelle
@@ -39,7 +45,7 @@ deutschen Wissens-Shorts (siehe `data/strategie.md`, Abschnitt „Vorbilder“, 
 
 Vorbild: erzählte Erklär-Videos mit einfachen, flachen Zeichnungen (z. B. „Rattenpark“). Aufbau immer:
 Ausgangslage → Wendung („Doch Forschende stellten eine andere Frage …“) → Auflösung mit Zahlen → Bezug zum eigenen Leben („Und du? …“)
-→ nachdenkliche Schlussfrage. 60–80 s, sehr kurze Sätze, Zahlen aus der Quelle, nichts erfinden. Berühmte Experimente/Entdeckungen
+→ nachdenkliche Schlussfrage. **45–55 s (12–15 Sätze, seit 07.12.; vorher 60–80 s)**, Wendung spätestens bei Sekunde 15, sehr kurze Sätze, Zahlen aus der Quelle, nichts erfinden. Berühmte Experimente/Entdeckungen
 mit überraschender Wendung (Psychologie, Tiere, Weltall, Physik); keine Gesundheits-, Drogen- oder Politikthemen.
 1. `geschichten/<name>/text.txt` (ein Satz pro Zeile, Zahlen ausschreiben), Stimme:
    `CB_EXAG=0.6 CB_CFG=0.5 /tmp/cb/bin/python stimme/sprechen.py geschichten/<name>/text.txt geschichten/<name>/stimme.wav`

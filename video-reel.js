@@ -177,7 +177,16 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   const music = { file: m.file, start: m.seconds > v.duration + 30 ? Math.min(15, Math.round(m.seconds * 0.1)) : 0 };
   fs.writeFileSync(path.join(dir, 'video-music.json'), JSON.stringify({ title: m.title, artist: m.artist, source: m.source, license: m.license, credit: m.credit }, null, 2));
 
-  render(LAYOUTS.reel, post, captions, music, tmp, 'reel', path.join(dir, 'video-reel.mp4'), voice);
+  // "kurz": n (ab 07.12.) → Instagram bekommt nur die ersten n Sätze (ca. 12–18 s, hoher Zuschau-Anteil; Analyse 06.12.:
+  // Zuschau-Anteil und Reichweite korrelieren mit 0,7, Videos bis 15 s erreichten die meisten Konten). YouTube behält die volle Fassung.
+  const kurz = voice && v.kurz > 0 && v.kurz < voice.times.length ? v.kurz : 0;
+  if (kurz) {
+    const cut = +(voice.times[kurz - 1].end + voice.lead + 0.35).toFixed(2);
+    const n = voice.spans.filter(sp => sp[0] < cut - 0.05).length;
+    const vk = { ...voice, spans: voice.spans.slice(0, n).map((sp, i) => i === n - 1 ? [sp[0], cut] : sp) };
+    render(LAYOUTS.reel, { ...post, video: { ...v, duration: cut } }, captions.slice(0, n), music, tmp, 'reel', path.join(dir, 'video-reel.mp4'), vk);
+    console.log(`Instagram-Fassung gekürzt auf ${kurz} Sätze (${cut.toFixed(1)} s)`);
+  } else render(LAYOUTS.reel, post, captions, music, tmp, 'reel', path.join(dir, 'video-reel.mp4'), voice);
   render(LAYOUTS.short, post, captions, music, tmp, 'short', path.join(dir, 'video-short.mp4'), voice);
   render(LAYOUTS['45'], post, captions, music, tmp, '45', path.join(dir, 'video-45.mp4'), voice);
   fs.rmSync(tmp, { recursive: true, force: true });
