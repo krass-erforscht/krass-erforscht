@@ -1,0 +1,532 @@
+{
+ "titel": "Er maß die ganze Erde – nur mit einem Stock 🤯",
+ "post": "2026-12-06-erde",
+ "thema": "hell",
+ "hook": "Die Erde messen –\nmit einem Stock?",
+ "quelle": "Linda Hall Library: Eratosthenes of Cyrene (Scientist of the Day); MacTutor History of Mathematics, University of St Andrews: Eratosthenes",
+ "musik": "music/files/incompetech-Kevin_MacLeod-Cattails.mp3",
+ "musikNachweis": "Musik: „Cattails“ von Kevin MacLeod (incompetech), CC BY 4.0",
+ "musikLautstaerke": 0.09,
+ "szenen": [
+  {
+   "ab": 0,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 320,
+     "t": "Wie misst man\ndie ganze Erde?",
+     "gr": 72,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "erde",
+     "x": 540,
+     "y": 1050,
+     "s": 1.0,
+     "namen": false
+    },
+    {
+     "typ": "frage",
+     "x": 900,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "ab": 1,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Vor über 2.000 Jahren",
+     "gr": 70,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "stab",
+     "x": 700,
+     "y": 1450,
+     "s": 1.0
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 330,
+     "y": 1450,
+     "h": 620
+    }
+   ]
+  },
+  {
+   "ab": 2,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 300,
+     "t": "Eratosthenes",
+     "gr": 86,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 410,
+     "t": "Bibliothek von Alexandria",
+     "gr": 50,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 540,
+     "y": 1450,
+     "h": 760,
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 3,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Syene, weit im Süden",
+     "gr": 70,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "brunnen",
+     "x": 540,
+     "y": 900,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "ab": 4,
+   "els": [
+    {
+     "typ": "sonne",
+     "x": 540,
+     "y": 420,
+     "s": 1.0,
+     "strahlen_x": [
+      -40,
+      0,
+      40
+     ],
+     "laenge": 560
+    },
+    {
+     "typ": "brunnen",
+     "x": 540,
+     "y": 980,
+     "s": 1.0,
+     "licht": true
+    }
+   ]
+  },
+  {
+   "ab": 5,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Kein Schatten",
+     "gr": 86,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "sonne",
+     "x": 540,
+     "y": 560,
+     "s": 0.8,
+     "strahlen_x": [
+      0
+     ],
+     "laenge": 420
+    },
+    {
+     "typ": "stab",
+     "x": 540,
+     "y": 1450,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "ab": 6,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Doch …",
+     "gr": 110,
+     "farbe": [
+      190,
+      110,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 400,
+     "y": 1450,
+     "h": 700,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "frage",
+     "x": 820,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "ab": 7,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Alexandria: Schatten!",
+     "gr": 60,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "sonne",
+     "x": 300,
+     "y": 620,
+     "s": 0.8
+    },
+    {
+     "typ": "stab",
+     "x": 480,
+     "y": 1450,
+     "s": 1.2,
+     "schatten": 220
+    }
+   ]
+  },
+  {
+   "ab": 8,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Die Erde ist gekrümmt!",
+     "gr": 62,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "erde",
+     "x": 540,
+     "y": 1050,
+     "s": 1.0,
+     "strahlen": true
+    }
+   ]
+  },
+  {
+   "ab": 9,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "7,2 Grad",
+     "gr": 100,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "stab",
+     "x": 460,
+     "y": 1400,
+     "s": 1.4,
+     "schatten": 200,
+     "winkel": true
+    }
+   ]
+  },
+  {
+   "ab": 10,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "= 1/50 Kreis",
+     "gr": 96,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "erde",
+     "x": 540,
+     "y": 1050,
+     "s": 1.0,
+     "mitte": 0.15
+    }
+   ]
+  },
+  {
+   "ab": 11,
+   "els": [
+    {
+     "typ": "zaehler",
+     "x": 540,
+     "y": 400,
+     "s": 1.2,
+     "titel": "Strecke nach Syene",
+     "von": 0,
+     "bis": 5000,
+     "einheit": " Stadien",
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 540,
+     "y": 1450,
+     "h": 700
+    }
+   ]
+  },
+  {
+   "ab": 12,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 300,
+     "t": "5.000 × 50",
+     "gr": 80,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "zaehler",
+     "x": 540,
+     "y": 560,
+     "s": 1.2,
+     "titel": "Erdumfang",
+     "von": 0,
+     "bis": 250000,
+     "einheit": " Stadien",
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 13,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "250.000 Stadien",
+     "gr": 86,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "erde",
+     "x": 540,
+     "y": 1050,
+     "s": 1.0,
+     "mitte": 0.0
+    }
+   ]
+  },
+  {
+   "ab": 14,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "1 Stadion = ?",
+     "gr": 100,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "frage",
+     "x": 540,
+     "y": 900,
+     "s": 1.6
+    }
+   ]
+  },
+  {
+   "ab": 15,
+   "els": [
+    {
+     "typ": "zaehler",
+     "x": 540,
+     "y": 400,
+     "s": 1.2,
+     "titel": "Heute bekannt: rund",
+     "von": 0,
+     "bis": 40000,
+     "einheit": " km",
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "erde",
+     "x": 540,
+     "y": 1100,
+     "s": 0.85,
+     "namen": false
+    }
+   ]
+  },
+  {
+   "ab": 16,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Stock + Schatten + Mathe",
+     "gr": 52,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "sonne",
+     "x": 300,
+     "y": 620,
+     "s": 0.8
+    },
+    {
+     "typ": "stab",
+     "x": 480,
+     "y": 1450,
+     "s": 1.2,
+     "schatten": 220
+    }
+   ]
+  },
+  {
+   "ab": 17,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Und du?",
+     "gr": 110,
+     "farbe": [
+      190,
+      110,
+      235
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 540,
+     "y": 1450,
+     "h": 760
+    }
+   ]
+  },
+  {
+   "ab": 18,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Geschafft – oder\nlieber herumreisen?",
+     "gr": 72,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "erde",
+     "x": 540,
+     "y": 1050,
+     "s": 1.0,
+     "namen": false
+    }
+   ]
+  }
+ ]
+}

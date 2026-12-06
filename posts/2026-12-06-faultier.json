@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-06-faultier",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "witzig",
+ "format": "video",
+ "test": "zahl-im-titel",
+ "source": {
+  "name": "Smithsonian's National Zoo & Conservation Biology Institute: Two-toed sloth",
+  "url": "https://nationalzoo.si.edu/animals/two-toed-sloth"
+ },
+ "image": {
+  "file": "images/2026-12-06-faultier.jpg",
+  "credit": "Charles J. Sharp",
+  "short": "Foto: Charles J. Sharp, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoffmann%27s_two-toed_sloth_(Choloepus_hoffmanni)_male_1.jpg"
+ },
+ "video": {
+  "file": "videos/2026-12-06-faultier.mp4",
+  "start": 0,
+  "duration": 34,
+  "credit": "Video: Peter Chen 2.0 (CC BY 3.0, via Wikimedia Commons); Fotos: Charles J. Sharp (CC BY-SA 4.0, via Wikimedia Commons), Patrick Godoi und TheMongrelKoi (CC0, via iNaturalist)",
+  "short": "Video: Peter Chen 2.0 (CC BY) · Fotos: C. J. Sharp (CC BY-SA), iNaturalist (CC0)",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two-toed_sloth_rail_walking_%E4%BA%8C%E8%B6%BE%E6%A8%B9%E7%8D%BA%E7%88%AC%E8%A1%8C_(HD).webm",
+  "symbolisch": false,
+  "headline": "Dieses Tier muss nur **1× pro Woche** aufs Klo 😳",
+  "captions": [
+   "Nur **1× pro Woche** aufs Klo 😳",
+   "Das **Zweifinger-Faultier**",
+   "Essen bleibt **1 Monat** im Bauch",
+   "Nur knapp **halb so viel Energie**",
+   "**15 Stunden** Schlaf – kopfüber",
+   "**Algen** im Fell = grüne Tarnung",
+   "Auf den Boden nur fürs **Geschäft**",
+   "Wärst du gern so entspannt? 👇"
+  ],
+  "voice": [
+   "Dieses Tier muss nur einmal pro Woche aufs Klo.",
+   "Es ist das Zweifinger-Faultier aus den Regenwäldern Mittel- und Südamerikas.",
+   "Sein Essen bleibt etwa einen Monat lang in seinem Bauch.",
+   "Denn sein Körper verbraucht nur knapp halb so viel Energie, wie man erwarten würde.",
+   "Es schläft rund fünfzehn Stunden am Tag, kopfüber am Ast.",
+   "In seinem Fell wachsen sogar Algen, die es grün färben, eine perfekte Tarnung.",
+   "Auf den Boden kommt es fast nur, um den Baum zu wechseln oder fürs große Geschäft.",
+   "Wärst du gern so entspannt, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Dieses Tier muss nur 1-mal pro Woche aufs Klo.",
+   "Es ist das Zweifinger-Faultier aus den Regenwäldern Mittel- und Südamerikas.",
+   "Sein Essen bleibt etwa 1 Monat lang in seinem Bauch.",
+   "Denn sein Körper verbraucht nur knapp halb so viel Energie, wie man erwarten würde.",
+   "Es schläft rund 15 Stunden am Tag, kopfüber am Ast.",
+   "In seinem Fell wachsen sogar Algen, die es grün färben, eine perfekte Tarnung.",
+   "Auf den Boden kommt es fast nur, um den Baum zu wechseln oder fürs große Geschäft.",
+   "Wärst du gern so entspannt, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dieses Tier muss nur **1× pro Woche** aufs Klo 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Das Faultier muss nur einmal pro Woche aufs Klo 😳 Laut dem Smithsonian-Zoo bleibt sein Futter etwa einen Monat im Verdauungstrakt, sein Stoffwechsel liegt bei nur 40 bis 45 Prozent dessen, was man für seine Größe erwarten würde. Zweifinger-Faultiere schlafen rund 15 Stunden am Tag, meist kopfüber – und in den Rillen ihrer Haare wachsen Algen, die das Fell grün tarnen.\n\nWärst du gern so entspannt – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Smithsonian's National Zoo & Conservation Biology Institute („Two-toed sloth“) · Text und Stimme mit KI erstellt\nVideo: Peter Chen 2.0 (CC BY 3.0, via Wikimedia Commons) · Fotos: Charles J. Sharp (CC BY-SA 4.0, via Wikimedia Commons), Patrick Godoi und TheMongrelKoi (CC0, via iNaturalist)\n#faultier #tiere #regenwald #tierfakten #wissenschaft"
+}

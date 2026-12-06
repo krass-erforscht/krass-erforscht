@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes)
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -85,10 +85,11 @@ def tuer(dr, x, y, s, e, p):
 def zaehler(dr, x, y, s, e, p):
     v = e['von'] + (e['bis'] - e['von']) * ease(p * e.get('tempo', 1.4))
     c = tuple(e.get('farbe', BLUE))
-    bw = max(150 * s, dr.textlength(e['titel'], font=font(32 * s)) / 2 + 30 * s)
+    txt = (f"{v:,.0f}".replace(',', '.') if e.get('fmt') != 'min' else f"{int(v)}:{int((v % 1) * 60):02d}") + e.get('einheit', '')
+    full = (f"{e['bis']:,.0f}".replace(',', '.') if e.get('fmt') != 'min' else txt) + e.get('einheit', '')
+    bw = max(150 * s, dr.textlength(e['titel'], font=font(32 * s)) / 2 + 30 * s, dr.textlength(full, font=font(62 * s)) / 2 + 30 * s)
     dr.rounded_rectangle((x - bw, y - 95 * s, x + bw, y + 95 * s), 22 * s, fill=(28, 30, 34))
     dr.text((x, y - 50 * s), e['titel'], font=font(32 * s), fill=(200, 200, 200), anchor='mm')
-    txt = (f"{v:.0f}" if e.get('fmt') != 'min' else f"{int(v)}:{int((v % 1) * 60):02d}") + e.get('einheit', '')
     dr.text((x, y + 30 * s), txt, font=font(62 * s), fill=c, anchor='mm')
 
 def uhr(dr, x, y, s, e, p):
@@ -386,6 +387,67 @@ def dunkel(dr, x, y, s, e, p):
     """Stromausfall: ab ab (0–1) wird das Bild oberhalb der Untertitel dunkel."""
     if p >= e.get('ab', 0.4): dr.rectangle((0, 0, W, SUB_TOP - 20), fill=(18, 18, 22))
 
+SUN = (250, 200, 60)
+def sonne(dr, x, y, s, e, p):
+    """Sonne mit Strahlen; strahlen: Liste von Winkeln (Grad, 90 = senkrecht nach unten) für lange parallele Lichtstrahlen
+    (laenge), die von der Sonne ausgehen und mit der Szene wachsen."""
+    r = 70 * s
+    for a in range(0, 360, 30):
+        b = math.radians(a + NOW * 20)
+        dr.line((x + math.cos(b) * r * 1.2, y + math.sin(b) * r * 1.2, x + math.cos(b) * r * 1.6, y + math.sin(b) * r * 1.6), fill=SUN, width=int(8 * s))
+    dr.ellipse((x - r, y - r, x + r, y + r), fill=SUN)
+    L = e.get('laenge', 700) * s * ease(p * 2)
+    for i, dx in enumerate(e.get('strahlen_x', [])):
+        dr.line((x + dx * s, y + r, x + dx * s, y + r + L), fill=(250, 210, 90), width=int(6 * s))
+
+def stab(dr, x, y, s, e, p):
+    """Senkrechter Stab (Fuß bei x, y) mit Schatten nach rechts (schatten: Länge, wächst mit der Szene) auf einer Bodenlinie;
+    winkel=true → zeigt den Winkel zwischen Stab und Sonnenstrahl als Bogen mit Beschriftung."""
+    h = 300 * s
+    dr.line((x - 260 * s, y, x + 260 * s, y), fill=(150, 120, 80), width=int(8 * s))
+    sl = e.get('schatten', 0) * s * ease(p * 2)
+    if sl > 1: dr.polygon([(x, y - 12 * s), (x + sl, y - 4 * s), (x + sl, y + 8 * s), (x, y + 8 * s)], fill=(60, 60, 70))
+    dr.line((x, y, x, y - h), fill=(120, 80, 40), width=int(14 * s))
+    if e.get('winkel') and sl > 1:
+        dr.line((x + sl, y, x - sl * 0.2, y - h * 1.2), fill=(250, 200, 60), width=int(6 * s))     # Strahl über Stabspitze
+        dr.arc((x - 90 * s, y - h - 90 * s, x + 90 * s, y - h + 90 * s), 90 - 25, 90, fill=RED, width=int(6 * s))
+        dr.text((x + 110 * s, y - h + 40 * s), e.get('label', '7,2°'), font=font(54 * s), fill=RED, anchor='lm')
+
+def brunnen(dr, x, y, s, e, p):
+    """Brunnen im Querschnitt (Oberkante bei x, y); licht=true → Sonnenlicht fällt bis auf den Grund (füllt sich mit der Szene)."""
+    w, d = 120 * s, 420 * s
+    dr.rectangle((x - w - 60 * s, y, x + w + 60 * s, y + d + 40 * s), fill=(200, 170, 120))
+    dr.rectangle((x - w, y, x + w, y + d), fill=(40, 50, 70))
+    dr.rectangle((x - w, y + d - 50 * s, x + w, y + d), fill=(60, 110, 170))
+    if e.get('licht'):
+        k = ease(p * 2)
+        dr.rectangle((x - w * .7, y - 60 * s, x + w * .7, y + (d - 10 * s) * k), fill=(250, 220, 110))
+    for i in range(4):
+        dr.line((x - w - 60 * s, y + i * 110 * s, x - w, y + i * 110 * s), fill=(160, 130, 90), width=int(4 * s))
+        dr.line((x + w, y + 55 * s + i * 110 * s, x + w + 60 * s, y + 55 * s + i * 110 * s), fill=(160, 130, 90), width=int(4 * s))
+
+def erde(dr, x, y, s, e, p):
+    """Erdkugel (Mitte x, y) mit zwei Stäben (Syene oben, Alexandria daneben), deren Verlängerungen sich im Mittelpunkt
+    treffen (mitte: 0–1 → ab da Linien zur Mitte und Winkel); strahlen=true → parallele Sonnenstrahlen von oben."""
+    r = 300 * s
+    dr.ellipse((x - r, y - r, x + r, y + r), fill=(90, 150, 210), outline=(50, 90, 140), width=int(6 * s))
+    dr.chord((x - r * .7, y - r * .9, x + r * .2, y + r * .1), 200, 340, fill=(120, 180, 110))
+    a1, a2 = math.radians(-90), math.radians(-90 - 22)
+    for a in (a1, a2):
+        bx, by = x + math.cos(a) * r, y + math.sin(a) * r
+        dr.line((bx, by, x + math.cos(a) * (r + 70 * s), y + math.sin(a) * (r + 70 * s)), fill=(120, 80, 40), width=int(10 * s))
+    m = e.get('mitte')
+    if m is not None and p >= m:
+        for a in (a1, a2): dr.line((x, y, x + math.cos(a) * r, y + math.sin(a) * r), fill=RED, width=int(5 * s))
+        dr.arc((x - 90 * s, y - 90 * s, x + 90 * s, y + 90 * s), -90 - 22, -90, fill=RED, width=int(8 * s))
+        dr.text((x - 110 * s, y - 60 * s), '7,2°', font=font(56 * s), fill=(255, 255, 255), anchor='mm')
+    if e.get('strahlen'):
+        for dx in (-140, -60, 0, 60):
+            dr.line((x + dx * s, y - r - 260 * s, x + dx * s, y - r - 260 * s + 200 * s * ease(p * 2)), fill=(250, 200, 60), width=int(6 * s))
+    for k, (a, t) in enumerate(((a1, e.get('name1', 'Syene')), (a2, e.get('name2', 'Alexandria')))):
+        tx, ty = x + math.cos(a) * (r + 130 * s), y + math.sin(a) * (r + 130 * s)
+        if e.get('namen', True): dr.text((tx + (90 if k == 0 else -120) * s, ty), t, font=font(40 * s), fill=INK, anchor='mm')
+
 ZPOS = [(-190, -110), (170, -120), (-60, -10), (210, 80), (-200, 110), (30, -130), (120, 10), (-170, 0), (0, 110)]
 def touchscreen(dr, x, y, s, e, p):
     """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
@@ -426,7 +488,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []
