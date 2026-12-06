@@ -1,0 +1,40 @@
+# Fester Tagesplan (seit 06.12., Nutzer: „richtig stabiler Plan, den du wirklich jeden Tag umsetzt“)
+
+Jeder Lauf arbeitet diese Liste ab. Abhaken heißt: der Schritt ist erledigt **oder** in `data/probleme.md` steht, warum nicht.
+Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen mit Nachweis, echte Quellen, ehrlich über KI, nur offizielle Schnittstellen.
+
+## Morgenlauf (morgens) – Messen, Hype abschauen, Tagesproduktion
+
+1. **Kommentare** IG + YouTube (Schritt A in CLAUDE.md).
+2. **Messen:** `node insights.js`, `node youtube.js statistik`, `node analyse.js`.
+   → Messtabelle oben in `data/strategie.md` um die Posts von gestern ergänzen (Länge IG, Zuschau-Anteil, Reichweite).
+3. **Hype-Check:** `node hype.js` → `data/hype.md` lesen **und** `out/hype/titelbilder.jpg` ansehen.
+   Dazu `node trends.js` (7-Tage-Blick). Zwei Sätze notieren (in `data/strategie.md`, Abschnitt „Hype-Tagebuch“):
+   Welches Thema/Muster geht gerade am schnellsten? Was übernehmen wir heute davon?
+   Übernehmen dürfen wir: **Format, Hook-Muster, Länge, Thema, Bildaufbau, Untertitel-Stil.** Nie: Texte, Bilder, Videos, Fakten anderer Kanäle.
+   Grenze: Wir sehen nur öffentliche Titel, Zahlen und offizielle Vorschaubilder – Videos fremder Kanäle werden nicht heruntergeladen oder abgespielt.
+4. **Tagesplan festlegen** (3 Posts): 2 Fakten-Videos + 1 Geschichte (Geschichte 3–4×/Woche, sonst 3 Fakten-Videos).
+   Mindestens **ein Post greift ein Hype-Muster auf** (z. B. Mitmach-Test, Entscheidungsfrage, Saison-Thema). Pro Post genau ein Test (`"test"`).
+5. **Produzieren** nach CLAUDE.md (Quelle ganz lesen → Video suchen → Stimme → Rendern → **Stimme abhören** → Standbilder prüfen).
+   Fakten-Videos: 7–8 Sätze, `"kurz": 4` (IG 12–18 s, YouTube voll). Erstes Bild = stärkstes Bewegtbild.
+   Fertige Posts in `data/warteschlange.md` eintragen, committen, pushen.
+6. **Posten**, falls das Morgenfenster dran ist (`node slot.js morgens`).
+7. **Eine Verbesserung** (Code, Vorlage, Ablauf) testen und nur Funktionierendes committen → `data/verbesserungen.md`.
+
+## Mittag / Abend / Spät
+
+1. Kommentare IG + YouTube.
+2. `node slot.js <fenster>` → bei JA den nächsten Post aus der Warteschlange veröffentlichen (IG `--video`, Fakten-Videos zusätzlich `youtube.js reels`).
+3. Ist die Warteschlange leer und noch ein Fenster offen: den nächsten Post jetzt bauen (Qualität vor Pünktlichkeit).
+4. Spätlauf: prüfen, dass für morgen früh mindestens ein Post fertig ist; sonst einen vorbereiten.
+
+## Wöchentlich
+
+- **Montag:** Instagram-/YouTube-Neuerungen recherchieren; Regeln in `data/strategie.md` prüfen (bestätigt/verworfen); höchstens eine Zeitänderung.
+- **Sonntag:** Wochenbilanz: Follower/Abos, Median-Reichweite, bester und schlechtester Post mit Grund → `data/strategie.md`.
+
+## Prüfpunkte
+
+- **10.12.:** kurze IG-Reels (`kurz: 4`) – Median-Reichweite > 160 oder Zuschau-Anteil > 40 % → bestätigt, sonst zurück und nächste Hypothese.
+- **14.12.:** Mitmach-/Entscheidungsformat (Hype-Muster vom 06.12.) gegen normale Fakten-Videos: Kommentare und Reichweite vergleichen.
+- **Danach alle 7 Tage:** eine Hypothese prüfen, eine neue starten. Nie zwei Dinge gleichzeitig ändern.

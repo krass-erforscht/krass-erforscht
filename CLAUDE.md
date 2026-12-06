@@ -13,6 +13,7 @@ Vor jedem `node`-Befehl: `export NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/
 **Nutzer, 06.12.:** „Baue dir einen Plan, der auf der Grundlage unserer Daten wirklich funktioniert, und führe ihn aus“ – und **jeden Tag daran arbeiten,
 dass es immer besser wird**, bis es funktioniert. Bestätigt am 06.12.: „ja mach das und verbessere dich stets selber“ – also jeden Lauf prüfen, was
 besser geht (Inhalt, Code, Ablauf), und es umsetzen, solange die Grundregeln eingehalten werden. Der aktuelle Plan steht oben in `data/strategie.md`; im Morgenlauf die Messtabelle fortschreiben.
+**Fester Tagesablauf: `data/tagesplan.md` – jeden Lauf danach abarbeiten** (Messen → Hype-Check `node hype.js` → produzieren → posten → eine Verbesserung).
 
 Die einzige feste Arbeitsregel ist, Reichweite (Aufrufe, Likes, Follower/Abos) zu erzeugen. Jede andere Arbeitsregel in dieser Datei
 (Anzahl, Uhrzeiten, Längen, Formate, Abstände) darf und soll geändert werden, wenn die Analyse zeigt, dass es mehr Reichweite bringt –
@@ -81,6 +82,7 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
 1. `npm ci`
 2. **Lernen:** `node insights.js` (nur wenn `KRASS_IG_TOKEN` oder `IG_TOKEN` gesetzt ist), `node youtube.js statistik` (nur wenn `YT_REFRESH_TOKEN` gesetzt ist),
    `node trends.js` (Trend-Auswertung deutscher Wissens-Shorts der letzten 7 Tage → `data/trends.md`, lesen!),
+   `node hype.js` (was gerade am schnellsten wächst, Aufrufe/Stunde der letzten 72 h → `data/hype.md` lesen, `out/hype/titelbilder.jpg` ansehen),
    dann `node analyse.js` und danach `node choose.js empfehlung` (Trends und gute Geschichten haben Vorrang vor der Empfehlung).
    **Algorithmus-Analyse:** `data/analyse.md` lesen (Vergleich aller Posts nach Format, Thema, Uhrzeit, Überschrift, Videolänge, Wiedergabezeit usw.)
    und `data/strategie.md` aktualisieren (Instagram **und** YouTube, getrennte Abschnitte): neue deutliche Unterschiede als Regel „im Test“ aufnehmen, Regeln mit genug Daten (je 3 Posts mit/ohne)

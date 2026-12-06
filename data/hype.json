@@ -1,0 +1,494 @@
+{
+ "datum": "2026-12-06",
+ "musterVergleich": [
+  {
+   "muster": "Frage",
+   "top": 32,
+   "rest": 32
+  },
+  {
+   "muster": "Warum",
+   "top": 8,
+   "rest": 7
+  },
+  {
+   "muster": "Liste",
+   "top": 0,
+   "rest": 5
+  },
+  {
+   "muster": "Was-wäre-wenn",
+   "top": 0,
+   "rest": 2
+  },
+  {
+   "muster": "Superlativ",
+   "top": 4,
+   "rest": 4
+  },
+  {
+   "muster": "Neugier-Wort",
+   "top": 0,
+   "rest": 18
+  },
+  {
+   "muster": "Zahl",
+   "top": 16,
+   "rest": 28
+  },
+  {
+   "muster": "Emoji",
+   "top": 72,
+   "rest": 59
+  },
+  {
+   "muster": "GROSS",
+   "top": 8,
+   "rest": 13
+  }
+ ],
+ "topWoerter": [
+  [
+   "welches",
+   2
+  ],
+  [
+   "geklappt",
+   2
+  ],
+  [
+   "iese",
+   2
+  ],
+  [
+   "tiere",
+   2
+  ],
+  [
+   "dieser",
+   2
+  ],
+  [
+   "warum",
+   2
+  ],
+  [
+   "welt",
+   2
+  ],
+  [
+   "wirklich",
+   2
+  ]
+ ],
+ "laengen": {
+  "top": 37,
+  "rest": 55
+ },
+ "bins": [
+  {
+   "bereich": "0–20 s",
+   "anzahl": 14,
+   "medianProStunde": 761
+  },
+  {
+   "bereich": "21–35 s",
+   "anzahl": 29,
+   "medianProStunde": 202
+  },
+  {
+   "bereich": "36–60 s",
+   "anzahl": 61,
+   "medianProStunde": 83
+  },
+  {
+   "bereich": "61–180 s",
+   "anzahl": 69,
+   "medianProStunde": 125
+  }
+ ],
+ "top": [
+  {
+   "id": "Cykssu9qlS0",
+   "title": "Bettwanze, Mücke, Kakerlake oder Ratte – welches Tier darf bleiben? 🤔 #Humor #Tiere #Shorts",
+   "channel": "Fenix Lacht",
+   "views": 59935,
+   "likes": 47,
+   "h": 7.3,
+   "proStunde": 8212,
+   "likeQuote": 0.1,
+   "s": 6,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/Cykssu9qlS0/hqdefault.jpg"
+  },
+  {
+   "id": "E3AwVU3roCU",
+   "title": "Hat’s bei dir geklappt? Ich Iese mit!👇 #magie #wissenschaft",
+   "channel": "Kopfsachejetzz",
+   "views": 176339,
+   "likes": 2354,
+   "h": 23.9,
+   "proStunde": 7387,
+   "likeQuote": 1.3,
+   "s": 63,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/E3AwVU3roCU/hqdefault.jpg"
+  },
+  {
+   "id": "TSdmJiFenqc",
+   "title": "Welches Land hat welche Tiere? 🌍🐺",
+   "channel": "Marken der Welt",
+   "views": 72817,
+   "likes": 623,
+   "h": 13.8,
+   "proStunde": 5276,
+   "likeQuote": 0.9,
+   "s": 35,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/TSdmJiFenqc/hqdefault.jpg"
+  },
+  {
+   "id": "McpzCeni5DA",
+   "title": "Damalige DDR Produkte, die heute undenkbar wären 🤯 #history #fakten #fyp",
+   "channel": "Historische Zeit",
+   "views": 122604,
+   "likes": 1953,
+   "h": 32.3,
+   "proStunde": 3796,
+   "likeQuote": 1.6,
+   "s": 89,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/McpzCeni5DA/hqdefault.jpg"
+  },
+  {
+   "id": "tTn1jnPSesI",
+   "title": "Das Lied der Hoffnung...Rotkelchen..#advent #tiere #liebe #hoffnung #frieden",
+   "channel": "Angelo my light in my live",
+   "views": 122659,
+   "likes": 1933,
+   "h": 33.9,
+   "proStunde": 3616,
+   "likeQuote": 1.6,
+   "s": 18,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/tTn1jnPSesI/hqdefault.jpg"
+  },
+  {
+   "id": "HdXCo59wSiM",
+   "title": "Na, wer hat die Diskussion wohl gewonnen? 👹 #assistenzhund #hund #tiere",
+   "channel": "Assistenzhund Jules",
+   "views": 110198,
+   "likes": 1473,
+   "h": 31.8,
+   "proStunde": 3468,
+   "likeQuote": 1.3,
+   "s": 7,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/HdXCo59wSiM/hqdefault.jpg"
+  },
+  {
+   "id": "h6F8e6bGUc0",
+   "title": "Minecraft Fakten für Anfänger [TEIL 5] #minecraft #shorts #fakten",
+   "channel": "Nenko",
+   "views": 92939,
+   "likes": 1583,
+   "h": 27.9,
+   "proStunde": 3326,
+   "likeQuote": 1.7,
+   "s": 35,
+   "muster": [
+    "Zahl",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/h6F8e6bGUc0/hqdefault.jpg"
+  },
+  {
+   "id": "tYkSC3E_4OM",
+   "title": "Dieser Schüler hat einfach alle ausgetrickst! 😱",
+   "channel": "F@ktenFunke",
+   "views": 33329,
+   "likes": 103,
+   "h": 10.9,
+   "proStunde": 3046,
+   "likeQuote": 0.3,
+   "s": 25,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/tYkSC3E_4OM/hqdefault.jpg"
+  },
+  {
+   "id": "AysLzyYKkx8",
+   "title": "🐹 Warum Hamster wie Flüssigkeit sind! 😂#Hamster #Tiere #Lustig #Wissen #Haustiere",
+   "channel": "Tierlexikon",
+   "views": 112411,
+   "likes": 1882,
+   "h": 38.3,
+   "proStunde": 2935,
+   "likeQuote": 1.7,
+   "s": 58,
+   "muster": [
+    "Warum",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/AysLzyYKkx8/hqdefault.jpg"
+  },
+  {
+   "id": "quNHlAYkhwk",
+   "title": "Dinge, die beim einkaufen in der DDR völlig normal waren 🤯 #history #fakten #fyp",
+   "channel": "Historische Zeit",
+   "views": 23191,
+   "likes": 603,
+   "h": 8.3,
+   "proStunde": 2793,
+   "likeQuote": 2.6,
+   "s": 94,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/quNHlAYkhwk/hqdefault.jpg"
+  },
+  {
+   "id": "OBqZ53pD4dM",
+   "title": "Der #Nikolaus kommt auch zu Hunden!#hunde #dogshorts #bordercollie #hund #hundeleben #tiere #dog",
+   "channel": "The Amazing Hazel",
+   "views": 31789,
+   "likes": 2251,
+   "h": 12.3,
+   "proStunde": 2594,
+   "likeQuote": 7.1,
+   "s": 37,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/OBqZ53pD4dM/hqdefault.jpg"
+  },
+  {
+   "id": "CDxUPdlxHjs",
+   "title": "Die Winzigsten Pferde der Welt und Nummer 1 kann nicht real sein!#tiere #pferde",
+   "channel": "Relic Echo",
+   "views": 112899,
+   "likes": 2882,
+   "h": 48.6,
+   "proStunde": 2325,
+   "likeQuote": 2.6,
+   "s": 43,
+   "muster": [
+    "Zahl"
+   ],
+   "thumb": "https://i.ytimg.com/vi/CDxUPdlxHjs/hqdefault.jpg"
+  },
+  {
+   "id": "3JVH3hZQNR4",
+   "title": "🐱 Ein eigenes Aquarium für Ariel! 😻#Katzen #Tiere #Lustig #Katzenliebe #Shorts",
+   "channel": "Tierlexikon",
+   "views": 105811,
+   "likes": 0,
+   "h": 51.3,
+   "proStunde": 2062,
+   "likeQuote": 0,
+   "s": 71,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/3JVH3hZQNR4/hqdefault.jpg"
+  },
+  {
+   "id": "qVJzDJEOI6E",
+   "title": "Interessante Fakten über die Liebe: Psychologie, Gefühle und geheime Signale",
+   "channel": "Psychologie Fakten",
+   "views": 52935,
+   "likes": 201,
+   "h": 26.5,
+   "proStunde": 2000,
+   "likeQuote": 0.4,
+   "s": 11,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/qVJzDJEOI6E/hqdefault.jpg"
+  },
+  {
+   "id": "JUe52d8qpOc",
+   "title": "Hat’s bei dir geklappt? Ich Iese mit!👇 #wissenschaft  #viral",
+   "channel": "Kopfsachejetzz",
+   "views": 103790,
+   "likes": 1111,
+   "h": 56.2,
+   "proStunde": 1846,
+   "likeQuote": 1.1,
+   "s": 64,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/JUe52d8qpOc/hqdefault.jpg"
+  },
+  {
+   "id": "yHSwxU2EQgw",
+   "title": "Bau dir einen Ameisenbären 🐜 #Wissen #Tiere #Ameisenbär",
+   "channel": "AntonsFakten",
+   "views": 49551,
+   "likes": 606,
+   "h": 27.3,
+   "proStunde": 1815,
+   "likeQuote": 1.2,
+   "s": 64,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/yHSwxU2EQgw/hqdefault.jpg"
+  },
+  {
+   "id": "S1FpNcIdpCo",
+   "title": "Wissenschaft hinterfragen: Stimmt das wirklich?",
+   "channel": "CrossFit Zug",
+   "views": 90956,
+   "likes": 1910,
+   "h": 50.2,
+   "proStunde": 1812,
+   "likeQuote": 2.1,
+   "s": 52,
+   "muster": [
+    "Frage"
+   ],
+   "thumb": "https://i.ytimg.com/vi/S1FpNcIdpCo/hqdefault.jpg"
+  },
+  {
+   "id": "SFtjopF4F9s",
+   "title": "Warum du deine Wasserflasche vor dem Start öffnen solltest! 😱",
+   "channel": "F@ktenFunke",
+   "views": 55269,
+   "likes": 401,
+   "h": 33.3,
+   "proStunde": 1660,
+   "likeQuote": 0.7,
+   "s": 23,
+   "muster": [
+    "Warum",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/SFtjopF4F9s/hqdefault.jpg"
+  },
+  {
+   "id": "B8KguLPAMRY",
+   "title": "Wie Tiere die Welt sehen 😳… #HenryLacht #unterhaltung",
+   "channel": "Henry Lacht",
+   "views": 88853,
+   "likes": 1906,
+   "h": 54.3,
+   "proStunde": 1636,
+   "likeQuote": 2.1,
+   "s": 37,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/B8KguLPAMRY/hqdefault.jpg"
+  },
+  {
+   "id": "8JyXiQyVlv4",
+   "title": "Wie groß ist der größte Stern im Universum? ⭐ #shorts",
+   "channel": "Mik0",
+   "views": 42159,
+   "likes": 0,
+   "h": 30.2,
+   "proStunde": 1397,
+   "likeQuote": 0,
+   "s": 57,
+   "muster": [
+    "Frage",
+    "Superlativ",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/8JyXiQyVlv4/hqdefault.jpg"
+  },
+  {
+   "id": "fa8YnT5fO5M",
+   "title": "Bienen, Wölfe und der Tod: Was passiert wirklich? #tiere #fakten #shorts",
+   "channel": "Kern",
+   "views": 72902,
+   "likes": 1042,
+   "h": 52.5,
+   "proStunde": 1389,
+   "likeQuote": 1.4,
+   "s": 69,
+   "muster": [
+    "Frage"
+   ],
+   "thumb": "https://i.ytimg.com/vi/fa8YnT5fO5M/hqdefault.jpg"
+  },
+  {
+   "id": "hvRYAJTXwa4",
+   "title": "XXLBALU macht Attacke ❤️ #dogs #americanbully #hundeliebe #hund #dog #hunde #tiere #doglove #funny",
+   "channel": "XXLBALU",
+   "views": 68602,
+   "likes": 1005,
+   "h": 51.3,
+   "proStunde": 1337,
+   "likeQuote": 1.5,
+   "s": 16,
+   "muster": [
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/hvRYAJTXwa4/hqdefault.jpg"
+  },
+  {
+   "id": "JZIB8X0EJtE",
+   "title": "Der schlimmste Geschenketausch aller Zeiten! 😂",
+   "channel": "F@ktenFunke",
+   "views": 36676,
+   "likes": 215,
+   "h": 29.4,
+   "proStunde": 1250,
+   "likeQuote": 0.6,
+   "s": 21,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/JZIB8X0EJtE/hqdefault.jpg"
+  },
+  {
+   "id": "g9QRBSOcFI0",
+   "title": "Dieses Pferd lebt draußen bei −70 °C 🥶 #shorts",
+   "channel": "Ziga-Zaga",
+   "views": 80608,
+   "likes": 2680,
+   "h": 65.1,
+   "proStunde": 1238,
+   "likeQuote": 3.3,
+   "s": 162,
+   "muster": [
+    "Zahl",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/g9QRBSOcFI0/hqdefault.jpg"
+  },
+  {
+   "id": "LYjOD1_ZYsI",
+   "title": "🐜 Dieser Mann fütterte Ameisen 2 Jahre lang mit Zucker!",
+   "channel": "WissenKurz",
+   "views": 61970,
+   "likes": 192,
+   "h": 50.4,
+   "proStunde": 1230,
+   "likeQuote": 0.3,
+   "s": 32,
+   "muster": [
+    "Zahl",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/LYjOD1_ZYsI/hqdefault.jpg"
+  }
+ ]
+}

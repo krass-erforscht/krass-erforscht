@@ -34,6 +34,16 @@ YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18
 |---|---|---|---|---|---|
 | bis 06.12. | Ausgangswert (35–40 s) | 35–40 s | 11–29 % | ≈ 125 | |
 
+## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
+
+- **06.12.** (173 deutsche Shorts): Länge entscheidet am stärksten: **0–20 s Median 761 Aufrufe/h, 21–35 s 202, 36–60 s nur 83** → stützt Maßnahme A (kurz).
+  Die schnellsten Shorts sind **Mitmach-Formate** („Hat's bei dir geklappt? Ich lese mit!“ mit 30-s-Countdown, 176.000 in 24 h; „Welches Tier darf bleiben?“,
+  60.000 in 7 h; Karten-Quiz „Welches Land hat welche Tiere?“) → Zuschauer sollen etwas **tun oder wählen**, das bringt Kommentare.
+  Echte Tier-Aufnahmen und Saison (Advent, Nikolaus, Rotkehlchen) vorn. 72 % der Top-Titel mit Emoji; „Dieser/Dieses …“-Titel häufig;
+  Untertitel als einzelne große Wörter, Zahl im farbigen Kasten (wie bei uns).
+  **Übernehmen ab 07.12. (Test „mitmachen“):** ein Post pro Tag mit Mitmach-Element aus seriöser Quelle – Wahrnehmungs-Test/optische Täuschung zum Selbstausprobieren,
+  „Rate mal …“ mit Auflösung, oder Entscheidungsfrage mit zwei echten Fakten („Welches Tier würdest du …? A oder B“). Dazu Saisonthemen im Dezember.
+
 ## Was Instagram laut Fachseiten 2026 belohnt (Montags-Recherche)
 - 2026-11-16: Keine bestätigte Änderung im November. Mosseri nennt für 2026 „Originalität“ als Ranking-Ziel; Aggregatoren (nur fremde Clips) werden abgewertet, Wasserzeichen anderer Apps schaden. → Unsere erzählten, selbst geschnittenen Videos passen; keine fremden Wasserzeichen.
 - Teilen per Direktnachricht, Speichern und Wiedergabezeit zählen mehr als Likes.
