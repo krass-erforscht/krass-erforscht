@@ -48,69 +48,69 @@
   "score": 1.0
  },
  {
-  "text": "Seine Antwort: Die Erde ist gekrümmt.",
+  "text": "Seine Antwort: Die Erde ist rund.",
   "start": 40.3,
-  "end": 43.3,
+  "end": 43.02,
   "score": 1.0
  },
  {
   "text": "Er maß den Winkel des Schattens: sieben Komma zwei Grad.",
-  "start": 43.75,
-  "end": 47.51,
+  "start": 43.47,
+  "end": 47.23,
   "score": 1.0
  },
  {
   "text": "Das ist ein Fünfzigstel eines ganzen Kreises.",
-  "start": 47.96,
-  "end": 51.16,
+  "start": 47.68,
+  "end": 50.88,
   "score": 1.0
  },
  {
   "text": "Dann ließ er die Strecke nach Syene abschreiten: fünftausend Stadien.",
-  "start": 51.61,
-  "end": 56.29,
+  "start": 51.33,
+  "end": 56.01,
   "score": 0.89
  },
  {
   "text": "Fünftausend mal fünfzig ergibt zweihundertfünfzigtausend Stadien.",
-  "start": 56.74,
-  "end": 61.38,
+  "start": 56.46,
+  "end": 61.1,
   "score": 1.0
  },
  {
-  "text": "Das war sein Erdumfang.",
-  "start": 61.83,
-  "end": 63.51,
-  "score": 0.75
+  "text": "So groß war für ihn der Umfang der Erde.",
+  "start": 61.55,
+  "end": 64.87,
+  "score": 1.0
  },
  {
   "text": "Wie lang ein Stadion genau war, wissen wir heute nicht sicher.",
-  "start": 63.96,
-  "end": 68.2,
+  "start": 65.32,
+  "end": 69.56,
   "score": 1.0
  },
  {
   "text": "Doch je nach Umrechnung lag er erstaunlich nah an den rund vierzigtausend Kilometern, die wir heute kennen.",
-  "start": 68.65,
-  "end": 75.84,
+  "start": 70.01,
+  "end": 77.2,
   "score": 1.0
  },
  {
   "text": "Ohne Satellit. Ohne Flugzeug. Nur mit einem Stock, einem Schatten und Mathe.",
-  "start": 76.29,
-  "end": 81.96,
+  "start": 77.65,
+  "end": 83.32,
   "score": 1.0
  },
  {
   "text": "Und du? Was könntest du mit einem Stock und etwas Nachdenken herausfinden?",
-  "start": 82.41,
-  "end": 87.58,
+  "start": 83.77,
+  "end": 88.94,
   "score": 0.95
  },
  {
   "text": "Hättest du es auch geschafft, oder wärst du lieber einmal um die Erde gereist?",
-  "start": 88.03,
-  "end": 92.83,
+  "start": 89.39,
+  "end": 94.19,
   "score": 1.0
  }
 ]

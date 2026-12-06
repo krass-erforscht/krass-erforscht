@@ -23,3 +23,5 @@ Außerdem: slot.js sprang nachmittags von „abends“ auf „morgens“ (neue S
 
 ## 2026-11-22 – Spät-Lauf kam 11 Stunden zu spät an
 Die geplante Aufgabe „spät“ (20:45) wurde erst am 23.11. um 07:46 zugestellt. Knallkrebs daher nicht gepostet, auf 23.11. verschoben.
+
+- 2026-12-06: Drei Stimmaufnahmen gleichzeitig sprengten den Speicher (eine wurde abgebrochen). Höchstens zwei sprechen.py-Läufe parallel starten.

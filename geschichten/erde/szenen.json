@@ -16,7 +16,7 @@
      "x": 540,
      "y": 320,
      "t": "Wie misst man\ndie ganze Erde?",
-     "gr": 72,
+     "gr": 66,
      "farbe": [
       240,
       140,
@@ -45,7 +45,7 @@
      "x": 540,
      "y": 330,
      "t": "Vor über 2.000 Jahren",
-     "gr": 70,
+     "gr": 58,
      "farbe": [
       240,
       140,
@@ -112,7 +112,7 @@
      "x": 540,
      "y": 330,
      "t": "Syene, weit im Süden",
-     "gr": 70,
+     "gr": 58,
      "farbe": [
       240,
       140,
@@ -222,7 +222,7 @@
      "x": 540,
      "y": 330,
      "t": "Alexandria: Schatten!",
-     "gr": 60,
+     "gr": 56,
      "farbe": [
       90,
       170,
@@ -251,8 +251,8 @@
      "typ": "text",
      "x": 540,
      "y": 330,
-     "t": "Die Erde ist gekrümmt!",
-     "gr": 62,
+     "t": "Die Erde ist rund!",
+     "gr": 74,
      "farbe": [
       240,
       140,
@@ -512,7 +512,7 @@
      "x": 540,
      "y": 330,
      "t": "Geschafft – oder\nlieber herumreisen?",
-     "gr": 72,
+     "gr": 64,
      "farbe": [
       240,
       140,

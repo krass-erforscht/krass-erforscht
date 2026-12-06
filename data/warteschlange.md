@@ -6,3 +6,4 @@ statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 
 - mittags (6.12.): posts/2026-12-06-faultier.json (`--video`, danach YouTube)
 - abends (6.12.): posts/2026-12-06-wasser.json (`--video`, danach YouTube)
+- spaet (6.12.): posts/2026-12-06-erde.json (`--video`, Geschichte – NICHT auf YouTube)
