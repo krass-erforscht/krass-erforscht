@@ -21,7 +21,12 @@ const rows = posted.map(p => {
   const when = new Date(p.postedAt);
   const hour = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', hour: '2-digit', hourCycle: 'h23' }).format(when);
   const title = (post.video?.headline || post.slides?.[0]?.title || '').replace(/\*\*/g, '');
-  const dur = post.video?.duration || null;
+  // Länge des tatsächlich auf Instagram gezeigten Videos (kurze Fassung „kurz“, Geschichten); sonst die Angabe aus der Post-Datei
+  const reelFile = `out/${p.id}/video-reel.mp4`;
+  let dur = post.video?.duration || null;
+  if (p.format === 'video' && fs.existsSync(reelFile)) {
+    try { dur = +require('child_process').execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', reelFile]).toString().trim() || dur; } catch {}
+  }
   const watch = reel?.ig_reels_avg_watch_time ? reel.ig_reels_avg_watch_time / 1000 : null;
   const reach = Math.max(s.reach || 0, 1);
   return {

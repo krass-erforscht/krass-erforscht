@@ -1,17 +1,17 @@
 # Algorithmus-Analyse (2026-12-06)
 
-40 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
-Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
+43 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
+Gesamtreichweite: 9.844 Konten, Median pro Post: 123.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Format: „video“ erreicht im Mittel 129 Konten, „bilder“ nur 13 (32 bzw. 3 Posts).
-- Thema: „geschichte“ erreicht im Mittel 1.997 Konten, „natur“ nur 58 (2 bzw. 2 Posts).
+- Format: „video“ erreicht im Mittel 128 Konten, „bilder“ nur 13 (35 bzw. 3 Posts).
+- Thema: „geschichte“ erreicht im Mittel 1.997 Konten, „natur“ nur 99 (2 bzw. 3 Posts).
 - Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „witzig“ nur 107 (5 bzw. 6 Posts).
-- Uhrzeit: „20 Uhr“ erreicht im Mittel 138,5 Konten, „7 Uhr“ nur 44 (10 bzw. 5 Posts).
-- Wochentag: „Sa“ erreicht im Mittel 2.012,5 Konten, „Do“ nur 106 (2 bzw. 7 Posts).
+- Uhrzeit: „20 Uhr“ erreicht im Mittel 143 Konten, „7 Uhr“ nur 44 (11 bzw. 5 Posts).
+- Wochentag: „So“ erreicht im Mittel 211 Konten, „Do“ nur 106 (3 bzw. 7 Posts).
 - Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 107 (8 bzw. 8 Posts).
-- Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „zahl-im-titel“ nur 106 (2 bzw. 3 Posts).
+- Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „zahl-im-titel“ nur 107,5 (2 bzw. 4 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,7 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
@@ -32,7 +32,7 @@ Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| video | 32 | 129 | 7,8 | 1,4 | 6,8 |
+| video | 35 | 128 | 7,9 | 1,4 | 7,2 |
 | zusammen | 5 | 107 | 35,8 | 0 | 3 |
 | bilder | 3 | 13 | 263,2 | 0 | 3,7 |
 
@@ -42,18 +42,18 @@ Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
 |---|---|---|---|---|---|
 | geschichte | 2 | 1.997 | 9,5 | 1,8 | 6,4 |
 | technik | 2 | 211 | 9,5 | 0 | 6,8 |
-| weltraum | 15 | 134 | 10,9 | 1,6 | 6,1 |
-| kurios | 6 | 124,5 | 9,7 | 0 | 8,5 |
+| weltraum | 16 | 129 | 10,5 | 1,5 | 6,3 |
+| kurios | 7 | 125 | 10,3 | 0 | 9,2 |
 | tiere | 11 | 120 | 6,2 | 1,4 | 6,6 |
 | koerper | 2 | 105,5 | 23,7 | 0 | 3,7 |
-| natur | 2 | 58 | 34,5 | 0 | 2,6 |
+| natur | 3 | 99 | 23,3 | 0 | 3,7 |
 
 ### Ton
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | nuetzlich | 5 | 175 | 16,1 | 0 | 4,6 |
-| staunen | 29 | 124 | 7,8 | 1,6 | 7,2 |
+| staunen | 32 | 123,5 | 7,8 | 1,5 | 7,4 |
 | witzig | 6 | 107 | 37,1 | 0 | 3,7 |
 
 ### Uhrzeit
@@ -63,9 +63,9 @@ Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
 | 16 Uhr | 1 | 217 | 4,6 | 0 | 9,7 |
 | 21 Uhr | 1 | 152 | 0 | 0 | 8,9 |
 | 17 Uhr | 1 | 150 | 0 | 0 | 8,8 |
-| 20 Uhr | 10 | 138,5 | 5,1 | 2,8 | 6,5 |
-| 12 Uhr | 11 | 124 | 12,6 | 0 | 6 |
-| 18 Uhr | 9 | 112 | 17,1 | 0 | 5,2 |
+| 20 Uhr | 11 | 143 | 5,6 | 2,6 | 6,5 |
+| 12 Uhr | 12 | 123 | 11,8 | 0 | 6 |
+| 18 Uhr | 10 | 109,5 | 16,4 | 0 | 5,9 |
 | 8 Uhr | 1 | 106 | 18,9 | 0 | 8,6 |
 | 7 Uhr | 5 | 44 | 10,1 | 1,7 | 3,7 |
 | 15 Uhr | 1 | 6 | 500 | 0 | – |
@@ -74,48 +74,48 @@ Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Sa | 2 | 2.012,5 | 9,2 | 1,7 | 5,8 |
 | So | 3 | 211 | 10,9 | 0 | 5,2 |
 | Mo | 4 | 138 | 13,3 | 0 | 6,8 |
 | Fr | 6 | 131 | 10,3 | 0 | 6,6 |
 | Di | 9 | 124 | 11,3 | 2,7 | 6,8 |
 | Mi | 9 | 122 | 8,5 | 0,9 | 4,1 |
+| Sa | 5 | 109 | 9,1 | 1,6 | 9,2 |
 | Do | 7 | 106 | 10,3 | 1,1 | 7,4 |
 
 ### Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| kurz (≤45 Zeichen) | 14 | 126 | 10 | 0 | 6 |
-| lang (>45 Zeichen) | 26 | 117,5 | 10 | 1,7 | 6,5 |
+| kurz (≤45 Zeichen) | 16 | 123 | 9,5 | 0 | 6,1 |
+| lang (>45 Zeichen) | 27 | 123 | 10,1 | 1,7 | 6,5 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 32 | 124,5 | 11,3 | 1,3 | 6,1 |
-| mit Zahl | 8 | 109,5 | 8,7 | 1,5 | 5,9 |
+| ohne Zahl | 33 | 124 | 11,3 | 1,3 | 6,3 |
+| mit Zahl | 10 | 110,5 | 8,7 | 1,4 | 7 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 36 | 123,5 | 9,4 | 1,4 | 6,5 |
-| Frage | 4 | 114 | 21,1 | 0 | 5,2 |
+| Aussage | 38 | 123,5 | 9,4 | 1,4 | 6,5 |
+| Frage | 5 | 104 | 19,2 | 0 | 6 |
 
 ### Videolänge
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | bis 15 s | 8 | 185,5 | 8,8 | 1,3 | 5,2 |
-| über 25 s | 15 | 134 | 5,8 | 1,9 | 7,2 |
+| über 25 s | 24 | 123,5 | 5,5 | 1,6 | 8,7 |
 | 16–25 s | 8 | 107 | 23,5 | 0 | 4,1 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| echtes Video | 25 | 139 | 9,1 | 1,5 | 6,1 |
+| echtes Video | 27 | 134 | 9 | 1,4 | 6,5 |
 | Symbolvideo | 6 | 107 | 13,9 | 0 | 4,5 |
 
 ### Getestete Regel (Feld „test“ im Post)
@@ -126,10 +126,10 @@ Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
 | kurzes-video | 2 | 169,5 | 2,9 | 0 | 3,9 |
 | erzaehlt-30s | 1 | 152 | 0 | 0 | 8,9 |
 | schnelle-schnitte | 10 | 141 | 5,5 | 2,5 | 7,3 |
-| frage-titel | 1 | 124 | 0 | 0 | 6 |
+| geschichte | 7 | 123 | 4,7 | 1,2 | 10,2 |
 | frage-titel-ohne | 1 | 122 | 8,2 | 0 | 6,1 |
-| geschichte | 6 | 121 | 2,9 | 1,4 | 9,8 |
-| zahl-im-titel | 3 | 106 | 7,9 | 0 | 6,5 |
+| frage-titel | 2 | 111,5 | 4,5 | 0 | 6,7 |
+| zahl-im-titel | 4 | 107,5 | 6,1 | 0 | 7,5 |
 
 ## Alle Posts
 
@@ -154,35 +154,38 @@ Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
 | 2026-11-12 | Platin aus dem All: Preis könnte um 80 % fall | video | 196 | 255 | 0 | 0 | 0 | – | 6,5 s | 59 % |
 | 2026-11-13 | Krähen entscheiden doppelt so schnell wie wir | video | 295 | 324 | 0 | 0 | 0 | – | 6 s | 40 % |
 | 2026-11-15 | Zutat fürs Leben: Kohlenstoff im Marsgestein | video | 211 | 260 | 0 | 0 | 0 | – | 5,2 s | 43 % |
-| 2026-11-16 | Auf der Venus ist ein Tag länger als ein Jahr | video | 152 | 169 | 0 | 0 | 0 | – | 8,9 s | 30 % |
-| 2026-11-17 | Was passiert, wenn du in ein Schwarzes Loch f | video | 124 | 128 | 0 | 0 | 0 | – | 6 s | 13 % |
-| 2026-11-18 | Auf dem Mars sind Sonnenuntergänge blau 🤯 | video | 122 | 134 | 1 | 0 | 0 | – | 6,1 s | 14 % |
-| 2026-11-19 | Dieses winzige Tier überlebt sogar das Weltal | video | 150 | 162 | 0 | 0 | 0 | – | 8,8 s | 23 % |
-| 2026-11-23 | Dieser winzige Krebs knallt lauter als ein Pi | video | 217 | 232 | 1 | 0 | 0 | – | 9,7 s | 24 % |
-| 2026-11-24 | Der Marshmallow-Test hatte einen Haken 😳 | video | 99 | 104 | 1 | 0 | 0 | – | 9,2 s | – |
-| 2026-11-24 | Der kälteste bekannte Ort im Universum ist au | video | 736 | 848 | 8 | 1 | 2 | – | 13,7 s | 33 % |
-| 2026-11-25 | Mehr Auswahl, weniger gekauft 🤯 | video | 119 | 127 | 0 | 0 | 0 | – | 10,3 s | – |
-| 2026-11-25 | Dieses Tier hat drei Herzen und blaues Blut � | video | 112 | 120 | 0 | 0 | 0 | – | 3,2 s | 9 % |
-| 2026-12-01 | Die Hälfte übersieht diesen Gorilla 😳 | video | 130 | 140 | 0 | 0 | 0 | – | 9,4 s | – |
-| 2026-12-01 | Dieser Planet würde in der Badewanne schwimme | video | 151 | 162 | 1 | 0 | 0 | – | 6,5 s | 17 % |
-| 2026-12-01 | Dieser Krebs schlägt schneller zu als jeder B | video | 143 | 152 | 0 | 1 | 0 | – | 7,2 s | 17 % |
+| 2026-11-16 | Auf der Venus ist ein Tag länger als ein Jahr | video | 152 | 169 | 0 | 0 | 0 | – | 8,9 s | 27 % |
+| 2026-11-17 | Was passiert, wenn du in ein Schwarzes Loch f | video | 124 | 128 | 0 | 0 | 0 | – | 6 s | 20 % |
+| 2026-11-18 | Auf dem Mars sind Sonnenuntergänge blau 🤯 | video | 122 | 134 | 1 | 0 | 0 | – | 6,1 s | 16 % |
+| 2026-11-19 | Dieses winzige Tier überlebt sogar das Weltal | video | 150 | 162 | 0 | 0 | 0 | – | 8,8 s | 21 % |
+| 2026-11-23 | Dieser winzige Krebs knallt lauter als ein Pi | video | 217 | 232 | 1 | 0 | 0 | – | 9,7 s | 25 % |
+| 2026-11-24 | Der Marshmallow-Test hatte einen Haken 😳 | video | 99 | 104 | 1 | 0 | 0 | – | 9,2 s | 12 % |
+| 2026-11-24 | Der kälteste bekannte Ort im Universum ist au | video | 736 | 848 | 8 | 1 | 2 | – | 13,7 s | 36 % |
+| 2026-11-25 | Mehr Auswahl, weniger gekauft 🤯 | video | 119 | 127 | 0 | 0 | 0 | – | 10,3 s | 18 % |
+| 2026-11-25 | Dieses Tier hat drei Herzen und blaues Blut � | video | 112 | 120 | 0 | 0 | 0 | – | 3,2 s | 10 % |
+| 2026-12-01 | Die Hälfte übersieht diesen Gorilla 😳 | video | 130 | 140 | 0 | 0 | 0 | – | 9,4 s | 23 % |
+| 2026-12-01 | Dieser Planet würde in der Badewanne schwimme | video | 151 | 162 | 1 | 0 | 0 | – | 6,5 s | 21 % |
+| 2026-12-01 | Dieser Krebs schlägt schneller zu als jeder B | video | 143 | 152 | 0 | 1 | 0 | – | 7,2 s | 18 % |
 | 2026-12-02 | Dieser Fisch erzeugt 860 Volt 😱 | video | 120 | 126 | 0 | 0 | 0 | – | 3,9 s | 11 % |
-| 2026-12-02 | Das berühmte Gruppenzwang-Experiment zeigt ei | video | 125 | 140 | 0 | 0 | 0 | – | 7,8 s | – |
+| 2026-12-02 | Das berühmte Gruppenzwang-Experiment zeigt ei | video | 125 | 140 | 0 | 0 | 0 | – | 7,8 s | 13 % |
 | 2026-12-02 | Ein Stück Zucker von diesem Stern wiegt so vi | video | 134 | 143 | 1 | 0 | 1 | – | 6,5 s | 18 % |
 | 2026-12-03 | Der Mond haut ab: jedes Jahr 3,8 cm weiter we | video | 106 | 118 | 2 | 0 | 0 | – | 8,6 s | 23 % |
-| 2026-12-03 | Auf der ISS geht die Sonne 16-mal am Tag auf  | video | 112 | 124 | 0 | 0 | 0 | – | 7,4 s | 24 % |
-| 2026-12-03 | Ein Schimpanse schlug Studierende im Gedächtn | video | 99 | 111 | 1 | 0 | 1 | – | 11,2 s | – |
-| 2026-12-04 | Im All wird eine Flamme zur Kugel 🤯 | video | 139 | 151 | 0 | 0 | 0 | – | 8,8 s | 29 % |
-| 2026-12-04 | Das Herz dieses Vogels schlägt 1.200 Mal pro  | video | 80 | 84 | 1 | 0 | 0 | – | 5,2 s | 14 % |
-| 2026-12-04 | Dieses Pferd konnte angeblich rechnen – die W | video | 123 | 131 | 0 | 0 | 0 | – | 10,3 s | – |
+| 2026-12-03 | Auf der ISS geht die Sonne 16-mal am Tag auf  | video | 112 | 124 | 0 | 0 | 0 | – | 7,4 s | 25 % |
+| 2026-12-03 | Ein Schimpanse schlug Studierende im Gedächtn | video | 99 | 111 | 1 | 0 | 1 | – | 11,2 s | 13 % |
+| 2026-12-04 | Im All wird eine Flamme zur Kugel 🤯 | video | 139 | 151 | 0 | 0 | 0 | – | 8,8 s | 30 % |
+| 2026-12-04 | Das Herz dieses Vogels schlägt 1.200 Mal pro  | video | 80 | 84 | 1 | 0 | 0 | – | 5,2 s | 15 % |
+| 2026-12-04 | Dieses Pferd konnte angeblich rechnen – die W | video | 123 | 131 | 0 | 0 | 0 | – | 10,2 s | 12 % |
+| 2026-12-05 | Dein Sonnenlicht ist 40.000 Jahre alt 🤯 | video | 109 | 121 | 0 | 0 | 0 | – | 9,4 s | 26 % |
+| 2026-12-05 | Warum schießen diese Blitze nach oben? 😱 | video | 99 | 105 | 1 | 0 | 0 | – | 7,5 s | 21 % |
+| 2026-12-05 | Seit fast 100 Jahren wartet die Welt auf dies | video | 151 | 168 | 2 | 0 | 0 | – | 23,6 s | 28 % |
 
 ## YouTube
 
-49 Videos, 19.512 Aufrufe gesamt (Stand: `node youtube.js statistik`).
+51 Videos, 20.340 Aufrufe gesamt (Stand: `node youtube.js statistik`).
 
 | Art | Videos | Aufrufe (Median) | Likes gesamt |
 |---|---|---|---|
-| Video-Short (echtes Video) | 40 | 539,5 | 125 |
+| Video-Short (echtes Video) | 42 | 538,5 | 134 |
 | Folien-Reel | 5 | 1 | 0 |
 | Kurz-Doku | 4 | 10,5 | 5 |
 
@@ -191,14 +194,14 @@ Gesamtreichweite: 9.485 Konten, Median pro Post: 123,5.
 | 7 Uhr | 5 | 54 |
 | 8 Uhr | 6 | 1 |
 | 12 Uhr | 7 | 182 |
-| 16 Uhr | 8 | 745,5 |
+| 16 Uhr | 9 | 803 |
 | 18 Uhr | 2 | 609 |
-| 19 Uhr | 8 | 299,5 |
-| 21 Uhr | 13 | 587 |
+| 19 Uhr | 8 | 301 |
+| 21 Uhr | 13 | 627 |
 
 Top 5:
-- 2026-11-07-dino-blut (Video-Short (echtes Video)): 1408 Aufrufe, 9 Likes – https://youtube.com/shorts/QTh1Djisqq4
+- 2026-11-07-dino-blut (Video-Short (echtes Video)): 1410 Aufrufe, 9 Likes – https://youtube.com/shorts/QTh1Djisqq4
 - 2026-11-09-co2-atmen (Video-Short (echtes Video)): 1209 Aufrufe, 2 Likes – https://youtube.com/shorts/2ZNAge38YsE
 - 2026-10-29-feuersalamander (Video-Short (echtes Video)): 1200 Aufrufe, 9 Likes – https://youtube.com/shorts/VzJz3SaGiFs
-- 2026-11-06-satelliten-stau (Video-Short (echtes Video)): 1183 Aufrufe, 5 Likes – https://youtube.com/shorts/Bz6kea_1BZc
+- 2026-11-06-satelliten-stau (Video-Short (echtes Video)): 1184 Aufrufe, 5 Likes – https://youtube.com/shorts/Bz6kea_1BZc
 - 2026-12-01-fangschreckenkrebs (Video-Short (echtes Video)): 995 Aufrufe, 14 Likes – https://youtube.com/shorts/3PNNqd12mGM
