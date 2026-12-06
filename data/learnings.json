@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-05T06:46:55.023Z",
+  "aktualisiert": "2026-12-06T06:46:39.090Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -13,13 +13,6 @@
       "posts": 3,
       "punkte": 3.2,
       "reichweite": 1375,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:natur",
-      "posts": 1,
-      "punkte": 2.8,
-      "reichweite": 107,
       "follower": 0
     },
     {
@@ -58,59 +51,66 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:weltraum",
-      "posts": 14,
-      "punkte": 1.61,
-      "reichweite": 182,
-      "follower": 0
-    },
-    {
       "gruppe": "uhrzeit:20",
-      "posts": 10,
-      "punkte": 1.59,
-      "reichweite": 218,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:12",
       "posts": 11,
-      "punkte": 1.28,
-      "reichweite": 144,
+      "punkte": 1.57,
+      "reichweite": 212,
       "follower": 0
     },
     {
-      "gruppe": "ton:staunen",
-      "posts": 27,
-      "punkte": 1.21,
-      "reichweite": 301,
+      "gruppe": "thema:weltraum",
+      "posts": 15,
+      "punkte": 1.5,
+      "reichweite": 175,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:natur",
+      "posts": 2,
+      "punkte": 1.4,
+      "reichweite": 70,
       "follower": 0
     },
     {
       "gruppe": "thema:tiere",
       "posts": 10,
+      "punkte": 1.31,
+      "reichweite": 145,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:12",
+      "posts": 12,
       "punkte": 1.18,
-      "reichweite": 141,
+      "reichweite": 139,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:18",
-      "posts": 8,
+      "posts": 9,
+      "punkte": 1.18,
+      "reichweite": 106,
+      "follower": 0
+    },
+    {
+      "gruppe": "ton:staunen",
+      "posts": 30,
       "punkte": 1.17,
-      "reichweite": 111,
+      "reichweite": 281,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 32,
-      "punkte": 1.12,
-      "reichweite": 282,
+      "posts": 35,
+      "punkte": 1.1,
+      "reichweite": 266,
       "follower": 0
     },
     {
       "gruppe": "thema:kurios",
-      "posts": 6,
-      "punkte": 0.97,
-      "reichweite": 121,
+      "posts": 7,
+      "punkte": 1.02,
+      "reichweite": 125,
       "follower": 0
     },
     {
