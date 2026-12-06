@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-06T06:46:39.090Z",
+  "aktualisiert": "2026-12-06T19:56:35.472Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -23,10 +23,17 @@
       "follower": 0
     },
     {
+      "gruppe": "thema:natur",
+      "posts": 2,
+      "punkte": 1.91,
+      "reichweite": 103,
+      "follower": 0
+    },
+    {
       "gruppe": "ton:witzig",
-      "posts": 4,
-      "punkte": 2.37,
-      "reichweite": 117,
+      "posts": 5,
+      "punkte": 1.9,
+      "reichweite": 118,
       "follower": 0
     },
     {
@@ -59,51 +66,44 @@
     },
     {
       "gruppe": "thema:weltraum",
-      "posts": 15,
-      "punkte": 1.5,
-      "reichweite": 175,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:natur",
-      "posts": 2,
-      "punkte": 1.4,
-      "reichweite": 70,
+      "posts": 16,
+      "punkte": 1.41,
+      "reichweite": 174,
       "follower": 0
     },
     {
       "gruppe": "thema:tiere",
-      "posts": 10,
-      "punkte": 1.31,
-      "reichweite": 145,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:12",
-      "posts": 12,
-      "punkte": 1.18,
-      "reichweite": 139,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:18",
-      "posts": 9,
-      "punkte": 1.18,
-      "reichweite": 106,
+      "posts": 11,
+      "punkte": 1.19,
+      "reichweite": 143,
       "follower": 0
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 30,
+      "posts": 31,
       "punkte": 1.17,
-      "reichweite": 281,
+      "reichweite": 279,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:18",
+      "posts": 10,
+      "punkte": 1.16,
+      "reichweite": 115,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:12",
+      "posts": 13,
+      "punkte": 1.08,
+      "reichweite": 140,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 35,
-      "punkte": 1.1,
-      "reichweite": 266,
+      "posts": 37,
+      "punkte": 1.06,
+      "reichweite": 261,
       "follower": 0
     },
     {
