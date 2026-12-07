@@ -30,7 +30,8 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 
 ## Wöchentlich
 
-- **Montag:** Instagram-/YouTube-Neuerungen recherchieren; Regeln in `data/strategie.md` prüfen (bestätigt/verworfen); höchstens eine Zeitänderung.
+- **Montag:** `node nischen.js` (Nischen-Radar: wäre ein anderes Konzept besser? → Abschnitt „Account-Konzept“ in `data/strategie.md` fortschreiben),
+  Tipps-Scan per Websuche (Instagram Creators-Blog, Mosseri, YouTube Creator Insider) → „Tipps-Tagebuch“; Instagram-/YouTube-Neuerungen recherchieren; Regeln in `data/strategie.md` prüfen (bestätigt/verworfen); höchstens eine Zeitänderung.
 - **Sonntag:** Wochenbilanz: Follower/Abos, Median-Reichweite, bester und schlechtester Post mit Grund → `data/strategie.md`.
 
 ## Prüfpunkte

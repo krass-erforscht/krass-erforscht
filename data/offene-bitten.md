@@ -11,3 +11,5 @@ Sobald der Nutzer einen Testkommentar meldet: den Kommentar beantworten. Nach Fr
 
 - Instagram-Token: seit 22.11. eigene Variable KRASS_IG_TOKEN (getestet, gehört zu krass.erforscht) – erledigt.
 - 2026-11-24: Direktnachrichten-Berechtigung – war schon vorhanden, Stichwort-Antwort gebaut (erledigt).
+
+- 2026-12-07 (optional): Für einen echten Instagram-Trend-Scan (Hashtag-Suche, Zahlen fremder Konten) müsste der Account mit einer Facebook-Seite verknüpft und eine Meta-App mit Facebook-Login eingerichtet werden. Nur auf Wunsch des Nutzers; bis dahin YouTube als Trend-Spiegel.

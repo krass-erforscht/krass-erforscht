@@ -37,6 +37,28 @@ YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18
 | 06.12. | Wasser-Tischtennis (Fakten) | 39 s | 18 % (7,2 s) | 123 | |
 | 06.12. | Eratosthenes (Geschichte) | 80 s | 17 % (13,5 s) | 111 | 1× gespeichert |
 
+## Account-Konzept: Wäre ein anderer Account besser? (Nutzer, 07.12.: „wenn ein anderer Account besser wäre, dann machen wir das“)
+
+Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. Gemessen wird, was **kleine Kanäle (< 20.000 Abos)** je Nische schaffen.
+- **07.12., erste Messung:** Psychologie weit vorn (20 von 23 kleinen Kanälen ≥ 10.000 Aufrufe, Median 28.000, typische Länge **11 s**),
+  dann Rekorde/Superlative (Median 3.750; „Die größte Kanone der Welt war fast nutzlos“ – gezeichnet, 1.520 Abos, 432.000 Aufrufe), Geschichte (3.140), Tiere (1.700).
+  **Unsere Kern-Nischen liegen hinten:** Wissenschaft aktuell Platz 7 (Median 1.080), Weltall Platz 8 (700).
+  Achtung: Die Psychologie-Spitze besteht großteils aus Selbsthilfe-/Motivationssprüchen ohne Quelle – das machen wir nicht (Fakten aus echten Quellen, keine Ratschläge).
+  Unsere Version: **echte Psychologie-Studien** in 10–15 s („Forschende fanden heraus: …“), dazu Superlativ-Titel.
+- **Entscheidung 07.12.:** Kein neuer Account – „krass.erforscht“ passt auch für Psychologie-Forschung. Stattdessen ab 08.12. **Test „psychologie“**:
+  täglich eines der zwei Fakten-Videos = Psychologie-Studie (Uni/Fachjournal, keine Gesundheits- oder Lebensratschläge), IG ≤ 15 s.
+- **Regel:** Liegt eine Nische in 3 Montags-Messungen hintereinander ≥ 2× vor unserer und schlägt sie auch in unseren eigenen Test-Posts (≥ 5 Posts)
+  die bisherigen Themen, wird sie zum Hauptthema. Ein **neuer Account** (anderer Name/Kanal) nur, wenn das neue Hauptthema nicht mehr zum Namen passt –
+  das schlage ich dem Nutzer mit Zahlen vor, angelegt wird er nur mit seiner Zustimmung.
+
+## Tipps-Tagebuch (montags Websuche zu Instagram/YouTube, Quelle nennen)
+- **07.12.:** Mosseri (Instagram-Chef, laut Social Media Today): wichtigste Signale sind Wiedergabezeit (relativ **und** absolut), Likes pro Reichweite,
+  **Teilungen pro Reichweite**; Originalinhalte werden bevorzugt. YouTube Shorts (nur Fachblogs wie vidIQ, nicht offiziell): neue Shorts gehen erst an
+  200–500 Testzuschauer, entscheidend ist, wie viele in den ersten 1–2 s wegwischen; 15–35 s gut für Fertigschauen, Untertitel helfen.
+  → Passt zu Maßnahme A (kurz) und C (stärkstes Bild zuerst). Neu: Teilen ist ein Hauptsignal → Mitmach-Tests und „Schick das jemandem, der …“ fördern.
+- Instagram-Schnittstelle (getestet 07.12.): Hashtag-Suche und Einblick in fremde Konten sind mit unserem Zugang (Instagram-Login) **nicht** möglich;
+  das ginge nur mit Facebook-Seite + Meta-App (Vorschlag an Nutzer, siehe `data/offene-bitten.md`). Bis dahin: YouTube als Trend-Spiegel.
+
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
 
 - **06.12.** (173 deutsche Shorts): Länge entscheidet am stärksten: **0–20 s Median 761 Aufrufe/h, 21–35 s 202, 36–60 s nur 83** → stützt Maßnahme A (kurz).
