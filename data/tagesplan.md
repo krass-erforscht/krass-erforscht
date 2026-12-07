@@ -38,4 +38,5 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 
 - **10.12.:** kurze IG-Reels (`kurz: 4`) – Median-Reichweite > 160 oder Zuschau-Anteil > 40 % → bestätigt, sonst zurück und nächste Hypothese.
 - **14.12.:** Mitmach-/Entscheidungsformat (Hype-Muster vom 06.12.) gegen normale Fakten-Videos: Kommentare und Reichweite vergleichen.
+- **21.12.:** Test „psychologie“ (echte Studien, ≤ 15 s) gegen die übrigen Fakten-Videos + 3. Nischen-Radar-Messung → Entscheidung über das Hauptthema (bei Bedarf Vorschlag an den Nutzer).
 - **Danach alle 7 Tage:** eine Hypothese prüfen, eine neue starten. Nie zwei Dinge gleichzeitig ändern.
