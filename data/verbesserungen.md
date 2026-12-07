@@ -37,3 +37,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-06: `video-reel.js` kann jetzt eine kurze Instagram-Fassung aus derselben Aufnahme schneiden (`"kurz": n` = nur die ersten n Sätze), YouTube behält die volle Länge. Getestet am Wasser-Post (18,1 s statt 39,3 s, Schlusssatz vollständig).
 - 2026-12-06: Neues Skript `hype.js` (Aufrufe pro Stunde deutscher Wissens-Shorts der letzten 72 h, Titel-Muster, Längen, Titelbild-Bogen) und fester Tagesablauf `data/tagesplan.md`.
 - 2026-12-07: Neues Werkzeug `nachbild.py`: baut Mitmach-Videos „Starre auf den Punkt“ (Farb-Negativ mit Countdown → Schwarz-Weiß → Original) aus einem frei lizenzierten Foto und zwei Sprachteilen – erstes eigenes Hype-Format (Test „mitmachen“).
+- 2026-12-07: `geschichte.py` um Kühlschrank, Schale (mit Dampf und Gefrieren) und Thermometer erweitert; `youtube.js` setzt den Videonachweis nicht doppelt.
