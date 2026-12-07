@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes)
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes), kuehlschrank, becher, thermometer (Mpemba)
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -448,6 +448,64 @@ def erde(dr, x, y, s, e, p):
         tx, ty = x + math.cos(a) * (r + 130 * s), y + math.sin(a) * (r + 130 * s)
         if e.get('namen', True): dr.text((tx + (90 if k == 0 else -120) * s, ty), t, font=font(40 * s), fill=INK, anchor='mm')
 
+
+ICE = (190, 225, 245)
+def kuehlschrank(dr, x, y, s, e, p):
+    """Kühlschrank (Unterkante bei x, y); offen=true → Tür offen, innen Fächer; inhalt: Liste von Becher-Elementen
+    (relativ zur Mitte, dx/dy), die im Fach stehen; eng=true → Fächer voll mit Kartons (kaum Platz)."""
+    w, h = 230 * s, 640 * s
+    dr.rounded_rectangle((x - w, y - h, x + w, y), 30 * s, fill=(235, 238, 242), outline=(60, 64, 70), width=int(6 * s))
+    if e.get('offen'):
+        dr.rounded_rectangle((x - w + 25 * s, y - h + 25 * s, x + w - 25 * s, y - 25 * s), 18 * s, fill=(200, 225, 240))
+        for k in (1, 2): dr.line((x - w + 25 * s, y - h + k * h / 3, x + w - 25 * s, y - h + k * h / 3), fill=(150, 170, 190), width=int(6 * s))
+        if e.get('eng'):
+            for k, c in enumerate([(220, 120, 90), (240, 200, 90), (120, 170, 120), (180, 120, 200)]):
+                bx = x - w + 60 * s + k * 95 * s
+                dr.rectangle((bx, y - h + h / 3 - 120 * s, bx + 80 * s, y - h + h / 3 - 6 * s), fill=c)
+                dr.rectangle((bx + 5 * s, y - 25 * s - 140 * s, bx + 85 * s, y - 25 * s), fill=c)
+        for b in e.get('inhalt', []):
+            becher(dr, x + b.get('dx', 0) * s, y - h + 2 * h / 3 - 6 * s, b.get('s', 0.7) * s, b, p)
+    else:
+        dr.line((x - w, y - h * 0.62, x + w, y - h * 0.62), fill=(60, 64, 70), width=int(5 * s))
+        for yy in (y - h * 0.8, y - h * 0.4): dr.rounded_rectangle((x + w - 50 * s, yy - 50 * s, x + w - 32 * s, yy + 50 * s), 8 * s, fill=(150, 155, 160))
+
+def becher(dr, x, y, s, e, p):
+    """Schale mit Eis-Mischung (Unterkante bei x, y). heiss=true → Dampf; temp: Beschriftung („100 °C“);
+    frieren: [start, ende] (0–1 der Szene) → Eis wächst in dieser Zeit von oben; gefroren=true → schon fest (mit Haken optional)."""
+    w, h = 110 * s, 120 * s
+    c = tuple(e.get('farbe', (245, 235, 210)))
+    k = 1.0 if e.get('gefroren') else 0.0
+    if 'frieren' in e:
+        a, b = e['frieren']; k = max(0, min(1, (p - a) / max(0.01, b - a)))
+    dr.polygon([(x - w, y - h), (x + w, y - h), (x + w * .75, y), (x - w * .75, y)], fill=(90, 150, 210), outline=(50, 90, 140))
+    dr.ellipse((x - w, y - h - 22 * s, x + w, y - h + 22 * s), fill=c, outline=(50, 90, 140), width=int(4 * s))
+    if k > 0:
+        dr.ellipse((x - w * k, y - h - 22 * s * k, x + w * k, y - h + 22 * s * k), fill=ICE)
+        for i in range(int(6 * k)):
+            a2 = i * 1.05 + 0.3
+            dr.line((x, y - h, x + math.cos(a2) * w * .8 * k, y - h + math.sin(a2) * 18 * s * k), fill=WHITE, width=int(3 * s))
+    if e.get('heiss') and k < 0.3:
+        for i, dx in enumerate((-45, 0, 45)):
+            ph = (NOW * 1.3 + i * 0.33) % 1
+            pts = [(x + dx * s + math.sin((ph + j * .12) * 9) * 14 * s, y - h - 40 * s - (ph * 120 + j * 22) * s) for j in range(5)]
+            dr.line(pts, fill=(200, 200, 205), width=int(7 * s), joint='curve')
+    if e.get('temp'):
+        col = RED if e.get('heiss') else BLUE
+        dr.text((x, y + 55 * s), e['temp'], font=font(48 * s), fill=col, anchor='mm')
+    if e.get('name'):
+        dr.text((x, y + (110 if e.get('temp') else 55) * s), e['name'], font=font(40 * s), fill=INK, anchor='mm')
+
+def thermometer(dr, x, y, s, e, p):
+    """Thermometer (Mitte x, y): Säule fällt von von bis bis (°C) während der Szene; zeigt den Wert daneben."""
+    h = 420 * s
+    v = e['von'] + (e['bis'] - e['von']) * ease(p * e.get('tempo', 1.2))
+    lo, hi = e.get('min', -20), e.get('max', 100)
+    dr.rounded_rectangle((x - 26 * s, y - h / 2, x + 26 * s, y + h / 2), 26 * s, fill=WHITE, outline=(80, 80, 80), width=int(5 * s))
+    dr.ellipse((x - 48 * s, y + h / 2 - 30 * s, x + 48 * s, y + h / 2 + 66 * s), fill=RED if v > 0 else BLUE)
+    top = y + h / 2 - (v - lo) / (hi - lo) * (h - 40 * s)
+    dr.rectangle((x - 12 * s, top, x + 12 * s, y + h / 2), fill=RED if v > 0 else BLUE)
+    dr.text((x + 70 * s, top), f"{v:.0f} °C", font=font(52 * s), fill=INK, anchor='lm')
+
 ZPOS = [(-190, -110), (170, -120), (-60, -10), (210, 80), (-200, 110), (30, -130), (120, 10), (-170, 0), (0, 110)]
 def touchscreen(dr, x, y, s, e, p):
     """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
@@ -488,7 +546,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde kuehlschrank becher thermometer'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []

@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-07-farben",
+ "category": "Mitmach-Test",
+ "topic": "koerper",
+ "tone": "staunen",
+ "format": "video",
+ "art": "mitmachen",
+ "test": "mitmachen",
+ "source": {
+  "name": "University of Glasgow, Centre for the Study of Perceptual Experience: The Illusions Index – Negative Afterimages (Thomson & Macpherson, 2017)",
+  "url": "https://www.illusionsindex.org/i/negative-afterimages"
+ },
+ "image": {
+  "file": "images/2026-12-07-farben.jpg",
+  "credit": "Cricket Raspet / iNaturalist",
+  "short": "Foto: Cricket Raspet, CC BY (Farben verändert)",
+  "license": "CC BY 4.0",
+  "page": "https://www.inaturalist.org/observations/223409469"
+ },
+ "video": {
+  "file": "out/2026-12-07-farben/video-reel.mp4",
+  "credit": "Foto: Cricket Raspet via iNaturalist (CC BY 4.0), für den Test farblich umgekehrt und in Schwarz-Weiß umgewandelt",
+  "short": "Foto: Cricket Raspet, CC BY",
+  "license": "CC BY 4.0",
+  "page": "https://www.inaturalist.org/observations/223409469",
+  "symbolisch": false,
+  "headline": "Starre 20 Sekunden auf den Punkt – dann passiert etwas 🤯",
+  "voice": [
+   "Mach mit: Schau zwanzig Sekunden lang nur auf den schwarzen Punkt.",
+   "Nicht wegschauen, auch wenn die Farben seltsam aussehen.",
+   "Die Farb-Sehzellen in deinem Auge werden dabei langsam müde.",
+   "Jetzt! Siehst du den Papagei plötzlich in Farbe?",
+   "Dabei ist dieses Bild komplett schwarz-weiß.",
+   "Laut Uni Glasgow liegt das vor allem an den ermüdeten Sehzellen, sie melden kurz die Gegenfarben.",
+   "Hat es bei dir geklappt, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Mitmach-Test",
+   "title": "Starre 20 Sekunden auf den Punkt – dann passiert etwas 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Optische Täuschung zum Mitmachen: Starre 20 Sekunden auf den Punkt – dann wird ein Schwarz-Weiß-Bild plötzlich farbig 🤯 Das nennt man negatives Nachbild. Laut dem Illusions Index der Universität Glasgow entsteht es zumindest zum Teil, weil die Farb-Sehzellen (Zapfen) beim langen Hinschauen ermüden. Schaut man danach auf eine neutrale Fläche, melden sie kurz ungefähr die Gegenfarben: aus Rot wird Grün, aus Blau wird Gelb. Möglicherweise hilft auch das Gehirn mit. Tipp: Je länger du starrst, desto stärker der Effekt – ruhig nochmal versuchen!\n\nHat es bei dir geklappt – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: University of Glasgow, Illusions Index – „Negative Afterimages“ · Text und Stimme mit KI erstellt\nFoto: Cricket Raspet via iNaturalist (CC BY 4.0), für den Test farblich umgekehrt und in Schwarz-Weiß umgewandelt\n#optischetäuschung #illusion #augen #gehirn #wissenschaft"
+}

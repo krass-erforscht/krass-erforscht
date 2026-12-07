@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-07-rotkehlchen",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "kurz",
+ "source": {
+  "name": "Fuller, Warren & Gaston (2007): Daytime noise predicts nocturnal singing in urban robins, Biology Letters (University of Sheffield)",
+  "url": "https://doi.org/10.1098/rsbl.2007.0134"
+ },
+ "image": {
+  "file": "images/2026-12-07-rotkehlchen.jpg",
+  "credit": "gails_pictures (Flickr), via Wikimedia Commons",
+  "short": "Video: gails_pictures, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Robin_Singing_video.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-07-rotkehlchen.mp4",
+  "start": 0,
+  "duration": 36,
+  "kurz": 4,
+  "credit": "Aufnahmen: gails_pictures (Flickr) („Robin Singing video“, CC BY 2.0); Alexis Lours („European robin singing in reeds 01/02“, CC BY 4.0) – via Wikimedia Commons",
+  "short": "Video: gails_pictures (CC BY 2.0), A. Lours (CC BY 4.0)",
+  "license": "CC BY 2.0 / CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Robin_Singing_video.webm",
+  "symbolisch": false,
+  "headline": "Warum singt dieser Vogel **mitten in der Nacht**? 😳",
+  "captions": [
+   "Singt **nachts** – warum? 😳",
+   "**121 Orte** in Sheffield",
+   "Tagsüber **10 Dezibel** lauter",
+   "Er weicht dem **Lärm** aus",
+   "Licht? **Kaum** eine Rolle",
+   "Manche sangen im **Dunkeln**",
+   "Kostet mehr Energie als **Schlaf**",
+   "Schon mal gehört? 👇"
+  ],
+  "voice": [
+   "Dieser Vogel singt mitten in der Nacht, und das Licht der Laternen ist gar nicht schuld.",
+   "Forschende der Uni Sheffield belauschten Rotkehlchen an hunderteinundzwanzig Orten in der Stadt.",
+   "Nachts sangen sie vor allem dort, wo es am Tag rund zehn Dezibel lauter war.",
+   "Das Rotkehlchen weicht also dem Lärm aus und singt, wenn die Stadt schläft.",
+   "Das Licht spielte in der Auswertung dagegen kaum eine Rolle.",
+   "Manche Nachtsänger saßen sogar an sehr dunklen Orten.",
+   "Dabei ist Singen in der Nacht anstrengend, es kostet viel mehr Energie als Schlafen.",
+   "Hast du schon mal nachts einen Vogel singen hören, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Dieser Vogel singt mitten in der Nacht, und das Licht der Laternen ist gar nicht schuld.",
+   "Forschende der Uni Sheffield belauschten Rotkehlchen an 121 Orten in der Stadt.",
+   "Nachts sangen sie vor allem dort, wo es am Tag rund 10 Dezibel lauter war.",
+   "Das Rotkehlchen weicht also dem Lärm aus und singt, wenn die Stadt schläft.",
+   "Das Licht spielte in der Auswertung dagegen kaum eine Rolle.",
+   "Manche Nachtsänger saßen sogar an sehr dunklen Orten.",
+   "Dabei ist Singen in der Nacht anstrengend, es kostet viel mehr Energie als Schlafen.",
+   "Hast du schon mal nachts einen Vogel singen hören, ja oder nein? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Warum singt dieser Vogel **mitten in der Nacht**? 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Rotkehlchen singen mitten in der Nacht – und schuld ist nicht das Laternenlicht 😳 Forschende der Universität Sheffield hörten an 121 Orten in der Stadt nach singenden Rotkehlchen. Nachts sangen sie vor allem dort, wo der Lärm am Tag im Schnitt rund 10 Dezibel höher war (62,7 statt 52,9 dB). Das nächtliche Licht hatte in der Auswertung dagegen kaum Einfluss – manche Nachtsänger saßen sogar an sehr dunklen Orten. Die Vögel weichen also wohl dem Tageslärm aus, obwohl Singen in der Nacht viel mehr Energie kostet als Schlafen.\n\nHast du schon mal nachts einen Vogel singen hören – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Fuller, Warren & Gaston (2007), „Daytime noise predicts nocturnal singing in urban robins“, Biology Letters · Text und Stimme mit KI erstellt\nVideo: gails_pictures auf Flickr (CC BY 2.0) und Alexis Lours (CC BY 4.0), via Wikimedia Commons\n#rotkehlchen #vögel #tiere #natur #wissenschaft"
+}

@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-06T20:07:01.631Z",
+  "datum": "2026-12-07T06:46:45.045Z",
   "hinweise": [
     "Format: „video“ erreicht im Mittel 128 Konten, „bilder“ nur 13 (35 bzw. 3 Posts).",
     "Thema: „geschichte“ erreicht im Mittel 1.997 Konten, „natur“ nur 99 (2 bzw. 3 Posts).",
@@ -10,7 +10,7 @@
     "Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „zahl-im-titel“ nur 107,5 (2 bzw. 4 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,7 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.6747899159663866,
+  "watchCorr": 0.6708683473389356,
   "vergleich": [
     {
       "merkmal": "format",
@@ -358,7 +358,7 @@
           "reichweite": 123.5,
           "likes_pro_1000": 5.47645125958379,
           "teilen_speichern_pro_1000": 1.6429353778751368,
-          "wiedergabe_s": 8.6715
+          "wiedergabe_s": 8.646
         },
         {
           "wert": "16–25 s",
@@ -1355,8 +1355,8 @@
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 3.9,
-      "wiedergabe_anteil": 0.10602477635908471,
+      "wiedergabe_s": 4.044,
+      "wiedergabe_anteil": 0.10993953733234321,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     },
@@ -1383,8 +1383,8 @@
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 7.779,
-      "wiedergabe_anteil": 0.1327021494370522,
+      "wiedergabe_s": 7.759,
+      "wiedergabe_anteil": 0.13236096895257593,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     },
@@ -1488,15 +1488,15 @@
       "test": "geschichte",
       "symbolvideo": null,
       "reichweite": 99,
-      "aufrufe": 111,
+      "aufrufe": 113,
       "likes": 1,
       "kommentare": 0,
       "shares": 0,
       "saves": 1,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 11.242,
-      "wiedergabe_anteil": 0.1318709677419355,
+      "wiedergabe_s": 11.96,
+      "wiedergabe_anteil": 0.1402932551319648,
       "likes_pro_1000": 10.101010101010102,
       "teilen_speichern_pro_1000": 10.101010101010102
     },
@@ -1523,8 +1523,8 @@
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 8.771,
-      "wiedergabe_anteil": 0.2964792789851086,
+      "wiedergabe_s": 8.72,
+      "wiedergabe_anteil": 0.29475536572228334,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     },

@@ -1,4 +1,4 @@
-# Algorithmus-Analyse (2026-12-06)
+# Algorithmus-Analyse (2026-12-07)
 
 43 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
 Gesamtreichweite: 9.844 Konten, Median pro Post: 123.
@@ -108,7 +108,7 @@ Gesamtreichweite: 9.844 Konten, Median pro Post: 123.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | bis 15 s | 8 | 185,5 | 8,8 | 1,3 | 5,2 |
-| über 25 s | 24 | 123,5 | 5,5 | 1,6 | 8,7 |
+| über 25 s | 24 | 123,5 | 5,5 | 1,6 | 8,6 |
 | 16–25 s | 8 | 107 | 23,5 | 0 | 4,1 |
 
 ### Echtes Video oder Symbolvideo
@@ -166,13 +166,13 @@ Gesamtreichweite: 9.844 Konten, Median pro Post: 123.
 | 2026-12-01 | Die Hälfte übersieht diesen Gorilla 😳 | video | 130 | 140 | 0 | 0 | 0 | – | 9,4 s | 23 % |
 | 2026-12-01 | Dieser Planet würde in der Badewanne schwimme | video | 151 | 162 | 1 | 0 | 0 | – | 6,5 s | 21 % |
 | 2026-12-01 | Dieser Krebs schlägt schneller zu als jeder B | video | 143 | 152 | 0 | 1 | 0 | – | 7,2 s | 18 % |
-| 2026-12-02 | Dieser Fisch erzeugt 860 Volt 😱 | video | 120 | 126 | 0 | 0 | 0 | – | 3,9 s | 11 % |
+| 2026-12-02 | Dieser Fisch erzeugt 860 Volt 😱 | video | 120 | 126 | 0 | 0 | 0 | – | 4 s | 11 % |
 | 2026-12-02 | Das berühmte Gruppenzwang-Experiment zeigt ei | video | 125 | 140 | 0 | 0 | 0 | – | 7,8 s | 13 % |
 | 2026-12-02 | Ein Stück Zucker von diesem Stern wiegt so vi | video | 134 | 143 | 1 | 0 | 1 | – | 6,5 s | 18 % |
 | 2026-12-03 | Der Mond haut ab: jedes Jahr 3,8 cm weiter we | video | 106 | 118 | 2 | 0 | 0 | – | 8,6 s | 23 % |
 | 2026-12-03 | Auf der ISS geht die Sonne 16-mal am Tag auf  | video | 112 | 124 | 0 | 0 | 0 | – | 7,4 s | 25 % |
-| 2026-12-03 | Ein Schimpanse schlug Studierende im Gedächtn | video | 99 | 111 | 1 | 0 | 1 | – | 11,2 s | 13 % |
-| 2026-12-04 | Im All wird eine Flamme zur Kugel 🤯 | video | 139 | 151 | 0 | 0 | 0 | – | 8,8 s | 30 % |
+| 2026-12-03 | Ein Schimpanse schlug Studierende im Gedächtn | video | 99 | 113 | 1 | 0 | 1 | – | 12 s | 14 % |
+| 2026-12-04 | Im All wird eine Flamme zur Kugel 🤯 | video | 139 | 151 | 0 | 0 | 0 | – | 8,7 s | 29 % |
 | 2026-12-04 | Das Herz dieses Vogels schlägt 1.200 Mal pro  | video | 80 | 84 | 1 | 0 | 0 | – | 5,2 s | 15 % |
 | 2026-12-04 | Dieses Pferd konnte angeblich rechnen – die W | video | 123 | 131 | 0 | 0 | 0 | – | 10,2 s | 12 % |
 | 2026-12-05 | Dein Sonnenlicht ist 40.000 Jahre alt 🤯 | video | 109 | 121 | 0 | 0 | 0 | – | 9,4 s | 26 % |
@@ -181,11 +181,11 @@ Gesamtreichweite: 9.844 Konten, Median pro Post: 123.
 
 ## YouTube
 
-51 Videos, 20.340 Aufrufe gesamt (Stand: `node youtube.js statistik`).
+51 Videos, 21.933 Aufrufe gesamt (Stand: `node youtube.js statistik`).
 
 | Art | Videos | Aufrufe (Median) | Likes gesamt |
 |---|---|---|---|
-| Video-Short (echtes Video) | 42 | 538,5 | 134 |
+| Video-Short (echtes Video) | 42 | 639,5 | 143 |
 | Folien-Reel | 5 | 1 | 0 |
 | Kurz-Doku | 4 | 10,5 | 5 |
 
@@ -194,14 +194,14 @@ Gesamtreichweite: 9.844 Konten, Median pro Post: 123.
 | 7 Uhr | 5 | 54 |
 | 8 Uhr | 6 | 1 |
 | 12 Uhr | 7 | 182 |
-| 16 Uhr | 9 | 803 |
+| 16 Uhr | 9 | 848 |
 | 18 Uhr | 2 | 609 |
 | 19 Uhr | 8 | 301 |
-| 21 Uhr | 13 | 627 |
+| 21 Uhr | 14 | 645 |
 
 Top 5:
 - 2026-11-07-dino-blut (Video-Short (echtes Video)): 1410 Aufrufe, 9 Likes – https://youtube.com/shorts/QTh1Djisqq4
 - 2026-11-09-co2-atmen (Video-Short (echtes Video)): 1209 Aufrufe, 2 Likes – https://youtube.com/shorts/2ZNAge38YsE
 - 2026-10-29-feuersalamander (Video-Short (echtes Video)): 1200 Aufrufe, 9 Likes – https://youtube.com/shorts/VzJz3SaGiFs
 - 2026-11-06-satelliten-stau (Video-Short (echtes Video)): 1184 Aufrufe, 5 Likes – https://youtube.com/shorts/Bz6kea_1BZc
-- 2026-12-01-fangschreckenkrebs (Video-Short (echtes Video)): 995 Aufrufe, 14 Likes – https://youtube.com/shorts/3PNNqd12mGM
+- 2026-12-01-fangschreckenkrebs (Video-Short (echtes Video)): 997 Aufrufe, 14 Likes – https://youtube.com/shorts/3PNNqd12mGM

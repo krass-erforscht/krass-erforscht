@@ -41,6 +41,7 @@ deutschen Wissens-Shorts (siehe `data/strategie.md`, Abschnitt „Vorbilder“, 
 - **Überschrift emotional mit genau einem passenden Emoji** (😳🤯😱🌌), ca. 50–70 Zeichen, trotzdem wahr.
 - **Erster gesprochener Satz = Neugier-Frage oder stärkste Aussage**, Auflösung im Video; letzter Satz = leichte A-oder-B-Frage
   oder „Folge für mehr verrückte Fakten aus der Wissenschaft“ (das Wort „Wow“ nicht sprechen lassen – die Stimme sagt „Bau“).
+- **Mitmach-Format (Hype-Muster seit 07.12., Test „mitmachen“):** höchstens 1×/Tag ein Video, bei dem Zuschauer etwas tun oder wählen. Werkzeug für optische Nachbild-Tests: `python3 nachbild.py <config.json>` (Anleitung im Kopf der Datei; Stimme in zwei Teilen mit `stimme/sprechen.py`). Wissenschaftliche Erklärung immer aus seriöser Quelle (z. B. Illusions Index der Uni Glasgow).
 - Getestet wird nur noch **innerhalb** dieser Richtung (z. B. 25 vs. 45 s, Frage- vs. Listen-Titel, Thema), immer eine Sache pro Post.
 
 ## Format „Geschichte“ (vom Nutzer gewünscht, 2026-11-23) – 3–4 Mal pro Woche, sonst Fakten-Video

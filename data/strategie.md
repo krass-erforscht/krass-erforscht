@@ -33,6 +33,9 @@ YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18
 | Datum | Post | Länge IG | Zuschau-Anteil | Reichweite | Notiz |
 |---|---|---|---|---|---|
 | bis 06.12. | Ausgangswert (35–40 s) | 35–40 s | 11–29 % | ≈ 125 | |
+| 06.12. | Faultier (Fakten) | 38 s | 12 % (4,4 s) | 126 | letzter langer IG-Post |
+| 06.12. | Wasser-Tischtennis (Fakten) | 39 s | 18 % (7,2 s) | 123 | |
+| 06.12. | Eratosthenes (Geschichte) | 80 s | 17 % (13,5 s) | 111 | 1× gespeichert |
 
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
 
@@ -43,6 +46,11 @@ YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18
   Untertitel als einzelne große Wörter, Zahl im farbigen Kasten (wie bei uns).
   **Übernehmen ab 07.12. (Test „mitmachen“):** ein Post pro Tag mit Mitmach-Element aus seriöser Quelle – Wahrnehmungs-Test/optische Täuschung zum Selbstausprobieren,
   „Rate mal …“ mit Auflösung, oder Entscheidungsfrage mit zwei echten Fakten („Welches Tier würdest du …? A oder B“). Dazu Saisonthemen im Dezember.
+
+- **07.12.** (176 Shorts): Bild bestätigt – 0–20 s Median **890** Aufrufe/h, 36–60 s nur 86. Mitmach-Test „Hat's bei dir geklappt?“ jetzt 291.000 Aufrufe (8.470/h, Platz 1);
+  neu oben: „Tiere, die bald aussterben werden“ (18 s, Schweinswal mit „10 übrig“-Zähler). Tiere stecken in 6 der Top-25-Titel, Zahlen im Titel kaum (4 %).
+  **Heute übernommen:** (1) eigener Mitmach-Test „Nachbild“ (Uni Glasgow, Illusions Index) mit Countdown und „Hat's geklappt?“, (2) Tier + Saison: Rotkehlchen,
+  (3) Geschichte „Schüler gegen alle“ (Mpemba) – Muster wie „Dieser Schüler hat alle ausgetrickst“ (Platz 14).
 
 ## Was Instagram laut Fachseiten 2026 belohnt (Montags-Recherche)
 - 2026-11-16: Keine bestätigte Änderung im November. Mosseri nennt für 2026 „Originalität“ als Ranking-Ziel; Aggregatoren (nur fremde Clips) werden abgewertet, Wasserzeichen anderer Apps schaden. → Unsere erzählten, selbst geschnittenen Videos passen; keine fremden Wasserzeichen.
