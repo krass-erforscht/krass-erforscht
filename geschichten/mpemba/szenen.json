@@ -1,42 +1,388 @@
-{"titel": "Alle lachten den Schüler aus – dann prüfte es ein Professor 😳", "post": "2026-12-07-mpemba", "thema": "hell",
+{
+ "titel": "Alle lachten den Schüler aus – dann prüfte es ein Professor 😳",
+ "post": "2026-12-07-mpemba",
+ "thema": "hell",
  "hook": "Heißes Wasser friert\nschneller als kaltes?",
  "quelle": "Monwhea Jeng: Hot water can freeze faster than cold?!? (American Journal of Physics 74, 2006; arXiv physics/0512262); Mpemba & Osborne: Cool? (Physics Education 4, 1969); Physics World: More on 'Mpemba's physics' (2010)",
- "musik": "music/files/incompetech-Kevin_MacLeod-Hyperfun.mp3", "musikNachweis": "Musik: „Hyperfun“ von Kevin MacLeod (incompetech), CC BY 4.0", "musikLautstaerke": 0.07,
+ "musik": "music/files/incompetech-Kevin_MacLeod-Hyperfun.mp3",
+ "musikNachweis": "Musik: „Hyperfun“ von Kevin MacLeod (incompetech), CC BY 4.0",
+ "musikLautstaerke": 0.07,
  "szenen": [
-  {"ab": 0, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Heißes Wasser friert\nschneller als kaltes?", "gr": 62, "farbe": [240, 140, 60]},
-     {"typ": "becher", "x": 330, "y": 1150, "s": 1.3, "heiss": true, "temp": "heiß"}, {"typ": "becher", "x": 750, "y": 1150, "s": 1.3, "temp": "kalt"},
-     {"typ": "text", "x": 540, "y": 1310, "t": "HAHA!", "gr": 70, "farbe": [230, 80, 80], "rein": 0.6}]},
-  {"ab": 1, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Tansania, 1963", "gr": 86, "farbe": [240, 140, 60]},
-     {"typ": "figur", "name": "person", "x": 330, "y": 1480, "h": 620, "spricht": false, "gesicht": "froh"}, {"typ": "becher", "x": 760, "y": 1300, "s": 1.2, "heiss": true}]},
-  {"ab": 2, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Erst abkühlen lassen!", "gr": 68, "farbe": [90, 170, 235]},
-     {"typ": "becher", "x": 540, "y": 1150, "s": 1.6, "heiss": true, "temp": "heiß"}, {"typ": "uhr", "x": 540, "y": 650, "s": 1.0, "von": 0, "bis": 30}]},
-  {"ab": 3, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Kaum Platz …", "gr": 86, "farbe": [240, 140, 60]},
-     {"typ": "kuehlschrank", "x": 540, "y": 1450, "s": 1.25, "offen": true, "eng": true, "inhalt": [{"dx": 110, "heiss": true, "s": 0.65}]}]},
-  {"ab": 4, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Zuerst gefroren!", "gr": 80, "farbe": [90, 170, 235]},
-     {"typ": "becher", "x": 330, "y": 1150, "s": 1.3, "heiss": true, "temp": "war heiß", "frieren": [0.15, 0.6]}, {"typ": "becher", "x": 750, "y": 1150, "s": 1.3, "temp": "war kalt"},
-     {"typ": "haken", "x": 330, "y": 780, "s": 1.2, "rein": 0.6}]},
-  {"ab": 5, "els": [{"typ": "text", "x": 540, "y": 330, "t": "„Mpembas Physik“", "gr": 80, "farbe": [230, 80, 80]},
-     {"typ": "figur", "name": "zeigend", "x": 600, "y": 1480, "h": 720, "spricht": true}]},
-  {"ab": 6, "els": [{"typ": "text", "x": 540, "y": 330, "t": "HAHA!", "gr": 120, "farbe": [230, 80, 80]},
-     {"typ": "gruppe", "x": 540, "y": 900, "s": 1.6, "n": 14, "farbe": [90, 170, 235]},
-     {"typ": "figur", "name": "person", "x": 540, "y": 1480, "h": 430, "gesicht": "traurig"}]},
-  {"ab": 7, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Eigene Versuche", "gr": 80, "farbe": [240, 140, 60]},
-     {"typ": "figur", "name": "person", "x": 270, "y": 1480, "h": 600, "gesicht": "neutral"},
-     {"typ": "becher", "x": 620, "y": 1150, "s": 1.0, "heiss": true, "name": "Wasser"}, {"typ": "becher", "x": 880, "y": 1150, "s": 1.0, "heiss": true, "name": "Milch"},
-     {"typ": "thermometer", "x": 760, "y": 690, "s": 0.9, "von": 90, "bis": -5}]},
-  {"ab": 8, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Besuch vom Professor", "gr": 60, "farbe": [240, 140, 60]},
-     {"typ": "figur", "name": "forscher", "x": 330, "y": 1480, "h": 700, "gesicht": "froh"}, {"typ": "figur", "name": "person", "x": 780, "y": 1480, "h": 600, "spiegeln": true, "spricht": true}]},
-  {"ab": 9, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Warum?", "gr": 110, "farbe": [240, 140, 60]},
-     {"typ": "becher", "x": 330, "y": 1150, "s": 1.3, "heiss": true, "temp": "100 °C"}, {"typ": "becher", "x": 750, "y": 1150, "s": 1.3, "temp": "35 °C"},
-     {"typ": "frage", "x": 540, "y": 700, "s": 0.9}]},
-  {"ab": 10, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Test im Labor", "gr": 80, "farbe": [240, 140, 60]},
-     {"typ": "becher", "x": 330, "y": 1150, "s": 1.3, "heiss": true, "temp": "100 °C", "frieren": [0.45, 0.8]}, {"typ": "becher", "x": 750, "y": 1150, "s": 1.3, "temp": "35 °C"},
-     {"typ": "haken", "x": 330, "y": 760, "s": 1.2, "rein": 0.8}]},
-  {"ab": 11, "els": [{"typ": "text", "x": 540, "y": 520, "t": "1969", "gr": 160, "farbe": [240, 140, 60]},
-     {"typ": "text", "x": 540, "y": 900, "t": "Mpemba & Osborne:\n„Cool?“", "gr": 72, "farbe": [38, 38, 44], "rein": 0.3}]},
-  {"ab": 12, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Bis heute umstritten", "gr": 70, "farbe": [230, 80, 80]},
-     {"typ": "figur", "name": "forscherin", "x": 300, "y": 1480, "h": 650, "gesicht": "staunen"}, {"typ": "figur", "name": "forscher", "x": 780, "y": 1480, "h": 680, "spiegeln": true, "spricht": true},
-     {"typ": "frage", "x": 540, "y": 650, "s": 0.6}]},
-  {"ab": 13, "els": [{"typ": "text", "x": 540, "y": 330, "t": "Und du?", "gr": 110, "farbe": [240, 140, 60]},
-     {"typ": "figur", "name": "entspannt", "x": 540, "y": 1480, "h": 760, "gesicht": "staunen"}]}
- ]}
+  {
+   "ab": 0,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Heißes Wasser friert\nschneller als kaltes?",
+     "gr": 62,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "becher",
+     "x": 330,
+     "y": 1150,
+     "s": 1.3,
+     "heiss": true,
+     "temp": "heiß"
+    },
+    {
+     "typ": "becher",
+     "x": 750,
+     "y": 1150,
+     "s": 1.3,
+     "temp": "kalt"
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 1310,
+     "t": "HAHA!",
+     "gr": 70,
+     "farbe": [
+      230,
+      80,
+      80
+     ],
+     "rein": 0.6
+    }
+   ]
+  },
+  {
+   "ab": 1,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Tansania, 1963",
+     "gr": 86,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 330,
+     "y": 1480,
+     "h": 620,
+     "spricht": false,
+     "gesicht": "froh"
+    },
+    {
+     "typ": "becher",
+     "x": 760,
+     "y": 1300,
+     "s": 1.2,
+     "heiss": true
+    }
+   ]
+  },
+  {
+   "ab": 2,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Kaum Platz …",
+     "gr": 86,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "kuehlschrank",
+     "x": 540,
+     "y": 1450,
+     "s": 1.25,
+     "offen": true,
+     "eng": true,
+     "inhalt": []
+    }
+   ]
+  },
+  {
+   "ab": 3,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Heiß hinein!",
+     "gr": 86,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "kuehlschrank",
+     "x": 540,
+     "y": 1450,
+     "s": 1.25,
+     "offen": true,
+     "eng": true,
+     "inhalt": [
+      {
+       "dx": 110,
+       "heiss": true,
+       "s": 0.65
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ab": 4,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Zuerst gefroren!",
+     "gr": 80,
+     "farbe": [
+      90,
+      170,
+      235
+     ]
+    },
+    {
+     "typ": "becher",
+     "x": 330,
+     "y": 1150,
+     "s": 1.3,
+     "heiss": true,
+     "temp": "war heiß",
+     "frieren": [
+      0.15,
+      0.6
+     ]
+    },
+    {
+     "typ": "becher",
+     "x": 750,
+     "y": 1150,
+     "s": 1.3,
+     "temp": "war kalt"
+    },
+    {
+     "typ": "haken",
+     "x": 330,
+     "y": 780,
+     "s": 1.2,
+     "rein": 0.6
+    }
+   ]
+  },
+  {
+   "ab": 5,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "„Mpembas Physik“",
+     "gr": 80,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "zeigend",
+     "x": 600,
+     "y": 1480,
+     "h": 720,
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 6,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Eigene Versuche",
+     "gr": 70,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 330,
+     "y": 1480,
+     "h": 700,
+     "gesicht": "froh"
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 780,
+     "y": 1480,
+     "h": 600,
+     "spiegeln": true,
+     "spricht": true
+    }
+   ]
+  },
+  {
+   "ab": 7,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Test im Labor",
+     "gr": 80,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "becher",
+     "x": 330,
+     "y": 1150,
+     "s": 1.3,
+     "heiss": true,
+     "temp": "heiß",
+     "frieren": [
+      0.45,
+      0.8
+     ]
+    },
+    {
+     "typ": "becher",
+     "x": 750,
+     "y": 1150,
+     "s": 1.3,
+     "temp": "kalt"
+    },
+    {
+     "typ": "haken",
+     "x": 330,
+     "y": 760,
+     "s": 1.2,
+     "rein": 0.8
+    }
+   ]
+  },
+  {
+   "ab": 8,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 520,
+     "t": "1969",
+     "gr": 160,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 900,
+     "t": "Mpemba & Osborne:\n„Cool?“",
+     "gr": 72,
+     "farbe": [
+      38,
+      38,
+      44
+     ],
+     "rein": 0.3
+    }
+   ]
+  },
+  {
+   "ab": 9,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Bis heute ein Rätsel",
+     "gr": 70,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "forscherin",
+     "x": 300,
+     "y": 1480,
+     "h": 650,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 780,
+     "y": 1480,
+     "h": 680,
+     "spiegeln": true,
+     "spricht": true
+    },
+    {
+     "typ": "frage",
+     "x": 540,
+     "y": 650,
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "ab": 10,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Und du?",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 540,
+     "y": 1480,
+     "h": 760,
+     "gesicht": "staunen"
+    }
+   ]
+  }
+ ]
+}
