@@ -103,10 +103,14 @@ open(os.path.join(tmp, 'liste.txt'), 'w').write('\n'.join(lst))
 a1 = f"[0:a]atempo={TEMPO},adelay={int(lead*1000)}|{int(lead*1000)}[a1]"
 a2 = f"[1:a]atempo={TEMPO},adelay={int(T*1000)}|{int(T*1000)}[a2]"
 ziel = os.path.join(out, 'video-reel.mp4')
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', cfg['teil1'], '-i', cfg['teil2'], '-f', 'concat', '-safe', '0', '-i', os.path.join(tmp, 'liste.txt'),
+mix, stumm = os.path.join(tmp, 'ton.wav'), os.path.join(tmp, 'bild.mp4')
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', cfg['teil1'], '-i', cfg['teil2'],
                 '-filter_complex', f"{a1};{a2};[a1][a2]amix=inputs=2:duration=longest:normalize=0,apad[a]",
-                '-map', '2:v', '-map', '[a]', '-t', f'{total:.2f}', '-r', str(FPS), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20',
-                '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', ziel], check=True)
+                '-map', '[a]', '-t', f'{total:.2f}', '-ar', '44100', mix], check=True)
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', os.path.join(tmp, 'liste.txt'),
+                '-t', f'{total:.2f}', '-r', str(FPS), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20', stumm], check=True)
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', stumm, '-i', mix, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+                '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', ziel], check=True)
 subprocess.run(['cp', ziel, os.path.join(out, 'video-short.mp4')], check=True)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', ziel, '-vf', f'fps=1/{max(1, total/12):.2f},scale=270:-1,tile=6x2', '-frames:v', '1', os.path.join(out, 'bogen.jpg')], check=True)
 print(f'Nachbild-Video: {ziel} ({total:.1f} s, Umschalten bei {T} s, Original ab {grau_ende:.1f} s)')

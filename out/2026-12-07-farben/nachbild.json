@@ -1,0 +1,28 @@
+{
+ "bild": "images/2026-12-07-farben.jpg",
+ "out": "out/2026-12-07-farben",
+ "starren": 20,
+ "punkt": [
+  0.5,
+  0.42
+ ],
+ "fokus": [
+  0.5,
+  0.45
+ ],
+ "teil1": "out/2026-12-07-farben/teil1.wav",
+ "teil2": "out/2026-12-07-farben/teil2.wav",
+ "grau_saetze": 2,
+ "untertitel1": [
+  "Mach mit: Schau zwanzig Sekunden lang nur auf den schwarzen Punkt.",
+  "Nicht wegschauen, auch wenn die Farben seltsam aussehen.",
+  "Die Farb-Sehzellen in deinem Auge werden dabei langsam müde."
+ ],
+ "untertitel2": [
+  "Jetzt! Siehst du den Papagei plötzlich in Farbe?",
+  "Dabei ist dieses Bild komplett schwarz-weiß.",
+  "Laut Uni Glasgow liegt das vor allem an den ermüdeten Sehzellen, sie melden kurz die Gegenfarben.",
+  "Hat es bei dir geklappt? Ja oder nein?"
+ ],
+ "nachweis": "Foto: Cricket Raspet, CC BY 4.0 – Farben verändert"
+}
