@@ -806,5 +806,15 @@
     "publishedAt": "2026-12-07T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-07T11:20:56.012Z"
+  },
+  {
+    "id": "2026-12-07-farben",
+    "type": "short",
+    "videoId": "3DAqUDce8EI",
+    "privacy": "private",
+    "publishAt": "2026-12-07T20:00:00.000Z",
+    "publishedAt": "2026-12-07T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-07T17:35:36.124Z"
   }
 ]

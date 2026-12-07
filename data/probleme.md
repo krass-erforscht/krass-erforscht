@@ -25,3 +25,4 @@ Außerdem: slot.js sprang nachmittags von „abends“ auf „morgens“ (neue S
 Die geplante Aufgabe „spät“ (20:45) wurde erst am 23.11. um 07:46 zugestellt. Knallkrebs daher nicht gepostet, auf 23.11. verschoben.
 
 - 2026-12-06: Drei Stimmaufnahmen gleichzeitig sprengten den Speicher (eine wurde abgebrochen). Höchstens zwei sprechen.py-Läufe parallel starten.
+- 2026-12-07: youtube.js baute beim Hochladen das fertige Mitmach-Video (nachbild.py) mit video-reel.js neu (Stimme neu aufgenommen, falscher Musiknachweis). Behoben: Posts mit "art": "mitmachen" werden nicht neu gebaut.

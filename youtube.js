@@ -174,7 +174,7 @@ async function uploadPost(token, post, types, done, maxPerDay) {
     if (done.some(d => d.id === post.id && d.type === u.type && !d.deleted)) { console.log(`${post.id} (${u.type}): schon hochgeladen`); continue; }
     const when = nextFreeTime(done, maxPerDay);
     // Ältere Video-Reels haben Text im unteren Drittel, wo YouTube Titel und Buttons darüberlegt → vorher im neuen Layout bauen
-    if (u.type === 'short' && when) {
+    if (u.type === 'short' && when && post.art !== 'mitmachen') {   // Mitmach-Videos (nachbild.py) sind schon fertig gebaut
       const lay = `out/${post.id}/video-layout.json`;
       if (!fs.existsSync(lay) || JSON.parse(fs.readFileSync(lay)).version < 3) {
         require('child_process').execFileSync('node', ['video-reel.js', `posts/${post.id}.json`], { stdio: ['ignore', 'ignore', 'inherit'] });
