@@ -41,3 +41,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-07: Neues Skript `nischen.js` (Nischen-Radar: was schaffen kleine Kanäle je Themen-Nische?) – Grundlage für die Frage, ob ein anderes Account-Konzept besser wäre.
 - 2026-12-08: Reels bildschirmfüllend (Test „vollbild“, `video.vollbild`, Ausschnitt `video.fokus`), Farb-Emojis in Überschriften repariert (vorher kaputtes Zeichen), find-video.js lädt 1080p/720p statt 480p, clips.js baut in 1920×1080.
 - 2026-12-08: find-image.js/find-video.js fragen Wikimedia Commons in zwei kleinen Schritten ab (Suche, dann Bildinfos) – die kombinierte Abfrage wurde dauerhaft mit „zu viele Anfragen“ (429) abgelehnt.
+- 2026-12-08: `geschichte.py`: neue Bausteine Ratte (mit Etikett, Laufen, Anstupsen) und Labyrinth.
