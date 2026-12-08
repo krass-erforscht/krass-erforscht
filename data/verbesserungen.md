@@ -43,3 +43,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-08: find-image.js/find-video.js fragen Wikimedia Commons in zwei kleinen Schritten ab (Suche, dann Bildinfos) – die kombinierte Abfrage wurde dauerhaft mit „zu viele Anfragen“ (429) abgelehnt.
 - 2026-12-08: `geschichte.py`: neue Bausteine Ratte (mit Etikett, Laufen, Anstupsen) und Labyrinth.
 - 2026-12-08: clips.js mit begrenzter Bitrate (crf 23, max. 6 Mbit/s) – 1080p-Clips wurden sonst über 60 MB groß (GitHub-Warnung).
+- 2026-12-08: Serie „Krasse Rekorde“ für YouTube (`serie` im Post → Titel „… | Krasse Rekorde Teil N“, Hinweis auf den nächsten Teil am Anfang der Beschreibung).

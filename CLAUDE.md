@@ -42,6 +42,10 @@ deutschen Wissens-Shorts (siehe `data/strategie.md`, Abschnitt „Vorbilder“, 
 - **Erster gesprochener Satz = Neugier-Frage oder stärkste Aussage**, Auflösung im Video; letzter Satz = leichte A-oder-B-Frage
   oder „Folge für mehr verrückte Fakten aus der Wissenschaft“ (das Wort „Wow“ nicht sprechen lassen – die Stimme sagt „Bau“).
 - **Mitmach-Format (Hype-Muster seit 07.12., Test „mitmachen“):** höchstens 1×/Tag ein Video, bei dem Zuschauer etwas tun oder wählen. Werkzeug für optische Nachbild-Tests: `python3 nachbild.py <config.json>` (Anleitung im Kopf der Datei; Stimme in zwei Teilen mit `stimme/sprechen.py`). Wissenschaftliche Erklärung immer aus seriöser Quelle (z. B. Illusions Index der Uni Glasgow).
+- **Serie „Krasse Rekorde“ (seit 08.12., Wunsch des Nutzers: mehr Abos):** Fakten-Videos mit Superlativ/Rekord bekommen `"serie": {"name": "Krasse Rekorde", "teil": N}`
+  (fortlaufend, nächste Nummer in `data/strategie.md` → Ideen-Warteschlange). Letzter Satz: „… Teil N+1 kommt morgen, abonnier, damit du ihn nicht verpasst.“ `youtube.js` setzt Titel und Beschreibung automatisch.
+- **Spannend von vorne bis hinten (Nutzer, 08.12.):** jede Szene höchstens 3–4 s (`clips.js` mit kurzen Ausschnitten), in jedem Satz eine neue Zahl oder Wendung,
+  kein Satz ohne neues Bild, Spannung bis zum Schluss halten (die stärkste Zahl nicht vor Satz 3 verraten, wenn möglich „Platz 1“ zuletzt).
 - Getestet wird nur noch **innerhalb** dieser Richtung (z. B. 25 vs. 45 s, Frage- vs. Listen-Titel, Thema), immer eine Sache pro Post.
 
 ## Format „Geschichte“ (vom Nutzer gewünscht, 2026-11-23) – 3–4 Mal pro Woche, sonst Fakten-Video

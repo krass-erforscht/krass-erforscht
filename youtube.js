@@ -91,7 +91,9 @@ function shortDescription(post, { musicFile, withVideo }) {
   const music = fs.existsSync(musicFile) ? JSON.parse(fs.readFileSync(musicFile)).credit : '';
   const body = post.caption.replace(/\n#[^\n]*$/s, '').replace(/\n*💬[^\n]*QUELLE[^\n]*/g, '').trim();   // Auf YouTube gibt es keine DMs
   const video = withVideo && post.video && !(post.caption || '').includes(post.video.credit) ? `${post.video.symbolisch ? 'Symbolvideo' : 'Video'}: ${post.video.credit} (${post.video.license})` : '';
-  return [body, [video, music].filter(Boolean).join('\n'), ABO, hashtags(post, ['#Shorts'])].filter(Boolean).join('\n\n');
+  // Serie (Test „serie“ ab 08.12.): Hinweis auf den nächsten Teil – ein Grund zum Abonnieren
+  const serie = post.serie ? `📺 ${post.serie.name} – Teil ${post.serie.teil}. Teil ${post.serie.teil + 1} kommt als Nächstes: abonnier, damit du ihn nicht verpasst!` : '';
+  return [serie, body, [video, music].filter(Boolean).join('\n'), ABO, hashtags(post, ['#Shorts'])].filter(Boolean).join('\n\n');
 }
 
 
@@ -161,7 +163,7 @@ function uploadsFor(post) {
   const out = [];
   const shortFile = fs.existsSync(`out/${post.id}/video-short.mp4`) ? `out/${post.id}/video-short.mp4` : `out/${post.id}/video-reel.mp4`;
   if (fs.existsSync(shortFile)) out.push({ type: 'short', file: shortFile,
-    title: plain(post.video?.headline || post.slides[0].title), description: shortDescription(post, { musicFile: `out/${post.id}/video-music.json`, withVideo: true }) });
+    title: plain(post.video?.headline || post.slides[0].title) + (post.serie ? ` | ${post.serie.name} Teil ${post.serie.teil}` : ''), description: shortDescription(post, { musicFile: `out/${post.id}/video-music.json`, withVideo: true }) });
   if (fs.existsSync(`out/${post.id}/reel.mp4`)) out.push({ type: 'reel', file: `out/${post.id}/reel.mp4`,
     title: plain(post.slides[0].title), description: shortDescription(post, { musicFile: `out/${post.id}/music.json`, withVideo: false }) });
   // Gleiche Titel vermeiden, wenn beide Reels dieselbe Überschrift hätten
