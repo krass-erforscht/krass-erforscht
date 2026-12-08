@@ -11,9 +11,10 @@ const mark = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</span>')
 const CROPS = ['30% center', '75% center', '50% 25%', '15% 70%', '85% 40%', '50% 80%', '40% 50%'];
 
 const css = `
+@font-face{font-family:"Emoji";src:local("Noto Color Emoji");unicode-range:U+1F000-1FAFF,U+2600-27BF,U+2B50,U+FE0F}
 *{box-sizing:border-box}
 html,body{margin:0;width:1080px;height:1350px}
-body{font-family:"DejaVu Sans",Arial,sans-serif;color:#141a2e}
+body{font-family:"Emoji","DejaVu Sans",Arial,sans-serif;color:#141a2e}
 .slide{position:relative;width:1080px;height:1350px;padding:100px 97px 150px;display:flex;flex-direction:column;justify-content:center;gap:44px;
  background-color:#f7f9fc;background-image:linear-gradient(rgba(27,44,193,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(27,44,193,.09) 2px,transparent 2px);background-size:65px 65px}
 .meta{position:absolute;top:54px;left:97px;right:97px;display:flex;justify-content:space-between;font-family:"DejaVu Sans Mono",monospace;font-size:32px;letter-spacing:.08em;text-transform:uppercase;color:#1b2cc1}

@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-07T06:46:30.756Z",
+  "aktualisiert": "2026-12-08T06:14:45.406Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -17,16 +17,9 @@
     },
     {
       "gruppe": "thema:geschichte",
-      "posts": 2,
-      "punkte": 3.13,
-      "reichweite": 2046,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:koerper",
-      "posts": 2,
-      "punkte": 2.38,
-      "reichweite": 106,
+      "posts": 3,
+      "punkte": 2.41,
+      "reichweite": 1398,
       "follower": 0
     },
     {
@@ -59,9 +52,16 @@
     },
     {
       "gruppe": "uhrzeit:20",
-      "posts": 12,
-      "punkte": 1.81,
-      "reichweite": 203,
+      "posts": 13,
+      "punkte": 1.75,
+      "reichweite": 196,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:koerper",
+      "posts": 3,
+      "punkte": 1.58,
+      "reichweite": 104,
       "follower": 0
     },
     {
@@ -73,9 +73,9 @@
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 32,
-      "punkte": 1.27,
-      "reichweite": 274,
+      "posts": 34,
+      "punkte": 1.23,
+      "reichweite": 264,
       "follower": 0
     },
     {
@@ -86,17 +86,10 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:18",
-      "posts": 10,
-      "punkte": 1.16,
-      "reichweite": 115,
-      "follower": 0
-    },
-    {
       "gruppe": "format:video",
-      "posts": 38,
-      "punkte": 1.15,
-      "reichweite": 257,
+      "posts": 40,
+      "punkte": 1.12,
+      "reichweite": 250,
       "follower": 0
     },
     {
@@ -104,6 +97,13 @@
       "posts": 13,
       "punkte": 1.08,
       "reichweite": 140,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:18",
+      "posts": 11,
+      "punkte": 1.06,
+      "reichweite": 114,
       "follower": 0
     },
     {

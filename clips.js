@@ -12,8 +12,8 @@ const parts = items.map((it, i) => {
   const p = path.join(tmp, `p${i}.mp4`);
   const img = /\.(jpe?g|png)$/i.test(file);
   const vf = img
-    ? `scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,zoompan=z='min(zoom+0.0008,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.ceil(dur * 30)}:s=1280x720:fps=30,setsar=1,format=yuv420p`
-    : 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1,format=yuv420p';
+    ? `scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,zoompan=z='min(zoom+0.0008,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.ceil(dur * 30)}:s=1920x1080:fps=30,setsar=1,format=yuv420p`
+    : 'scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1,format=yuv420p';
   execFileSync('ffmpeg', ['-y', '-v', 'error', ...(img ? [] : ['-ss', start]), '-t', dur, ...(img ? ['-i', file] : ['-stream_loop', '-1', '-i', file]),
     '-t', dur, '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '19', '-r', '30', p]);
   return p;

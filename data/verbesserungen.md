@@ -39,3 +39,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-07: Neues Werkzeug `nachbild.py`: baut Mitmach-Videos „Starre auf den Punkt“ (Farb-Negativ mit Countdown → Schwarz-Weiß → Original) aus einem frei lizenzierten Foto und zwei Sprachteilen – erstes eigenes Hype-Format (Test „mitmachen“).
 - 2026-12-07: `geschichte.py` um Kühlschrank, Schale (mit Dampf und Gefrieren) und Thermometer erweitert; `youtube.js` setzt den Videonachweis nicht doppelt.
 - 2026-12-07: Neues Skript `nischen.js` (Nischen-Radar: was schaffen kleine Kanäle je Themen-Nische?) – Grundlage für die Frage, ob ein anderes Account-Konzept besser wäre.
+- 2026-12-08: Reels bildschirmfüllend (Test „vollbild“, `video.vollbild`, Ausschnitt `video.fokus`), Farb-Emojis in Überschriften repariert (vorher kaputtes Zeichen), find-video.js lädt 1080p/720p statt 480p, clips.js baut in 1920×1080.

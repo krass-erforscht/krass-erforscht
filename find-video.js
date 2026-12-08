@@ -64,7 +64,9 @@ async function commons(q, max) {
     const lic = m.LicenseShortName?.value || '';
     if (!vi || !FREE_TEXT.test(lic)) continue;
     // Eine mittlere Umwandlung laden statt des oft riesigen Originals
-    const d = (vi.derivatives || []).find(d => /720p|480p/.test(d.transcodekey || '')) || { src: vi.url };
+    // Seit 08.12. möglichst 1080p/720p: Instagram-Reels werden bildschirmfüllend zugeschnitten (Test „vollbild“), 480p wird dabei unscharf
+    const der = vi.derivatives || [];
+    const d = ['1080p', '720p', '480p'].map(q => der.find(x => (x.transcodekey || '').startsWith(q))).find(Boolean) || { src: vi.url };
     const artist = (m.Artist?.value || 'Unbekannt').replace(/<[^>]+>/g, '').trim().slice(0, 60);
     out.push({ url: d.src, title: p.title, credit: `${artist} / Wikimedia Commons`, license: lic, page: vi.descriptionurl });
   }

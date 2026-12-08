@@ -23,8 +23,10 @@ const LAYOUTS = {
   '45': { W: 1080, H: 1350, head: [40, 300], caption: [930, 1230], headSize: 64, capSize: 48 },
 };
 
-const css = (L) => `*{box-sizing:border-box}html,body{margin:0;width:${L.W}px;height:${L.H}px;background:transparent;font-family:"DejaVu Sans",Arial,sans-serif}
-.head{position:absolute;left:0;right:0;top:${L.head[0]}px;height:${L.head[1] - L.head[0]}px;background:rgba(10,14,40,.92);display:flex;align-items:center;padding:0 64px}
+const css = (L) => `@font-face{font-family:"Emoji";src:local("Noto Color Emoji");unicode-range:U+1F000-1FAFF,U+2600-27BF,U+2B50,U+FE0F}
+*{box-sizing:border-box}html,body{margin:0;width:${L.W}px;height:${L.H}px;background:transparent;font-family:"Emoji","DejaVu Sans",Arial,sans-serif}
+.head{position:absolute;left:0;right:0;top:${L.head[0]}px;height:${L.head[1] - L.head[0]}px;background:${L.fill ? 'linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))' : 'rgba(10,14,40,.92)'};display:flex;align-items:center;padding:0 64px}
+${L.fill ? '.head h1{text-shadow:0 3px 14px rgba(0,0,0,.9),0 0 3px #000}' : ''}
 .head h1{margin:0;color:#fff;font-size:${L.headSize}px;line-height:1.08;font-weight:800;letter-spacing:-.01em}
 .hl{color:#ffe14d}
 .cap{position:absolute;left:64px;right:${L.padRight || 64}px;top:${L.caption[0]}px;height:${L.caption[1] - L.caption[0]}px;display:flex;align-items:center}
@@ -54,7 +56,8 @@ async function overlays(page, L, post, captions, tmp, tag) {
 }
 
 // Das Video so groß wie möglich zwischen Überschrift und Fakten setzen, ohne dass sich beides überdeckt
-function placement(L, file) {
+function placement(L, file, fokus = 0.5) {
+  if (L.fill) return { fill: true, fokus };
   const [w, h] = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', file])
     .toString().trim().split(',').map(Number);
   const top = L.head[1] + 20, room = L.caption[0] - 20 - top;
@@ -66,7 +69,7 @@ function placement(L, file) {
 
 function render(L, post, captions, music, tmp, tag, out, voice) {
   const v = post.video;
-  const p = placement(L, v.file);
+  const p = placement(L, v.file, v.fokus ?? 0.5);
   const dur = v.duration;
   const per = dur / captions.length;
   // Mit Sprecherstimme: Fakten genau dann einblenden, wenn der passende Satz gesprochen wird
@@ -81,9 +84,10 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   // Hintergrund: dasselbe Video vergrößert und unscharf; davor das Video in voller Breite
   const f = [
     `[0:v]fps=${FPS},split[a][b]`,
-    `[a]scale=${L.W}:${L.H}:force_original_aspect_ratio=increase,crop=${L.W}:${L.H},boxblur=30:3,eq=brightness=-0.15[bg]`,
-    `[b]scale=${p.fw}:${p.fh}[fg]`,
-    `[bg][fg]overlay=${p.x}:${p.y}[base]`,
+    ...(p.fill ? [`[a]scale=${L.W}:${L.H}:force_original_aspect_ratio=increase,crop=${L.W}:${L.H}:(in_w-${L.W})*${p.fokus}:(in_h-${L.H})/2[base]`, `[b]nullsink`]
+      : [`[a]scale=${L.W}:${L.H}:force_original_aspect_ratio=increase,crop=${L.W}:${L.H},boxblur=30:3,eq=brightness=-0.15[bg]`,
+        `[b]scale=${p.fw}:${p.fh}[fg]`,
+        `[bg][fg]overlay=${p.x}:${p.y}[base]`]),
     `[base][1:v]overlay=0:0[o0]`,
   ];
   let last = 'o0';
@@ -162,6 +166,8 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   const page = await browser.newPage();
   // Untertitel zur Stimme größer und mittig, damit man sie auch ohne Ton gut mitlesen kann
   if (voice) { LAYOUTS.reel.capSize = 80; LAYOUTS.short.capSize = 78; LAYOUTS['45'].capSize = 62; LAYOUTS.reel.center = LAYOUTS.short.center = LAYOUTS['45'].center = true; }
+  // Test „vollbild“ (ab 08.12.): Instagram-Reel bildschirmfüllend wie die Hype-Videos statt kleinem Video vor unscharfem Hintergrund
+  if (post.video.vollbild) Object.assign(LAYOUTS.reel, { fill: true, head: [110, 400], caption: [1180, 1500] });
   for (const [tag, L] of Object.entries(LAYOUTS)) await overlays(page, L, post, captions, tmp, tag);
   await browser.close();
 
