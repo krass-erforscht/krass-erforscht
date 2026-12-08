@@ -4,3 +4,4 @@ Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <da
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 
 
+- posts/2026-12-08-gesichter.json (Psychologie, kurz 4 + vollbild → IG 22 s; danach `node youtube.js reels`) – fertig
