@@ -18,7 +18,7 @@ const parts = items.map((it, i) => {
     ? `scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},zoompan=z='min(zoom+0.0008,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.ceil(dur * 30)}:s=${W}x${H}:fps=30,setsar=1,format=yuv420p`
     : `scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=30,setsar=1,format=yuv420p`;
   execFileSync('ffmpeg', ['-y', '-v', 'error', ...(img ? [] : ['-ss', start]), '-t', dur, ...(img ? ['-i', file] : ['-stream_loop', '-1', '-i', file]),
-    '-t', dur, '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '19', '-r', '30', p]);
+    '-t', dur, '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '23', '-maxrate', '6M', '-bufsize', '12M', '-r', '30', p]);
   return p;
 });
 fs.writeFileSync(path.join(tmp, 'list.txt'), parts.map(p => `file '${p}'`).join('\n'));
