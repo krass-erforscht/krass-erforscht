@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-09-kalt",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "art": "ranking",
+ "test": "yt-kurz",
+ "source": {
+  "name": "NASA: The Coolest Experiment in the Universe (Cold Atom Lab, 2018); ESA: Coldest place in the Universe? (Bumerangnebel, 2003); NASA Science: Hermite Crater (LRO/Diviner)",
+  "url": "https://www.nasa.gov/missions/station/iss-research/cold-atom-laboratory/the-coolest-experiment-in-the-universe"
+ },
+ "image": {
+  "file": "images/2026-12-09-kalt.jpg",
+  "credit": "NASA/JPL-Caltech",
+  "short": "Video: NASA (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Cold_Atom_Lab-_The_Coolest_Experiment_in_the_Universe.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-09-kalt.mp4",
+  "start": 0,
+  "duration": 30,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Videos: NASA/JPL-Caltech („NASA’s Cold Atom Lab: The Coolest Experiment in the Universe“), NASA/GSFC („LRO Peers into Permanent Shadows“) – gemeinfrei; Bild: ESA/Hubble & NASA (Bumerangnebel, CC BY 4.0)",
+  "short": "NASA (gemeinfrei), ESA/Hubble (CC BY 4.0)",
+  "license": "Public domain / CC BY 4.0",
+  "page": "https://esahubble.org/images/heic0301a/",
+  "symbolisch": false,
+  "headline": "Die **3 kältesten Orte**, die wir kennen 🥶",
+  "captions": [
+   "Platz 1 hat der **Mensch** gebaut 🥶",
+   "**Platz 3:** Mondkrater, **−249 °C**",
+   "**Platz 2:** Bumerangnebel, **−272 °C**",
+   "**Platz 1:** Labor auf der **ISS**",
+   "Ein **Zehnmilliardstel** Grad über null",
+   "Welcher Platz überrascht dich? 👇"
+  ],
+  "voice": [
+   "Das sind die drei kältesten Orte, die wir kennen, und Platz eins hat der Mensch selbst gebaut.",
+   "Platz drei: ein Krater auf dem Mond, der nie Sonnenlicht sieht, mit minus zweihundertneunundvierzig Grad.",
+   "Platz zwei: der Bumerangnebel, minus zweihundertzweiundsiebzig Grad, kälter als das Weltall drumherum.",
+   "Und Platz eins: ein Labor auf der Raumstation ISS, das Atomwolken fast bis zum absoluten Nullpunkt kühlt.",
+   "Dort sind bis zu einem Zehnmilliardstel Grad darüber möglich, so kalt wird es laut NASA nirgends in der Natur.",
+   "Welcher Platz hat dich am meisten überrascht? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Das sind die 3 kältesten Orte, die wir kennen, und Platz 1 hat der Mensch selbst gebaut.",
+   "Platz 3: ein Krater auf dem Mond, der nie Sonnenlicht sieht, mit −249 Grad.",
+   "Platz 2: der Bumerangnebel, −272 Grad, kälter als das Weltall drumherum.",
+   "Und Platz 1: ein Labor auf der Raumstation ISS, das Atomwolken fast bis zum absoluten Nullpunkt kühlt.",
+   "Dort sind bis zu einem Zehnmilliardstel Grad darüber möglich, so kalt wird es laut NASA nirgends in der Natur.",
+   "Welcher Platz hat dich am meisten überrascht? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {"type": "cover", "label": "Weltraum", "title": "Die **3 kältesten Orte**, die wir kennen 🥶"},
+  {"type": "cta", "label": "Täglich ein Wow", "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."}
+ ],
+ "caption": "Die 3 kältesten Orte, die wir kennen – und Platz 1 hat der Mensch gebaut 🥶\n\n🥉 Platz 3: der Hermite-Krater auf dem Mond. Teile davon sehen nie Sonnenlicht; die NASA-Sonde LRO maß dort 2009 −249 °C – der kälteste je gemessene Ort im Sonnensystem.\n🥈 Platz 2: der Bumerangnebel, rund 5.000 Lichtjahre entfernt. Mit −272 °C ist er nur ein Grad wärmer als der absolute Nullpunkt – kälter als das Weltall drumherum (−270 °C), so die ESA.\n🥇 Platz 1: das Cold Atom Lab auf der Raumstation ISS. Laut NASA ist es regelmäßig der kälteste bekannte Ort im Universum: Atomwolken werden dort bis auf einen Bruchteil eines Grades über dem absoluten Nullpunkt gekühlt – in der Schwerelosigkeit bis etwa ein Zehnmilliardstel Grad darüber. Nichts in der Natur erreicht laut NASA solche Temperaturen.\n\nWelcher Platz hat dich am meisten überrascht? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quellen per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: NASA, „The Coolest Experiment in the Universe“ (2018); ESA, „Coldest place in the Universe?“ (2003); NASA Science, „Hermite Crater“ · Text und Stimme mit KI erstellt\nVideos: NASA/JPL-Caltech („NASA’s Cold Atom Lab: The Coolest Experiment in the Universe“), NASA/GSFC („LRO Peers into Permanent Shadows“) – gemeinfrei; Bild: ESA/Hubble & NASA (Bumerangnebel, CC BY 4.0)\n#weltall #nasa #kälte #iss #wissenschaft"
+}
