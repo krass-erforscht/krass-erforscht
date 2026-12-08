@@ -54,9 +54,14 @@ const hubble = esaVideos('hubble', 'https://esahubble.org', 'https://cdn.esahubb
 const eso = esaVideos('eso', 'https://www.eso.org/public', 'https://cdn.eso.org/videos', 'ESO');
 
 async function commons(q, max) {
-  const api = 'https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=15' +
-    '&prop=videoinfo&viprop=url|extmetadata|mime|derivatives&gsrsearch=' + encodeURIComponent(q + ' filetype:video');
-  const r = await getJson(api);
+  // Zwei kleine Abfragen statt einer kombinierten (generator=search + videoinfo wird seit 08.12. oft mit 429 abgelehnt)
+  const sr = await getJson('https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=15&srsearch=' +
+    encodeURIComponent(q + ' filetype:video'));
+  const titles = (sr.query?.search || []).map(x => x.title);
+  if (!titles.length) return [];
+  const r = await getJson('https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=videoinfo&viprop=url|extmetadata|mime|derivatives&titles=' +
+    encodeURIComponent(titles.join('|')));
+  for (const pg of Object.values(r.query?.pages || {})) pg.index = titles.indexOf(pg.title);
   const out = [];
   for (const p of Object.values(r.query?.pages || {}).sort((a, b) => a.index - b.index)) {
     if (out.length >= max) break;

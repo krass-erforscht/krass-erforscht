@@ -1,0 +1,407 @@
+{
+ "titel": "Schlaue Ratten, dumme Ratten – doch der Fehler lag woanders 😳",
+ "post": "2026-12-08-ratten",
+ "thema": "hell",
+ "hook": "Schlaue Ratten,\ndumme Ratten?",
+ "quelle": "Robert Rosenthal: On the Social Psychology of the Psychological Experiment, American Scientist 51 (1963); Rosenthal & Fode, Behavioral Science 8 (1963)",
+ "musik": "music/files/incompetech-Kevin_MacLeod-Cattails.mp3",
+ "musikNachweis": "Musik: „Cattails“ von Kevin MacLeod (incompetech), CC BY 4.0",
+ "musikLautstaerke": 0.08,
+ "szenen": [
+  {
+   "ab": 0,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Schlau oder dumm?",
+     "gr": 66,
+     "farbe": [
+      240,
+      140,
+      60
+     ],
+     "rein": 0.45
+    },
+    {
+     "typ": "ratte",
+     "x": 340,
+     "y": 1150,
+     "s": 1.15,
+     "etikett": "schlau",
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "ratte",
+     "x": 740,
+     "y": 1150,
+     "s": 1.15,
+     "etikett": "dumm",
+     "farbe": [
+      230,
+      80,
+      80
+     ],
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "ab": 1,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Das Labyrinth",
+     "gr": 86,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "labyrinth",
+     "x": 540,
+     "y": 950,
+     "s": 1.0,
+     "tempo": 0.6
+    }
+   ]
+  },
+  {
+   "ab": 2,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Die Schlauen\nsind besser!",
+     "gr": 76,
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "labyrinth",
+     "x": 540,
+     "y": 1000,
+     "s": 0.9,
+     "tempo": 1.3
+    },
+    {
+     "typ": "haken",
+     "x": 870,
+     "y": 600,
+     "s": 1.0,
+     "rein": 0.7
+    }
+   ]
+  },
+  {
+   "ab": 3,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Doch …",
+     "gr": 110,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "ratte",
+     "x": 340,
+     "y": 1150,
+     "s": 1.15
+    },
+    {
+     "typ": "text",
+     "x": 545,
+     "y": 1150,
+     "t": "=",
+     "gr": 150,
+     "farbe": [
+      38,
+      38,
+      44
+     ],
+     "rein": 0.3
+    },
+    {
+     "typ": "ratte",
+     "x": 740,
+     "y": 1150,
+     "s": 1.15,
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "ab": 4,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Etiketten: Zufall!",
+     "gr": 76,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "forscher",
+     "x": 300,
+     "y": 1480,
+     "h": 700,
+     "spricht": true
+    },
+    {
+     "typ": "ratte",
+     "x": 760,
+     "y": 900,
+     "s": 0.9,
+     "etikett": "schlau",
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "ratte",
+     "x": 760,
+     "y": 1300,
+     "s": 0.9,
+     "etikett": "dumm",
+     "farbe": [
+      230,
+      80,
+      80
+     ],
+     "rein": 0.4
+    }
+   ]
+  },
+  {
+   "ab": 5,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Es lag an\nden Menschen",
+     "gr": 76,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 330,
+     "y": 1480,
+     "h": 620,
+     "gesicht": "staunen"
+    },
+    {
+     "typ": "figur",
+     "name": "forscherin",
+     "x": 760,
+     "y": 1480,
+     "h": 650,
+     "spiegeln": true,
+     "gesicht": "staunen"
+    }
+   ]
+  },
+  {
+   "ab": 6,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Erwartung wirkt",
+     "gr": 80,
+     "farbe": [
+      90,
+      200,
+      120
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "person",
+     "x": 300,
+     "y": 1480,
+     "h": 620,
+     "gesicht": "froh"
+    },
+    {
+     "typ": "ratte",
+     "x": 760,
+     "y": 1250,
+     "s": 1.1,
+     "etikett": "schlau",
+     "farbe": [
+      90,
+      200,
+      120
+     ],
+     "lauf": true
+    }
+   ]
+  },
+  {
+   "ab": 7,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Schubs!",
+     "gr": 110,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "ratte",
+     "x": 600,
+     "y": 1100,
+     "s": 1.5,
+     "etikett": "dumm",
+     "farbe": [
+      230,
+      80,
+      80
+     ],
+     "schubs": true
+    }
+   ]
+  },
+  {
+   "ab": 8,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "„Unsere war\nwirklich dumm!“",
+     "gr": 70,
+     "farbe": [
+      230,
+      80,
+      80
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "mann",
+     "x": 330,
+     "y": 1480,
+     "h": 680,
+     "spricht": true
+    },
+    {
+     "typ": "ratte",
+     "x": 720,
+     "y": 1300,
+     "s": 1.0,
+     "etikett": "dumm",
+     "farbe": [
+      230,
+      80,
+      80
+     ],
+     "spiegeln": true
+    }
+   ]
+  },
+  {
+   "ab": 9,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Auch in der Schule?",
+     "gr": 72,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "zeigend",
+     "x": 330,
+     "y": 1480,
+     "h": 720,
+     "spricht": true
+    },
+    {
+     "typ": "figur",
+     "name": "sitzend",
+     "x": 780,
+     "y": 1480,
+     "h": 480,
+     "spiegeln": true
+    },
+    {
+     "typ": "frage",
+     "x": 780,
+     "y": 760,
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "ab": 10,
+   "els": [
+    {
+     "typ": "text",
+     "x": 540,
+     "y": 330,
+     "t": "Und du?",
+     "gr": 110,
+     "farbe": [
+      240,
+      140,
+      60
+     ]
+    },
+    {
+     "typ": "figur",
+     "name": "entspannt",
+     "x": 540,
+     "y": 1480,
+     "h": 760,
+     "gesicht": "staunen"
+    }
+   ]
+  }
+ ]
+}

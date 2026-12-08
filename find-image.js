@@ -75,9 +75,14 @@ async function nasa(q, taxon, max) {
 }
 
 async function commons(q, taxon, max) {
-  const api = 'https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=15' +
-    '&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=1600&gsrsearch=' + encodeURIComponent((taxon || q) + ' filetype:bitmap');
-  const r = await getJson(api);
+  // Zwei kleine Abfragen statt einer kombinierten (generator=search + imageinfo wird seit 08.12. oft mit 429 abgelehnt)
+  const sr = await getJson('https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=15&srsearch=' +
+    encodeURIComponent((taxon || q) + ' filetype:bitmap'));
+  const titles = (sr.query?.search || []).map(x => x.title);
+  if (!titles.length) return [];
+  const r = await getJson('https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=1600&titles=' +
+    encodeURIComponent(titles.join('|')));
+  for (const pg of Object.values(r.query?.pages || {})) pg.index = titles.indexOf(pg.title);
   const out = [];
   for (const p of Object.values(r.query?.pages || {}).sort((a, b) => a.index - b.index)) {
     if (out.length >= max) break;

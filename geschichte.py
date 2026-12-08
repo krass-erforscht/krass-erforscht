@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes), kuehlschrank, becher, thermometer (Mpemba)
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes), kuehlschrank, becher, thermometer (Mpemba), ratte, labyrinth (Rosenthal)
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -506,6 +506,49 @@ def thermometer(dr, x, y, s, e, p):
     dr.rectangle((x - 12 * s, top, x + 12 * s, y + h / 2), fill=RED if v > 0 else BLUE)
     dr.text((x + 70 * s, top), f"{v:.0f} °C", font=font(52 * s), fill=INK, anchor='lm')
 
+
+FUR = (170, 165, 160)
+def ratte(dr, x, y, s, e, p):
+    """Laborratte (Mitte x, y, Blick nach rechts; spiegeln=true → links). etikett: Schild darüber („schlau“/„dumm“, Farbe farbe);
+    lauf=true → wackelt beim Laufen; schubs=true → ein Finger stupst sie von hinten an."""
+    d = -1 if e.get('spiegeln') else 1
+    bob = math.sin(NOW * 14) * 6 * s if e.get('lauf') else 0
+    y = y + bob
+    dr.line([(x - d * 95 * s, y + 10 * s), (x - d * 150 * s, y - 10 * s), (x - d * 200 * s, y + 25 * s)], fill=(230, 160, 170), width=int(7 * s), joint='curve')  # Schwanz
+    dr.ellipse((x - 100 * s, y - 45 * s, x + 60 * s, y + 40 * s), fill=FUR)                               # Körper
+    hx = x + d * 70 * s
+    dr.polygon([(hx - d * 25 * s, y - 35 * s), (hx + d * 65 * s, y + 5 * s), (hx - d * 25 * s, y + 30 * s)], fill=FUR)  # Kopf
+    dr.ellipse((hx + d * 55 * s - 9 * s, y - 4 * s, hx + d * 55 * s + 9 * s, y + 14 * s), fill=(230, 140, 150))  # Nase
+    dr.ellipse((hx - 30 * s, y - 60 * s, hx + 4 * s, y - 26 * s), fill=(230, 170, 175), outline=FUR, width=int(6 * s))  # Ohr
+    dr.ellipse((hx + d * 18 * s - 6 * s, y - 14 * s, hx + d * 18 * s + 6 * s, y - 2 * s), fill=(30, 30, 30))   # Auge
+    for fx in (-60, 20): dr.line((x + fx * s, y + 35 * s, x + fx * s - d * 8 * s, y + 55 * s), fill=(230, 160, 170), width=int(6 * s))
+    if e.get('etikett'):
+        t = e['etikett']; f = font(44 * s); tw = dr.textlength(t, font=f)
+        c = tuple(e.get('farbe', GREEN))
+        dr.line((x, y - 50 * s, x, y - 110 * s), fill=(120, 90, 60), width=int(6 * s))
+        dr.rounded_rectangle((x - tw / 2 - 22 * s, y - 175 * s, x + tw / 2 + 22 * s, y - 105 * s), 14 * s, fill=c)
+        dr.text((x, y - 140 * s), t, font=f, fill=WHITE, anchor='mm')
+    if e.get('schubs'):
+        k = 0.5 + 0.5 * math.sin(NOW * 9)
+        fx = x - d * (130 + 30 * k) * s
+        dr.rounded_rectangle((fx - d * 90 * s, y - 20 * s, fx, y + 10 * s), 14 * s, fill=SKIN)
+
+def labyrinth(dr, x, y, s, e, p):
+    """Labyrinth von oben (Mitte x, y); eine kleine Ratte läuft mit der Szene den Weg ab (tempo: Anteil des Wegs pro Szene, ziel=true → Käse)."""
+    w = 380 * s
+    dr.rectangle((x - w, y - w, x + w, y + w), fill=(235, 228, 210), outline=(90, 70, 50), width=int(10 * s))
+    walls = [(-1, -0.5, 0.5, -0.5), (-0.5, 0, 1, 0), (-1, 0.5, 0.5, 0.5), (0.5, -1, 0.5, -0.5), (-0.5, 0.5, -0.5, 1)]
+    for a, b, c2, d2 in walls: dr.line((x + a * w, y + b * w, x + c2 * w, y + d2 * w), fill=(90, 70, 50), width=int(10 * s))
+    path = [(-0.75, -0.8), (0.25, -0.8), (0.25, -0.25), (-0.75, -0.25), (-0.75, 0.25), (0.75, 0.25), (0.75, 0.8), (0, 0.8)]
+    if e.get('ziel', True):
+        cx, cy = x + 0 * w, y + 0.8 * w
+        dr.polygon([(cx - 40 * s, cy + 25 * s), (cx + 40 * s, cy + 25 * s), (cx + 40 * s, cy - 15 * s)], fill=(250, 200, 60))
+    k = min(1, ease(p * e.get('tempo', 1.0))) * (len(path) - 1)
+    i = min(int(k), len(path) - 2); f = k - i
+    px = path[i][0] + (path[i + 1][0] - path[i][0]) * f; py = path[i][1] + (path[i + 1][1] - path[i][1]) * f
+    dr.ellipse((x + px * w - 28 * s, y + py * w - 18 * s, x + px * w + 28 * s, y + py * w + 18 * s), fill=FUR)
+    dr.line((x + px * w - 28 * s, y + py * w, x + px * w - 60 * s, y + py * w + 10 * s), fill=(230, 160, 170), width=int(4 * s))
+
 ZPOS = [(-190, -110), (170, -120), (-60, -10), (210, 80), (-200, 110), (30, -130), (120, 10), (-170, 0), (0, 110)]
 def touchscreen(dr, x, y, s, e, p):
     """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
@@ -546,7 +589,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde kuehlschrank becher thermometer'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde kuehlschrank becher thermometer ratte labyrinth'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []
