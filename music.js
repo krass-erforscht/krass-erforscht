@@ -94,10 +94,13 @@ function synth(mood, minSec) {
 
 async function pick(mood, minSec) {
   if (!MOODS[mood]) mood = 'staunen';
-  const usable = lib.filter(t => t.mood === mood && t.seconds >= minSec && fs.existsSync(t.file));
+  // Nur sicher lizenzierte Quellen (Nutzer, 08.12.: „ganz wichtig“): incompetech (CC BY 4.0) und ccMixter (CC BY ohne NC/ND).
+  // Internet Archive gesperrt – dort kann jeder fremde Musik mit falscher CC0-Angabe hochladen.
+  const SICHER = new Set(['incompetech', 'ccMixter', 'ccmixter']);
+  const usable = lib.filter(t => t.mood === mood && t.seconds >= minSec && fs.existsSync(t.file) && SICHER.has(t.source) && !t.gesperrt);
   if (usable.length < MIN_PER_MOOD) {
     // Das Internet Archive nur, wenn sonst gar nichts da ist: dort ist nicht sicher erkennbar, ob ein Stück Gesang enthält
-    for (const src of usable.length ? [incompetech, ccmixter] : [incompetech, ccmixter, archive]) {
+    for (const src of [incompetech, ccmixter]) {
       try {
         const known = new Set(lib.map(t => t.url));
         const fresh = (await src(mood)).filter(t => !known.has(t.url)).sort(() => Math.random() - 0.5);
