@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-08-parker",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "vollbild",
+ "source": {
+  "name": "NASA: NASA’s Parker Solar Probe Makes History With Closest Pass to Sun (27.12.2024)",
+  "url": "https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/"
+ },
+ "image": {
+  "file": "images/2026-12-08-parker.jpg",
+  "credit": "NASA's Scientific Visualization Studio / Johns Hopkins APL",
+  "short": "Animation: NASA SVS, gemeinfrei",
+  "license": "Public domain",
+  "page": "https://svs.gsfc.nasa.gov/14741"
+ },
+ "video": {
+  "file": "videos/2026-12-08-parker.mp4",
+  "start": 0,
+  "duration": 38,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Animationen: NASA's Scientific Visualization Studio / Johns Hopkins APL („Humanity’s Closest Encounter with the Sun“), NASA/GSFC („Parker Solar Probe Trailer“), NASA/Johns Hopkins APL/Ben Smith („Parker Solar Probe touches the Sun“) – gemeinfrei",
+  "short": "Animation: NASA (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://svs.gsfc.nasa.gov/14741",
+  "symbolisch": false,
+  "headline": "Das **schnellste Objekt**, das Menschen je gebaut haben 🤯",
+  "captions": [
+   "Das **Schnellste** überhaupt 🤯",
+   "**690.000 km/h**",
+   "Berlin–München in **< 3 s**",
+   "Mitten durch die **Sonnen-Atmosphäre**",
+   "Nur **6 Mio. km** entfernt",
+   "Über **500.000 °C** heiß",
+   "Schild hält **1.400 °C** aus",
+   "Tempo oder Hitze? 👇"
+  ],
+  "voice": [
+   "Dieses Ding ist das schnellste Objekt, das Menschen je gebaut haben.",
+   "Die Sonde Parker raste mit rund sechshundertneunzigtausend Kilometern pro Stunde an der Sonne vorbei.",
+   "Damit käme sie von Berlin nach München in weniger als drei Sekunden.",
+   "Und das alles mitten durch die Atmosphäre der Sonne.",
+   "Nur rund sechs Millionen Kilometer trennten sie von der Oberfläche, so nah war noch nie ein Raumschiff.",
+   "Die Sonnenatmosphäre kann dort über eine halbe Million Grad heiß werden.",
+   "Ein Hitzeschild aus Kohlenstoffschaum hält rund vierzehnhundert Grad aus, heiß genug, um Stahl zu schmelzen.",
+   "Was ist verrückter: das Tempo oder die Hitze? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Dieses Ding ist das schnellste Objekt, das Menschen je gebaut haben.",
+   "Die Sonde Parker raste mit rund 690.000 Kilometern pro Stunde an der Sonne vorbei.",
+   "Damit käme sie von Berlin nach München in weniger als 3 Sekunden.",
+   "Und das alles mitten durch die Atmosphäre der Sonne.",
+   "Nur rund 6 Millionen Kilometer trennten sie von der Oberfläche, so nah war noch nie ein Raumschiff.",
+   "Die Sonnenatmosphäre kann dort über eine halbe Million Grad heiß werden.",
+   "Ein Hitzeschild aus Kohlenstoffschaum hält rund 1.400 Grad aus, heiß genug, um Stahl zu schmelzen.",
+   "Was ist verrückter: das Tempo oder die Hitze? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {"type": "cover", "label": "Weltraum", "title": "Das **schnellste Objekt**, das Menschen je gebaut haben 🤯"},
+  {"type": "cta", "label": "Täglich ein Wow", "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."}
+ ],
+ "caption": "Die Sonnensonde Parker ist das schnellste Objekt, das Menschen je gebaut haben 🤯 Am 24. Dezember 2024 raste die NASA-Sonde mit rund 430.000 Meilen pro Stunde – etwa 690.000 km/h – durch die Atmosphäre der Sonne, nur rund 3,8 Millionen Meilen (etwa 6,1 Millionen Kilometer) über ihrer Oberfläche. So nah war noch kein Raumschiff. Die Sonnenkorona kann dort über eine Million Grad Fahrenheit heiß werden (mehr als 550.000 °C). Ein Hitzeschild aus Kohlenstoffschaum ist für rund 2.600 °F (etwa 1.400 °C) gebaut – heiß genug, um Stahl zu schmelzen. Mit diesem Tempo käme man von Berlin nach München in weniger als 3 Sekunden.\n\nWas ist verrückter – das Tempo oder die Hitze? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA, „NASA’s Parker Solar Probe Makes History With Closest Pass to Sun“ (27.12.2024) · Text und Stimme mit KI erstellt\nAnimationen: NASA's Scientific Visualization Studio / Johns Hopkins APL („Humanity’s Closest Encounter with the Sun“), NASA/GSFC („Parker Solar Probe Trailer“), NASA/Johns Hopkins APL/Ben Smith („Parker Solar Probe touches the Sun“) – gemeinfrei\n#parkersolarprobe #sonne #nasa #weltall #wissenschaft"
+}

@@ -1,20 +1,20 @@
 {
- "datum": "2026-12-07",
+ "datum": "2026-12-08",
  "musterVergleich": [
   {
    "muster": "Frage",
-   "top": 36,
-   "rest": 30
+   "top": 32,
+   "rest": 35
   },
   {
    "muster": "Warum",
-   "top": 8,
-   "rest": 7
+   "top": 0,
+   "rest": 6
   },
   {
    "muster": "Liste",
-   "top": 0,
-   "rest": 5
+   "top": 4,
+   "rest": 7
   },
   {
    "muster": "Was-wäre-wenn",
@@ -23,91 +23,176 @@
   },
   {
    "muster": "Superlativ",
-   "top": 4,
-   "rest": 4
+   "top": 8,
+   "rest": 5
   },
   {
    "muster": "Neugier-Wort",
-   "top": 0,
-   "rest": 17
+   "top": 8,
+   "rest": 16
   },
   {
    "muster": "Zahl",
-   "top": 4,
-   "rest": 33
+   "top": 16,
+   "rest": 30
   },
   {
    "muster": "Emoji",
-   "top": 72,
-   "rest": 55
+   "top": 64,
+   "rest": 53
   },
   {
    "muster": "GROSS",
-   "top": 4,
-   "rest": 14
+   "top": 20,
+   "rest": 6
   }
  ],
  "topWoerter": [
   [
    "tiere",
-   6
+   7
   ],
   [
-   "geklappt",
-   2
-  ],
-  [
-   "iese",
-   2
+   "minecraft",
+   3
   ],
   [
    "welches",
    2
   ],
   [
-   "warum",
+   "wusstest",
    2
   ],
   [
-   "wirklich",
+   "über",
+   2
+  ],
+  [
+   "anfänger",
+   2
+  ],
+  [
+   "teil",
+   2
+  ],
+  [
+   "heute",
+   2
+  ],
+  [
+   "land",
    2
   ]
  ],
  "laengen": {
-  "top": 52,
-  "rest": 55
+  "top": 34,
+  "rest": 51
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 15,
-   "medianProStunde": 890
+   "anzahl": 20,
+   "medianProStunde": 605
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 30,
-   "medianProStunde": 185
+   "anzahl": 42,
+   "medianProStunde": 314
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 59,
-   "medianProStunde": 86
+   "anzahl": 51,
+   "medianProStunde": 51
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 72,
-   "medianProStunde": 121
+   "anzahl": 67,
+   "medianProStunde": 84
   }
  ],
  "top": [
   {
+   "id": "yOHnK-4dZ6k",
+   "title": "Survival Skills: SMART idea and USEFUL in forest #bushcraft #camping #outdoors #survival",
+   "channel": "Bicbun",
+   "views": 617138,
+   "likes": 3299,
+   "h": 46.7,
+   "proStunde": 13213,
+   "likeQuote": 0.5,
+   "s": 19,
+   "muster": [
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/yOHnK-4dZ6k/hqdefault.jpg"
+  },
+  {
+   "id": "GeQT_UE4gxo",
+   "title": "Tiere, wenn sie nass sind?! 😂🐹💦 Ranking von Hamster bis Platz 1! #funny #animals #cute",
+   "channel": "RastaBenji (Official Youtube)",
+   "views": 409296,
+   "likes": 3219,
+   "h": 40.8,
+   "proStunde": 10028,
+   "likeQuote": 0.8,
+   "s": 26,
+   "muster": [
+    "Frage",
+    "Zahl",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/GeQT_UE4gxo/hqdefault.jpg"
+  },
+  {
+   "id": "7Gw0nZSav9E",
+   "title": "Spiderpacho - [ ] #hund #hunde #hundeliebe #youtubehund #hundeleben ##dog #dogs #doglove #tiere",
+   "channel": "XXLBALU",
+   "views": 241398,
+   "likes": 3640,
+   "h": 37,
+   "proStunde": 6524,
+   "likeQuote": 1.5,
+   "s": 60,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/7Gw0nZSav9E/hqdefault.jpg"
+  },
+  {
+   "id": "GESFVlcXo04",
+   "title": "❌ eure Meinung dazu❌#Tierliebe #Tiere #Hunde #Katzen #Urlaub #Unterhaltung ￼",
+   "channel": "Rich Kids of Wall Street ",
+   "views": 132222,
+   "likes": 2296,
+   "h": 21.7,
+   "proStunde": 6093,
+   "likeQuote": 1.7,
+   "s": 7,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/GESFVlcXo04/hqdefault.jpg"
+  },
+  {
+   "id": "8WXwHdqxDGo",
+   "title": "Capybara-Jungtiere Best-of #zoolotse #capybara #zoo #tiere #animals",
+   "channel": "Marcel Stawinoga | Der Zoolotse",
+   "views": 199424,
+   "likes": 4799,
+   "h": 34.2,
+   "proStunde": 5829,
+   "likeQuote": 2.4,
+   "s": 32,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/8WXwHdqxDGo/hqdefault.jpg"
+  },
+  {
    "id": "E3AwVU3roCU",
    "title": "Hat’s bei dir geklappt? Ich Iese mit!👇 #magie #wissenschaft",
    "channel": "Kopfsachejetzz",
-   "views": 290928,
-   "likes": 2366,
-   "h": 34.3,
-   "proStunde": 8470,
+   "views": 332076,
+   "likes": 2667,
+   "h": 58.3,
+   "proStunde": 5699,
    "likeQuote": 0.8,
    "s": 63,
    "muster": [
@@ -117,13 +202,28 @@
    "thumb": "https://i.ytimg.com/vi/E3AwVU3roCU/hqdefault.jpg"
   },
   {
+   "id": "tX4X_DqyvgM",
+   "title": "Diese winzige Kuh ist tatsächlich ausgewachsen! 😱",
+   "channel": "F@ktenFunke",
+   "views": 89881,
+   "likes": 576,
+   "h": 20.7,
+   "proStunde": 4341,
+   "likeQuote": 0.6,
+   "s": 23,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/tX4X_DqyvgM/hqdefault.jpg"
+  },
+  {
    "id": "4-4LcVXzSec",
    "title": "Tiere die bald aussterben werden😨 #viral #wissen #foryou #fyp",
    "channel": "LENGO",
-   "views": 139636,
-   "likes": 1028,
-   "h": 21.4,
-   "proStunde": 6530,
+   "views": 157544,
+   "likes": 1176,
+   "h": 45.3,
+   "proStunde": 3477,
    "likeQuote": 0.7,
    "s": 18,
    "muster": [
@@ -135,10 +235,10 @@
    "id": "Cykssu9qlS0",
    "title": "Bettwanze, Mücke, Kakerlake oder Ratte – welches Tier darf bleiben? 🤔 #Humor #Tiere #Shorts",
    "channel": "Fenix Lacht",
-   "views": 100462,
-   "likes": 61,
-   "h": 17.8,
-   "proStunde": 5652,
+   "views": 141133,
+   "likes": 81,
+   "h": 41.7,
+   "proStunde": 3385,
    "likeQuote": 0.1,
    "s": 6,
    "muster": [
@@ -151,11 +251,11 @@
    "id": "-xFzVeNbmjM",
    "title": "OBI verzichtet auf Feuerwerk – Tiere sagen Danke! 🎆 #shorts #meme #humor",
    "channel": "Fenix Lacht",
-   "views": 68747,
-   "likes": 1182,
-   "h": 15.8,
-   "proStunde": 4356,
-   "likeQuote": 1.7,
+   "views": 122201,
+   "likes": 1961,
+   "h": 39.7,
+   "proStunde": 3078,
+   "likeQuote": 1.6,
    "s": 6,
    "muster": [
     "Emoji"
@@ -163,42 +263,73 @@
    "thumb": "https://i.ytimg.com/vi/-xFzVeNbmjM/hqdefault.jpg"
   },
   {
-   "id": "TSdmJiFenqc",
-   "title": "Welches Land hat welche Tiere? 🌍🐺",
-   "channel": "Marken der Welt",
-   "views": 92790,
-   "likes": 633,
-   "h": 24.3,
-   "proStunde": 3822,
-   "likeQuote": 0.7,
-   "s": 35,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/TSdmJiFenqc/hqdefault.jpg"
-  },
-  {
    "id": "ayMDQTDWI_I",
    "title": "Und wir sind noch lange nicht fertig. #hütte #natur #wald",
    "channel": "Ab ins Blaue ",
-   "views": 149650,
-   "likes": 4029,
-   "h": 46.6,
-   "proStunde": 3209,
-   "likeQuote": 2.7,
+   "views": 208131,
+   "likes": 5359,
+   "h": 70.6,
+   "proStunde": 2950,
+   "likeQuote": 2.6,
    "s": 65,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/ayMDQTDWI_I/hqdefault.jpg"
   },
   {
+   "id": "TyAPGv5lfUI",
+   "title": "WUSSTEST DU DAS ÜBER MINECRAFT?!?...😏🥶 (Reaction) #minecraftshorts",
+   "channel": "Opa Rico Shorts",
+   "views": 69829,
+   "likes": 898,
+   "h": 25.1,
+   "proStunde": 2784,
+   "likeQuote": 1.3,
+   "s": 26,
+   "muster": [
+    "Frage",
+    "Neugier-Wort",
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/TyAPGv5lfUI/hqdefault.jpg"
+  },
+  {
+   "id": "3eHxWg07Iqs",
+   "title": "Vom Gutshof zum Lebenshof für Tiere #ndr #doku #lebenshof",
+   "channel": "NDR Doku",
+   "views": 46705,
+   "likes": 1404,
+   "h": 18.6,
+   "proStunde": 2508,
+   "likeQuote": 3,
+   "s": 50,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/3eHxWg07Iqs/hqdefault.jpg"
+  },
+  {
+   "id": "iDw2HkgM92w",
+   "title": "Minecraft Fakten für Anfänger [TEIL 6] #minecraft #shorts #fakten  #minecrafttutorial  #gaming",
+   "channel": "Nenko",
+   "views": 38774,
+   "likes": 567,
+   "h": 15.8,
+   "proStunde": 2461,
+   "likeQuote": 1.5,
+   "s": 28,
+   "muster": [
+    "Zahl",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/iDw2HkgM92w/hqdefault.jpg"
+  },
+  {
    "id": "McpzCeni5DA",
    "title": "Damalige DDR Produkte, die heute undenkbar wären 🤯 #history #fakten #fyp",
    "channel": "Historische Zeit",
-   "views": 136239,
-   "likes": 2093,
-   "h": 42.8,
-   "proStunde": 3185,
+   "views": 155249,
+   "likes": 2376,
+   "h": 66.7,
+   "proStunde": 2328,
    "likeQuote": 1.5,
    "s": 89,
    "muster": [
@@ -207,13 +338,29 @@
    "thumb": "https://i.ytimg.com/vi/McpzCeni5DA/hqdefault.jpg"
   },
   {
+   "id": "dakPQFWkDRI",
+   "title": "Wusstest du das über Tobey Maguires Spider-Man Bösewichte?",
+   "channel": "React Doc.",
+   "views": 43129,
+   "likes": 735,
+   "h": 18.7,
+   "proStunde": 2306,
+   "likeQuote": 1.7,
+   "s": 35,
+   "muster": [
+    "Frage",
+    "Neugier-Wort"
+   ],
+   "thumb": "https://i.ytimg.com/vi/dakPQFWkDRI/hqdefault.jpg"
+  },
+  {
    "id": "HdXCo59wSiM",
    "title": "Na, wer hat die Diskussion wohl gewonnen? 👹 #assistenzhund #hund #tiere",
    "channel": "Assistenzhund Jules",
-   "views": 123989,
-   "likes": 1527,
-   "h": 42.2,
-   "proStunde": 2935,
+   "views": 140458,
+   "likes": 1666,
+   "h": 66.2,
+   "proStunde": 2123,
    "likeQuote": 1.2,
    "s": 7,
    "muster": [
@@ -226,23 +373,104 @@
    "id": "tTn1jnPSesI",
    "title": "Das Lied der Hoffnung...Rotkelchen..#advent #tiere #liebe #hoffnung #frieden",
    "channel": "Angelo my light in my live",
-   "views": 130177,
-   "likes": 2015,
-   "h": 44.4,
-   "proStunde": 2932,
+   "views": 139524,
+   "likes": 2125,
+   "h": 68.3,
+   "proStunde": 2042,
    "likeQuote": 1.5,
    "s": 18,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/tTn1jnPSesI/hqdefault.jpg"
   },
   {
+   "id": "TSdmJiFenqc",
+   "title": "Welches Land hat welche Tiere? 🌍🐺",
+   "channel": "Marken der Welt",
+   "views": 96709,
+   "likes": 658,
+   "h": 48.2,
+   "proStunde": 2006,
+   "likeQuote": 0.7,
+   "s": 35,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/TSdmJiFenqc/hqdefault.jpg"
+  },
+  {
+   "id": "IOZwhLBSL4Y",
+   "title": "DDR Kuchen, deren Namen heute ungewöhnlich klingen 🤯 #history #fakten #fyp",
+   "channel": "Historische Zeit",
+   "views": 26765,
+   "likes": 842,
+   "h": 13.7,
+   "proStunde": 1953,
+   "likeQuote": 3.1,
+   "s": 89,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/IOZwhLBSL4Y/hqdefault.jpg"
+  },
+  {
+   "id": "a4szZdyWMVg",
+   "title": "3 GEFÄHRLICHSTE TIERE in BRAWL STARS! 👀 #brawlstars #shorts #animation",
+   "channel": "Pepper Playz",
+   "views": 36290,
+   "likes": 973,
+   "h": 18.7,
+   "proStunde": 1941,
+   "likeQuote": 2.7,
+   "s": 34,
+   "muster": [
+    "Liste",
+    "Superlativ",
+    "Zahl",
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/a4szZdyWMVg/hqdefault.jpg"
+  },
+  {
+   "id": "k8DvOaPiAkM",
+   "title": "Die größten Wissenschaftler aus jedem Land 🧠🌍",
+   "channel": "Der Kartograf ",
+   "views": 76969,
+   "likes": 834,
+   "h": 40.7,
+   "proStunde": 1891,
+   "likeQuote": 1.1,
+   "s": 44,
+   "muster": [
+    "Superlativ",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/k8DvOaPiAkM/hqdefault.jpg"
+  },
+  {
+   "id": "H5SNDWB_Qdw",
+   "title": "😹 Der Schneeleopard hat einen ganz besonderen Schwanz! #Schneeleopard #Tiere #Tierwelt #Shorts",
+   "channel": "Tierlexikon",
+   "views": 67427,
+   "likes": 1680,
+   "h": 37.7,
+   "proStunde": 1789,
+   "likeQuote": 2.5,
+   "s": 62,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/H5SNDWB_Qdw/hqdefault.jpg"
+  },
+  {
    "id": "h6F8e6bGUc0",
    "title": "Minecraft Fakten für Anfänger [TEIL 5] #minecraft #shorts #fakten",
    "channel": "Nenko",
-   "views": 98273,
-   "likes": 1615,
-   "h": 38.4,
-   "proStunde": 2558,
+   "views": 104635,
+   "likes": 1705,
+   "h": 62.3,
+   "proStunde": 1678,
    "likeQuote": 1.6,
    "s": 35,
    "muster": [
@@ -252,231 +480,20 @@
    "thumb": "https://i.ytimg.com/vi/h6F8e6bGUc0/hqdefault.jpg"
   },
   {
-   "id": "quNHlAYkhwk",
-   "title": "Dinge, die beim einkaufen in der DDR völlig normal waren 🤯 #history #fakten #fyp",
-   "channel": "Historische Zeit",
-   "views": 43846,
-   "likes": 850,
-   "h": 18.8,
-   "proStunde": 2335,
-   "likeQuote": 1.9,
-   "s": 94,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/quNHlAYkhwk/hqdefault.jpg"
-  },
-  {
-   "id": "AysLzyYKkx8",
-   "title": "🐹 Warum Hamster wie Flüssigkeit sind! 😂#Hamster #Tiere #Lustig #Wissen #Haustiere",
-   "channel": "Tierlexikon",
-   "views": 112967,
-   "likes": 1886,
-   "h": 48.8,
-   "proStunde": 2316,
-   "likeQuote": 1.7,
-   "s": 58,
-   "muster": [
-    "Warum",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/AysLzyYKkx8/hqdefault.jpg"
-  },
-  {
    "id": "h-FeRg-SPdY",
    "title": "Können Tiere bessere Eltern sein als wir? 🐙 #Wissen #Tiere #Eltern",
    "channel": "AntonsFakten",
-   "views": 30412,
-   "likes": 419,
-   "h": 13.8,
-   "proStunde": 2207,
-   "likeQuote": 1.4,
+   "views": 56782,
+   "likes": 615,
+   "h": 37.7,
+   "proStunde": 1506,
+   "likeQuote": 1.1,
    "s": 64,
    "muster": [
     "Frage",
     "Emoji"
    ],
    "thumb": "https://i.ytimg.com/vi/h-FeRg-SPdY/hqdefault.jpg"
-  },
-  {
-   "id": "tYkSC3E_4OM",
-   "title": "Dieser Schüler hat einfach alle ausgetrickst! 😱",
-   "channel": "F@ktenFunke",
-   "views": 39916,
-   "likes": 109,
-   "h": 21.4,
-   "proStunde": 1864,
-   "likeQuote": 0.3,
-   "s": 25,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/tYkSC3E_4OM/hqdefault.jpg"
-  },
-  {
-   "id": "3JVH3hZQNR4",
-   "title": "🐱 Ein eigenes Aquarium für Ariel! 😻#Katzen #Tiere #Lustig #Katzenliebe #Shorts",
-   "channel": "Tierlexikon",
-   "views": 106919,
-   "likes": 0,
-   "h": 61.8,
-   "proStunde": 1731,
-   "likeQuote": 0,
-   "s": 71,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/3JVH3hZQNR4/hqdefault.jpg"
-  },
-  {
-   "id": "OBqZ53pD4dM",
-   "title": "Der #Nikolaus kommt auch zu Hunden!#hunde #dogshorts #bordercollie #hund #hundeleben #tiere #dog",
-   "channel": "The Amazing Hazel",
-   "views": 38187,
-   "likes": 2408,
-   "h": 22.7,
-   "proStunde": 1680,
-   "likeQuote": 6.3,
-   "s": 37,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/OBqZ53pD4dM/hqdefault.jpg"
-  },
-  {
-   "id": "S1FpNcIdpCo",
-   "title": "Wissenschaft hinterfragen: Stimmt das wirklich?",
-   "channel": "CrossFit Zug",
-   "views": 98589,
-   "likes": 2019,
-   "h": 60.7,
-   "proStunde": 1625,
-   "likeQuote": 2,
-   "s": 52,
-   "muster": [
-    "Frage"
-   ],
-   "thumb": "https://i.ytimg.com/vi/S1FpNcIdpCo/hqdefault.jpg"
-  },
-  {
-   "id": "JUe52d8qpOc",
-   "title": "Hat’s bei dir geklappt? Ich Iese mit!👇 #wissenschaft  #viral",
-   "channel": "Kopfsachejetzz",
-   "views": 107841,
-   "likes": 1101,
-   "h": 66.7,
-   "proStunde": 1617,
-   "likeQuote": 1,
-   "s": 64,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/JUe52d8qpOc/hqdefault.jpg"
-  },
-  {
-   "id": "qVJzDJEOI6E",
-   "title": "Interessante Fakten über die Liebe: Psychologie, Gefühle und geheime Signale",
-   "channel": "Psychologie Fakten",
-   "views": 59134,
-   "likes": 215,
-   "h": 36.9,
-   "proStunde": 1600,
-   "likeQuote": 0.4,
-   "s": 11,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/qVJzDJEOI6E/hqdefault.jpg"
-  },
-  {
-   "id": "yHSwxU2EQgw",
-   "title": "Bau dir einen Ameisenbären 🐜 #Wissen #Tiere #Ameisenbär",
-   "channel": "AntonsFakten",
-   "views": 53368,
-   "likes": 629,
-   "h": 37.8,
-   "proStunde": 1413,
-   "likeQuote": 1.2,
-   "s": 64,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/yHSwxU2EQgw/hqdefault.jpg"
-  },
-  {
-   "id": "SFtjopF4F9s",
-   "title": "Warum du deine Wasserflasche vor dem Start öffnen solltest! 😱",
-   "channel": "F@ktenFunke",
-   "views": 60528,
-   "likes": 405,
-   "h": 43.8,
-   "proStunde": 1383,
-   "likeQuote": 0.7,
-   "s": 23,
-   "muster": [
-    "Warum",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/SFtjopF4F9s/hqdefault.jpg"
-  },
-  {
-   "id": "B8KguLPAMRY",
-   "title": "Wie Tiere die Welt sehen 😳… #HenryLacht #unterhaltung",
-   "channel": "Henry Lacht",
-   "views": 89250,
-   "likes": 1913,
-   "h": 64.8,
-   "proStunde": 1378,
-   "likeQuote": 2.1,
-   "s": 37,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/B8KguLPAMRY/hqdefault.jpg"
-  },
-  {
-   "id": "8JyXiQyVlv4",
-   "title": "Wie groß ist der größte Stern im Universum? ⭐ #shorts",
-   "channel": "Mik0",
-   "views": 54995,
-   "likes": 0,
-   "h": 40.7,
-   "proStunde": 1352,
-   "likeQuote": 0,
-   "s": 57,
-   "muster": [
-    "Frage",
-    "Superlativ",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/8JyXiQyVlv4/hqdefault.jpg"
-  },
-  {
-   "id": "b5uw2ilERls",
-   "title": "Er wollte ein Ei stehlen, aber die Tiere machten ihm das Leben zur Hölle! 😱😂",
-   "channel": "Ludwingfilm Deutsch",
-   "views": 27921,
-   "likes": 504,
-   "h": 21.2,
-   "proStunde": 1319,
-   "likeQuote": 1.8,
-   "s": 138,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/b5uw2ilERls/hqdefault.jpg"
-  },
-  {
-   "id": "fa8YnT5fO5M",
-   "title": "Bienen, Wölfe und der Tod: Was passiert wirklich? #tiere #fakten #shorts",
-   "channel": "Kern",
-   "views": 81295,
-   "likes": 1089,
-   "h": 63,
-   "proStunde": 1291,
-   "likeQuote": 1.3,
-   "s": 69,
-   "muster": [
-    "Frage"
-   ],
-   "thumb": "https://i.ytimg.com/vi/fa8YnT5fO5M/hqdefault.jpg"
   }
  ]
 }

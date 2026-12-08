@@ -36,6 +36,9 @@ YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18
 | 06.12. | Faultier (Fakten) | 38 s | 12 % (4,4 s) | 126 | letzter langer IG-Post |
 | 06.12. | Wasser-Tischtennis (Fakten) | 39 s | 18 % (7,2 s) | 123 | |
 | 06.12. | Eratosthenes (Geschichte) | 80 s | 17 % (13,5 s) | 111 | 1× gespeichert |
+| 07.12. | Rotkehlchen (Fakten, kurz) | 20 s | 17 % (3,5 s) | **8** | kaum ausgespielt (siehe unten) |
+| 07.12. | Nachbild (Mitmach) | 39 s | 15 % (5,9 s) | 102 | 0 Kommentare trotz Frage |
+| 07.12. | Mpemba (Geschichte) | 53 s | 21 % (11,2 s) | 103 | |
 
 ## Account-Konzept: Wäre ein anderer Account besser? (Nutzer, 07.12.: „wenn ein anderer Account besser wäre, dann machen wir das“)
 
@@ -73,6 +76,15 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
   neu oben: „Tiere, die bald aussterben werden“ (18 s, Schweinswal mit „10 übrig“-Zähler). Tiere stecken in 6 der Top-25-Titel, Zahlen im Titel kaum (4 %).
   **Heute übernommen:** (1) eigener Mitmach-Test „Nachbild“ (Uni Glasgow, Illusions Index) mit Countdown und „Hat's geklappt?“, (2) Tier + Saison: Rotkehlchen,
   (3) Geschichte „Schüler gegen alle“ (Mpemba) – Muster wie „Dieser Schüler hat alle ausgetrickst“ (Platz 14).
+
+- **08.12.** (180 Shorts): Länge wieder eindeutig: 0–20 s 605/h, 21–35 s 314/h, **36–60 s nur 51/h**. Neu vorn: **Rankings** („Tiere, wenn sie nass sind – Ranking bis Platz 1“, 409.000 in 41 h),
+  „Diese winzige Kuh ist tatsächlich ausgewachsen! 😱“ (23 s). Tiere in 7 der Top-25-Titel. **Übernommen:** Superlativ (Parker: „schnellstes Objekt“), Psychologie-Mitmachfrage (Gesichter),
+  Ranking-Format als nächstes Fakten-Video einplanen. **YouTube-Konsequenz:** unsere Shorts (38–40 s) liegen im schwächsten Bereich → ab 09.12. Test „yt-kurz“ (≤ 30 s, 6 Sätze).
+
+## Befunde 08.12. (Reel-Aufmachung)
+- **Rotkehlchen-Reel nur 8 Konten** (alle anderen Reels ≥ 80). Mögliche Ursachen: Instagram erkennt das Video als bereits woanders veröffentlicht (Flickr/Commons-Clip, „nicht original“) oder Zufall. Beobachten: Wenn reine Fremdclips öfter abstürzen, mehr eigene Gestaltung (Zeichnung, Montage, Text) einbauen.
+- **Emoji in allen bisherigen Video-Überschriften war ein kaputtes Schwarz-Weiß-Zeichen** (DejaVu-Schrift statt Farb-Emoji) – behoben 08.12.
+- **Aufmachung:** Unser Reel zeigte das Video nur im mittleren Drittel vor unscharfem Hintergrund; die Hype-Videos sind bildschirmfüllend. Ab 08.12. Test **„vollbild“** (`video.vollbild: true`) auf Instagram, YouTube-Layout bleibt.
 
 ## Was Instagram laut Fachseiten 2026 belohnt (Montags-Recherche)
 - 2026-11-16: Keine bestätigte Änderung im November. Mosseri nennt für 2026 „Originalität“ als Ranking-Ziel; Aggregatoren (nur fremde Clips) werden abgewertet, Wasserzeichen anderer Apps schaden. → Unsere erzählten, selbst geschnittenen Videos passen; keine fremden Wasserzeichen.

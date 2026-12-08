@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-08-gesichter",
+ "category": "Psychologie",
+ "topic": "kurios",
+ "tone": "staunen",
+ "format": "video",
+ "test": "psychologie",
+ "source": {
+  "name": "Wardle, Paranjape, Taubert & Baker (2022): Illusory faces are more likely to be perceived as male than female, PNAS 119(5)",
+  "url": "https://doi.org/10.1073/pnas.2117413119"
+ },
+ "image": {
+  "file": "images/2026-12-08-gesichter.jpg",
+  "credit": "TeWeBs, via Wikimedia Commons",
+  "short": "Foto: TeWeBs, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_2.JPG"
+ },
+ "video": {
+  "file": "videos/2026-12-08-gesichter.mp4",
+  "start": 0,
+  "duration": 38,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Fotos: TeWeBs („Camara de Lobos Pareidolia 2/3“) und Andy Mabbett („Happy pareidolia potato“, „Potato pareidolia (sad)“), CC BY-SA 4.0, via Wikimedia Commons",
+  "short": "Fotos: TeWeBs, Andy Mabbett (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camara_de_Lobos_Pareidolia_2.JPG",
+  "symbolisch": false,
+  "headline": "Siehst du die **Gesichter**? Dein Gehirn macht etwas Seltsames 🤯",
+  "captions": [
+   "Mann oder Frau? 👀",
+   "**3.815** Erwachsene",
+   "**4×** öfter „Mann“",
+   "Gesicht + **Geschlecht**",
+   "**9 von 10** Bildern",
+   "Sogar **Gefühle** & Alter",
+   "Wenig Merkmale = „männlich“?",
+   "Mann oder Frau? 👇"
+  ],
+  "voice": [
+   "Siehst du hier auch Gesichter? Dann sag mal: Mann oder Frau?",
+   "Forschende zeigten über dreitausendachthundert Erwachsenen solche Fotos von Gesichtern in Dingen.",
+   "Das Ergebnis: Die Gesichter wurden etwa viermal so oft als Mann gesehen wie als Frau.",
+   "Dein Gehirn sieht also nicht nur Gesichter, wo keine sind, es gibt ihnen sogar ein Geschlecht.",
+   "Bei neun von zehn Bildern lag die Bewertung im Schnitt auf der männlichen Seite.",
+   "Die Leute sahen darin sogar Gefühle und ein bestimmtes Alter.",
+   "Die Forschenden vermuten: Ein Gesicht mit wenigen Merkmalen hält unser Gehirn erst einmal für männlich.",
+   "Und du, hast du eher einen Mann oder eine Frau gesehen? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Siehst du hier auch Gesichter? Dann sag mal: Mann oder Frau?",
+   "Forschende zeigten über 3.800 Erwachsenen solche Fotos von Gesichtern in Dingen.",
+   "Das Ergebnis: Die Gesichter wurden etwa 4-mal so oft als Mann gesehen wie als Frau.",
+   "Dein Gehirn sieht also nicht nur Gesichter, wo keine sind, es gibt ihnen sogar ein Geschlecht.",
+   "Bei 9 von 10 Bildern lag die Bewertung im Schnitt auf der männlichen Seite.",
+   "Die Leute sahen darin sogar Gefühle und ein bestimmtes Alter.",
+   "Die Forschenden vermuten: Ein Gesicht mit wenigen Merkmalen hält unser Gehirn erst einmal für männlich.",
+   "Und du, hast du eher einen Mann oder eine Frau gesehen? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {"type": "cover", "label": "Psychologie", "title": "Siehst du die **Gesichter**? Dein Gehirn macht etwas Seltsames 🤯"},
+  {"type": "cta", "label": "Täglich ein Wow", "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."}
+ ],
+ "caption": "Gesichter in Gegenständen – und dein Gehirn macht sie fast immer zum Mann 🤯 Das Phänomen heißt Pareidolie. In einer Studie im Fachjournal PNAS (2022) bewerteten insgesamt 3.815 Erwachsene Fotos von Gesichtern in Alltagsdingen. Ergebnis: Die Gesichter wurden etwa viermal so oft als männlich wie als weiblich eingeschätzt, bei 90 % der Bilder lag die Bewertung im Schnitt auf der männlichen Seite. Die Teilnehmenden sahen darin sogar Gefühle und ein Alter. Die Forschenden vermuten eine Neigung unseres Gehirns: Ein Gesicht mit nur wenigen Merkmalen wird eher als männlich wahrgenommen.\n\nUnd du – Mann oder Frau? 👇\n\nSchick das jemandem, der überall Gesichter sieht 😄\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Wardle, Paranjape, Taubert & Baker (2022), „Illusory faces are more likely to be perceived as male than female“, PNAS · Text und Stimme mit KI erstellt\nFotos: TeWeBs („Camara de Lobos Pareidolia 2/3“) und Andy Mabbett („Happy pareidolia potato“, „Potato pareidolia (sad)“), CC BY-SA 4.0, via Wikimedia Commons\n#pareidolie #psychologie #gehirn #gesichter #wissenschaft"
+}
