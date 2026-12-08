@@ -44,3 +44,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-08: `geschichte.py`: neue Bausteine Ratte (mit Etikett, Laufen, Anstupsen) und Labyrinth.
 - 2026-12-08: clips.js mit begrenzter Bitrate (crf 23, max. 6 Mbit/s) – 1080p-Clips wurden sonst über 60 MB groß (GitHub-Warnung).
 - 2026-12-08: Serie „Krasse Rekorde“ für YouTube (`serie` im Post → Titel „… | Krasse Rekorde Teil N“, Hinweis auf den nächsten Teil am Anfang der Beschreibung).
+- 2026-12-08: Musik-Prüfung aller veröffentlichten Videos: 28× Kevin MacLeod (CC BY 4.0), 2× Netlabel „Genetic Trance“ (CC0, vom Label selbst so veröffentlicht) – alles erlaubt. Drei riskante, nie benutzte Einträge aus der Musikbibliothek entfernt (u. a. „Puppy Love“, vermutlich falsch als CC0 hochgeladener Hit); music.js nimmt aus dem Internet Archive nur noch offizielle Netlabel-Veröffentlichungen.

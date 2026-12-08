@@ -67,7 +67,9 @@ async function incompetech(mood) {
 }
 
 async function archive(mood) {
-  const q = `mediatype:audio AND licenseurl:"http://creativecommons.org/publicdomain/zero/1.0/" AND subject:${MOODS[mood].archive}`;
+  // Nur offizielle Netlabel-Veröffentlichungen (Sammlung „netlabels“): Dort setzt das Label selbst die Lizenz. In der offenen
+  // Community-Sammlung laden Leute auch fremde, geschützte Musik mit falscher CC0-Angabe hoch (z. B. „Puppy Love“, 08.12. aussortiert).
+  const q = `mediatype:audio AND collection:netlabels AND licenseurl:"http://creativecommons.org/publicdomain/zero/1.0/" AND subject:${MOODS[mood].archive}`;
   const r = await getJson(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(q)}&fl[]=identifier&fl[]=title&fl[]=creator&rows=15&sort[]=downloads+desc&output=json`);
   const out = [];
   for (const d of r.response?.docs || []) {
