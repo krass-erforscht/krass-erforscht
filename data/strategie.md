@@ -55,7 +55,7 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
   das schlage ich dem Nutzer mit Zahlen vor, angelegt wird er nur mit seiner Zustimmung.
 
 ## Ideen-Warteschlange (nächste Tests, je einer nach dem anderen)
-1. **yt-kurz** (ab 09.12.): YouTube-Shorts 6 statt 8 Sätze (25–30 s) – Hype-Check: 36–60 s am schwächsten.
+1. **yt-kurz** (ab 09.12., **nur abwechselnd**): YouTube-Shorts 6 statt 8 Sätze (25–30 s) – Hype-Check: 36–60 s am schwächsten. **Aber eigene YouTube-Daten (08.12., 38 Shorts):** 21–30 s Median 652, 31–36 s 754, 37–45 s 769 → bei uns kein Nachteil langer Shorts; entscheidend war die Stimme (mit 754, ohne 101). Deshalb nur jeden zweiten Fakten-Short kürzen und vergleichen.
 2. **Ranking-Format** („Platz 3 … Platz 1“) – Hype 08.12. (409.000 Aufrufe in 41 h).
 3. **Serie für Abos** (YouTube): nur 11 Abos bei 22.000 Aufrufen (0,05 %). Wiederkehrende Reihe mit Teil-Nummer („Rekorde der Natur, Teil 3“) + Schlusssatz „Teil 4 morgen – abonnier, um ihn nicht zu verpassen“.
 4. **Eigene Gestaltung statt reiner Fremdclips** (falls Fremdclip-Reels öfter wie Rotkehlchen abstürzen).

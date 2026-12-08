@@ -30,7 +30,7 @@ fertiger Post da ist, lieber den Post sorgfältig bauen und etwas später posten
 Ziel ist und bleibt **Reichweite, Likes und Follower** – Scheitern ist keine Option. Wir gehen **komplett** in die Richtung der erfolgreichen
 deutschen Wissens-Shorts (siehe `data/strategie.md`, Abschnitt „Vorbilder“, und täglich `data/trends.md`), nicht im Wechsel:
 - **Immer ein Video mit Sprecherstimme** (Format `video`, Feld `video.voice`), Stimme ab Sekunde 0, Tempo 1,2.
-  **Ab 07.12. (Plan, siehe `data/strategie.md` „PLAN AB 07.12.“):** 7–8 Sätze für YouTube (30–40 s), **ab 09.12. Test „yt-kurz“: nur 6 Sätze (25–30 s), weil 36–60-s-Shorts laut Hype-Check am schwächsten laufen**, aber `"kurz": 4` in `video` →
+  **Ab 07.12. (Plan, siehe `data/strategie.md` „PLAN AB 07.12.“):** 7–8 Sätze für YouTube (30–40 s), **ab 09.12. Test „yt-kurz“ abwechselnd: jedes zweite Fakten-Video nur 6 Sätze (25–30 s) – Hype-Check sagt 36–60 s schwach, unsere eigenen YouTube-Daten nicht; vergleichen**, aber `"kurz": 4` in `video` →
   Instagram bekommt nur die ersten 4 Sätze (12–18 s). Diese 4 Sätze müssen allein funktionieren (Aussage/Rätsel → Auflösung mit Zahl → Pointe,
   die zum Anfang zurückführt). Erstes Bild = stärkstes, bewegtes Bild. **Seit 08.12. `"vollbild": true`** (Instagram bildschirmfüllend, Ausschnitt mit `"fokus"` 0–1); Videos möglichst in HD, Fotos mit `node clips.js … --hoch` im Hochformat.
   Mehrere Szenen mit `node clips.js videos/<id>.mp4 "<datei>|<start>|<dauer>" …` zusammensetzen (Videos und Fotos gemischt möglich).
