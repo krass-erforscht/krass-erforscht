@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-09-capybara",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "kurz",
+ "source": {
+  "name": "Natural History Museum London: Things you might not know about capybaras",
+  "url": "https://www.nhm.ac.uk/discover/things-you-might-not-know-about-capybaras.html"
+ },
+ "image": {
+  "file": "images/2026-12-09-capybara.jpg",
+  "credit": "Martin Thurnherr, via Wikimedia Commons",
+  "short": "Video: Martin Thurnherr, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Capybaras_-_Wasserschweine.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-09-capybara.mp4",
+  "start": 0,
+  "duration": 39,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.4,
+  "credit": "Video: Martin Thurnherr („Capybaras – Wasserschweine“), CC BY-SA 4.0, via Wikimedia Commons",
+  "short": "Video: Martin Thurnherr (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Capybaras_-_Wasserschweine.webm",
+  "symbolisch": false,
+  "headline": "Das **größte Nagetier** der Welt frisst seinen eigenen Kot 😳",
+  "captions": [
+   "Frisst seinen **Kot** 😳",
+   "**1,30 m**, über **60 kg**",
+   "Nährstoffe beim **zweiten Mal**",
+   "Wie **Kaninchen**",
+   "**5 Minuten** tauchen",
+   "Augen & Nase **oben**",
+   "Trinkt bei **anderen Müttern**",
+   "Süß oder eklig? 👇"
+  ],
+  "voice": [
+   "Das größte Nagetier der Welt frisst seinen eigenen Kot, und das mit gutem Grund.",
+   "Wasserschweine werden bis zu einem Meter dreißig lang und über sechzig Kilo schwer.",
+   "Ihr Gras ist so schwer verdaulich, dass sie es ein zweites Mal fressen, um alle Nährstoffe herauszuholen.",
+   "Kaninchen machen das übrigens genauso.",
+   "Unter Wasser können Wasserschweine bis zu fünf Minuten die Luft anhalten, um Feinden zu entkommen.",
+   "Augen, Ohren und Nase sitzen oben auf dem Kopf, so bleiben sie fast ganz untergetaucht.",
+   "Und die Jungen trinken nicht nur bei ihrer Mutter, sondern auch bei anderen Weibchen der Gruppe.",
+   "Süß oder eklig, was meinst du? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Das größte Nagetier der Welt frisst seinen eigenen Kot, und das mit gutem Grund.",
+   "Wasserschweine werden bis zu 1,30 Meter lang und über 60 Kilo schwer.",
+   "Ihr Gras ist so schwer verdaulich, dass sie es ein zweites Mal fressen, um alle Nährstoffe herauszuholen.",
+   "Kaninchen machen das übrigens genauso.",
+   "Unter Wasser können Wasserschweine bis zu 5 Minuten die Luft anhalten, um Feinden zu entkommen.",
+   "Augen, Ohren und Nase sitzen oben auf dem Kopf, so bleiben sie fast ganz untergetaucht.",
+   "Und die Jungen trinken nicht nur bei ihrer Mutter, sondern auch bei anderen Weibchen der Gruppe.",
+   "Süß oder eklig, was meinst du? Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Das **größte Nagetier** der Welt frisst seinen eigenen Kot 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Das Wasserschwein (Capybara) ist das größte Nagetier der Welt – und frisst seinen eigenen Kot 😳 Laut dem Natural History Museum London werden erwachsene Wasserschweine bis zu 1,30 Meter lang und über 60 Kilo schwer. Ihre Nahrung aus zähen Gräsern ist schwer verdaulich – deshalb fressen sie ihren Kot ein zweites Mal, um die Nährstoffe herauszuholen (das machen Kaninchen auch). Unter Wasser können sie bis zu fünf Minuten die Luft anhalten, um Feinden zu entkommen, und weil Augen, Ohren und Nase oben am Kopf sitzen, bleiben sie fast ganz untergetaucht. Jungtiere trinken übrigens auch bei anderen Weibchen der Gruppe.\n\nSüß oder eklig – was meinst du? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Natural History Museum London, „Things you might not know about capybaras“ · Text und Stimme mit KI erstellt\nVideo: Martin Thurnherr („Capybaras – Wasserschweine“), CC BY-SA 4.0, via Wikimedia Commons\n#capybara #wasserschwein #tiere #natur #wissenschaft"
+}
