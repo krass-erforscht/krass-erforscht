@@ -5,7 +5,7 @@
  "tone": "staunen",
  "format": "video",
  "art": "ranking",
- "test": "yt-kurz",
+ "test": "ranking",
  "source": {
   "name": "NASA: The Coolest Experiment in the Universe (Cold Atom Lab, 2018); ESA: Coldest place in the Universe? (Bumerangnebel, 2003); NASA Science: Hermite Crater (LRO/Diviner)",
   "url": "https://www.nasa.gov/missions/station/iss-research/cold-atom-laboratory/the-coolest-experiment-in-the-universe"
@@ -20,7 +20,7 @@
  "video": {
   "file": "videos/2026-12-09-kalt.mp4",
   "start": 0,
-  "duration": 30,
+  "duration": 39.4,
   "kurz": 4,
   "vollbild": true,
   "credit": "Videos: NASA/JPL-Caltech („NASA’s Cold Atom Lab: The Coolest Experiment in the Universe“), NASA/GSFC („LRO Peers into Permanent Shadows“) – gemeinfrei; Bild: ESA/Hubble & NASA (Bumerangnebel, CC BY 4.0)",
