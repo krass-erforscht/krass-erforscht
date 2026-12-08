@@ -1053,5 +1053,14 @@
       "ig_reels_video_view_total_time": 1163877
     },
     "statsAt": "2026-12-08T06:14:45.227Z"
+  },
+  {
+    "id": "2026-12-08-gesichter",
+    "postedAt": "2026-12-08T11:18:40.017Z",
+    "topic": "kurios",
+    "tone": "staunen",
+    "sourceUrl": "https://doi.org/10.1073/pnas.2117413119",
+    "mediaId": "18083850461430397",
+    "format": "video"
   }
 ]
