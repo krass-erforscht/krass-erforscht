@@ -54,6 +54,12 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
   die bisherigen Themen, wird sie zum Hauptthema. Ein **neuer Account** (anderer Name/Kanal) nur, wenn das neue Hauptthema nicht mehr zum Namen passt –
   das schlage ich dem Nutzer mit Zahlen vor, angelegt wird er nur mit seiner Zustimmung.
 
+## Ideen-Warteschlange (nächste Tests, je einer nach dem anderen)
+1. **yt-kurz** (ab 09.12.): YouTube-Shorts 6 statt 8 Sätze (25–30 s) – Hype-Check: 36–60 s am schwächsten.
+2. **Ranking-Format** („Platz 3 … Platz 1“) – Hype 08.12. (409.000 Aufrufe in 41 h).
+3. **Serie für Abos** (YouTube): nur 11 Abos bei 22.000 Aufrufen (0,05 %). Wiederkehrende Reihe mit Teil-Nummer („Rekorde der Natur, Teil 3“) + Schlusssatz „Teil 4 morgen – abonnier, um ihn nicht zu verpassen“.
+4. **Eigene Gestaltung statt reiner Fremdclips** (falls Fremdclip-Reels öfter wie Rotkehlchen abstürzen).
+
 ## Tipps-Tagebuch (montags Websuche zu Instagram/YouTube, Quelle nennen)
 - **07.12.:** Mosseri (Instagram-Chef, laut Social Media Today): wichtigste Signale sind Wiedergabezeit (relativ **und** absolut), Likes pro Reichweite,
   **Teilungen pro Reichweite**; Originalinhalte werden bevorzugt. YouTube Shorts (nur Fachblogs wie vidIQ, nicht offiziell): neue Shorts gehen erst an
