@@ -1062,5 +1062,14 @@
     "sourceUrl": "https://doi.org/10.1073/pnas.2117413119",
     "mediaId": "18083850461430397",
     "format": "video"
+  },
+  {
+    "id": "2026-12-08-parker",
+    "postedAt": "2026-12-08T17:21:26.198Z",
+    "topic": "weltraum",
+    "tone": "staunen",
+    "sourceUrl": "https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/",
+    "mediaId": "18066082112798893",
+    "format": "video"
   }
 ]
