@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-09-roman",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "yt-kurz",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 4
+ },
+ "source": {
+  "name": "NASA: NASA Releases First Images From Nancy Grace Roman Space Telescope (Release 26-101, 7.12.2026)",
+  "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "image": {
+  "file": "images/2026-12-09-roman.jpg",
+  "credit": "NASA, STScI, Caltech/IPAC",
+  "short": "Bild: NASA (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "video": {
+  "file": "videos/2026-12-09-roman.mp4",
+  "start": 0,
+  "duration": 28,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Bilder: NASA, STScI, Caltech/IPAC (Nancy Grace Roman Space Telescope, erste Aufnahmen vom 7.12.2026) – gemeinfrei",
+  "short": "Bilder: NASA (gemeinfrei)",
+  "license": "Public domain",
+  "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "symbolisch": false,
+  "headline": "**300 Millionen Sterne** auf einem einzigen Bild 🤯",
+  "captions": [
+   "**300 Mio.** Sterne 🤯",
+   "Neues Teleskop **Roman**",
+   "Über **10 Mrd.** Pixel",
+   "**9 Stunden** statt 1 Monat",
+   "Bald: **fremde Planeten**",
+   "Teil 5 – abonnieren! 🔔"
+  ],
+  "voice": [
+   "Auf diesem einen Bild sind dreihundert Millionen Sterne.",
+   "Es kommt vom neuen NASA-Teleskop Roman, das gerade seine ersten Bilder geschickt hat.",
+   "Das größte davon hat mehr als zehn Milliarden Pixel.",
+   "Und Roman ist schnell: Wofür andere Teleskope über einen Monat brauchen, schafft es in neun Stunden.",
+   "Später soll es damit sogar Planeten bei fremden Sternen direkt fotografieren.",
+   "Teil fünf kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "voiceText": [
+   "Auf diesem einen Bild sind 300 Millionen Sterne.",
+   "Es kommt vom neuen NASA-Teleskop Roman, das gerade seine ersten Bilder geschickt hat.",
+   "Das größte davon hat mehr als 10 Milliarden Pixel.",
+   "Und Roman ist schnell: Wofür andere Teleskope über einen Monat brauchen, schafft es in 9 Stunden.",
+   "Später soll es damit sogar Planeten bei fremden Sternen direkt fotografieren.",
+   "Teil 5 kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "**300 Millionen Sterne** auf einem einzigen Bild 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "300 Millionen Sterne auf einem einzigen Bild – das sind die ersten Aufnahmen des neuen NASA-Weltraumteleskops Roman 🤯 Die NASA hat am 7. Dezember 2026 sieben erste Bilder veröffentlicht. Das Mosaik vom Zentrum der Milchstraße enthält 300 Millionen Sterne, das größte Bild mehr als 10 Milliarden Pixel. Und Roman ist schnell: Für die Galaxie Fornax A brauchte es 9 Stunden und ein einziges Bild – andere Teleskope bräuchten laut NASA über 100 Bilder und mehr als einen Monat. Später soll Roman sogar Planeten bei anderen Sternen direkt abbilden; die Technik dafür wurde jetzt erstmals getestet.\n\nWelches Bild würdest du dir als Poster aufhängen? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA, „NASA Releases First Images From Nancy Grace Roman Space Telescope“ (7.12.2026) · Text und Stimme mit KI erstellt\nBilder: NASA, STScI, Caltech/IPAC (Nancy Grace Roman Space Telescope, erste Aufnahmen vom 7.12.2026) – gemeinfrei\n#nasa #weltall #teleskop #milchstraße #wissenschaft"
+}

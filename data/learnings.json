@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-08T06:14:45.406Z",
+  "aktualisiert": "2026-12-09T06:46:16.499Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -17,9 +17,9 @@
     },
     {
       "gruppe": "thema:geschichte",
-      "posts": 3,
-      "punkte": 2.41,
-      "reichweite": 1398,
+      "posts": 4,
+      "punkte": 2.04,
+      "reichweite": 1076,
       "follower": 0
     },
     {
@@ -52,30 +52,23 @@
     },
     {
       "gruppe": "uhrzeit:20",
-      "posts": 13,
-      "punkte": 1.75,
-      "reichweite": 196,
+      "posts": 14,
+      "punkte": 1.69,
+      "reichweite": 189,
       "follower": 0
     },
     {
       "gruppe": "thema:koerper",
       "posts": 3,
       "punkte": 1.58,
-      "reichweite": 104,
+      "reichweite": 105,
       "follower": 0
     },
     {
       "gruppe": "thema:weltraum",
-      "posts": 16,
-      "punkte": 1.41,
-      "reichweite": 174,
-      "follower": 0
-    },
-    {
-      "gruppe": "ton:staunen",
-      "posts": 34,
-      "punkte": 1.23,
-      "reichweite": 264,
+      "posts": 17,
+      "punkte": 1.33,
+      "reichweite": 170,
       "follower": 0
     },
     {
@@ -86,31 +79,38 @@
       "follower": 0
     },
     {
+      "gruppe": "ton:staunen",
+      "posts": 37,
+      "punkte": 1.15,
+      "reichweite": 251,
+      "follower": 0
+    },
+    {
       "gruppe": "format:video",
-      "posts": 40,
-      "punkte": 1.12,
-      "reichweite": 250,
+      "posts": 43,
+      "punkte": 1.06,
+      "reichweite": 240,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:12",
-      "posts": 13,
-      "punkte": 1.08,
-      "reichweite": 140,
+      "posts": 14,
+      "punkte": 1.01,
+      "reichweite": 138,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:18",
-      "posts": 11,
-      "punkte": 1.06,
+      "posts": 12,
+      "punkte": 0.97,
       "reichweite": 114,
       "follower": 0
     },
     {
       "gruppe": "thema:kurios",
-      "posts": 7,
-      "punkte": 1.02,
-      "reichweite": 125,
+      "posts": 8,
+      "punkte": 0.89,
+      "reichweite": 123,
       "follower": 0
     },
     {

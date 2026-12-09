@@ -39,6 +39,9 @@ YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18
 | 07.12. | Rotkehlchen (Fakten, kurz) | 20 s | 17 % (3,5 s) | **8** | kaum ausgespielt (siehe unten) |
 | 07.12. | Nachbild (Mitmach) | 39 s | 15 % (5,9 s) | 102 | 0 Kommentare trotz Frage |
 | 07.12. | Mpemba (Geschichte) | 53 s | 21 % (11,2 s) | 103 | |
+| 08.12. | Gesichter (Psychologie, kurz+vollbild) | 22 s | **36 %** (7,8 s) | 107 | YouTube nur 92 Aufrufe (Fotos) |
+| 08.12. | Parker (Superlativ, kurz+vollbild) | 19 s | **38 %** (7,1 s) | 111 | Serie Teil 1 |
+| 08.12. | Ratten (Geschichte) | 51 s | **30 %** (15,3 s) | 109 | |
 
 ## Account-Konzept: Wäre ein anderer Account besser? (Nutzer, 07.12.: „wenn ein anderer Account besser wäre, dann machen wir das“)
 
@@ -86,6 +89,9 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 - **08.12.** (180 Shorts): Länge wieder eindeutig: 0–20 s 605/h, 21–35 s 314/h, **36–60 s nur 51/h**. Neu vorn: **Rankings** („Tiere, wenn sie nass sind – Ranking bis Platz 1“, 409.000 in 41 h),
   „Diese winzige Kuh ist tatsächlich ausgewachsen! 😱“ (23 s). Tiere in 7 der Top-25-Titel. **Übernommen:** Superlativ (Parker: „schnellstes Objekt“), Psychologie-Mitmachfrage (Gesichter),
   Ranking-Format als nächstes Fakten-Video einplanen. **YouTube-Konsequenz:** unsere Shorts (38–40 s) liegen im schwächsten Bereich → ab 09.12. Test „yt-kurz“ (≤ 30 s, 6 Sätze).
+
+- **09.12.:** 0–20 s 1.073/h, 21–35 s 548/h, 36–60 s 47/h. Tiere dominieren (Charolais-Rinder „1500 kg“ groß im Bild, Mini-Kühe, Capybara-Jungtiere), Ranking-Overlay. Aktuell: erste Bilder des NASA-Teleskops Roman (tagesschau, 80.000 in 14 h) → **übernommen als Krasse Rekorde Teil 4** (300 Mio. Sterne, 10 Mrd. Pixel).
+- **Zwischenstand kurz+vollbild (08.12.):** Zuschau-Anteil verdoppelt (36–38 % statt 12–18 %), Reichweite nach 1 Tag noch ≈ 110. YouTube: Foto-Videos (Gesichter 92, Nachbild 180) deutlich schwächer als echte Videos (Parker 414 in 10 h) → auf YouTube nur Videos mit echtem Bewegtbild.
 
 ## Befunde 08.12. (Reel-Aufmachung)
 - **Rotkehlchen-Reel nur 8 Konten** (alle anderen Reels ≥ 80). Mögliche Ursachen: Instagram erkennt das Video als bereits woanders veröffentlicht (Flickr/Commons-Clip, „nicht original“) oder Zufall. Beobachten: Wenn reine Fremdclips öfter abstürzen, mehr eigene Gestaltung (Zeichnung, Montage, Text) einbauen.
