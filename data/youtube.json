@@ -870,5 +870,15 @@
     "publishedAt": "2026-12-09T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-09T11:21:10.151Z"
+  },
+  {
+    "id": "2026-12-09-capybara",
+    "type": "short",
+    "videoId": "W9WH38_DY3w",
+    "privacy": "private",
+    "publishAt": "2026-12-09T20:00:00.000Z",
+    "publishedAt": "2026-12-09T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-09T17:20:05.344Z"
   }
 ]
