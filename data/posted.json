@@ -1122,5 +1122,14 @@
     "sourceUrl": "https://www.nasa.gov/missions/station/iss-research/cold-atom-laboratory/the-coolest-experiment-in-the-universe",
     "mediaId": "18097872002682670",
     "format": "video"
+  },
+  {
+    "id": "2026-12-09-capybara",
+    "postedAt": "2026-12-09T17:19:51.410Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://www.nhm.ac.uk/discover/things-you-might-not-know-about-capybaras.html",
+    "mediaId": "17959263864295519",
+    "format": "video"
   }
 ]
