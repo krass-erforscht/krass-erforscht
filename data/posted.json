@@ -1131,5 +1131,14 @@
     "sourceUrl": "https://www.nhm.ac.uk/discover/things-you-might-not-know-about-capybaras.html",
     "mediaId": "17959263864295519",
     "format": "video"
+  },
+  {
+    "id": "2026-12-09-roman",
+    "postedAt": "2026-12-09T19:49:02.470Z",
+    "topic": "weltraum",
+    "tone": "staunen",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "mediaId": "18122205283799300",
+    "format": "video"
   }
 ]
