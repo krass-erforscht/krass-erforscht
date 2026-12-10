@@ -4,4 +4,3 @@ Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <da
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 
 
-- posts/2026-12-10-chaser.json (Geschichte 55 s, teilbar, nur Instagram) – fertig
