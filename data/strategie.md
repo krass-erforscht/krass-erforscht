@@ -30,6 +30,16 @@ YouTube 11 Abos, Shorts der letzten Woche 280–995 Aufrufe (Median ≈ 650), 18
 **Prüfpunkt 10.12.** (nach ≥ 6 kurzen Reels): Median-Reichweite > 160 **oder** Zuschau-Anteil > 40 % → „kurz“ bestätigt, weiter optimieren
 (z. B. 3 vs. 4 Sätze). Sonst: zurück auf volle Länge und nächste Hypothese (Themenwahl/Hook). Jeden Tag höchstens eine Sache zusätzlich ändern.
 
+**PRÜFPUNKT 10.12. – Ergebnis „kurz“ (9 Reels ab 07.12. gegen 16 Reels 30.11.–06.12.):**
+Zuschau-Anteil Median **33 %** (vorher 18 %), Reichweite Median **105** (vorher 121), Wiedergabe pro Aufruf unverändert ≈ **7 s**, Likes/Teilen/Speichern weiterhin ≈ 0.
+→ Kriterium (Reichweite > 160 oder Anteil > 40 %) **nicht erreicht**. „kurz“ ist **nicht bestätigt**, schadet aber auch nicht (Unterschied 105 vs. 121 im Rauschen, Rotkehlchen-Ausreißer mit 8).
+**Entscheidung:** „kurz“ bleibt als Standard (gleiche Reichweite, weniger Aufwand, YouTube bekommt weiter die lange Fassung). Die Länge ist **nicht** der Engpass:
+Leute schauen unabhängig von der Länge ≈ 7 s und interagieren nicht. Instagram zeigt jedes Reel nur der Test-Gruppe (≈ 100 Konten) und verbreitet es nicht weiter,
+weil die Signale fehlen, die laut Mosseri zählen: **Likes und Teilungen pro Reichweite**.
+**Nächste Hypothese (ab 10.12., Prüfpunkt 17.12.): „teilbar“** – Themen und Machart, die man jemandem schicken möchte: Tiere mit echter Bewegung und Gefühl
+(Hype: Capybara-Jungtiere, Mini-Kühe, „Tiere, wenn sie nass sind“), überraschende Alltagsbezüge („Das macht dein Hund auch“), dazu im Video eine direkte
+Aufforderung „Schick das jemandem, der …“. Messen: (Likes + Teilungen + Gespeichert) pro 100 Konten, Ziel ≥ 2 (bisher ≈ 0,5); Reichweite > 160.
+
 | Datum | Post | Länge IG | Zuschau-Anteil | Reichweite | Notiz |
 |---|---|---|---|---|---|
 | bis 06.12. | Ausgangswert (35–40 s) | 35–40 s | 11–29 % | ≈ 125 | |
