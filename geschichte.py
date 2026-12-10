@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes), kuehlschrank, becher, thermometer (Mpemba), ratte, labyrinth (Rosenthal)
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes), kuehlschrank, becher, thermometer (Mpemba), ratte, labyrinth (Rosenthal), hund, spielzeug (Chaser)
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -549,6 +549,53 @@ def labyrinth(dr, x, y, s, e, p):
     dr.ellipse((x + px * w - 28 * s, y + py * w - 18 * s, x + px * w + 28 * s, y + py * w + 18 * s), fill=FUR)
     dr.line((x + px * w - 28 * s, y + py * w, x + px * w - 60 * s, y + py * w + 10 * s), fill=(230, 160, 170), width=int(4 * s))
 
+
+def hund(dr, x, y, s, e, p):
+    """Border Collie (Pfoten bei y, Mitte x, Blick nach rechts; spiegeln=true → links). lauf=true → wippt; maul: Farbe eines Spielzeugs im Maul;
+    denkt=true → Gedankenblase mit Fragezeichen; wedelt immer mit dem Schwanz."""
+    d = -1 if e.get('spiegeln') else 1
+    bob = abs(math.sin(NOW * 9)) * 10 * s if e.get('lauf') else 0
+    y = y - bob
+    BLK, WHT = (35, 35, 40), (245, 245, 240)
+    wag = math.sin(NOW * 12) * 25
+    tx = x - d * 120 * s
+    dr.line([(tx, y - 150 * s), (tx - d * 50 * s, y - 210 * s - wag * s)], fill=BLK, width=int(18 * s))          # Schwanz
+    for lx in (-85, -55, 55, 85):                                                                                   # Beine
+        dr.rounded_rectangle((x + d * lx * s - 11 * s, y - 110 * s, x + d * lx * s + 11 * s, y), 8 * s, fill=BLK if abs(lx) == 85 else WHT)
+    dr.ellipse((x - 130 * s, y - 200 * s, x + 130 * s, y - 90 * s), fill=BLK)                                       # Körper
+    dr.ellipse((x + d * 40 * s - 55 * s, y - 185 * s, x + d * 40 * s + 55 * s, y - 95 * s), fill=WHT)               # weiße Brust
+    hx, hy = x + d * 135 * s, y - 230 * s
+    dr.ellipse((hx - 62 * s, hy - 55 * s, hx + 62 * s, hy + 55 * s), fill=BLK)                                     # Kopf
+    dr.polygon([(hx - 8 * s, hy - 50 * s), (hx + 8 * s, hy - 50 * s), (hx + d * 75 * s, hy + 18 * s), (hx + d * 75 * s, hy + 40 * s), (hx, hy + 52 * s)], fill=WHT)  # Blesse/Schnauze
+    for ex in (-38, 38): dr.polygon([(hx + ex * s - 22 * s, hy - 40 * s), (hx + ex * s + 22 * s, hy - 40 * s), (hx + ex * s + d * 8 * s, hy - 95 * s)], fill=BLK)  # Ohren
+    dr.ellipse((hx + d * 78 * s - 12 * s, hy + 14 * s, hx + d * 78 * s + 12 * s, hy + 36 * s), fill=(20, 20, 20))  # Nase
+    dr.ellipse((hx + d * 28 * s - 9 * s, hy - 12 * s, hx + d * 28 * s + 9 * s, hy + 6 * s), fill=(60, 40, 25))      # Auge
+    if e.get('maul'):
+        c = tuple(e['maul']); dr.ellipse((hx + d * 60 * s - 26 * s, hy + 32 * s, hx + d * 60 * s + 26 * s, hy + 84 * s), fill=c, outline=(40, 40, 40), width=int(3 * s))
+    if e.get('denkt'):
+        bx, by = hx + d * 40 * s, hy - 210 * s
+        for k, r in enumerate((12, 20)): dr.ellipse((hx + d * (20 + k * 15) * s - r * s, hy - (95 + k * 40) * s - r * s, hx + d * (20 + k * 15) * s + r * s, hy - (95 + k * 40) * s + r * s), fill=WHITE, outline=INK, width=int(3 * s))
+        dr.ellipse((bx - 75 * s, by - 60 * s, bx + 75 * s, by + 60 * s), fill=WHITE, outline=INK, width=int(4 * s))
+        dr.text((bx, by), e.get('gedanke', '?'), font=font(70 * s), fill=ORANGE, anchor='mm')
+
+TOYS = [(230, 80, 80), (90, 170, 235), (240, 200, 60), (90, 200, 120), (190, 110, 235), (240, 140, 60)]
+def spielzeug(dr, x, y, s, e, p):
+    """Haufen bunter Spielzeuge (Unterkante y): n Stück erscheinen nacheinander; neu: Index eines Spielzeugs, das blinkt (das unbekannte);
+    namen=true → kleine Namensschilder über den ersten drei."""
+    n = e.get('n', 12); shown = int(n * min(1, ease(p * 2.5)) + 0.999)
+    rnd = random.Random(7)
+    for i in range(shown):
+        r, c = divmod(i, 6); gx = x + (c - 2.5) * 95 * s + rnd.uniform(-15, 15) * s; gy = y - r * 85 * s - 40 * s
+        col = TOYS[i % len(TOYS)]; kind = i % 3
+        if e.get('neu') == i and int(NOW * 4) % 2: col = WHITE
+        if kind == 0: dr.ellipse((gx - 38 * s, gy - 38 * s, gx + 38 * s, gy + 38 * s), fill=col, outline=(40, 40, 40), width=int(3 * s))           # Ball
+        elif kind == 1: dr.ellipse((gx - 46 * s, gy - 16 * s, gx + 46 * s, gy + 16 * s), fill=col, outline=(40, 40, 40), width=int(3 * s))        # Frisbee
+        else:
+            dr.ellipse((gx - 38 * s, gy - 38 * s, gx + 38 * s, gy + 38 * s), outline=col, width=int(16 * s))                                          # Ring
+    if e.get('namen'):
+        for i, t in enumerate(e.get('namen_liste', ['Ball', 'Frisbee', 'Ring'])[:3]):
+            gx = x + (i - 2.5) * 95 * s; dr.text((gx, y - 140 * s - (i % 2) * 40 * s), t, font=font(30 * s), fill=INK, anchor='mm')
+
 ZPOS = [(-190, -110), (170, -120), (-60, -10), (210, 80), (-200, 110), (30, -130), (120, 10), (-170, 0), (0, 110)]
 def touchscreen(dr, x, y, s, e, p):
     """Touchscreen mit Zahlen (zahlen: Liste, z. B. [2,3,5,8,9]); maske: 0–1 → ab diesem Szenenanteil weiße Quadrate;
@@ -589,7 +636,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde kuehlschrank becher thermometer ratte labyrinth'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde kuehlschrank becher thermometer ratte labyrinth hund spielzeug'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-10-gepard",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "teilbar",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 5
+ },
+ "source": {
+  "name": "National Geographic: World's Fastest Cheetah Dies—Watch Her Run (22.01.2016)",
+  "url": "https://www.nationalgeographic.com/animals/article/160122-cheetahs-animals-science-fastest-cincinnati-zoo"
+ },
+ "image": {
+  "file": "images/2026-12-10-gepard.jpg",
+  "credit": "HAV0Xunderscore, via Wikimedia Commons",
+  "short": "Video: HAV0Xunderscore, CC0",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rozi_the_cheetah_running_at_the_Cincinnati_Zoo.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-10-gepard.mp4",
+  "start": 0,
+  "duration": 38,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Symbolvideo: Gepardin Rozi im Cincinnati Zoo, HAV0Xunderscore (CC0), via Wikimedia Commons – nicht Sarah selbst",
+  "short": "Symbolvideo: Gepardin Rozi, CC0",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rozi_the_cheetah_running_at_the_Cincinnati_Zoo.webm",
+  "symbolisch": true,
+  "headline": "100 Meter in **5,95 Sekunden** – schneller als Usain Bolt 😱",
+  "captions": [
+   "**Unter 6 Sekunden** 😱",
+   "Sarah: **5,95 s**",
+   "Bolt: **9,58 s**",
+   "**Schnellste** 100 m überhaupt",
+   "Bis **98 km/h**",
+   "Schritte von **fast 7 m**",
+   "Wild noch **schneller**",
+   "Schick's weiter! 🔔"
+  ],
+  "voice": [
+   "Ein Gepard lief hundert Meter in unter sechs Sekunden, viel schneller als jeder Mensch.",
+   "Die Gepardin Sarah aus dem Zoo in Cincinnati schaffte hundert Meter in fünf Komma neun fünf Sekunden.",
+   "Usain Bolts Weltrekord liegt bei neun Komma fünf acht Sekunden.",
+   "Das ist die schnellste Zeit über hundert Meter, die je bei einem Lebewesen gemessen wurde.",
+   "Das Radar maß dabei bis zu achtundneunzig Kilometer pro Stunde.",
+   "Ihr Geheimnis: eine biegsame Wirbelsäule und Schritte von fast sieben Metern.",
+   "Wilde Geparden auf der Jagd sind wahrscheinlich sogar noch schneller.",
+   "Schick das jemandem, der immer zu spät kommt! Teil sechs kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "voiceText": [
+   "Ein Gepard lief 100 Meter in unter 6 Sekunden, viel schneller als jeder Mensch.",
+   "Die Gepardin Sarah aus dem Zoo in Cincinnati schaffte 100 Meter in 5,95 Sekunden.",
+   "Usain Bolts Weltrekord liegt bei 9,58 Sekunden.",
+   "Das ist die schnellste Zeit über 100 Meter, die je bei einem Lebewesen gemessen wurde.",
+   "Das Radar maß dabei bis zu 98 Kilometer pro Stunde.",
+   "Ihr Geheimnis: eine biegsame Wirbelsäule und Schritte von fast sieben Metern.",
+   "Wilde Geparden auf der Jagd sind wahrscheinlich sogar noch schneller.",
+   "Schick das jemandem, der immer zu spät kommt! Teil 6 kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "100 Meter in **5,95 Sekunden** – schneller als Usain Bolt 😱"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Gepard schlägt Usain Bolt: 100 Meter in 5,95 Sekunden 😱 Im Jahr 2012 lief die damals elfjährige Gepardin Sarah im Zoo von Cincinnati 100 Meter (aus dem Stand) in 5,95 Sekunden – laut National Geographic die schnellste je gemessene Zeit über 100 Meter, von irgendeinem Lebewesen. Zum Vergleich: Usain Bolts Weltrekord liegt bei 9,58 Sekunden. Das Radar maß Sarah mit bis zu 98 km/h. Geparden haben eine biegsame Wirbelsäule und machen Schritte von fast 7 Metern. Wilde Geparden auf der Jagd sind wahrscheinlich sogar noch schneller.\n\nSchick das jemandem, der immer zu spät kommt 😄\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: National Geographic, „World's Fastest Cheetah Dies—Watch Her Run“ (2016) · Text und Stimme mit KI erstellt\nSymbolvideo: Gepardin Rozi im Cincinnati Zoo, HAV0Xunderscore (CC0), via Wikimedia Commons – nicht Sarah selbst\n#gepard #tiere #rekord #usainbolt #wissenschaft"
+}

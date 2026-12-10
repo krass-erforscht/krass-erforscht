@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-10-otter",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "teilbar",
+ "source": {
+  "name": "U.S. National Park Service: Sea Otter",
+  "url": "https://www.nps.gov/places/sea-otter.htm"
+ },
+ "image": {
+  "file": "images/2026-12-10-otter.jpg",
+  "credit": "Gzen92, via Wikimedia Commons",
+  "short": "Video: Gzen92, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loutre_de_mer_(Enhydra_lutris).ogv"
+ },
+ "video": {
+  "file": "videos/2026-12-10-otter.mp4",
+  "start": 0,
+  "duration": 24,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: Gzen92 („Loutre de mer (Enhydra lutris)“, CC BY-SA 4.0) und Parker Knight („Sea otters (Enhydra lutris) in a zoo“, CC BY 2.0), via Wikimedia Commons",
+  "short": "Videos: Gzen92 (CC BY-SA 4.0), P. Knight (CC BY 2.0)",
+  "license": "CC BY-SA 4.0 / CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loutre_de_mer_(Enhydra_lutris).ogv",
+  "symbolisch": false,
+  "headline": "Das **dichteste Fell** aller Säugetiere 🦦",
+  "captions": [
+   "Dichtestes Fell 🦦",
+   "**150.000** Haare pro cm²",
+   "Knackt Muscheln mit **Steinen**",
+   "**25–30 %** des Gewichts – täglich",
+   "Bei 70 kg: fast **20 kg** Essen",
+   "Schick's jemandem! 👇"
+  ],
+  "voice": [
+   "Dieses Tier hat das dichteste Fell aller Säugetiere.",
+   "Auf einem Quadratzentimeter Seeotter wachsen bis zu etwa hundertfünfzigtausend Haare.",
+   "Und Seeotter benutzen Werkzeug: Mit einem Stein knacken sie Muscheln auf.",
+   "Jeden Tag fressen sie ein Viertel bis fast ein Drittel ihres Körpergewichts.",
+   "Bei einem Menschen mit siebzig Kilo wären das fast zwanzig Kilo Essen am Tag.",
+   "Schick das jemandem, der immer Hunger hat! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Dieses Tier hat das dichteste Fell aller Säugetiere.",
+   "Auf 1 Quadratzentimeter Seeotter wachsen bis zu etwa 150.000 Haare.",
+   "Und Seeotter benutzen Werkzeug: Mit einem Stein knacken sie Muscheln auf.",
+   "Jeden Tag fressen sie ein Viertel bis fast ein Drittel ihres Körpergewichts.",
+   "Bei einem Menschen mit 70 Kilo wären das fast 20 Kilo Essen am Tag.",
+   "Schick das jemandem, der immer Hunger hat! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Das **dichteste Fell** aller Säugetiere 🦦"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Der Seeotter hat das dichteste Fell aller Säugetiere 🦦 Laut dem US National Park Service wachsen 850.000 bis eine Million Haare pro Quadratzoll – umgerechnet bis zu etwa 150.000 pro Quadratzentimeter. Seeotter gehören außerdem zu den wenigen Tieren, die Werkzeug benutzen: Mit Steinen knacken sie Muscheln auf. Und sie fressen jeden Tag 25 bis 30 Prozent ihres Körpergewichts – bei einem 70-Kilo-Menschen wären das fast 20 Kilo Essen am Tag.\n\nSchick das jemandem, der immer Hunger hat 😄\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: U.S. National Park Service, „Sea Otter“ · Text und Stimme mit KI erstellt\nVideos: Gzen92 („Loutre de mer (Enhydra lutris)“, CC BY-SA 4.0) und Parker Knight („Sea otters (Enhydra lutris) in a zoo“, CC BY 2.0), via Wikimedia Commons\n#seeotter #otter #tiere #natur #wissenschaft"
+}
