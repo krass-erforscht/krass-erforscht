@@ -99,7 +99,10 @@ async function fetchCandidate(c, file) {
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-vf',
     `fps=12/${seconds.toFixed(2)},scale=320:-2,drawtext=fontfile=${font}:text='%{pts\\:hms}':x=8:y=8:fontsize=22:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=4x3`,
     '-frames:v', '1', frames]);
-  return { file, frames, seconds: Math.round(seconds), ...c };
+  const info = { file, frames, seconds: Math.round(seconds), ...c };
+  // Nachweis gleich mitspeichern (…-v<n>.json): spart spätere Abfragen bei Wikimedia, die oft mit 429 abgelehnt werden
+  try { fs.writeFileSync(file.replace(/\.[^.]+$/, '.json'), JSON.stringify(info, null, 2)); } catch {}
+  return info;
 }
 
 (async () => {
