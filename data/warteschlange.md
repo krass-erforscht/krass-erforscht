@@ -4,4 +4,3 @@ Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <da
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 
 
-- posts/2026-12-10-otter.json (teilbar, kurz 4 + vollbild → IG 19 s, YouTube 31 s; danach `node youtube.js reels`) – fertig

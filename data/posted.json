@@ -1173,5 +1173,14 @@
       "ig_reels_video_view_total_time": 741964
     },
     "statsAt": "2026-12-10T06:31:24.129Z"
+  },
+  {
+    "id": "2026-12-10-otter",
+    "postedAt": "2026-12-10T07:49:23.597Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://www.nps.gov/places/sea-otter.htm",
+    "mediaId": "17949053532364859",
+    "format": "video"
   }
 ]
