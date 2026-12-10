@@ -918,5 +918,15 @@
     "publishedAt": "2026-12-10T20:00:00.000Z",
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-10T07:49:35.515Z"
+  },
+  {
+    "id": "2026-12-10-gepard",
+    "type": "short",
+    "videoId": "dyTCxLhYITg",
+    "privacy": "private",
+    "publishAt": "2026-12-11T15:00:00.000Z",
+    "publishedAt": "2026-12-11T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2026-12-10T17:25:01.384Z"
   }
 ]
