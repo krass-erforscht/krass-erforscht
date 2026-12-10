@@ -908,5 +908,15 @@
       "comments": 0
     },
     "statsAt": "2026-12-10T06:31:25.663Z"
+  },
+  {
+    "id": "2026-12-10-otter",
+    "type": "short",
+    "videoId": "lq0Nhf9gfEk",
+    "privacy": "private",
+    "publishAt": "2026-12-10T20:00:00.000Z",
+    "publishedAt": "2026-12-10T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-10T07:49:35.515Z"
   }
 ]
