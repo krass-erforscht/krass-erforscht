@@ -45,7 +45,7 @@ def check(line, wav):
     return score, heard, min(end, wav.shape[1] / m.sr)
 
 # NUR=3,10: nur diese Sätze (Zählung ab 0, ohne Leerzeilen) neu sprechen, alle anderen aus der vorhandenen Aufnahme übernehmen
-NUR = {int(x) for x in os.environ.get('NUR', '').split(',') if x.strip()}
+NUR = {int(x) for x in os.environ.get('NUR', '').split(',') if x.strip().isdigit()} or ({-1} if os.environ.get('NUR', '').strip() == 'auto' else set())
 old_w = old_t = None
 if NUR:
     old_w, _sr = ta.load(out); old_t = json.load(open(out.rsplit('.', 1)[0] + '.json'))
@@ -56,8 +56,11 @@ for line in open(src, encoding='utf-8').read().split('\n'):
         parts.append(torch.zeros(1, int(m.sr * 0.5))); pos += 0.5
         continue
     k += 1
-    if NUR and k not in NUR:
-        o = old_t[k]; w = old_w[:, int(o['start'] * m.sr):int(o['end'] * m.sr)]
+    # Vorhandene Aufnahme über den TEXT finden (nicht über die Position): so dürfen Sätze gelöscht/umgestellt werden,
+    # und geänderte Sätze werden automatisch neu gesprochen (NUR=auto: alles mit neuem Text neu, Rest übernehmen)
+    o = next((x for x in (old_t or []) if x['text'].strip() == line), None)
+    if NUR and k not in NUR and o is not None:
+        w = old_w[:, int(o['start'] * m.sr):int(o['end'] * m.sr)]
         times.append({**o, 'start': round(pos, 2), 'end': round(pos + w.shape[1] / m.sr, 2)})
         pos += w.shape[1] / m.sr + 0.45; parts += [w, torch.zeros(1, int(m.sr * 0.45))]
         continue
