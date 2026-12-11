@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-10T06:31:24.368Z",
+  "aktualisiert": "2026-12-11T06:47:10.511Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -37,13 +37,6 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:8",
-      "posts": 1,
-      "punkte": 1.89,
-      "reichweite": 106,
-      "follower": 0
-    },
-    {
       "gruppe": "ton:nuetzlich",
       "posts": 5,
       "punkte": 1.83,
@@ -65,6 +58,13 @@
       "follower": 0
     },
     {
+      "gruppe": "uhrzeit:8",
+      "posts": 2,
+      "punkte": 1.43,
+      "reichweite": 105,
+      "follower": 0
+    },
+    {
       "gruppe": "thema:weltraum",
       "posts": 19,
       "punkte": 1.33,
@@ -73,23 +73,23 @@
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 40,
-      "punkte": 1.13,
-      "reichweite": 240,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:tiere",
-      "posts": 12,
-      "punkte": 1.09,
-      "reichweite": 139,
+      "posts": 42,
+      "punkte": 1.1,
+      "reichweite": 234,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 46,
-      "punkte": 1.05,
-      "reichweite": 231,
+      "posts": 48,
+      "punkte": 1.03,
+      "reichweite": 226,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:tiere",
+      "posts": 14,
+      "punkte": 1,
+      "reichweite": 134,
       "follower": 0
     },
     {
@@ -107,17 +107,17 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:18",
-      "posts": 13,
-      "punkte": 0.89,
-      "reichweite": 113,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:technik",
       "posts": 2,
       "punkte": 0.88,
       "reichweite": 211,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:18",
+      "posts": 14,
+      "punkte": 0.83,
+      "reichweite": 112,
       "follower": 0
     },
     {

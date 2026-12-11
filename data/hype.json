@@ -1,10 +1,10 @@
 {
- "datum": "2026-12-10",
+ "datum": "2026-12-11",
  "musterVergleich": [
   {
    "muster": "Frage",
    "top": 24,
-   "rest": 28
+   "rest": 21
   },
   {
    "muster": "Warum",
@@ -13,38 +13,38 @@
   },
   {
    "muster": "Liste",
-   "top": 4,
-   "rest": 6
+   "top": 12,
+   "rest": 4
   },
   {
    "muster": "Was-wäre-wenn",
    "top": 0,
-   "rest": 0
+   "rest": 1
   },
   {
    "muster": "Superlativ",
    "top": 4,
-   "rest": 3
+   "rest": 2
   },
   {
    "muster": "Neugier-Wort",
-   "top": 12,
-   "rest": 16
+   "top": 20,
+   "rest": 9
   },
   {
    "muster": "Zahl",
-   "top": 24,
-   "rest": 29
+   "top": 28,
+   "rest": 30
   },
   {
    "muster": "Emoji",
-   "top": 36,
-   "rest": 51
+   "top": 40,
+   "rest": 49
   },
   {
    "muster": "GROSS",
-   "top": 20,
-   "rest": 5
+   "top": 24,
+   "rest": 7
   }
  ],
  "topWoerter": [
@@ -53,11 +53,11 @@
    5
   ],
   [
-   "diese",
-   4
+   "wusstest",
+   5
   ],
   [
-   "wusstest",
+   "diese",
    4
   ],
   [
@@ -65,61 +65,81 @@
    2
   ],
   [
-   "dieser",
+   "hättest",
+   2
+  ],
+  [
+   "dein",
    2
   ]
  ],
  "laengen": {
-  "top": 47,
-  "rest": 58.5
+  "top": 63,
+  "rest": 60
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 8,
-   "medianProStunde": 868
+   "anzahl": 11,
+   "medianProStunde": 761
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 36,
-   "medianProStunde": 175
+   "anzahl": 25,
+   "medianProStunde": 189
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 52,
-   "medianProStunde": 77
+   "anzahl": 54,
+   "medianProStunde": 67
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 77,
-   "medianProStunde": 82
+   "anzahl": 84,
+   "medianProStunde": 88
   }
  ],
  "top": [
   {
-   "id": "5XjlyP_qyCw",
-   "title": "Did you know this?",
-   "channel": "DonutClipsz",
-   "views": 3689308,
-   "likes": 71504,
-   "h": 57.8,
-   "proStunde": 63865,
-   "likeQuote": 1.9,
-   "s": 53,
+   "id": "1e8TwIkM7Tk",
+   "title": "Survival Skills: SMART idea and USEFUL in forest #bushcraft #camping #outdoors #survival",
+   "channel": "Suly",
+   "views": 607464,
+   "likes": 2992,
+   "h": 44.8,
+   "proStunde": 13562,
+   "likeQuote": 0.5,
+   "s": 18,
    "muster": [
-    "Frage"
+    "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/5XjlyP_qyCw/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/1e8TwIkM7Tk/hqdefault.jpg"
+  },
+  {
+   "id": "tSpXxCQV0os",
+   "title": "Diese Wildkatze fleht um Hilfe – doch die Murmeltiere sagen NEIN! 🐱😳 #katze #wildtiere #natur #sh...",
+   "channel": "WildPulseTv",
+   "views": 251729,
+   "likes": 3455,
+   "h": 37.2,
+   "proStunde": 6775,
+   "likeQuote": 1.4,
+   "s": 180,
+   "muster": [
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/tSpXxCQV0os/hqdefault.jpg"
   },
   {
    "id": "X_taZ4p_ss0",
    "title": "Warum opfern diese Tiere ihre eigenen Körperteile? 🐌 #Wissen #Tiere #Regeneration",
    "channel": "AntonsFakten",
-   "views": 166901,
-   "likes": 1702,
-   "h": 17.8,
-   "proStunde": 9394,
-   "likeQuote": 1,
+   "views": 245523,
+   "likes": 2680,
+   "h": 41.8,
+   "proStunde": 5875,
+   "likeQuote": 1.1,
    "s": 62,
    "muster": [
     "Frage",
@@ -129,14 +149,29 @@
    "thumb": "https://i.ytimg.com/vi/X_taZ4p_ss0/hqdefault.jpg"
   },
   {
+   "id": "-RmF9DC-lwY",
+   "title": "Wusstest du, dass in \"Truman Show\"...",
+   "channel": "extraFakten",
+   "views": 144404,
+   "likes": 1709,
+   "h": 36.2,
+   "proStunde": 3994,
+   "likeQuote": 1.2,
+   "s": 89,
+   "muster": [
+    "Neugier-Wort"
+   ],
+   "thumb": "https://i.ytimg.com/vi/-RmF9DC-lwY/hqdefault.jpg"
+  },
+  {
    "id": "Yp3Bby1YtJo",
    "title": "Die gefährlichsten Tiere in verschiedenen Ländern #countryballs",
    "channel": "Herr Globus",
-   "views": 136316,
-   "likes": 2570,
-   "h": 18.8,
-   "proStunde": 7265,
-   "likeQuote": 1.9,
+   "views": 160598,
+   "likes": 2913,
+   "h": 42.8,
+   "proStunde": 3753,
+   "likeQuote": 1.8,
    "s": 51,
    "muster": [
     "Superlativ"
@@ -144,26 +179,84 @@
    "thumb": "https://i.ytimg.com/vi/Yp3Bby1YtJo/hqdefault.jpg"
   },
   {
+   "id": "tAJRz6GusUk",
+   "title": "Sind das Tiere?🙈 #fyp #squishy #tier #trend #nanunana",
+   "channel": "Anastasia",
+   "views": 61298,
+   "likes": 1243,
+   "h": 17.2,
+   "proStunde": 3568,
+   "likeQuote": 2,
+   "s": 94,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/tAJRz6GusUk/hqdefault.jpg"
+  },
+  {
    "id": "ZDHC4RR3v2s",
    "title": "Diese Rinder fürchten keine Raubtiere: Giganten mit eiserner Haut #Tiere",
-   "channel": "Tierwissen",
-   "views": 200374,
-   "likes": 2475,
-   "h": 41.4,
-   "proStunde": 4844,
+   "channel": "EchtWild",
+   "views": 228568,
+   "likes": 2836,
+   "h": 65.4,
+   "proStunde": 3496,
    "likeQuote": 1.2,
    "s": 128,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/ZDHC4RR3v2s/hqdefault.jpg"
   },
   {
+   "id": "X0Eevz5BGJk",
+   "title": "Hättest du das getestet? 😳",
+   "channel": "Mia Cazzoo",
+   "views": 53227,
+   "likes": 396,
+   "h": 15.8,
+   "proStunde": 3372,
+   "likeQuote": 0.7,
+   "s": 15,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/X0Eevz5BGJk/hqdefault.jpg"
+  },
+  {
+   "id": "l7-fu9ck3Q0",
+   "title": "Faszinierender Blick ins All: Erste Bilder des neuen Teleskops",
+   "channel": "tagesschau",
+   "views": 192806,
+   "likes": 1011,
+   "h": 61.7,
+   "proStunde": 3125,
+   "likeQuote": 0.5,
+   "s": 100,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/l7-fu9ck3Q0/hqdefault.jpg"
+  },
+  {
+   "id": "Z_zG96OOdmE",
+   "title": "Für die Wissenschaft",
+   "channel": "Hushtrail Clips",
+   "views": 60012,
+   "likes": 2793,
+   "h": 20.7,
+   "proStunde": 2904,
+   "likeQuote": 4.7,
+   "s": 80,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/Z_zG96OOdmE/hqdefault.jpg"
+  },
+  {
    "id": "LOQ7vpfwzxU",
    "title": "Tiere die im Jahr 3067 aussterben werden…😭💔 #tiere #3067 #aussterben #shorts #traurig #sad #crazy",
    "channel": "LaLeLu",
-   "views": 170047,
-   "likes": 2777,
-   "h": 37.5,
-   "proStunde": 4531,
+   "views": 172750,
+   "likes": 2805,
+   "h": 61.6,
+   "proStunde": 2807,
    "likeQuote": 1.6,
    "s": 27,
    "muster": [
@@ -173,26 +266,13 @@
    "thumb": "https://i.ytimg.com/vi/LOQ7vpfwzxU/hqdefault.jpg"
   },
   {
-   "id": "l7-fu9ck3Q0",
-   "title": "Faszinierender Blick ins All: Erste Bilder des neuen Teleskops",
-   "channel": "tagesschau",
-   "views": 163449,
-   "likes": 913,
-   "h": 37.7,
-   "proStunde": 4339,
-   "likeQuote": 0.6,
-   "s": 100,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/l7-fu9ck3Q0/hqdefault.jpg"
-  },
-  {
    "id": "0wKZkEqKD_I",
    "title": "Diese 7 Fakten verändern dein Gehirn für IMMER #mindset #motivation #psychologie #lifehacks",
    "channel": "Jenkz Motivation ",
-   "views": 49573,
-   "likes": 119,
-   "h": 11.8,
-   "proStunde": 4214,
+   "views": 91258,
+   "likes": 179,
+   "h": 35.8,
+   "proStunde": 2550,
    "likeQuote": 0.2,
    "s": 7,
    "muster": [
@@ -202,43 +282,26 @@
    "thumb": "https://i.ytimg.com/vi/0wKZkEqKD_I/hqdefault.jpg"
   },
   {
-   "id": "tX4X_DqyvgM",
-   "title": "Diese winzige Kuh ist tatsächlich ausgewachsen! 😱",
-   "channel": "F@ktenFunke",
-   "views": 273546,
-   "likes": 2319,
-   "h": 68.8,
-   "proStunde": 3978,
-   "likeQuote": 0.8,
-   "s": 23,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/tX4X_DqyvgM/hqdefault.jpg"
-  },
-  {
-   "id": "GESFVlcXo04",
-   "title": "❌ eure Meinung dazu❌#Tierliebe #Tiere #Hunde #Katzen #Urlaub #Unterhaltung ￼",
-   "channel": "Rich Kids of Wall Street ",
-   "views": 211519,
-   "likes": 3268,
-   "h": 69.8,
-   "proStunde": 3032,
-   "likeQuote": 1.5,
-   "s": 7,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/GESFVlcXo04/hqdefault.jpg"
+   "id": "g31T3JZjeck",
+   "title": "Neue Waffen im Weltall",
+   "channel": "tagesschau",
+   "views": 38348,
+   "likes": 1043,
+   "h": 15.8,
+   "proStunde": 2428,
+   "likeQuote": 2.7,
+   "s": 54,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/g31T3JZjeck/hqdefault.jpg"
   },
   {
    "id": "UQPZj4lPMrI",
    "title": "Wusstest du, dass Bill und Tom Kaulitz nur zehn Minuten auseinander geboren wurden,",
    "channel": "Jura Rzepkowski",
-   "views": 129054,
-   "likes": 927,
-   "h": 47.2,
-   "proStunde": 2732,
+   "views": 138105,
+   "likes": 988,
+   "h": 71.3,
+   "proStunde": 1938,
    "likeQuote": 0.7,
    "s": 77,
    "muster": [
@@ -247,13 +310,28 @@
    "thumb": "https://i.ytimg.com/vi/UQPZj4lPMrI/hqdefault.jpg"
   },
   {
+   "id": "21HewhK7mXQ",
+   "title": "Handys von damals, die heute völlig absurd aussehen 🤯 #history #fakten #fyp",
+   "channel": "Historische Zeit",
+   "views": 29637,
+   "likes": 652,
+   "h": 18.8,
+   "proStunde": 1577,
+   "likeQuote": 2.2,
+   "s": 100,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/21HewhK7mXQ/hqdefault.jpg"
+  },
+  {
    "id": "O_HyUc3O4kY",
    "title": "Dackel Fakten Folge 2: Das Trimmen ✂️ #dachshund #dackel #sicherheitsdackel #dackeldienstag",
    "channel": "Luna und Personal",
-   "views": 89285,
-   "likes": 2628,
-   "h": 37.8,
-   "proStunde": 2362,
+   "views": 96172,
+   "likes": 2827,
+   "h": 61.8,
+   "proStunde": 1556,
    "likeQuote": 2.9,
    "s": 63,
    "muster": [
@@ -263,56 +341,58 @@
    "thumb": "https://i.ytimg.com/vi/O_HyUc3O4kY/hqdefault.jpg"
   },
   {
-   "id": "8vcaAnqYB1Q",
-   "title": "Dieser kleine Waschbär wartet einfach auf sein Futter 🥺",
-   "channel": "FaktWerk",
-   "views": 90367,
-   "likes": 1146,
-   "h": 38.8,
-   "proStunde": 2331,
-   "likeQuote": 1.3,
-   "s": 33,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/8vcaAnqYB1Q/hqdefault.jpg"
-  },
-  {
    "id": "JUe1jaMSBHE",
    "title": "Dieser Arbeiter hatte eine geniale Idee!",
    "channel": "F@ktenFunke",
-   "views": 99778,
-   "likes": 231,
-   "h": 44.9,
-   "proStunde": 2223,
+   "views": 105004,
+   "likes": 239,
+   "h": 68.9,
+   "proStunde": 1524,
    "likeQuote": 0.2,
    "s": 21,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/JUe1jaMSBHE/hqdefault.jpg"
   },
   {
-   "id": "-RmF9DC-lwY",
-   "title": "Wusstest du, dass in \"Truman Show\"...",
-   "channel": "extraFakten",
-   "views": 20148,
-   "likes": 454,
-   "h": 12.1,
-   "proStunde": 1661,
-   "likeQuote": 2.3,
-   "s": 89,
+   "id": "jf1OMHvd1cA",
+   "title": "Wusstest du, dass bei einem Schönheitswettbewerb die Jury von den Kandidatinnen verlangte, sich live",
+   "channel": "Vinh Saripada",
+   "views": 31623,
+   "likes": 646,
+   "h": 20.8,
+   "proStunde": 1521,
+   "likeQuote": 2,
+   "s": 69,
    "muster": [
     "Neugier-Wort"
    ],
-   "thumb": "https://i.ytimg.com/vi/-RmF9DC-lwY/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/jf1OMHvd1cA/hqdefault.jpg"
+  },
+  {
+   "id": "wRFU9DtLeWc",
+   "title": "Motor OHNE Sprit im Lada – geht das wirklich? 🤯🚗 #shorts",
+   "channel": "SuperAuto",
+   "views": 15139,
+   "likes": 334,
+   "h": 12.8,
+   "proStunde": 1183,
+   "likeQuote": 2.2,
+   "s": 45,
+   "muster": [
+    "Frage",
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/wRFU9DtLeWc/hqdefault.jpg"
   },
   {
    "id": "GU8ech86RHE",
    "title": "20 Mythen die du NICHT wusstest aber stimmen und lass 1 follow da bitti #minecraft",
    "channel": "EisteeMan",
-   "views": 30291,
+   "views": 45998,
    "likes": 0,
-   "h": 18.4,
-   "proStunde": 1650,
+   "h": 42.4,
+   "proStunde": 1085,
    "likeQuote": 0,
    "s": 71,
    "muster": [
@@ -323,29 +403,30 @@
    "thumb": "https://i.ytimg.com/vi/GU8ech86RHE/hqdefault.jpg"
   },
   {
-   "id": "gb_pVLU4lC0",
-   "title": "Wusstest du das über Black Widow? Das verrückte Geheimnis!",
-   "channel": "React Doc.",
-   "views": 33807,
-   "likes": 621,
-   "h": 22.8,
-   "proStunde": 1485,
-   "likeQuote": 1.8,
-   "s": 36,
+   "id": "UCFT1-94hlk",
+   "title": "7 dunkle Wahrheiten, die niemand hörenwill! #disziplin #fakten #psychologie#mindset",
+   "channel": "Wortweise",
+   "views": 37974,
+   "likes": 45,
+   "h": 35.8,
+   "proStunde": 1061,
+   "likeQuote": 0.1,
+   "s": 5,
    "muster": [
-    "Frage",
-    "Neugier-Wort"
+    "Liste",
+    "Neugier-Wort",
+    "Zahl"
    ],
-   "thumb": "https://i.ytimg.com/vi/gb_pVLU4lC0/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/UCFT1-94hlk/hqdefault.jpg"
   },
   {
    "id": "Q47JcaH2mwk",
    "title": "Hättest du gedacht, dass Tiere ihre Geschwister töten? 🦈 #Wissen #Tiere #Geschwister",
    "channel": "AntonsFakten",
-   "views": 60695,
-   "likes": 567,
-   "h": 41.8,
-   "proStunde": 1453,
+   "views": 65386,
+   "likes": 611,
+   "h": 65.8,
+   "proStunde": 994,
    "likeQuote": 0.9,
    "s": 64,
    "muster": [
@@ -358,11 +439,11 @@
    "id": "S29F92-aTLw",
    "title": "Unfall mit Reh? Jägerin sucht nach verletzten Tieren | BR24 vor Ort  #Shorts",
    "channel": "BR24",
-   "views": 57029,
-   "likes": 887,
-   "h": 40.5,
-   "proStunde": 1407,
-   "likeQuote": 1.6,
+   "views": 64056,
+   "likes": 949,
+   "h": 64.5,
+   "proStunde": 992,
+   "likeQuote": 1.5,
    "s": 53,
    "muster": [
     "Frage",
@@ -371,106 +452,37 @@
    "thumb": "https://i.ytimg.com/vi/S29F92-aTLw/hqdefault.jpg"
   },
   {
-   "id": "D1bDgCLFfDw",
-   "title": "NASA: Neues Roman-Teleskop zeigt das Universum wie nie zuvor!",
-   "channel": "BILD",
-   "views": 32295,
-   "likes": 286,
-   "h": 23.3,
-   "proStunde": 1388,
-   "likeQuote": 0.9,
-   "s": 83,
-   "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/D1bDgCLFfDw/hqdefault.jpg"
-  },
-  {
-   "id": "OLKiK45yNs4",
-   "title": "Sie hat die Sonne für einen Euro verkauft #geschichte #fakten #shorts  #animation #funny",
-   "channel": "A&LShorts",
-   "views": 27736,
-   "likes": 392,
-   "h": 21.1,
-   "proStunde": 1315,
+   "id": "MiuuBKzkSBE",
+   "title": "Wusstest du schon, dass bei TITANIC…🎬😱#shorts #foryou #movie #titanic #fyp",
+   "channel": "Thuc Nhung",
+   "views": 16951,
+   "likes": 240,
+   "h": 17.1,
+   "proStunde": 989,
    "likeQuote": 1.4,
-   "s": 38,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/OLKiK45yNs4/hqdefault.jpg"
-  },
-  {
-   "id": "wgpQMTPAdwg",
-   "title": "Scrat gab es wirklich – fast #shorts  #iceage  #scratch  #wissenschaft",
-   "channel": "Trickfilm Akte",
-   "views": 68495,
-   "likes": 1076,
-   "h": 53.1,
-   "proStunde": 1290,
-   "likeQuote": 1.6,
-   "s": 47,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/wgpQMTPAdwg/hqdefault.jpg"
-  },
-  {
-   "id": "jDwfaPcOmaQ",
-   "title": "In Korea bist du schneller Millionär, als du denkst! 😳💸",
-   "channel": "heyhangul",
-   "views": 46307,
-   "likes": 1742,
-   "h": 39.7,
-   "proStunde": 1166,
-   "likeQuote": 3.8,
-   "s": 41,
+   "s": 99,
    "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/jDwfaPcOmaQ/hqdefault.jpg"
-  },
-  {
-   "id": "E6YDxWJC3Qg",
-   "title": "Wissenschaft pur#deutschland#shorts#memes#comedy#youtube#meme#funny#lustig#witzig#humor",
-   "channel": "Voces de Zola",
-   "views": 35384,
-   "likes": 52,
-   "h": 30.8,
-   "proStunde": 1150,
-   "likeQuote": 0.1,
-   "s": 7,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/E6YDxWJC3Qg/hqdefault.jpg"
-  },
-  {
-   "id": "EOKviQeFZ5M",
-   "title": "Monte hat die Tiere VERGESSEN?😳 #montanablack #shorts",
-   "channel": "Die Crew",
-   "views": 48773,
-   "likes": 1078,
-   "h": 42.8,
-   "proStunde": 1141,
-   "likeQuote": 2.2,
-   "s": 36,
-   "muster": [
-    "Frage",
+    "Neugier-Wort",
     "Emoji",
     "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/EOKviQeFZ5M/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/MiuuBKzkSBE/hqdefault.jpg"
   },
   {
-   "id": "ygRsYoVaMns",
-   "title": "Minecraft Fakten für Anfänger [TEIL 7] #minecraft #shorts  #minecrafttutorial #minecraftmemes",
-   "channel": "Nenko",
-   "views": 41841,
-   "likes": 807,
-   "h": 37.5,
-   "proStunde": 1117,
-   "likeQuote": 1.9,
-   "s": 25,
+   "id": "8Y4IGc88uxk",
+   "title": "5 Fakten, die dein Leben retten #shorts",
+   "channel": "Schliingeel Facts",
+   "views": 11298,
+   "likes": 607,
+   "h": 11.5,
+   "proStunde": 984,
+   "likeQuote": 5.4,
+   "s": 35,
    "muster": [
-    "Zahl",
-    "GROSS"
+    "Liste",
+    "Zahl"
    ],
-   "thumb": "https://i.ytimg.com/vi/ygRsYoVaMns/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/8Y4IGc88uxk/hqdefault.jpg"
   }
  ]
 }
