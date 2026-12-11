@@ -31,6 +31,7 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 
 ## Wöchentlich
 
+- **Montag und Donnerstag:** `node vorbilder.js` (Vorbild-Radar: schnell wachsende Wissens-Kanäle, Bögen in `out/vorbilder/` ANSEHEN, Befunde in `data/strategie.md` → „Vorbild-Radar“). Schickt der Nutzer einen Link: `node ansehen.js <link>`.
 - **Montag:** `node nischen.js` (Nischen-Radar: wäre ein anderes Konzept besser? → Abschnitt „Account-Konzept“ in `data/strategie.md` fortschreiben),
   Tipps-Scan per Websuche (Instagram Creators-Blog, Mosseri, YouTube Creator Insider) → „Tipps-Tagebuch“; Instagram-/YouTube-Neuerungen recherchieren; Regeln in `data/strategie.md` prüfen (bestätigt/verworfen); höchstens eine Zeitänderung.
 - **Sonntag:** Wochenbilanz: Follower/Abos, Median-Reichweite, bester und schlechtester Post mit Grund → `data/strategie.md`.

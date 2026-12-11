@@ -53,6 +53,19 @@ Aufforderung „Schick das jemandem, der …“. Messen: (Likes + Teilungen + Ge
 | 08.12. | Parker (Superlativ, kurz+vollbild) | 19 s | **38 %** (7,1 s) | 111 | Serie Teil 1 |
 | 08.12. | Ratten (Geschichte) | 51 s | **30 %** (15,3 s) | 109 | |
 
+## Vorbild-Radar (seit 11.12., Nutzer: „Recherche viel weiter öffnen … genau sowas brauchen wir“)
+
+Anlass: Der Nutzer schickte „Ab ins Weltall“ (Kanal seit 10.11., nach 31 Tagen 3.280 Abos und 531.000 Aufrufe, 21 Videos, alle „Was passiert, wenn …?“
+zum Weltall, **80–105 s**, bestes Video 85.000 Aufrufe). Unsere Suchen hatten den Kanal nie gefunden. Neu: `node vorbilder.js` (Mo + Do) sucht Thema × Format
+(24 Suchen), findet **Kanäle** statt einzelner Videos und zeigt die schnell wachsenden; fest beobachtete Vorbilder in `data/vorbilder-liste.json`.
+`node ansehen.js <link>` zeigt zu jedem Video, das der Nutzer schickt, Zahlen, Kommentare und vier offizielle Standbilder (Abspielen blockt YouTube in der Cloud).
+
+**Befund 11.12. (erster Lauf):** Die wachsenden deutschen Wissens-/Erklärkanäle machen auf YouTube **60–100 s**, nicht 25–40 s:
+Ab ins Weltall 80–105 s, Kurz Geschichte 61 s (459k), WeltLupe 80–104 s (398k), Hans von Pest 64–69 s mit 4 % Likes, adrian ibariguez 98–180 s.
+Gemeinsam: **eine** Bildwelt pro Kanal (animierte Karten / 3D-Weltall / einfache Zeichnungen), Untertitel Wort für Wort mittig, **ein Schlagwort-Kasten oben**
+(„VORBEI“, „DENKFEHLER“, „+2,3 Mrd. Jahre“), Titel = Frage. Das widerspricht unserem Test „yt-kurz“ → **neuer Test „yt-lang“: Weltall „Was passiert, wenn …?“ 60–90 s
+im Stil 3D-Weltall** (eigene Kugel-Animationen aus gemeinfreien NASA-Texturen, Schlagwort-Kasten). Vergleich nach 3 Videos (Aufrufe nach 48 h, Abos).
+
 ## Account-Konzept: Wäre ein anderer Account besser? (Nutzer, 07.12.: „wenn ein anderer Account besser wäre, dann machen wir das“)
 
 Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. Gemessen wird, was **kleine Kanäle (< 20.000 Abos)** je Nische schaffen.
