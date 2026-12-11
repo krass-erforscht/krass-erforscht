@@ -183,6 +183,10 @@ async function uploadPost(token, post, types, done, maxPerDay) {
         Object.assign(u, uploadsFor(post).find(x => x.type === 'short')); // Beschreibung mit neuem Musiknachweis
       }
     }
+    if (u.type === 'short' && when) {   // Pflicht-Hörprüfung (Knackser, fremde Töne, fehlende Wörter, Ende)
+      try { require('./stimmpruefung').pruefeStimme(post, u.file); }
+      catch (e) { console.log(`${post.id} (${u.type}): ${e.message}`); continue; }
+    }
     if (!when) { console.log(`${post.id} (${u.type}): alle Plätze der nächsten ${DAYS_AHEAD} Tage belegt – später`); return false; }
     const tags = [...new Set([...tagsFrom(post.caption), 'Wissenschaft', 'Shorts'])];
     const v = await upload(token, u.file, meta({ title: u.title, description: u.description, tags, publishAt: when.publishAt }));

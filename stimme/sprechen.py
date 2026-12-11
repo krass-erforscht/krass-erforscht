@@ -60,7 +60,9 @@ for line in open(src, encoding='utf-8').read().split('\n'):
     # und geänderte Sätze werden automatisch neu gesprochen (NUR=auto: alles mit neuem Text neu, Rest übernehmen)
     o = next((x for x in (old_t or []) if x['text'].strip() == line), None)
     if NUR and k not in NUR and o is not None:
-        w = old_w[:, int(o['start'] * m.sr):int(o['end'] * m.sr)]
+        w = old_w[:, int(o['start'] * m.sr):int(o['end'] * m.sr)].clone()
+        # auch übernommene Sätze weich ein-/ausblenden – die gerundeten Schnittpunkte treffen sonst mitten in den Ton (Knacken)
+        f = int(m.sr * 0.015); ramp = torch.linspace(0, 1, f); w[:, :f] *= ramp; w[:, -f:] *= ramp.flip(0)
         times.append({**o, 'start': round(pos, 2), 'end': round(pos + w.shape[1] / m.sr, 2)})
         pos += w.shape[1] / m.sr + 0.45; parts += [w, torch.zeros(1, int(m.sr * 0.45))]
         continue

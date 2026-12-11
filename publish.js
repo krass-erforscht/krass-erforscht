@@ -160,6 +160,8 @@ async function publishCarousel(post, { videoSlide }) {
     logPost(post, { reelMediaId: id });
     console.log(`Folien-Reel veröffentlicht: ${post.id} (Media-ID ${id})`);
   } else if (has('--video')) {
+    // Pflicht-Hörprüfung vor dem Posten (Knackser, fremde Töne, fehlende Wörter, abgeschnittenes Ende)
+    require('./stimmpruefung').pruefeStimme(post, `out/${post.id}/video-reel.mp4`, { kurz: post.video?.kurz || 0 });
     const id = await publishReel(post, { file: 'video-reel.mp4', musicFile: 'video-music.json', feed: true });
     logPost(post, { mediaId: id, format: 'video' });
     console.log(`Video-Reel veröffentlicht: ${post.id} (Media-ID ${id})`);

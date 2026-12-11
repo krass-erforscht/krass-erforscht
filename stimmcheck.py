@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Hörprüfung eines fertigen Videos VOR dem Posten (Wunsch des Nutzers, 11.12.: „immer prüfen, ob die Stimme ohne Probleme läuft –
+manchmal ist ein Abhaken oder ein Ton zu hören, der da nicht reingehört“).
+
+  /tmp/cb/bin/python stimmcheck.py <video.mp4> <post.json | text.txt> [--kurz N]
+
+Prüft:
+  1. Knackser/Klicks: plötzliche, sehr kurze Sprünge im Ton (typisch an harten Schnitten).
+  2. Fremde Wörter/Geräusche: was die Spracherkennung hört, aber nicht im Text steht (z. B. „Gas Hallen“ nach einem Satz).
+  3. Fehlende Wörter: Textstellen, die in der Aufnahme nicht vorkommen.
+  4. Ende: letztes Wort vollständig und danach mindestens 0,5 s Ruhe.
+Ausgabe: Bericht; Rückgabewert 0 = in Ordnung, 1 = Problem gefunden (dann NICHT posten).
+Bei Klicks: /tmp/cb/bin/python stimmcheck.py --reparieren out/<id>/voice.wav (bzw. geschichten/<name>/stimme.wav), Video neu bauen, erneut prüfen.
+Bei fremden/fehlenden Wörtern: Satz umformulieren und neu aufnehmen (NUR=auto).
+"""
+import json, re, subprocess, sys, tempfile, os, difflib
+import numpy as np
+
+ZAHL = {'null': 0, 'eins': 1, 'ein': 1, 'eine': 1, 'zwei': 2, 'drei': 3, 'vier': 4, 'fünf': 5, 'sechs': 6, 'sieben': 7, 'acht': 8, 'neun': 9, 'zehn': 10}
+
+def norm(t):
+    t = t.lower().replace('ß', 'ss')
+    t = re.sub(r'(\d)[.,](\d)', r'\1\2', t)                # 9,58 / 1.022 → 958 / 1022
+    t = re.sub(r'[^a-zäöü0-9 ]+', ' ', t)
+    return [w for w in t.split() if w]
+
+def expected(path, kurz):
+    if path.endswith('.json'):
+        p = json.load(open(path)); v = p.get('video', {})
+        lines = v.get('voice') or []; alt = v.get('voiceText') or lines
+    else:
+        lines = [l.strip() for l in open(path, encoding='utf-8') if l.strip()]; alt = lines
+    if kurz: lines, alt = lines[:kurz], alt[:kurz]
+    return ' '.join(lines), ' '.join(alt)
+
+def load_audio(video):
+    tmp = tempfile.mktemp(suffix='.wav')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-vn', '-ac', '1', '-ar', '16000', tmp], check=True)
+    import soundfile as sf
+    a, sr = sf.read(tmp); os.remove(tmp)
+    return a.astype(np.float32), sr
+
+def clicks(a, sr):
+    """Hörbare Knackser: ein Sprung von Sample zu Sample, der entweder absolut sehr groß ist (≥ 0,5 – in Sprache kommen
+    höchstens ≈ 0,35 vor) oder deutlich größer als der Ton in den 10 ms davor und danach (Klick in ruhiger Umgebung).
+    Harte Konsonanten (p, t, k) liegen darunter (geeicht am 11.12. mit echten Videos und eingebauten Test-Klicks)."""
+    d = np.abs(np.diff(a))
+    cand = np.where(d >= 0.15)[0]
+    out, last = [], -1.0
+    g, w = int(sr * 0.002), int(sr * 0.012)
+    for i in cand:
+        t = i / sr
+        if t - last < 0.15: continue
+        pre = np.abs(a[max(0, i - w):max(0, i - g)]).max(initial=0)
+        post = np.abs(a[i + g:i + w]).max(initial=0)
+        # Konsonanten-Explosion (t, k, p nach kurzer Pause) wird sofort von Stimme gefolgt – ein Klick steht allein:
+        # in den 20–80 ms danach bleibt es leise
+        after = a[i + int(sr * 0.02):i + int(sr * 0.08)]
+        isoliert = after.size and np.sqrt(np.mean(after ** 2)) < 0.012
+        if d[i] >= 0.5 or (d[i] > 2.5 * max(pre, post, 1e-4) and isoliert):
+            out.append(round(t, 2)); last = t
+    return out
+
+def reparieren(wav):
+    """Klicks in der Sprachaufnahme (voice.wav / stimme.wav) leise schalten: ±5 ms um jeden Klick mit weichen Rändern ausblenden.
+    Klicks stehen in Pausen (siehe clicks), daher geht dabei nichts Hörbares verloren."""
+    import soundfile as sf
+    a, sr = sf.read(wav); mono = a if a.ndim == 1 else a.mean(1)
+    # gemessen wird wie bei der Prüfung mit 16 kHz (dafür sind die Schwellen geeicht)
+    tmp = tempfile.mktemp(suffix='.wav')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-ac', '1', '-ar', '16000', tmp], check=True)
+    m16, _ = sf.read(tmp); os.remove(tmp)
+    ks = clicks(m16.astype(np.float32), 16000)
+    for t in ks:
+        i = int(t * sr); h = int(sr * 0.005); f = int(sr * 0.002)
+        lo, hi = max(0, i - h), min(len(a), i + h)
+        env = np.ones(hi - lo); env[f:-f] = 0; env[:f] = np.linspace(1, 0, f); env[-f:] = np.linspace(0, 1, f)
+        a[lo:hi] = (a[lo:hi].T * env).T
+    sf.write(wav, a, sr)
+    print(f'{len(ks)} Klick(s) entfernt in {wav}: {ks}')
+
+def main():
+    if len(sys.argv) >= 3 and sys.argv[1] == '--reparieren': reparieren(sys.argv[2]); return
+    if len(sys.argv) < 3: print(__doc__); sys.exit(2)
+    video, src = sys.argv[1], sys.argv[2]
+    kurz = int(sys.argv[sys.argv.index('--kurz') + 1]) if '--kurz' in sys.argv else 0
+    text_a, text_b = expected(src, kurz)
+    a, sr = load_audio(video)
+    dur = len(a) / sr
+    from faster_whisper import WhisperModel
+    m = WhisperModel('small', compute_type='int8')
+    segs, _ = m.transcribe(a, language='de', word_timestamps=True, vad_filter=False)
+    words = [w for s in segs for w in (s.words or [])]
+    heard = [(norm(w.word), w.start, w.end) for w in words]
+    heard_tokens = [(t, s, e) for ts, s, e in heard for t in ts]
+    probleme = []
+
+    # 2./3. Abgleich mit beiden Textfassungen (ausgeschriebene Zahlen und Ziffern), die bessere zählt
+    def compare(text):
+        exp = norm(text); got = [t for t, _, _ in heard_tokens]
+        sm = difflib.SequenceMatcher(None, exp, got, autojunk=False)
+        extra, missing = [], []
+        for op, i1, i2, j1, j2 in sm.get_opcodes():
+            if op == 'insert': extra.append((' '.join(got[j1:j2]), heard_tokens[j1][1]))
+            elif op == 'delete': missing.append(' '.join(exp[i1:i2]))
+            elif op == 'replace':
+                # Ersetzungen gleicher Länge sind meist nur andere Schreibweise (Zahlen, Namen) – nur deutlich längere Einschübe melden
+                if (j2 - j1) - (i2 - i1) >= 2: extra.append((' '.join(got[j1:j2]), heard_tokens[j1][1]))
+                if (i2 - i1) - (j2 - j1) >= 3: missing.append(' '.join(exp[i1:i2]))
+        return sm.ratio(), extra, missing
+    r1, e1, mi1 = compare(text_a); r2, e2, mi2 = compare(text_b)
+    ratio, extra, missing = max((r1, e1, mi1), (r2, e2, mi2), key=lambda x: x[0])
+    # ein einzelnes eingeschobenes Füll-/Bindewort ist oft nur Erkennung – Einschübe mit 2+ Wörtern oder am Satzende zählen
+    for txt, t in extra:
+        if len(txt.split()) >= 2 or t > dur - 3:
+            probleme.append(f'Fremde Wörter/Geräusch bei {t:.1f} s: „{txt}“')
+    for txt in missing:
+        if len(txt.split()) >= 3: probleme.append(f'Fehlt in der Aufnahme: „{txt}“')
+    if ratio < 0.8: probleme.append(f'Aufnahme passt schlecht zum Text (Übereinstimmung {ratio:.0%})')
+
+    # 1. Knackser
+    for t in clicks(a, sr): probleme.append(f'Knackser/Klick bei {t:.2f} s')
+
+    # 4. Ende
+    if words:
+        last = words[-1].end
+        if dur - last < 0.5: probleme.append(f'Ende zu knapp: letztes Wort endet {dur - last:.2f} s vor Schluss')
+
+    print(f'Hörprüfung {os.path.basename(os.path.dirname(video))}/{os.path.basename(video)} ({dur:.1f} s, Übereinstimmung {ratio:.0%})')
+    if probleme:
+        for p in probleme: print('  PROBLEM:', p)
+        sys.exit(1)
+    print('  in Ordnung – keine Knackser, keine fremden Geräusche, Ende vollständig')
+
+main()

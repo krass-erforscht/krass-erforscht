@@ -176,6 +176,10 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
    (Wörter mit Umlaut müssen exakt erkannt werden, z. B. nicht „laiser“ statt „leiser“) und das Ende des fertigen Reels mit Whisper abhören:
    der Schlusssatz muss vollständig sein, danach mindestens eine halbe Sekunde Ruhe. Bei WARNUNG den Satz umformulieren
    (schwieriges Wort ersetzen) und neu bauen (`out/<id>/voice.wav` löschen).
+   **Pflicht-Hörprüfung (Nutzer, 11.12.: „immer prüfen, ob die Stimme ohne Probleme läuft“):** `/tmp/cb/bin/python stimmcheck.py out/<id>/video-reel.mp4 posts/<datei>.json --kurz 4`
+   und dasselbe für `video-short.mp4` (ohne `--kurz`); bei Geschichten mit `geschichten/<name>/text.txt`. Prüft Knackser, fremde Töne/Wörter, fehlende Wörter und das Ende.
+   `publish.js --video` und `youtube.js` rufen die Prüfung automatisch auf und posten bei einem Problem **nicht**.
+   Knackser: `stimmcheck.py --reparieren out/<id>/voice.wav`, dann Video neu bauen. Fremde/fehlende Wörter: Satz mit `NUR=<nr>` neu aufnehmen.
 9. **Speichern:** Post, Bilder, Videos unter `out/`, `videos/<post-id>.mp4`, `data/` und `music/library.json` committen und pushen.
 10. **Posten** (nur wenn `KRASS_IG_TOKEN` oder `IG_TOKEN` gesetzt ist), je nach Format:
     - `bilder`: `node publish.js posts/<datei>.json`, danach `node publish.js posts/<datei>.json --reel`
