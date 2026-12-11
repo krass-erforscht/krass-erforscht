@@ -4,3 +4,4 @@ Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <da
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 
 
+- posts/2026-12-11-axolotl.json (Krasse Rekorde Teil 6, kurz 4 + vollbild → IG 22 s, YouTube 34 s für 12.12.; danach `node youtube.js reels`) – fertig

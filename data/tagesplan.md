@@ -14,7 +14,7 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
    Übernehmen dürfen wir: **Format, Hook-Muster, Länge, Thema, Bildaufbau, Untertitel-Stil.** Nie: Texte, Bilder, Videos, Fakten anderer Kanäle.
    Grenze: Wir sehen nur öffentliche Titel, Zahlen und offizielle Vorschaubilder – Videos fremder Kanäle werden nicht heruntergeladen oder abgespielt.
 4. **Tagesplan festlegen** (3 Posts): 2 Fakten-Videos + 1 Geschichte (Geschichte 3–4×/Woche, sonst 3 Fakten-Videos).
-   **Serie „Krasse Rekorde“:** jeden Tag mindestens ein Teil (nächste Nummer: **Teil 5**, auf YouTube versprochen für 11.12. (Teil 4 = Roman, YouTube 10.12.) – nach jedem Teil hier hochzählen).
+   **Serie „Krasse Rekorde“:** jeden Tag mindestens ein Teil (nächste Nummer: **Teil 7**, auf YouTube versprochen für 13.12. (Teil 6 = Axolotl, YouTube 12.12.) – nach jedem Teil hier hochzählen).
    Mindestens **ein Post greift ein Hype-Muster auf** (z. B. Mitmach-Test, Entscheidungsfrage, Saison-Thema). Pro Post genau ein Test (`"test"`).
 5. **Produzieren** nach CLAUDE.md (Quelle ganz lesen → Video suchen → Stimme → Rendern → **Stimme abhören** → Standbilder prüfen).
    Fakten-Videos: 7–8 Sätze, `"kurz": 4` (IG 12–18 s, YouTube voll). Erstes Bild = stärkstes Bewegtbild.
