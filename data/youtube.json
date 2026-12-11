@@ -960,5 +960,15 @@
     "publishedAt": "2026-12-12T20:00:00.000Z",
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-11T17:21:48.458Z"
+  },
+  {
+    "id": "2026-12-11-delfin",
+    "type": "short",
+    "videoId": "Dtl_jQkafBo",
+    "privacy": "private",
+    "publishAt": "2026-12-12T15:00:00.000Z",
+    "publishedAt": "2026-12-12T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2026-12-11T19:57:00.948Z"
   }
 ]
