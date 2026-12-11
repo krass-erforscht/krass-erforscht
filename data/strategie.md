@@ -60,6 +60,11 @@ zum Weltall, **80–105 s**, bestes Video 85.000 Aufrufe). Unsere Suchen hatten 
 (24 Suchen), findet **Kanäle** statt einzelner Videos und zeigt die schnell wachsenden; fest beobachtete Vorbilder in `data/vorbilder-liste.json`.
 `node ansehen.js <link>` zeigt zu jedem Video, das der Nutzer schickt, Zahlen, Kommentare und vier offizielle Standbilder (Abspielen blockt YouTube in der Cloud).
 
+**Beispiel 2 vom Nutzer (11.12.):** „The Longest Sniper Shot Ever“ (Moodie, englisch, 39 s, 16,9 Mio. Aufrufe in 15 Tagen): realistische **3D-Nachstellung eines Rekords**
+mit Zeit- und Entfernungsangaben im Bild. Thema Krieg/Tötung ist für uns tabu (Sicherheitsregeln; die Kommentare drehen sich fast nur um ein getötetes Kind
+und „Kriegsverbrechen“) – übernommen wird nur das **Format**: Rekord oder Naturereignis als realistische 3D-Szene nachstellen (z. B. höchster Sprung, tiefster Fall,
+Meteoriten-Einschlag, Tiefsee-Druck). Herstellung nur lokal auf dem PC des Nutzers (über Nacht) mit freien Werkzeugen; als KI-generiert kennzeichnen.
+
 **Befund 11.12. (erster Lauf):** Die wachsenden deutschen Wissens-/Erklärkanäle machen auf YouTube **60–100 s**, nicht 25–40 s:
 Ab ins Weltall 80–105 s, Kurz Geschichte 61 s (459k), WeltLupe 80–104 s (398k), Hans von Pest 64–69 s mit 4 % Likes, adrian ibariguez 98–180 s.
 Gemeinsam: **eine** Bildwelt pro Kanal (animierte Karten / 3D-Weltall / einfache Zeichnungen), Untertitel Wort für Wort mittig, **ein Schlagwort-Kasten oben**
