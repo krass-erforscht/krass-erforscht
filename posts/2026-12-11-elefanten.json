@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-11-elefanten",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "teilbar",
+ "source": {
+  "name": "Colorado State University: „Elephants have names for each other like people do, new study shows“ (10.06.2024, Studie in Nature Ecology & Evolution)",
+  "url": "https://warnercnr.source.colostate.edu/elephants-have-names-like-people"
+ },
+ "image": {
+  "file": "images/2026-12-11-elefanten.jpg",
+  "credit": "Regina Hart, via Wikimedia Commons",
+  "short": "Video: Regina Hart, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephants_at_Naibosho_Conservancy,_Kenya.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-11-elefanten.mp4",
+  "start": 0,
+  "duration": 40,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: Regina Hart („Elephants at Naibosho Conservancy, Kenya“, CC BY 2.0) und Bernard Dupont („Savanna Elephant (Loxodonta africana) bull drinking from a rain puddle“, CC BY-SA 2.0), via Wikimedia Commons",
+  "short": "Videos: R. Hart (CC BY 2.0), B. Dupont (CC BY-SA 2.0)",
+  "license": "CC BY 2.0 / CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephants_at_Naibosho_Conservancy,_Kenya.webm",
+  "symbolisch": false,
+  "headline": "Elefanten rufen sich beim **Namen** 😳",
+  "captions": [
+   "Elefanten haben **Namen** 😳",
+   "**470** Rufe aus Kenia",
+   "Ein Teil wirkt wie ein **Name**",
+   "Gemeinter Elefant **antwortet**",
+   "**Keine Nachahmung** – wie bei uns",
+   "Über **weite Strecken**",
+   "**Abstraktes Denken**?",
+   "Schick's weiter! 👇"
+  ],
+  "voice": [
+   "Elefanten rufen sich gegenseitig beim Namen.",
+   "Forschende nahmen in Kenia rund vierhundertsiebzig Rufe von wilden Elefanten auf.",
+   "Ein Computerprogramm fand darin einen Teil, der wie ein Name funktioniert.",
+   "Spielten sie die Rufe vor, antwortete der gemeinte Elefant oder kam näher, die anderen kaum.",
+   "Anders als Delfine ahmen Elefanten dabei nicht die Stimme des anderen nach, ganz wie wir bei Namen.",
+   "Beim Namen rufen sie sich vor allem über weite Strecken, oder wenn Erwachsene mit Jungtieren sprechen.",
+   "Die Forschenden vermuten deshalb: Elefanten könnten zu abstraktem Denken fähig sein.",
+   "Schick das jemandem, der sich nie Namen merken kann! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Elefanten rufen sich gegenseitig beim Namen.",
+   "Forschende nahmen in Kenia rund 470 Rufe von wilden Elefanten auf.",
+   "Ein Computerprogramm fand darin einen Teil, der wie ein Name funktioniert.",
+   "Spielten sie die Rufe vor, antwortete der gemeinte Elefant oder kam näher, die anderen kaum.",
+   "Anders als Delfine ahmen Elefanten dabei nicht die Stimme des anderen nach, ganz wie wir bei Namen.",
+   "Beim Namen rufen sie sich vor allem über weite Strecken, oder wenn Erwachsene mit Jungtieren sprechen.",
+   "Die Forschenden vermuten deshalb: Elefanten könnten zu abstraktem Denken fähig sein.",
+   "Schick das jemandem, der sich nie Namen merken kann! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Elefanten rufen sich beim **Namen** 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Elefanten rufen sich gegenseitig beim Namen 😳 Forschende der Colorado State University und von Save the Elephants nahmen in Kenia rund 470 Rufe wilder Afrikanischer Elefanten auf. Ein Computerprogramm fand darin einen namensähnlichen Teil, der den gemeinten Empfänger erkennen lässt. Spielten die Forschenden die Rufe ab, antwortete der gemeinte Elefant oder kam näher – auf Rufe an andere reagierten die Tiere kaum. Anders als Delfine und Papageien ahmen Elefanten dabei nicht die Stimme des anderen nach – ähnlich wie bei menschlichen Namen. Die Forschenden vermuten, dass Elefanten zu abstraktem Denken fähig sein könnten.\n\nSchick das jemandem, der sich nie Namen merken kann 😄\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Colorado State University (2024), Studie in Nature Ecology & Evolution · Text und Stimme mit KI erstellt\nVideos: Regina Hart („Elephants at Naibosho Conservancy, Kenya“, CC BY 2.0) und Bernard Dupont („Savanna Elephant (Loxodonta africana) bull drinking from a rain puddle“, CC BY-SA 2.0), via Wikimedia Commons\n#elefanten #tiere #natur #kommunikation #wissenschaft"
+}

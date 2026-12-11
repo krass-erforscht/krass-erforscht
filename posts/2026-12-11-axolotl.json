@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-11-axolotl",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "yt-kurz",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 6
+ },
+ "source": {
+  "name": "Harvard Gazette: „Salamanders can regrow limbs. Could humans someday?“ (4.11.2025, Studie in Cell)",
+  "url": "https://news.harvard.edu/gazette/story/2025/11/salamanders-can-regrow-limbs-could-humans-someday/"
+ },
+ "image": {
+  "file": "images/2026-12-11-axolotl.jpg",
+  "credit": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla, via Wikimedia Commons",
+  "short": "Video: B. A. Segura Torres & P. Vieto Bonilla, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Axolote_leucisitico_juvenil_Ambystoma_Mexicanum_con_branquias_rojas_y_carnosas.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-11-axolotl.mp4",
+  "start": 0,
+  "duration": 28,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: Brandon Antonio Segura Torres & Priscilla Vieto Bonilla („Axolote leucístico juvenil …“, CC BY-SA 4.0) und kori monster from portland („Axolotl (Ambystoma mexicanum)“, CC BY 2.0), via Wikimedia Commons",
+  "short": "Videos: Segura Torres & Vieto Bonilla (CC BY-SA 4.0), kori monster (CC BY 2.0)",
+  "license": "CC BY-SA 4.0 / CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Axolote_leucisitico_juvenil_Ambystoma_Mexicanum_con_branquias_rojas_y_carnosas.webm",
+  "symbolisch": false,
+  "headline": "Diesem Tier wächst ein **ganzes Bein** einfach nach 🤯",
+  "captions": [
+   "Ein **ganzes Bein** wächst nach 🤯",
+   "Nur **Salamander** können das",
+   "Der **ganze Körper** macht sich bereit",
+   "Auslöser: **Adrenalin**",
+   "Beine weg an **Räuber**",
+   "Teil 7 – abonnieren! 🔔"
+  ],
+  "voice": [
+   "Diesem Tier wächst ein ganzes Bein einfach wieder nach.",
+   "Der Axolotl aus Mexiko ist ein Salamander, und Salamander sind die einzigen Wirbeltiere, die ganze Beine nachwachsen lassen.",
+   "Forschende der Uni Harvard entdeckten: Nach einer Verletzung macht sich der ganze Körper bereit, nicht nur die Wunde.",
+   "Ausgelöst wird das vom Stresshormon Adrenalin, das auch wir Menschen haben.",
+   "In der Natur ist das praktisch, denn Salamander verlieren oft Beine an Räuber.",
+   "Schick das jemandem, der ständig etwas verliert! Teil sieben kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "voiceText": [
+   "Diesem Tier wächst ein ganzes Bein einfach wieder nach.",
+   "Der Axolotl aus Mexiko ist ein Salamander, und Salamander sind die einzigen Wirbeltiere, die ganze Beine nachwachsen lassen.",
+   "Forschende der Uni Harvard entdeckten: Nach einer Verletzung macht sich der ganze Körper bereit, nicht nur die Wunde.",
+   "Ausgelöst wird das vom Stresshormon Adrenalin, das auch wir Menschen haben.",
+   "In der Natur ist das praktisch, denn Salamander verlieren oft Beine an Räuber.",
+   "Schick das jemandem, der ständig etwas verliert! Teil 7 kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Diesem Tier wächst ein **ganzes Bein** einfach nach 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Der Axolotl lässt sich ein ganzes Bein nachwachsen 🤯 Salamander wie der Axolotl aus Mexiko sind die einzigen Wirbeltiere, die komplette Gliedmaßen neu bilden können. Forschende der Harvard University fanden heraus (Fachjournal Cell, 2025): Nach einer Verletzung werden Zellen im ganzen Körper aktiviert, nicht nur an der Wunde – gesteuert über das Stresshormon Adrenalin, also das „Kampf-oder-Flucht“-System, das auch wir Menschen haben. In der Natur ist das praktisch: Salamander verlieren oft Beine an Räuber.\n\nSchick das jemandem, der ständig etwas verliert 😄\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Harvard Gazette, „Salamanders can regrow limbs. Could humans someday?“ (2025) · Text und Stimme mit KI erstellt\nVideos: Brandon Antonio Segura Torres & Priscilla Vieto Bonilla („Axolote leucístico juvenil …“, CC BY-SA 4.0) und kori monster from portland („Axolotl (Ambystoma mexicanum)“, CC BY 2.0), via Wikimedia Commons\n#axolotl #tiere #regeneration #natur #wissenschaft"
+}
