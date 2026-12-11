@@ -26,3 +26,4 @@ Die geplante Aufgabe „spät“ (20:45) wurde erst am 23.11. um 07:46 zugestell
 
 - 2026-12-06: Drei Stimmaufnahmen gleichzeitig sprengten den Speicher (eine wurde abgebrochen). Höchstens zwei sprechen.py-Läufe parallel starten.
 - 2026-12-07: youtube.js baute beim Hochladen das fertige Mitmach-Video (nachbild.py) mit video-reel.js neu (Stimme neu aufgenommen, falscher Musiknachweis). Behoben: Posts mit "art": "mitmachen" werden nicht neu gebaut.
+- 2026-12-11: Stimme hängte an einen Satz ein Kunstgeräusch an („Gas Hallen“), die Satzprüfung in sprechen.py meldete trotzdem 1.0 – erst das Abhören des fertigen Videos fand es. → Abhören des ganzen Videos bleibt Pflicht; Idee: sprechen.py soll zusätzliche Wörter nach dem Satzende als Fehler werten. Außerdem: Wikimedia blockte heute fast durchgehend (429), viele CC-Videos dort stammen von YouTube (nach unserer Regel tabu) – Ausweichen auf iNaturalist-Fotos.

@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-11-delfin",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "teilbar",
+ "source": {
+  "name": "Scientific American: „Meet the Animals That Literally Sleep with One Eye Open“ (Mascetti & Neri, 2019) – u. a. Studie von Tamaki et al., Brown University (2016)",
+  "url": "https://www.scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open/"
+ },
+ "image": {
+  "file": "images/2026-12-11-delfin.jpg",
+  "credit": "Dean Hester / iNaturalist",
+  "short": "Foto: Dean Hester, CC BY",
+  "license": "CC BY",
+  "page": "https://www.inaturalist.org/observations/32444678"
+ },
+ "video": {
+  "file": "videos/2026-12-11-delfin.mp4",
+  "start": 0,
+  "duration": 33.8,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Fotos: Punkus, Dean Hester (CC BY, via iNaturalist); Giles Laurent (CC BY-SA 4.0, via Wikimedia Commons); NASA (gemeinfrei, via Wikimedia Commons)",
+  "short": "Fotos: Punkus, D. Hester (CC BY), G. Laurent (CC BY-SA), NASA",
+  "license": "CC BY / CC BY-SA 4.0 / gemeinfrei",
+  "page": "https://www.inaturalist.org/observations/32444678",
+  "symbolisch": false,
+  "headline": "Delfine schlafen mit **halbem Gehirn** – und du manchmal auch 😳",
+  "captions": [
+   "**Halbes Gehirn** schläft 😳",
+   "Wache Hälfte **steuert**",
+   "Ein Auge bleibt **offen**",
+   "Du: **erste Nacht** woanders",
+   "Darum so **müde**",
+   "Schick's weiter! 👇"
+  ],
+  "voice": [
+   "Delfine schlafen mit nur einer Gehirnhälfte, und du machst das manchmal auch.",
+   "Beim Delfin steuert die wache Hälfte das Schwimmen und das Auftauchen zum Atmen.",
+   "Ein Auge bleibt offen und hält Ausschau nach Feinden und der eigenen Gruppe.",
+   "Und bei dir? In der ersten Nacht an einem fremden Ort bleibt eine deiner Gehirnhälften wachsamer, fanden Forschende der Brown University.",
+   "Deshalb fühlst du dich nach der ersten Nacht auswärts oft so müde.",
+   "Schick das jemandem, der im Urlaub nie gut schläft! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Delfine schlafen mit nur einer Gehirnhälfte, und du machst das manchmal auch.",
+   "Beim Delfin steuert die wache Hälfte das Schwimmen und das Auftauchen zum Atmen.",
+   "Ein Auge bleibt offen und hält Ausschau nach Feinden und der eigenen Gruppe.",
+   "Und bei dir? In der ersten Nacht an einem fremden Ort bleibt eine deiner Gehirnhälften wachsamer, fanden Forschende der Brown University.",
+   "Deshalb fühlst du dich nach der ersten Nacht auswärts oft so müde.",
+   "Schick das jemandem, der im Urlaub nie gut schläft! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Delfine schlafen mit **halbem Gehirn** – und du manchmal auch 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Delfine schlafen mit nur einer Gehirnhälfte – und du manchmal auch 😳 Beim Delfin ruht eine Hälfte des Gehirns, während die andere wach bleibt und das Schwimmen und Auftauchen zum Atmen steuert. Ein Auge bleibt dabei offen und hält Ausschau nach Feinden und der Gruppe. Und bei uns? Forschende der Brown University (2016) fanden: In der ersten Nacht an einem fremden Ort schläft eine Gehirnhälfte weniger tief und bleibt wachsamer – der sogenannte Erste-Nacht-Effekt. Ab der zweiten Nacht verschwindet er. (Quelle: Scientific American)\n\nSchick das jemandem, der im Urlaub nie gut schläft 😴\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Scientific American, „Meet the Animals That Literally Sleep with One Eye Open“ (2019) · Text und Stimme mit KI erstellt\nFotos: Punkus, Dean Hester (CC BY, via iNaturalist); Giles Laurent (CC BY-SA 4.0, via Wikimedia Commons); NASA (gemeinfrei, via Wikimedia Commons)\n#delfin #schlaf #gehirn #tiere #wissenschaft"
+}
