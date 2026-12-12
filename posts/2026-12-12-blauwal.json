@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-12-blauwal",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "teilbar",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 7
+ },
+ "source": {
+  "name": "Goldbogen et al., „Extreme bradycardia and tachycardia in the world's largest animal“, PNAS 2019 (Stanford University) · NOAA Fisheries: Blue Whale",
+  "url": "https://doi.org/10.1073/pnas.1914273116"
+ },
+ "image": {
+  "file": "images/2026-12-12-blauwal.jpg",
+  "credit": "Blagoj Klincharski, via Wikimedia Commons",
+  "short": "Video: Blagoj Klincharski, CC BY 3.0",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Antarctic_Blue_Whales.webm"
+ },
+ "video": {
+  "file": "videos/2026-12-12-blauwal.mp4",
+  "start": 0,
+  "duration": 41.55,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Video: Blagoj Klincharski („Antarctic Blue Whales“, CC BY 3.0), via Wikimedia Commons",
+  "short": "Video: Blagoj Klincharski, CC BY 3.0",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Antarctic_Blue_Whales.webm",
+  "symbolisch": false,
+  "headline": "Dieses Herz schlägt nur **2× pro Minute** 😳",
+  "captions": [
+   "Nur **2 Schläge** pro Minute 😳",
+   "Das **größte Tier** aller Zeiten",
+   "**33 m** lang, **150 t** schwer",
+   "Beim Tauchen: **4–8 Schläge**",
+   "Oben: bis **37 Schläge**",
+   "**6 Tonnen** Krill am Tag",
+   "Rufe über **1.600 km**",
+   "Teil 8 – abonnieren! 🔔"
+  ],
+  "voice": [
+   "Dieses Herz schlägt manchmal nur zweimal pro Minute.",
+   "Es gehört dem größten Tier, das je auf der Erde gelebt hat: dem Blauwal.",
+   "Er wird bis zu dreiunddreißig Meter lang und bis zu einhundertfünfzig Tonnen schwer.",
+   "Und wenn er abtaucht, schlägt sein riesiges Herz meist nur vier- bis achtmal pro Minute.",
+   "Wieder an der Oberfläche rast es mit bis zu siebenunddreißig Schlägen, fast so schnell, wie es überhaupt kann.",
+   "Die größten Blauwale fressen bis zu sechs Tonnen Krill am Tag.",
+   "Und ihre Rufe hören andere Wale vermutlich über tausendsechshundert Kilometer weit.",
+   "Schick das jemandem mit einem großen Herzen! Teil acht kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "voiceText": [
+   "Dieses Herz schlägt manchmal nur 2-mal pro Minute.",
+   "Es gehört dem größten Tier, das je auf der Erde gelebt hat: dem Blauwal.",
+   "Er wird bis zu 33 Meter lang und bis zu 150 Tonnen schwer.",
+   "Und wenn er abtaucht, schlägt sein riesiges Herz meist nur 4- bis 8-mal pro Minute.",
+   "Wieder an der Oberfläche rast es mit bis zu 37 Schlägen, fast so schnell, wie es überhaupt kann.",
+   "Die größten Blauwale fressen bis zu 6 Tonnen Krill am Tag.",
+   "Und ihre Rufe hören andere Wale vermutlich über 1.600 Kilometer weit.",
+   "Schick das jemandem mit einem großen Herzen! Teil 8 kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dieses Herz schlägt nur **2× pro Minute** 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Das Herz des Blauwals schlägt beim Tauchen manchmal nur zweimal pro Minute 😳 Forschende der Stanford University haben dem größten Tier, das je gelebt hat, einen Messsender mit EKG angeheftet (Fachjournal PNAS, 2019): Bei Tauchgängen bis 184 Meter Tiefe schlug das Herz meist 4- bis 8-mal pro Minute, im Extremfall nur 2-mal – nach dem Auftauchen 25- bis 37-mal, nahe am möglichen Maximum. Blauwale werden laut NOAA bis zu 33 Meter lang und rund 150 Tonnen schwer, die größten fressen bis zu 6 Tonnen Krill am Tag.\n\nSchick das jemandem mit einem großen Herzen 💙\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: Goldbogen et al., PNAS 2019 (Stanford University); NOAA Fisheries „Blue Whale“ · Text und Stimme mit KI erstellt\nVideo: Blagoj Klincharski („Antarctic Blue Whales“, CC BY 3.0), via Wikimedia Commons\n#blauwal #wale #tiere #meer #wissenschaft"
+}

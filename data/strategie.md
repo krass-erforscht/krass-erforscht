@@ -52,6 +52,13 @@ Aufforderung „Schick das jemandem, der …“. Messen: (Likes + Teilungen + Ge
 | 08.12. | Gesichter (Psychologie, kurz+vollbild) | 22 s | **36 %** (7,8 s) | 107 | YouTube nur 92 Aufrufe (Fotos) |
 | 08.12. | Parker (Superlativ, kurz+vollbild) | 19 s | **38 %** (7,1 s) | 111 | Serie Teil 1 |
 | 08.12. | Ratten (Geschichte) | 51 s | **30 %** (15,3 s) | 109 | |
+| 09.12. | Kalt (Ranking, Fotos) | 26 s | **45 %** (12,1 s) | 105 | YouTube nur 63 (Fotos) |
+| 09.12. | Capybara (kurz) | 19 s | 33 % (6,4 s) | 103 | YouTube **1.181** (bestes seit Wochen) |
+| 09.12. | Roman (yt-kurz) | 18 s | 37 % (6,8 s) | 113 | 3 Likes; YouTube 665 (29 s) |
+| 10.12. | Otter (teilbar) | 19 s | 27 % (5,1 s) | 103 | YouTube 922 (31 s) |
+| 10.12. | Gepard (teilbar) | 22 s | 32 % (7,2 s) | 105 | YouTube nur 33 nach 16 h |
+| 10.12. | Chaser (Geschichte, teilbar) | 55 s | 14 % (7,4 s) | **33** | Geschichte schwach ausgespielt |
+| 12.12. | **YouTube-Abos 17** (06.12.: 11) | | | | +6 in 6 Tagen, seit Serie „Krasse Rekorde“ |
 
 ## Vorbild-Radar (seit 11.12., Nutzer: „Recherche viel weiter öffnen … genau sowas brauchen wir“)
 
@@ -120,6 +127,10 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 
 - **09.12.:** 0–20 s 1.073/h, 21–35 s 548/h, 36–60 s 47/h. Tiere dominieren (Charolais-Rinder „1500 kg“ groß im Bild, Mini-Kühe, Capybara-Jungtiere), Ranking-Overlay. Aktuell: erste Bilder des NASA-Teleskops Roman (tagesschau, 80.000 in 14 h) → **übernommen als Krasse Rekorde Teil 4** (300 Mio. Sterne, 10 Mrd. Pixel).
 - **Zwischenstand kurz+vollbild (08.12.):** Zuschau-Anteil verdoppelt (36–38 % statt 12–18 %), Reichweite nach 1 Tag noch ≈ 110. YouTube: Foto-Videos (Gesichter 92, Nachbild 180) deutlich schwächer als echte Videos (Parker 414 in 10 h) → auf YouTube nur Videos mit echtem Bewegtbild.
+
+- **12.12.** (174 Shorts): Tiere in 9 der Top-25-Titel, „Warum …?“-Fragen zu Tieren vorn („Warum opfern diese Tiere ihre eigenen Körperteile?“ AntonsFakten, **3D-Animation**, 62 s, 254.000;
+  „Wilde Tiere: Warum du dich langsam entfernen solltest“, 106.000 in 15 h). 0–20 s 691/h, aber 61–180 s (99/h) schlägt 36–60 s (50/h) – lange Erklär-Shorts holen auf.
+  **Heute übernommen:** (1) Probe im Stil „Ab ins Weltall“ (3D-Weltall, „Was passiert, wenn …?“, 60–90 s, Test „yt-lang“), (2) Tier-„Warum“-Frage mit echtem Video, (3) Krasse Rekorde Teil 7.
 
 ## Befunde 08.12. (Reel-Aufmachung)
 - **Rotkehlchen-Reel nur 8 Konten** (alle anderen Reels ≥ 80). Mögliche Ursachen: Instagram erkennt das Video als bereits woanders veröffentlicht (Flickr/Commons-Clip, „nicht original“) oder Zufall. Beobachten: Wenn reine Fremdclips öfter abstürzen, mehr eigene Gestaltung (Zeichnung, Montage, Text) einbauen.

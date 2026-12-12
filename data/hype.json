@@ -1,20 +1,20 @@
 {
- "datum": "2026-12-11",
+ "datum": "2026-12-12",
  "musterVergleich": [
   {
    "muster": "Frage",
    "top": 24,
-   "rest": 21
+   "rest": 25
   },
   {
    "muster": "Warum",
-   "top": 4,
-   "rest": 5
+   "top": 12,
+   "rest": 9
   },
   {
    "muster": "Liste",
-   "top": 12,
-   "rest": 4
+   "top": 4,
+   "rest": 9
   },
   {
    "muster": "Was-wäre-wenn",
@@ -28,18 +28,18 @@
   },
   {
    "muster": "Neugier-Wort",
-   "top": 20,
-   "rest": 9
+   "top": 12,
+   "rest": 10
   },
   {
    "muster": "Zahl",
-   "top": 28,
-   "rest": 30
+   "top": 8,
+   "rest": 36
   },
   {
    "muster": "Emoji",
-   "top": 40,
-   "rest": 49
+   "top": 60,
+   "rest": 48
   },
   {
    "muster": "GROSS",
@@ -50,79 +50,115 @@
  "topWoerter": [
   [
    "tiere",
-   5
+   9
   ],
   [
-   "wusstest",
-   5
+   "warum",
+   3
   ],
   [
    "diese",
-   4
+   3
   ],
   [
-   "ihre",
+   "wusstest",
+   3
+  ],
+  [
+   "glänzt",
    2
   ],
   [
-   "hättest",
+   "heute",
    2
   ],
   [
-   "dein",
+   "völlig",
+   2
+  ],
+  [
+   "absurd",
+   2
+  ],
+  [
+   "neue",
+   2
+  ],
+  [
+   "sternzeichen",
+   2
+  ],
+  [
+   "schon",
    2
   ]
  ],
  "laengen": {
-  "top": 63,
-  "rest": 60
+  "top": 54,
+  "rest": 59
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 11,
-   "medianProStunde": 761
+   "anzahl": 13,
+   "medianProStunde": 691
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 25,
-   "medianProStunde": 189
+   "anzahl": 24,
+   "medianProStunde": 128
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 54,
-   "medianProStunde": 67
+   "anzahl": 62,
+   "medianProStunde": 50
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 84,
-   "medianProStunde": 88
+   "anzahl": 75,
+   "medianProStunde": 99
   }
  ],
  "top": [
   {
-   "id": "1e8TwIkM7Tk",
-   "title": "Survival Skills: SMART idea and USEFUL in forest #bushcraft #camping #outdoors #survival",
-   "channel": "Suly",
-   "views": 607464,
-   "likes": 2992,
-   "h": 44.8,
-   "proStunde": 13562,
-   "likeQuote": 0.5,
-   "s": 18,
+   "id": "8iatzpFnQy4",
+   "title": "Wilde Tiere: Warum du dich langsam entfernen solltest",
+   "channel": "Wilde Welt",
+   "views": 105842,
+   "likes": 1222,
+   "h": 15.2,
+   "proStunde": 6967,
+   "likeQuote": 1.2,
+   "s": 55,
    "muster": [
-    "GROSS"
+    "Warum"
    ],
-   "thumb": "https://i.ytimg.com/vi/1e8TwIkM7Tk/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/8iatzpFnQy4/hqdefault.jpg"
+  },
+  {
+   "id": "tAJRz6GusUk",
+   "title": "Sind das Tiere?🙈 #fyp #squishy #tier #trend #nanunana",
+   "channel": "Anastasia",
+   "views": 249474,
+   "likes": 4389,
+   "h": 41.2,
+   "proStunde": 6060,
+   "likeQuote": 1.8,
+   "s": 94,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/tAJRz6GusUk/hqdefault.jpg"
   },
   {
    "id": "tSpXxCQV0os",
    "title": "Diese Wildkatze fleht um Hilfe – doch die Murmeltiere sagen NEIN! 🐱😳 #katze #wildtiere #natur #sh...",
    "channel": "WildPulseTv",
-   "views": 251729,
-   "likes": 3455,
-   "h": 37.2,
-   "proStunde": 6775,
+   "views": 270836,
+   "likes": 3772,
+   "h": 61.1,
+   "proStunde": 4429,
    "likeQuote": 1.4,
    "s": 180,
    "muster": [
@@ -132,13 +168,28 @@
    "thumb": "https://i.ytimg.com/vi/tSpXxCQV0os/hqdefault.jpg"
   },
   {
+   "id": "xD7AJInCU10",
+   "title": "Survival Skills: SMART idea and USEFUL in forest #bushcraft #camping #outdoors #survival #shorts",
+   "channel": "Giahuytv",
+   "views": 305966,
+   "likes": 1361,
+   "h": 71.8,
+   "proStunde": 4262,
+   "likeQuote": 0.4,
+   "s": 19,
+   "muster": [
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/xD7AJInCU10/hqdefault.jpg"
+  },
+  {
    "id": "X_taZ4p_ss0",
    "title": "Warum opfern diese Tiere ihre eigenen Körperteile? 🐌 #Wissen #Tiere #Regeneration",
    "channel": "AntonsFakten",
-   "views": 245523,
-   "likes": 2680,
-   "h": 41.8,
-   "proStunde": 5875,
+   "views": 254195,
+   "likes": 2793,
+   "h": 65.8,
+   "proStunde": 3864,
    "likeQuote": 1.1,
    "s": 62,
    "muster": [
@@ -152,10 +203,10 @@
    "id": "-RmF9DC-lwY",
    "title": "Wusstest du, dass in \"Truman Show\"...",
    "channel": "extraFakten",
-   "views": 144404,
-   "likes": 1709,
-   "h": 36.2,
-   "proStunde": 3994,
+   "views": 174957,
+   "likes": 2057,
+   "h": 60.1,
+   "proStunde": 2909,
    "likeQuote": 1.2,
    "s": 89,
    "muster": [
@@ -164,13 +215,26 @@
    "thumb": "https://i.ytimg.com/vi/-RmF9DC-lwY/hqdefault.jpg"
   },
   {
+   "id": "uyRbEs7CqB0",
+   "title": "Grünbrücke: Autobahnbrücken nur für Tiere",
+   "channel": "Auf dem Papier",
+   "views": 58209,
+   "likes": 674,
+   "h": 20.8,
+   "proStunde": 2801,
+   "likeQuote": 1.2,
+   "s": 50,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/uyRbEs7CqB0/hqdefault.jpg"
+  },
+  {
    "id": "Yp3Bby1YtJo",
    "title": "Die gefährlichsten Tiere in verschiedenen Ländern #countryballs",
    "channel": "Herr Globus",
-   "views": 160598,
-   "likes": 2913,
-   "h": 42.8,
-   "proStunde": 3753,
+   "views": 175031,
+   "likes": 3144,
+   "h": 66.8,
+   "proStunde": 2621,
    "likeQuote": 1.8,
    "s": 51,
    "muster": [
@@ -179,204 +243,72 @@
    "thumb": "https://i.ytimg.com/vi/Yp3Bby1YtJo/hqdefault.jpg"
   },
   {
-   "id": "tAJRz6GusUk",
-   "title": "Sind das Tiere?🙈 #fyp #squishy #tier #trend #nanunana",
-   "channel": "Anastasia",
-   "views": 61298,
-   "likes": 1243,
-   "h": 17.2,
-   "proStunde": 3568,
-   "likeQuote": 2,
-   "s": 94,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/tAJRz6GusUk/hqdefault.jpg"
-  },
-  {
-   "id": "ZDHC4RR3v2s",
-   "title": "Diese Rinder fürchten keine Raubtiere: Giganten mit eiserner Haut #Tiere",
-   "channel": "EchtWild",
-   "views": 228568,
-   "likes": 2836,
-   "h": 65.4,
-   "proStunde": 3496,
-   "likeQuote": 1.2,
-   "s": 128,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/ZDHC4RR3v2s/hqdefault.jpg"
-  },
-  {
-   "id": "X0Eevz5BGJk",
-   "title": "Hättest du das getestet? 😳",
-   "channel": "Mia Cazzoo",
-   "views": 53227,
-   "likes": 396,
-   "h": 15.8,
-   "proStunde": 3372,
-   "likeQuote": 0.7,
-   "s": 15,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/X0Eevz5BGJk/hqdefault.jpg"
-  },
-  {
-   "id": "l7-fu9ck3Q0",
-   "title": "Faszinierender Blick ins All: Erste Bilder des neuen Teleskops",
-   "channel": "tagesschau",
-   "views": 192806,
-   "likes": 1011,
-   "h": 61.7,
-   "proStunde": 3125,
-   "likeQuote": 0.5,
-   "s": 100,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/l7-fu9ck3Q0/hqdefault.jpg"
-  },
-  {
    "id": "Z_zG96OOdmE",
    "title": "Für die Wissenschaft",
    "channel": "Hushtrail Clips",
-   "views": 60012,
-   "likes": 2793,
-   "h": 20.7,
-   "proStunde": 2904,
-   "likeQuote": 4.7,
+   "views": 102021,
+   "likes": 3967,
+   "h": 44.7,
+   "proStunde": 2285,
+   "likeQuote": 3.9,
    "s": 80,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/Z_zG96OOdmE/hqdefault.jpg"
   },
   {
-   "id": "LOQ7vpfwzxU",
-   "title": "Tiere die im Jahr 3067 aussterben werden…😭💔 #tiere #3067 #aussterben #shorts #traurig #sad #crazy",
-   "channel": "LaLeLu",
-   "views": 172750,
-   "likes": 2805,
-   "h": 61.6,
-   "proStunde": 2807,
-   "likeQuote": 1.6,
-   "s": 27,
-   "muster": [
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/LOQ7vpfwzxU/hqdefault.jpg"
-  },
-  {
-   "id": "0wKZkEqKD_I",
-   "title": "Diese 7 Fakten verändern dein Gehirn für IMMER #mindset #motivation #psychologie #lifehacks",
-   "channel": "Jenkz Motivation ",
-   "views": 91258,
-   "likes": 179,
-   "h": 35.8,
-   "proStunde": 2550,
-   "likeQuote": 0.2,
-   "s": 7,
-   "muster": [
-    "Zahl",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/0wKZkEqKD_I/hqdefault.jpg"
-  },
-  {
-   "id": "g31T3JZjeck",
-   "title": "Neue Waffen im Weltall",
-   "channel": "tagesschau",
-   "views": 38348,
-   "likes": 1043,
-   "h": 15.8,
-   "proStunde": 2428,
-   "likeQuote": 2.7,
-   "s": 54,
+   "id": "QGOBTo--Blk",
+   "title": "Herrlich, Rausch AfD glänzt bei Illner mit Fakten!",
+   "channel": "Satirisch, politisch, faktisch",
+   "views": 44864,
+   "likes": 1761,
+   "h": 20.6,
+   "proStunde": 2180,
+   "likeQuote": 3.9,
+   "s": 133,
    "muster": [],
-   "thumb": "https://i.ytimg.com/vi/g31T3JZjeck/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/QGOBTo--Blk/hqdefault.jpg"
   },
   {
-   "id": "UQPZj4lPMrI",
-   "title": "Wusstest du, dass Bill und Tom Kaulitz nur zehn Minuten auseinander geboren wurden,",
-   "channel": "Jura Rzepkowski",
-   "views": 138105,
-   "likes": 988,
-   "h": 71.3,
-   "proStunde": 1938,
-   "likeQuote": 0.7,
-   "s": 77,
+   "id": "WZ-vd3UiYX0",
+   "title": "Warum dieses seltene Wüstenpferd wie flüssiges Gold glänzt #tiere",
+   "channel": "EchtWild",
+   "views": 83910,
+   "likes": 2735,
+   "h": 39.9,
+   "proStunde": 2100,
+   "likeQuote": 3.3,
+   "s": 151,
    "muster": [
-    "Neugier-Wort"
+    "Warum"
    ],
-   "thumb": "https://i.ytimg.com/vi/UQPZj4lPMrI/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/WZ-vd3UiYX0/hqdefault.jpg"
   },
   {
-   "id": "21HewhK7mXQ",
-   "title": "Handys von damals, die heute völlig absurd aussehen 🤯 #history #fakten #fyp",
-   "channel": "Historische Zeit",
-   "views": 29637,
-   "likes": 652,
-   "h": 18.8,
-   "proStunde": 1577,
-   "likeQuote": 2.2,
-   "s": 100,
+   "id": "rR6TiCTLpvg",
+   "title": "5 bizarre Fakten über die Boxlegende Mike Tyson 🥊",
+   "channel": "Herr V",
+   "views": 74235,
+   "likes": 705,
+   "h": 37.8,
+   "proStunde": 1965,
+   "likeQuote": 0.9,
+   "s": 48,
    "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/21HewhK7mXQ/hqdefault.jpg"
-  },
-  {
-   "id": "O_HyUc3O4kY",
-   "title": "Dackel Fakten Folge 2: Das Trimmen ✂️ #dachshund #dackel #sicherheitsdackel #dackeldienstag",
-   "channel": "Luna und Personal",
-   "views": 96172,
-   "likes": 2827,
-   "h": 61.8,
-   "proStunde": 1556,
-   "likeQuote": 2.9,
-   "s": 63,
-   "muster": [
+    "Liste",
     "Zahl",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/O_HyUc3O4kY/hqdefault.jpg"
-  },
-  {
-   "id": "JUe1jaMSBHE",
-   "title": "Dieser Arbeiter hatte eine geniale Idee!",
-   "channel": "F@ktenFunke",
-   "views": 105004,
-   "likes": 239,
-   "h": 68.9,
-   "proStunde": 1524,
-   "likeQuote": 0.2,
-   "s": 21,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/JUe1jaMSBHE/hqdefault.jpg"
-  },
-  {
-   "id": "jf1OMHvd1cA",
-   "title": "Wusstest du, dass bei einem Schönheitswettbewerb die Jury von den Kandidatinnen verlangte, sich live",
-   "channel": "Vinh Saripada",
-   "views": 31623,
-   "likes": 646,
-   "h": 20.8,
-   "proStunde": 1521,
-   "likeQuote": 2,
-   "s": 69,
-   "muster": [
-    "Neugier-Wort"
-   ],
-   "thumb": "https://i.ytimg.com/vi/jf1OMHvd1cA/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/rR6TiCTLpvg/hqdefault.jpg"
   },
   {
    "id": "wRFU9DtLeWc",
    "title": "Motor OHNE Sprit im Lada – geht das wirklich? 🤯🚗 #shorts",
    "channel": "SuperAuto",
-   "views": 15139,
-   "likes": 334,
-   "h": 12.8,
-   "proStunde": 1183,
-   "likeQuote": 2.2,
+   "views": 71482,
+   "likes": 771,
+   "h": 36.8,
+   "proStunde": 1943,
+   "likeQuote": 1.1,
    "s": 45,
    "muster": [
     "Frage",
@@ -386,80 +318,136 @@
    "thumb": "https://i.ytimg.com/vi/wRFU9DtLeWc/hqdefault.jpg"
   },
   {
-   "id": "GU8ech86RHE",
-   "title": "20 Mythen die du NICHT wusstest aber stimmen und lass 1 follow da bitti #minecraft",
-   "channel": "EisteeMan",
-   "views": 45998,
-   "likes": 0,
-   "h": 42.4,
-   "proStunde": 1085,
-   "likeQuote": 0,
-   "s": 71,
-   "muster": [
-    "Liste",
-    "Zahl",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/GU8ech86RHE/hqdefault.jpg"
-  },
-  {
-   "id": "UCFT1-94hlk",
-   "title": "7 dunkle Wahrheiten, die niemand hörenwill! #disziplin #fakten #psychologie#mindset",
-   "channel": "Wortweise",
-   "views": 37974,
-   "likes": 45,
-   "h": 35.8,
-   "proStunde": 1061,
-   "likeQuote": 0.1,
-   "s": 5,
-   "muster": [
-    "Liste",
-    "Neugier-Wort",
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/UCFT1-94hlk/hqdefault.jpg"
-  },
-  {
-   "id": "Q47JcaH2mwk",
-   "title": "Hättest du gedacht, dass Tiere ihre Geschwister töten? 🦈 #Wissen #Tiere #Geschwister",
-   "channel": "AntonsFakten",
-   "views": 65386,
-   "likes": 611,
-   "h": 65.8,
-   "proStunde": 994,
-   "likeQuote": 0.9,
-   "s": 64,
+   "id": "X0Eevz5BGJk",
+   "title": "Hättest du das getestet? 😳",
+   "channel": "Mia Cazzoo",
+   "views": 76222,
+   "likes": 528,
+   "h": 39.8,
+   "proStunde": 1916,
+   "likeQuote": 0.7,
+   "s": 15,
    "muster": [
     "Frage",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/Q47JcaH2mwk/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/X0Eevz5BGJk/hqdefault.jpg"
   },
   {
-   "id": "S29F92-aTLw",
-   "title": "Unfall mit Reh? Jägerin sucht nach verletzten Tieren | BR24 vor Ort  #Shorts",
-   "channel": "BR24",
-   "views": 64056,
-   "likes": 949,
-   "h": 64.5,
-   "proStunde": 992,
-   "likeQuote": 1.5,
-   "s": 53,
+   "id": "9i12OMn48xA",
+   "title": "Unser Tiere machen den Alltag schön ❤️",
+   "channel": "HeidrunArt",
+   "views": 32227,
+   "likes": 676,
+   "h": 16.9,
+   "proStunde": 1906,
+   "likeQuote": 2.1,
+   "s": 11,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/9i12OMn48xA/hqdefault.jpg"
+  },
+  {
+   "id": "m-Cf-7uszyA",
+   "title": "ANDERER TIERE VS DAS LETZTEN!?!...😭 (Reaction) #minecraftshorts",
+   "channel": "Opa Rico Shorts",
+   "views": 29476,
+   "likes": 629,
+   "h": 18.7,
+   "proStunde": 1579,
+   "likeQuote": 2.1,
+   "s": 56,
    "muster": [
     "Frage",
-    "Zahl"
+    "Emoji",
+    "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/S29F92-aTLw/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/m-Cf-7uszyA/hqdefault.jpg"
+  },
+  {
+   "id": "NdHQTui4VSo",
+   "title": "DDR Gerichte, deren Namen heute völlig absurd klingen 🤯 #history #fakten #fyp",
+   "channel": "Historische Zeit",
+   "views": 28639,
+   "likes": 994,
+   "h": 18.8,
+   "proStunde": 1524,
+   "likeQuote": 3.5,
+   "s": 85,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/NdHQTui4VSo/hqdefault.jpg"
+  },
+  {
+   "id": "g31T3JZjeck",
+   "title": "Neue Waffen im Weltall",
+   "channel": "tagesschau",
+   "views": 58078,
+   "likes": 1448,
+   "h": 39.8,
+   "proStunde": 1460,
+   "likeQuote": 2.5,
+   "s": 54,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/g31T3JZjeck/hqdefault.jpg"
+  },
+  {
+   "id": "D7LHn-ZH_hY",
+   "title": "Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie  #tiktoktanz #sternzeichencheck",
+   "channel": "SternzeichenBaddies1",
+   "views": 29364,
+   "likes": 0,
+   "h": 21,
+   "proStunde": 1396,
+   "likeQuote": 0,
+   "s": 10,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/D7LHn-ZH_hY/hqdefault.jpg"
+  },
+  {
+   "id": "vgXRk_fklzI",
+   "title": "Diese Tiere TRICKSEN deine AUGEN aus😨⁉️ #illusion #opticalillusion #eyes #animals #shorts",
+   "channel": "Albin",
+   "views": 41842,
+   "likes": 0,
+   "h": 34.5,
+   "proStunde": 1213,
+   "likeQuote": 0,
+   "s": 52,
+   "muster": [
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/vgXRk_fklzI/hqdefault.jpg"
+  },
+  {
+   "id": "21HewhK7mXQ",
+   "title": "Handys von damals, die heute völlig absurd aussehen 🤯 #history #fakten #fyp",
+   "channel": "Historische Zeit",
+   "views": 51618,
+   "likes": 955,
+   "h": 42.8,
+   "proStunde": 1206,
+   "likeQuote": 1.9,
+   "s": 100,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/21HewhK7mXQ/hqdefault.jpg"
   },
   {
    "id": "MiuuBKzkSBE",
    "title": "Wusstest du schon, dass bei TITANIC…🎬😱#shorts #foryou #movie #titanic #fyp",
    "channel": "Thuc Nhung",
-   "views": 16951,
-   "likes": 240,
-   "h": 17.1,
-   "proStunde": 989,
-   "likeQuote": 1.4,
+   "views": 48051,
+   "likes": 472,
+   "h": 41.1,
+   "proStunde": 1168,
+   "likeQuote": 1,
    "s": 99,
    "muster": [
     "Neugier-Wort",
@@ -469,20 +457,51 @@
    "thumb": "https://i.ytimg.com/vi/MiuuBKzkSBE/hqdefault.jpg"
   },
   {
-   "id": "8Y4IGc88uxk",
-   "title": "5 Fakten, die dein Leben retten #shorts",
-   "channel": "Schliingeel Facts",
-   "views": 11298,
-   "likes": 607,
-   "h": 11.5,
-   "proStunde": 984,
-   "likeQuote": 5.4,
-   "s": 35,
+   "id": "51-G_xZTQZs",
+   "title": "Die Pinksten Tiere der Welt und Nummer 1 sieht echt fake aus!#tiere #pink",
+   "channel": "Relic Echo",
+   "views": 26854,
+   "likes": 558,
+   "h": 24.8,
+   "proStunde": 1083,
+   "likeQuote": 2.1,
+   "s": 44,
    "muster": [
-    "Liste",
     "Zahl"
    ],
-   "thumb": "https://i.ytimg.com/vi/8Y4IGc88uxk/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/51-G_xZTQZs/hqdefault.jpg"
+  },
+  {
+   "id": "uu3S8JXhR-0",
+   "title": "Wusstest du das schon? 🤓| ZDFsportstudio | #shorts",
+   "channel": "sportstudio",
+   "views": 14074,
+   "likes": 265,
+   "h": 14.3,
+   "proStunde": 985,
+   "likeQuote": 1.9,
+   "s": 29,
+   "muster": [
+    "Frage",
+    "Neugier-Wort",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/uu3S8JXhR-0/hqdefault.jpg"
+  },
+  {
+   "id": "M3P7gBgjcgU",
+   "title": "Neue Sternzeichen-Fakten 💞✨  #sternzeichen #astrology  #sternzeichenfakten",
+   "channel": "SternzeichenBaddies1",
+   "views": 56087,
+   "likes": 0,
+   "h": 58.2,
+   "proStunde": 965,
+   "likeQuote": 0,
+   "s": 10,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/M3P7gBgjcgU/hqdefault.jpg"
   }
  ]
 }

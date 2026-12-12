@@ -1,0 +1,540 @@
+{
+ "post": "2026-12-12-planetentag",
+ "musik_datei": "music/files/incompetech-Kevin_MacLeod-Colorless_Aura.mp3",
+ "musik_json": {
+  "title": "Colorless Aura",
+  "artist": "Kevin MacLeod",
+  "source": "incompetech",
+  "license": "CC BY 4.0",
+  "credit": "Musik: „Colorless Aura“ von Kevin MacLeod (incompetech), CC BY 4.0"
+ },
+ "untertitel": [
+  "Auf einem Planeten dauert ein einziger Tag länger als ein ganzes Jahr.",
+  "Welcher ist es? Wir gehen alle 8 Planeten durch, vom kürzesten Tag bis zum längsten.",
+  "Platz 8: Jupiter. Der größte Planet dreht sich in nicht mal 10 Stunden einmal um sich selbst.",
+  "Platz 7: Saturn, knapp 11 Stunden.",
+  "Platz 6: Neptun, gut 16 Stunden.",
+  "Platz 5: Uranus, gut 17 Stunden, und dabei liegt er fast auf der Seite.",
+  "Platz 4: unsere Erde, rund 24 Stunden.",
+  "Platz 3: der Mars, nur gut eine halbe Stunde länger als bei uns.",
+  "Und jetzt wird es verrückt.",
+  "Platz 2: Merkur, der kleinste Planet. Er braucht fast 59 Erdentage für eine Drehung.",
+  "Von einem Sonnenaufgang zum nächsten vergehen dort sogar 176 Tage.",
+  "Platz 1: die Venus. Eine einzige Drehung dauert 243 Erdentage.",
+  "Einmal um die Sonne braucht sie aber nur 225.",
+  "Ein Tag auf der Venus ist also länger als ihr ganzes Jahr.",
+  "Und weil sie sich rückwärts dreht, geht die Sonne dort im Westen auf.",
+  "Auf welchem Planeten würdest du gern einen Tag verbringen? Schreib es in die Kommentare."
+ ],
+ "szenen": [
+  {
+   "box": "TAG > JAHR ?",
+   "koerper": [
+    {
+     "tex": "venus_atmosphere",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.36,
+     "tage": 2,
+     "zoom": [
+      0.8,
+      1.05
+     ],
+     "saum": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "box": "8 PLANETEN",
+   "koerper": [
+    {
+     "tex": "mercury",
+     "x": 0.2,
+     "y": 0.36,
+     "r": 0.06,
+     "tage": 58.6,
+     "saum": [
+      0.8,
+      0.8,
+      0.8
+     ]
+    },
+    {
+     "tex": "venus_atmosphere",
+     "x": 0.4,
+     "y": 0.36,
+     "r": 0.08,
+     "tage": -243,
+     "saum": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    },
+    {
+     "tex": "earth_daymap",
+     "x": 0.6,
+     "y": 0.36,
+     "r": 0.08,
+     "tage": 1.0,
+     "neigung": 23.4
+    },
+    {
+     "tex": "mars",
+     "x": 0.8,
+     "y": 0.36,
+     "r": 0.065,
+     "tage": 1.03,
+     "neigung": 25.2,
+     "saum": [
+      1.0,
+      0.6,
+      0.4
+     ]
+    },
+    {
+     "tex": "jupiter",
+     "x": 0.15,
+     "y": 0.52,
+     "r": 0.09,
+     "tage": 0.41,
+     "neigung": 3.1,
+     "saum": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    },
+    {
+     "tex": "saturn",
+     "x": 0.42,
+     "y": 0.52,
+     "r": 0.06,
+     "tage": 0.44,
+     "neigung": 26.7,
+     "ringe": true,
+     "saum": [
+      1.0,
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "tex": "uranus",
+     "x": 0.66,
+     "y": 0.52,
+     "r": 0.07,
+     "tage": -0.72,
+     "neigung": 97.8,
+     "saum": [
+      0.6,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "tex": "neptune",
+     "x": 0.86,
+     "y": 0.52,
+     "r": 0.07,
+     "tage": 0.67,
+     "neigung": 28.3
+    }
+   ]
+  },
+  {
+   "box": "9,9 STUNDEN",
+   "koerper": [
+    {
+     "tex": "jupiter",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.37,
+     "tage": 0.41,
+     "neigung": 3.1,
+     "zoom": [
+      0.9,
+      1.06
+     ],
+     "saum": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "box": "10,7 STUNDEN",
+   "koerper": [
+    {
+     "tex": "saturn",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.2,
+     "tage": 0.44,
+     "neigung": 18,
+     "ringe": true,
+     "zoom": [
+      0.92,
+      1.06
+     ],
+     "saum": [
+      1.0,
+      0.9,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "box": "16,1 STUNDEN",
+   "koerper": [
+    {
+     "tex": "neptune",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.33,
+     "tage": 0.67,
+     "neigung": 28.3,
+     "zoom": [
+      0.9,
+      1.05
+     ]
+    }
+   ]
+  },
+  {
+   "box": "17,2 STUNDEN",
+   "koerper": [
+    {
+     "tex": "uranus",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.33,
+     "tage": -0.72,
+     "neigung": 97.8,
+     "zoom": [
+      0.9,
+      1.05
+     ],
+     "saum": [
+      0.6,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "box": "24 STUNDEN",
+   "koerper": [
+    {
+     "tex": "earth_daymap",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.35,
+     "tage": 1.0,
+     "neigung": 23.4,
+     "start": 2.0,
+     "zoom": [
+      0.9,
+      1.05
+     ]
+    }
+   ]
+  },
+  {
+   "box": "24,6 STUNDEN",
+   "koerper": [
+    {
+     "tex": "mars",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.33,
+     "tage": 1.03,
+     "neigung": 25.2,
+     "zoom": [
+      0.9,
+      1.05
+     ],
+     "saum": [
+      1.0,
+      0.6,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "box": "ACHTUNG",
+   "koerper": [
+    {
+     "tex": "sun",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.3,
+     "tage": 25,
+     "sonne": true,
+     "zoom": [
+      0.85,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "box": "58,6 TAGE",
+   "koerper": [
+    {
+     "tex": "mercury",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.33,
+     "tage": 3.0,
+     "zoom": [
+      0.9,
+      1.05
+     ],
+     "saum": [
+      0.8,
+      0.8,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "box": "176 TAGE",
+   "koerper": [
+    {
+     "tex": "sun",
+     "x": 0.08,
+     "y": 0.47,
+     "r": 0.18,
+     "tage": 25,
+     "sonne": true
+    },
+    {
+     "tex": "mercury",
+     "x": 0.62,
+     "y": 0.47,
+     "r": 0.26,
+     "tage": 3.0,
+     "saum": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "licht": [
+      -0.95,
+      0.0,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "box": "243 TAGE",
+   "koerper": [
+    {
+     "tex": "venus_atmosphere",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.36,
+     "tage": 0,
+     "zoom": [
+      0.9,
+      1.06
+     ],
+     "saum": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "box": "1 JAHR = 225 TAGE",
+   "koerper": [
+    {
+     "tex": "sun",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.12,
+     "tage": 25,
+     "sonne": true
+    },
+    {
+     "tex": "venus_atmosphere",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.05,
+     "tage": 0,
+     "saum": [
+      1.0,
+      0.85,
+      0.5
+     ],
+     "umlauf": {
+      "cx": 0.5,
+      "cy": 0.47,
+      "rx": 0.36,
+      "ry": 0.11,
+      "sek": 4.5
+     }
+    }
+   ]
+  },
+  {
+   "box": "TAG > JAHR",
+   "koerper": [
+    {
+     "tex": "venus_atmosphere",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.36,
+     "tage": 0,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "saum": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "box": "SONNE IM WESTEN",
+   "koerper": [
+    {
+     "tex": "venus_atmosphere",
+     "x": 0.5,
+     "y": 0.47,
+     "r": 0.36,
+     "tage": -1.5,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "saum": [
+      1.0,
+      0.85,
+      0.5
+     ],
+     "licht": [
+      0.9,
+      -0.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "box": "DEIN FAVORIT?",
+   "koerper": [
+    {
+     "tex": "mercury",
+     "x": 0.2,
+     "y": 0.36,
+     "r": 0.06,
+     "tage": 58.6,
+     "saum": [
+      0.8,
+      0.8,
+      0.8
+     ]
+    },
+    {
+     "tex": "venus_atmosphere",
+     "x": 0.4,
+     "y": 0.36,
+     "r": 0.08,
+     "tage": -243,
+     "saum": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    },
+    {
+     "tex": "earth_daymap",
+     "x": 0.6,
+     "y": 0.36,
+     "r": 0.08,
+     "tage": 1.0,
+     "neigung": 23.4
+    },
+    {
+     "tex": "mars",
+     "x": 0.8,
+     "y": 0.36,
+     "r": 0.065,
+     "tage": 1.03,
+     "neigung": 25.2,
+     "saum": [
+      1.0,
+      0.6,
+      0.4
+     ]
+    },
+    {
+     "tex": "jupiter",
+     "x": 0.15,
+     "y": 0.52,
+     "r": 0.09,
+     "tage": 0.41,
+     "neigung": 3.1,
+     "saum": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    },
+    {
+     "tex": "saturn",
+     "x": 0.42,
+     "y": 0.52,
+     "r": 0.06,
+     "tage": 0.44,
+     "neigung": 26.7,
+     "ringe": true,
+     "saum": [
+      1.0,
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "tex": "uranus",
+     "x": 0.66,
+     "y": 0.52,
+     "r": 0.07,
+     "tage": -0.72,
+     "neigung": 97.8,
+     "saum": [
+      0.6,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "tex": "neptune",
+     "x": 0.86,
+     "y": 0.52,
+     "r": 0.07,
+     "tage": 0.67,
+     "neigung": 28.3
+    }
+   ]
+  }
+ ]
+}

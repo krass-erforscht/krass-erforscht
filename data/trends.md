@@ -1,34 +1,34 @@
-# Trends deutscher Wissens-Shorts (letzte 7 Tage, Stand 2026-12-06)
+# Trends deutscher Wissens-Shorts (letzte 7 Tage, Stand 2026-12-12)
 
-230 deutschsprachige Shorts ausgewertet, davon die 40 meistgesehenen genauer.
+209 deutschsprachige Shorts ausgewertet, davon die 40 meistgesehenen genauer.
 
-- Länge der Top 40: Median 46 s
-- Titel: 45 % mit Emoji, 20 % Frage, 23 % Zahl/Liste
+- Länge der Top 40: Median 28 s
+- Titel: 55 % mit Emoji, 15 % Frage, 20 % Zahl/Liste
 
 ## Angesagteste Themen (Aufrufe der Top 40)
 
-- physik: 10 Videos, 1.313.441 Aufrufe
-- natur: 9 Videos, 1.123.818 Aufrufe
-- tiere: 9 Videos, 546.734 Aufrufe
-- sonstiges: 7 Videos, 478.954 Aufrufe
-- geschichte: 2 Videos, 357.374 Aufrufe
-- koerper: 2 Videos, 61.275 Aufrufe
-- technik: 1 Videos, 36.735 Aufrufe
+- tiere: 10 Videos, 1.578.061 Aufrufe
+- natur: 13 Videos, 1.410.471 Aufrufe
+- sonstiges: 5 Videos, 1.157.587 Aufrufe
+- physik: 6 Videos, 282.138 Aufrufe
+- weltraum: 4 Videos, 232.137 Aufrufe
+- geschichte: 1 Videos, 66.516 Aufrufe
+- koerper: 1 Videos, 30.177 Aufrufe
 
 ## Top 15 Beispiele
 
-- 587.432 Aufrufe · 21 s · natur · „Diese Schraube macht Dachkonstruktionen stabiler!“ (WissenKurz)
-- 370.547 Aufrufe · 35 s · physik · „Krasse Physik-Momente im Ranking – Was passiert bei Platz 1?! ⚡🔥“ (RastaBenji (Official Youtube))
-- 267.968 Aufrufe · 59 s · geschichte · „DIE 5 VERBOTENSTEN TORJUBEL IM FUSSBALL!“ (MP.GAVI_30)
-- 251.846 Aufrufe · 11 s · tiere · „Wie lange leben Tiere wirklich? (Platz 1 ist UNGLAUBLICH!) 🐢🐋“ (Sprüche & Bilder)
-- 239.101 Aufrufe · 23 s · sonstiges · „Niemand hätte diese unglaubliche Geduld des Pferdes erwartet!“ (FaktenMystery)
-- 233.752 Aufrufe · 74 s · physik · „Er steckte seinen Kopf in einen Teilchenbeschleuniger“ (Querschnitt)
-- 216.919 Aufrufe · 130 s · physik · „Warum Gleise früher Lücken hatten“ (corneille Conte)
-- 206.317 Aufrufe · 21 s · physik · „Warum Peter Parker dieses Physik-Rätsel sofort lösen konnte!“ (React Doc.)
-- 115.460 Aufrufe · 20 s · natur · „😂 Dieser Luftballon war NICHT das, was alle dachten!“ (WissenKurz)
-- 104.721 Aufrufe · 19 s · natur · „Bei diesem Bowling bringen umgeworfene Kegel NULL Punkte! 😱“ (WissenKurz)
-- 89.406 Aufrufe · 67 s · geschichte · „😱 Vom Marvel-Superstar ins Gefängnis – Wesley Snipes' wahre Geschichte! 🔥“ (Doch die Wahrheit)
-- 88.790 Aufrufe · 23 s · natur · „Dieses Paar dekorierte seine Hochzeitstorte selbst! 😍“ (WissenKurz)
-- 87.528 Aufrufe · 25 s · natur · „Niemand glaubt, dass dieses Bild gemalt wurde! 😱“ (F@ktenFunke)
-- 76.364 Aufrufe · 57 s · physik · „ANDERE PHYSIK VS DIE LETZTE!?!...😭 (Reaction)“ (Opa Rico Shorts)
-- 62.019 Aufrufe · 67 s · sonstiges · „👀 Kann man über nicht-newtonsche Flüssigkeit RENNEN?! 🏃‍♂️💥“ (Doch die Wahrheit)
+- 916.621 Aufrufe · 25 s · sonstiges · „Diese intelligente Kuh verstand sofort, was zu tun war!“ (FaktenMystery)
+- 721.000 Aufrufe · 44 s · tiere · „Diese Maschine scheint die Gesetze der Physik zu brechen“ (Ewiger Ruf)
+- 410.683 Aufrufe · 23 s · natur · „Diese winzige Kuh ist tatsächlich ausgewachsen! 😱“ (F@ktenFunke)
+- 313.846 Aufrufe · 60 s · tiere · „Das Mädchen, das ihren verlorenen Vogel in einer Tierhandlung wiederfand 🥹🐦“ (Fakten Funke)
+- 260.979 Aufrufe · 21 s · natur · „Niemand wollte seine Karotten kaufen – bis DAS passierte! 😱“ (WissenKurz)
+- 196.378 Aufrufe · 26 s · tiere · „Warum knacken Taucher Seeigelschalen unter Wasser? 😳“ (FaktWerk)
+- 156.796 Aufrufe · 25 s · natur · „Dieser Schüler hat einfach alle ausgetrickst! 😱“ (F@ktenFunke)
+- 123.430 Aufrufe · 21 s · natur · „Deshalb ignorierte sie ihren Schulleiter! 😳“ (WissenKurz)
+- 112.733 Aufrufe · 21 s · natur · „Dieser Arbeiter hatte eine geniale Idee!“ (F@ktenFunke)
+- 108.178 Aufrufe · 71 s · weltraum · „Was passiert, wenn du mit Lichtgeschwindigkeit reist? 🚀“ (Mik0)
+- 89.258 Aufrufe · 44 s · sonstiges · „Die größten Wissenschaftler aus jedem Land 🧠🌍“ (Der Kartograf )
+- 83.910 Aufrufe · 151 s · tiere · „Warum dieses seltene Wüstenpferd wie flüssiges Gold glänzt“ (EchtWild)
+- 74.932 Aufrufe · 29 s · physik · „Dieser Mechaniker besiegt pure Muskelkraft mit Physik! 😱🔧“ (MotoXKraft)
+- 71.208 Aufrufe · 84 s · sonstiges · „Der klügste Weg, Wasser ohne Feuer zu erhitzen“ (Querschnitt)
+- 66.516 Aufrufe · 27 s · geschichte · „🐴 Dieses Pferd erkannte sein Frauchen nach 2 Jahren wieder!“ (MindFakten)

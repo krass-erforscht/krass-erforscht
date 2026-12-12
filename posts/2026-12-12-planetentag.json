@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-12-planetentag",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "art": "weltall3d",
+ "test": "yt-lang",
+ "source": {
+  "name": "NASA Planetary Fact Sheet (NSSDCA) · NASA Science: Venus Facts, Mercury Facts",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+ },
+ "image": {
+  "file": "images/2026-12-12-planetentag.jpg",
+  "credit": "Eigene Animation mit Texturen von Solar System Scope (CC BY 4.0)",
+  "short": "Animation: krass.erforscht · Texturen: Solar System Scope, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://www.solarsystemscope.com/textures/"
+ },
+ "video": {
+  "file": "out/2026-12-12-planetentag/video-reel.mp4",
+  "start": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation (Zeitraffer, nicht maßstabsgetreu) mit Planeten-Texturen von Solar System Scope (CC BY 4.0)",
+  "short": "Animation: krass.erforscht · Texturen: Solar System Scope, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://www.solarsystemscope.com/textures/",
+  "symbolisch": false,
+  "headline": "Auf diesem Planeten ist ein Tag länger als ein Jahr 🤯",
+  "captions": [],
+  "voice": [
+   "Auf einem Planeten dauert ein einziger Tag länger als ein ganzes Jahr.",
+   "Welcher ist es? Wir gehen alle acht Planeten durch, vom kürzesten Tag bis zum längsten.",
+   "Platz acht: Jupiter. Der größte Planet dreht sich in nicht mal zehn Stunden einmal um sich selbst.",
+   "Platz sieben: Saturn, knapp elf Stunden.",
+   "Platz sechs: Neptun, gut sechzehn Stunden.",
+   "Platz fünf: Uranus, gut siebzehn Stunden, und dabei liegt er fast auf der Seite.",
+   "Platz vier: unsere Erde, rund vierundzwanzig Stunden.",
+   "Platz drei: der Mars, nur gut eine halbe Stunde länger als bei uns.",
+   "Und jetzt wird es verrückt.",
+   "Platz zwei: Merkur, der kleinste Planet. Er braucht fast neunundfünfzig Erdentage für eine Drehung.",
+   "Von einem Sonnenaufgang zum nächsten vergehen dort sogar hundertsechsundsiebzig Tage.",
+   "Platz eins: die Venus. Eine einzige Drehung dauert zweihundertdreiundvierzig Erdentage.",
+   "Einmal um die Sonne braucht sie aber nur zweihundertfünfundzwanzig.",
+   "Ein Tag auf der Venus ist also länger als ihr ganzes Jahr.",
+   "Und weil sie sich rückwärts dreht, geht die Sonne dort im Westen auf.",
+   "Auf welchem Planeten würdest du gern einen Tag verbringen? Schreib es in die Kommentare."
+  ],
+  "voiceText": [
+   "Auf einem Planeten dauert ein einziger Tag länger als ein ganzes Jahr.",
+   "Welcher ist es? Wir gehen alle 8 Planeten durch, vom kürzesten Tag bis zum längsten.",
+   "Platz 8: Jupiter. Der größte Planet dreht sich in nicht mal 10 Stunden einmal um sich selbst.",
+   "Platz 7: Saturn, knapp 11 Stunden.",
+   "Platz 6: Neptun, gut 16 Stunden.",
+   "Platz 5: Uranus, gut 17 Stunden, und dabei liegt er fast auf der Seite.",
+   "Platz 4: unsere Erde, rund 24 Stunden.",
+   "Platz 3: der Mars, nur gut eine halbe Stunde länger als bei uns.",
+   "Und jetzt wird es verrückt.",
+   "Platz 2: Merkur, der kleinste Planet. Er braucht fast 59 Erdentage für eine Drehung.",
+   "Von einem Sonnenaufgang zum nächsten vergehen dort sogar 176 Tage.",
+   "Platz 1: die Venus. Eine einzige Drehung dauert 243 Erdentage.",
+   "Einmal um die Sonne braucht sie aber nur 225.",
+   "Ein Tag auf der Venus ist also länger als ihr ganzes Jahr.",
+   "Und weil sie sich rückwärts dreht, geht die Sonne dort im Westen auf.",
+   "Auf welchem Planeten würdest du gern einen Tag verbringen? Schreib es in die Kommentare."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "Auf diesem Planeten ist ein Tag länger als ein Jahr 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Auf welchem Planeten ist ein Tag länger als ein ganzes Jahr? 🤯 Wir haben alle acht Planeten verglichen – vom kürzesten Tag (Jupiter, keine 10 Stunden) bis zum längsten: Die Venus braucht für eine einzige Drehung 243 Erdentage, für eine Runde um die Sonne aber nur 225. Und weil sie sich rückwärts dreht, geht die Sonne dort im Westen auf. Auf dem Merkur vergehen von einem Sonnenaufgang zum nächsten sogar 176 Erdentage.\n\nAuf welchem Planeten würdest du gern einen Tag verbringen? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: NASA Planetary Fact Sheet (NSSDCA); NASA Science „Venus Facts“ und „Mercury Facts“ · Text und Stimme mit KI erstellt, Animation selbst berechnet (Zeitraffer, nicht maßstabsgetreu)\nPlaneten-Texturen: Solar System Scope (CC BY 4.0)\n#weltall #planeten #venus #astronomie #wissenschaft"
+}
