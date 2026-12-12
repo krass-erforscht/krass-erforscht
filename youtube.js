@@ -138,10 +138,20 @@ function atBerlin(day, hour) {
   for (const off of [1, 2]) { const t = new Date(`${day}T${String(hour).padStart(2, '0')}:00:00Z`).getTime() - off * 36e5; if (berlinHour(t) === hour) return t; }
 }
 // maxPerDay: neue Posts dürfen den 2. Platz eines Tages nehmen, Nachgeholtes nur einen, damit Platz für Neues bleibt
-function nextFreeTime(done, maxPerDay = MAX_SHORTS_PER_DAY) {
+// Serien-Sperre (seit 12.12.: Teil 7 landete sonst vor Teil 6): Teil N frühestens am Berliner Tag NACH Teil N-1
+function serienStart(post, done) {
+  if (!post?.serie) return null;
+  const vor = done.find(d => !d.deleted && d.type === 'short' && d.publishedAt && (() => {
+    try { const p = JSON.parse(fs.readFileSync(`posts/${d.id}.json`, 'utf8')); return p.serie?.name === post.serie.name && p.serie.teil === post.serie.teil - 1; } catch { return false; }
+  })());
+  return vor ? berlinDay(new Date(vor.publishedAt).getTime() + 864e5) : null;
+}
+
+function nextFreeTime(done, maxPerDay = MAX_SHORTS_PER_DAY, abTag = null) {
   const times = done.filter(d => !d.deleted && d.type !== 'doku' && d.publishedAt).map(d => new Date(d.publishedAt).getTime());
-  for (let add = 0; add <= DAYS_AHEAD; add++) {
+  for (let add = 0; add <= DAYS_AHEAD + 2; add++) {
     const day = berlinDay(Date.now() + add * 864e5);
+    if (abTag && day < abTag) continue;
     const sameDay = times.filter(t => berlinDay(t) === day);
     if (sameDay.length >= maxPerDay) continue;
     // Die Uhrzeit wird pro Tag gewählt, damit beim Lernen verschiedene Zeiten drankommen
@@ -174,7 +184,7 @@ function uploadsFor(post) {
 async function uploadPost(token, post, types, done, maxPerDay) {
   for (const u of uploadsFor(post).filter(u => types.includes(u.type))) {
     if (done.some(d => d.id === post.id && d.type === u.type && !d.deleted)) { console.log(`${post.id} (${u.type}): schon hochgeladen`); continue; }
-    const when = nextFreeTime(done, maxPerDay);
+    const when = nextFreeTime(done, maxPerDay, serienStart(post, done));
     // Ältere Video-Reels haben Text im unteren Drittel, wo YouTube Titel und Buttons darüberlegt → vorher im neuen Layout bauen
     if (u.type === 'short' && when && post.art !== 'mitmachen') {   // Mitmach-Videos (nachbild.py) sind schon fertig gebaut
       const lay = `out/${post.id}/video-layout.json`;
@@ -235,7 +245,8 @@ const ptDay = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/
     // Geplanten Short auf den nächsten freien Platz legen (z. B. wenn er zu dicht an einem anderen liegt): node youtube.js verschieben <post-id>
     const d = done.find(x => x.id === file && x.type === 'short' && x.privacy === 'private' && x.publishAt);
     if (!d) { console.error('Kein geplanter Short zu ' + file); process.exit(1); }
-    const when = nextFreeTime(done.filter(x => x !== d));
+    let p = null; try { p = JSON.parse(fs.readFileSync(`posts/${d.id}.json`, 'utf8')); } catch {}
+    const when = nextFreeTime(done.filter(x => x !== d), MAX_SHORTS_PER_DAY, serienStart(p, done.filter(x => x !== d)));
     if (!when) { console.error('Kein freier Platz'); process.exit(1); }
     const r = await fetch(`${API}/videos?part=status`, { method: 'PUT', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ id: d.videoId, status: { privacyStatus: 'private', publishAt: when.publishAt, selfDeclaredMadeForKids: false, containsSyntheticMedia: true } }) });
