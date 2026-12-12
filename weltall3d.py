@@ -136,7 +136,11 @@ def wortzeiten(wav, saetze, voice_json):
     """Wortzeiten (in Sekunden der Originalaufnahme): Whisper-Wörter je Satzfenster, auf die echten Wörter verteilt."""
     from faster_whisper import WhisperModel
     m = WhisperModel('small', device='cpu', compute_type='int8')
-    segs, _ = m.transcribe(wav, language='de', word_timestamps=True)
+    import tempfile, soundfile as sf
+    tmp = tempfile.mktemp(suffix='.wav')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-ac', '1', '-ar', '16000', tmp], check=True)
+    a, _ = sf.read(tmp); os.remove(tmp)
+    segs, _ = m.transcribe(a.astype(np.float32), language='de', word_timestamps=True)
     ww = [(w.start, w.end, w.word.strip()) for s in segs for w in s.words]
     out = []
     for s, v in zip(saetze, voice_json):
@@ -165,10 +169,10 @@ def main():
     grenzen[0] = 0.0
     bg = sterne()
     box_cache, wort_cache = {}, {}
-    fuss = textbild(cfg.get('fuss', 'Texturen: Solar System Scope (CC BY 4.0) · Animation im Zeitraffer, nicht maßstabsgetreu'), 22, FONT_B, (235, 235, 235))
+    fuss = textbild(cfg.get('fuss', 'Texturen: Solar System Scope (CC BY 4.0) · Zeitraffer, nicht maßstabsgetreu'), 20, FONT_B, (235, 235, 235))
     marke = textbild('@krass.erforscht', 28, FONT_B, (235, 235, 235))
     roh = f'{od}/weltall-roh.mp4'
-    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+    ff = subprocess.Popen(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', roh], stdin=subprocess.PIPE)
     n = int(dauer * FPS)
     for i in range(n):
@@ -201,22 +205,30 @@ def main():
                 wort_cache[wort] = textbild(wort, 74, FONT, (255, 225, 77) if hl else (255, 255, 255))
             wi = wort_cache[wort]
             fr.alpha_composite(wi, (W // 2 - wi.width // 2, int(H * 0.74) - wi.height // 2))
-        fr.alpha_composite(marke, (36, H - 300))
-        fr.alpha_composite(fuss, (W - fuss.width - 30, H - 300 + 6 + marke.height - fuss.height))
+        fr.alpha_composite(marke, (26, H - 330))
+        fr.alpha_composite(fuss, (26, H - 330 + marke.height - 6))
         ff.stdin.write(np.asarray(fr.convert('RGB')).tobytes())
         if i % 300 == 0: print(f'  Bild {i}/{n}', flush=True)
     ff.stdin.close(); ff.wait()
     # Ton: Stimme (Tempo 1,2) + leise Musik, wie video-reel.js
     musik = cfg.get('musik_datei'); mj = cfg.get('musik_json')
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', roh, '-i', f'{od}/voice.wav']
-    fil = f'[1:a]atempo={SPEED},adelay={int(lead*1000)}|{int(lead*1000)},aresample=44100,pan=stereo|c0=c0|c1=c0,apad=pad_dur={dauer:.2f}[voc]'
+    # erst den Ton als WAV mischen, dann zum Bild legen (in einem Schritt kam am 12.12. nur 0,02 s Ton heraus)
+    ton = f'{od}/weltall-ton.wav'; vt = f'{od}/weltall-stimme.wav'
+    # Stimme auf Tempo 1,2 bringen und DANACH Knackser entfernen (das Zeitstrecken kann neue Klicks erzeugen, Befund 12.12.)
+    subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-i', f'{od}/voice.wav', '-af',
+                    f'atempo={SPEED},adelay={int(lead*1000)},aresample=44100,apad=pad_dur={dauer:.2f}', '-ac', '1', '-t', f'{dauer:.2f}', vt], check=True)
+    subprocess.run([sys.executable, 'stimmcheck.py', '--reparieren', vt], check=True)
+    cmd = ['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-i', vt]
+    fil = '[0:a]pan=stereo|c0=c0|c1=c0[voc]'
     if musik:
         cmd += ['-i', musik]
-        fil += f';[2:a]atrim=0:{dauer:.2f},volume=0.07,afade=t=in:d=0.6,afade=t=out:st={dauer-1.2:.2f}:d=1.2,aformat=sample_rates=44100:channel_layouts=stereo[mus];[voc][mus]amix=inputs=2:duration=first:normalize=0[a]'
+        fil += f';[1:a]atrim=0:{dauer:.2f},volume=0.07,afade=t=in:d=0.6,afade=t=out:st={dauer-1.2:.2f}:d=1.2,aformat=sample_rates=44100:channel_layouts=stereo[mus];[voc][mus]amix=inputs=2:duration=first:normalize=0[a]'
     else:
         fil += ';[voc]anull[a]'
-    cmd += ['-filter_complex', fil, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-t', f'{dauer:.2f}', f'{od}/video-reel.mp4']
-    subprocess.run(cmd, check=True)
+    subprocess.run(cmd + ['-filter_complex', fil, '-map', '[a]', '-t', f'{dauer:.2f}', ton], check=True)
+    subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-i', roh, '-i', ton, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+                    '-c:a', 'aac', '-b:a', '160k', '-t', f'{dauer:.2f}', f'{od}/video-reel.mp4'], check=True)
+    os.remove(ton); os.remove(vt)
     subprocess.run(['cp', f'{od}/video-reel.mp4', f'{od}/video-short.mp4'], check=True)
     if mj: json.dump(mj, open(f'{od}/video-music.json', 'w'), ensure_ascii=False, indent=1)
     json.dump({'version': 3, 'weltall3d': True}, open(f'{od}/video-layout.json', 'w'))

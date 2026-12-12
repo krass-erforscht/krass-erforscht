@@ -132,4 +132,5 @@ def main():
         sys.exit(1)
     print('  in Ordnung – keine Knackser, keine fremden Geräusche, Ende vollständig')
 
-main()
+if __name__ == "__main__":
+    main()

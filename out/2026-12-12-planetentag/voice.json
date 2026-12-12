@@ -1,0 +1,98 @@
+[
+ {
+  "text": "Auf einem Planeten dauert ein einziger Tag länger als ein ganzes Jahr.",
+  "start": 0.0,
+  "end": 4.84,
+  "score": 1.0
+ },
+ {
+  "text": "Welcher ist es? Wir gehen alle acht Planeten durch, vom kürzesten Tag bis zum längsten.",
+  "start": 5.29,
+  "end": 11.61,
+  "score": 1.0
+ },
+ {
+  "text": "Platz acht: Jupiter. Der größte Planet dreht sich in nicht mal zehn Stunden einmal um sich selbst.",
+  "start": 12.06,
+  "end": 19.06,
+  "score": 1.0
+ },
+ {
+  "text": "Platz sieben: Saturn, knapp elf Stunden.",
+  "start": 19.51,
+  "end": 23.11,
+  "score": 1.0
+ },
+ {
+  "text": "Platz sechs: Neptun, gut sechzehn Stunden.",
+  "start": 23.56,
+  "end": 27.0,
+  "score": 0.75
+ },
+ {
+  "text": "Platz fünf: Uranus, gut siebzehn Stunden, und dabei liegt er fast auf der Seite.",
+  "start": 27.45,
+  "end": 33.85,
+  "score": 1.0
+ },
+ {
+  "text": "Platz vier: unsere Erde, rund vierundzwanzig Stunden.",
+  "start": 34.3,
+  "end": 38.73,
+  "score": 1.0
+ },
+ {
+  "text": "Platz drei: der Mars, nur gut eine halbe Stunde länger als bei uns.",
+  "start": 39.18,
+  "end": 44.3,
+  "score": 1.0
+ },
+ {
+  "text": "Und jetzt wird es verrückt.",
+  "start": 44.75,
+  "end": 46.59,
+  "score": 1.0
+ },
+ {
+  "text": "Platz zwei: Merkur, der kleinste Planet. Er braucht fast neunundfünfzig Erdentage für eine Drehung.",
+  "start": 47.04,
+  "end": 54.8,
+  "score": 1.0
+ },
+ {
+  "text": "Von einem Sonnenaufgang zum nächsten vergehen dort sogar hundertsechsundsiebzig Tage.",
+  "start": 55.25,
+  "end": 60.97,
+  "score": 1.0
+ },
+ {
+  "text": "Platz eins: die Venus. Eine einzige Drehung dauert zweihundertdreiundvierzig Erdentage.",
+  "start": 61.42,
+  "end": 67.79,
+  "score": 1.0
+ },
+ {
+  "text": "Einmal um die Sonne braucht sie aber nur zweihundertfünfundzwanzig.",
+  "start": 68.24,
+  "end": 73.24,
+  "score": 1.0
+ },
+ {
+  "text": "Ein Tag auf der Venus ist also länger als ihr ganzes Jahr.",
+  "start": 73.69,
+  "end": 77.89,
+  "score": 1.0
+ },
+ {
+  "text": "Und weil sie sich rückwärts dreht, geht die Sonne dort im Westen auf.",
+  "start": 78.34,
+  "end": 83.02,
+  "score": 1.0
+ },
+ {
+  "text": "Auf welchem Planeten würdest du gern einen Tag verbringen? Schreib es in die Kommentare.",
+  "start": 83.47,
+  "end": 88.87,
+  "score": 1.0
+ }
+]
