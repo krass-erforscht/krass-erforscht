@@ -241,6 +241,21 @@ const ptDay = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/
     if (d.thumbnail && fs.existsSync(d.thumbnail)) await thumbnail(token, v.id, d.thumbnail);
     log({ id: d.id, type: 'doku', videoId: v.id, privacy: v.status?.privacyStatus, publishAt, publishedAt: publishAt || new Date().toISOString() });
     console.log(`Doku hochgeladen: https://youtu.be/${v.id} (${publishAt ? 'erscheint ' + new Date(publishAt).toLocaleString('de-DE', { timeZone: 'Europe/Berlin' }) : 'Status: ' + v.status?.privacyStatus})`);
+  } else if (mode === 'ersetzen') {
+    // Noch NICHT veröffentlichten, geplanten Short durch die neu gebaute Fassung ersetzen (gleicher Termin): node youtube.js ersetzen posts/<datei>.json
+    // Nur für eigene, private, geplante Videos, deren Termin in der Zukunft liegt – veröffentlichte Videos werden nie gelöscht.
+    const post = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const d = done.find(x => x.id === post.id && x.type === 'short' && !x.deleted);
+    if (!d || d.privacy !== 'private' || !d.publishAt || Date.parse(d.publishAt) < Date.now() + 15 * 6e4) { console.error('Kein geplanter, noch nicht veröffentlichter Short zu ' + post.id); process.exit(1); }
+    const u = uploadsFor(post).find(x => x.type === 'short');
+    require('./stimmpruefung').pruefeStimme(post, u.file);
+    const del = await fetch(`${API}/videos?id=${d.videoId}`, { method: 'DELETE', headers: { Authorization: `Bearer ${token}` } });
+    if (!del.ok) { console.error('Löschen fehlgeschlagen', del.status, (await del.text()).slice(0, 200)); process.exit(1); }
+    const tags = [...new Set([...tagsFrom(post.caption), 'Wissenschaft', 'Shorts'])];
+    const v = await upload(token, u.file, meta({ title: u.title, description: u.description, tags, publishAt: d.publishAt }));
+    console.log(`${post.id}: alte Fassung ${d.videoId} gelöscht, neue https://youtube.com/shorts/${v.id} – erscheint ${new Date(d.publishAt).toLocaleString('de-DE', { timeZone: 'Europe/Berlin' })}`);
+    Object.assign(d, { videoId: v.id, privacy: v.status?.privacyStatus, ersetzt: new Date().toISOString() });
+    fs.writeFileSync(LOG, JSON.stringify(done, null, 2));
   } else if (mode === 'verschieben') {
     // Geplanten Short auf den nächsten freien Platz legen (z. B. wenn er zu dicht an einem anderen liegt): node youtube.js verschieben <post-id>
     const d = done.find(x => x.id === file && x.type === 'short' && x.privacy === 'private' && x.publishAt);

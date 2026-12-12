@@ -17,11 +17,11 @@ const args = ['-y', '-v', 'error'];
 const parts = [];
 items.forEach((item, i) => {
   const [file, label] = item.split('|');
-  // Ein einzelnes Bild als Eingang (kein -loop): zoompan erzeugt daraus selbst die nötigen Einzelbilder
-  args.push('-i', file);
+  // Standbild ohne Zoom (Nutzer, 12.12.: Zoom wackelt sichtbar) – mit -loop als ruhiger Clip
+  args.push('-loop', '1', '-t', String(PER), '-i', file);
   const text = label ? `,drawtext=fontfile=${FONT}:text='${escText(label)}':x=30:y=30:fontsize=36:fontcolor=white:box=1:boxcolor=black@0.6:boxborderw=12` : '';
   parts.push(`[${i}:v]scale=${SIZE}:${SIZE}:force_original_aspect_ratio=increase,crop=${SIZE}:${SIZE},` +
-    `zoompan=z='min(zoom+0.0010,1.20)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${PER * FPS}:s=${SIZE}x${SIZE}:fps=${FPS}${text},setsar=1[v${i}]`);
+    `fps=${FPS}${text},setsar=1[v${i}]`);
 });
 let last = 'v0';
 for (let i = 1; i < items.length; i++) {

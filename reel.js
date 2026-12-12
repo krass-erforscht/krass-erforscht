@@ -48,7 +48,7 @@ function duration(slide) {
     license: music.license, licenseUrl: music.licenseUrl, page: music.page, credit: music.credit }, null, 2));
 
   const parts = durs.map((d, i) =>
-    `[${i}:v]scale=${W * 2}:-1,zoompan=z='min(zoom+0.0005,1.05)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.round(d * FPS)}:s=${W}x${H}:fps=${FPS},setsar=1,format=yuv420p[v${i}]`);
+    `[${i}:v]scale=${W * 2}:-1,scale=${W}:${H},fps=${FPS},setsar=1,format=yuv420p[v${i}]`);
   let last = 'v0', offset = 0;
   for (let i = 1; i < durs.length; i++) {
     offset += durs[i - 1] - FADE;

@@ -168,6 +168,8 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   if (voice) { LAYOUTS.reel.capSize = 80; LAYOUTS.short.capSize = 78; LAYOUTS['45'].capSize = 62; LAYOUTS.reel.center = LAYOUTS.short.center = LAYOUTS['45'].center = true; }
   // Test „vollbild“ (ab 08.12.): Instagram-Reel bildschirmfüllend wie die Hype-Videos statt kleinem Video vor unscharfem Hintergrund
   if (post.video.vollbild) Object.assign(LAYOUTS.reel, { fill: true, head: [110, 400], caption: [1180, 1500] });
+  // seit 12.12. auch YouTube bildschirmfüllend (Nutzer: Motiv war nur klein in der Mitte); Texte bleiben in der sicheren Zone
+  if (post.video.vollbild) Object.assign(LAYOUTS.short, { fill: true });
   for (const [tag, L] of Object.entries(LAYOUTS)) await overlays(page, L, post, captions, tmp, tag);
   await browser.close();
 

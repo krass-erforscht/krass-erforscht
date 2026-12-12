@@ -33,7 +33,9 @@ deutschen Wissens-Shorts (siehe `data/strategie.md`, Abschnitt „Vorbilder“, 
   **Ab 07.12. (Plan, siehe `data/strategie.md` „PLAN AB 07.12.“):** 7–8 Sätze für YouTube (30–40 s), **ab 09.12. Test „yt-kurz“ abwechselnd: jedes zweite Fakten-Video nur 6 Sätze (25–30 s) – Hype-Check sagt 36–60 s schwach, unsere eigenen YouTube-Daten nicht; vergleichen**, aber `"kurz": 4` in `video` →
   Instagram bekommt nur die ersten 4 Sätze (12–18 s). Diese 4 Sätze müssen allein funktionieren (Aussage/Rätsel → Auflösung mit Zahl → Pointe,
   die zum Anfang zurückführt). Erstes Bild = stärkstes, bewegtes Bild. **Seit 08.12. `"vollbild": true`** (Instagram bildschirmfüllend, Ausschnitt mit `"fokus"` 0–1); Videos möglichst in HD, Fotos mit `node clips.js … --hoch` im Hochformat.
-  Mehrere Szenen mit `node clips.js videos/<id>.mp4 "<datei>|<start>|<dauer>" …` zusammensetzen (Videos und Fotos gemischt möglich).
+  Mehrere Szenen mit `node clips.js --hoch videos/<id>.mp4 "<datei>|<start>|<dauer>|<fokus>" …` zusammensetzen (Videos und Fotos gemischt möglich).
+  **Kein Zoom** (Nutzer, 12.12.: wackelt). **Je Szene den Ausschnitt so wählen, dass das ganze Motiv zu sehen ist** (Nutzer, 12.12.: Delfin war nur in der Mitte):
+  `fokus` 0–1 verschiebt den Hochformat-Ausschnitt (Motiv bei Anteil s der Bildbreite → fokus ≈ (s·Breite_skaliert − 540)/(Breite_skaliert − 1080)), `ganz` zeigt breite Motive vollständig vor unscharfem Hintergrund. Standbilder jeder Szene ansehen.
 - **Thema nach Trend:** was laut `data/trends.md` gerade die meisten Aufrufe holt (oft Tiere, Physik-Rätsel, Weltall, „Was wäre wenn …?“).
   Neben aktuellen News sind **zeitlose Wow-Fakten** ausdrücklich erlaubt und erwünscht – aber immer aus einer seriösen Quelle
   (Uni, Forschungsinstitut, Museum, NASA/ESA, Wissenschaftsmagazin), nichts erfinden, nichts übertreiben.

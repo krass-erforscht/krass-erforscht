@@ -976,7 +976,7 @@
   {
     "id": "2026-12-11-delfin",
     "type": "short",
-    "videoId": "Dtl_jQkafBo",
+    "videoId": "YHr8ZlGdIlM",
     "privacy": "private",
     "publishAt": "2026-12-12T15:00:00.000Z",
     "publishedAt": "2026-12-12T15:00:00Z",
@@ -987,17 +987,19 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-12T06:46:22.019Z"
+    "statsAt": "2026-12-12T06:46:22.019Z",
+    "ersetzt": "2026-12-12T09:36:06.652Z"
   },
   {
     "id": "2026-12-12-blauwal",
     "type": "short",
-    "videoId": "sA9sb-zUA9M",
+    "videoId": "Lv_PvimHAG4",
     "privacy": "private",
     "publishAt": "2026-12-13T15:00:00.000Z",
     "publishedAt": "2026-12-13T15:00:00.000Z",
     "ytSlot": "nachmittags",
-    "uploadedAt": "2026-12-12T07:38:42.516Z"
+    "uploadedAt": "2026-12-12T07:38:42.516Z",
+    "ersetzt": "2026-12-12T09:32:29.368Z"
   },
   {
     "id": "2026-12-12-planetentag",
@@ -1012,11 +1014,12 @@
   {
     "id": "2026-12-12-flamingo",
     "type": "short",
-    "videoId": "QS6A2vmwc2g",
+    "videoId": "gV13bVa6tkA",
     "privacy": "private",
     "publishAt": "2026-12-13T20:00:00.000Z",
     "publishedAt": "2026-12-13T20:00:00.000Z",
     "ytSlot": "spaet",
-    "uploadedAt": "2026-12-12T08:13:01.391Z"
+    "uploadedAt": "2026-12-12T08:13:01.391Z",
+    "ersetzt": "2026-12-12T09:32:43.605Z"
   }
 ]
