@@ -1302,5 +1302,14 @@
     "sourceUrl": "https://doi.org/10.1073/pnas.1914273116",
     "mediaId": "18477803914143476",
     "format": "video"
+  },
+  {
+    "id": "2026-12-12-planetentag",
+    "postedAt": "2026-12-12T17:20:52.610Z",
+    "topic": "weltraum",
+    "tone": "staunen",
+    "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "mediaId": "18349564255258560",
+    "format": "video"
   }
 ]
