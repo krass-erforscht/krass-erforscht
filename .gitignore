@@ -7,3 +7,4 @@ out/test-*/
 out/hype/
 out/ansehen/
 out/vorbilder/
+__pycache__/
