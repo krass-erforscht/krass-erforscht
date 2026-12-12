@@ -998,5 +998,15 @@
     "publishedAt": "2026-12-13T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-12T07:38:42.516Z"
+  },
+  {
+    "id": "2026-12-12-planetentag",
+    "type": "short",
+    "videoId": "mbQnAFfY3qU",
+    "privacy": "private",
+    "publishAt": "2026-12-12T11:00:00.000Z",
+    "publishedAt": "2026-12-12T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2026-12-12T07:55:33.276Z"
   }
 ]
