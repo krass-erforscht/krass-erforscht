@@ -41,5 +41,6 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 - **10.12.:** kurze IG-Reels (`kurz: 4`) – Median-Reichweite > 160 oder Zuschau-Anteil > 40 % → bestätigt, sonst zurück und nächste Hypothese.
 - **17.12.:** Hypothese „teilbar“ (Tiere mit Gefühl/Bewegung, „Schick das jemandem, der …“): Interaktionen pro 100 Konten ≥ 2 oder Reichweite > 160?
 - **14.12.:** Mitmach-/Entscheidungsformat (Hype-Muster vom 06.12.) gegen normale Fakten-Videos: Kommentare und Reichweite vergleichen.
+  **Ergebnis 14.12.:** Nachbild-Test (07.12.) 102 Konten, 0 Kommentare, YouTube 183 Aufrufe; die Schlussfragen der anderen Videos brachten ebenfalls ≈ 0 Kommentare → **kein Vorteil**, eigenes Mitmach-Format pausiert. Weiter nur eine Frage am Ende (kostet nichts).
 - **21.12.:** Test „psychologie“ (echte Studien, ≤ 15 s) gegen die übrigen Fakten-Videos + 3. Nischen-Radar-Messung → Entscheidung über das Hauptthema (bei Bedarf Vorschlag an den Nutzer).
 - **Danach alle 7 Tage:** eine Hypothese prüfen, eine neue starten. Nie zwei Dinge gleichzeitig ändern.
