@@ -1353,5 +1353,14 @@
       "ig_reels_video_view_total_time": 327491
     },
     "statsAt": "2026-12-14T06:46:34.095Z"
+  },
+  {
+    "id": "2026-12-14-hundeblick",
+    "postedAt": "2026-12-14T07:54:46.777Z",
+    "topic": "tiere",
+    "tone": "witzig",
+    "sourceUrl": "https://doi.org/10.1073/pnas.1820653116",
+    "mediaId": "18043706051846188",
+    "format": "video"
   }
 ]
