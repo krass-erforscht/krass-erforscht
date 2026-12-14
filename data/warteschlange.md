@@ -2,4 +2,3 @@
 
 Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <datei> --video`, danach `node youtube.js reels <datei>`),
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
-- posts/2026-12-14-planetensprung.json (Weltall-3D Nr. 2, Sprunghöhen, Mitmach-Frage, 58 s, Test yt-lang) – fertig

@@ -1371,5 +1371,14 @@
     "sourceUrl": "https://science.nasa.gov/missions/juno/nasas-juno-probes-the-depths-of-jupiters-great-red-spot/",
     "mediaId": "18653297329029851",
     "format": "video"
+  },
+  {
+    "id": "2026-12-14-planetensprung",
+    "postedAt": "2026-12-14T17:21:01.716Z",
+    "topic": "weltraum",
+    "tone": "staunen",
+    "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "mediaId": "17919576486474201",
+    "format": "video"
   }
 ]
