@@ -1362,5 +1362,14 @@
     "sourceUrl": "https://doi.org/10.1073/pnas.1820653116",
     "mediaId": "18043706051846188",
     "format": "video"
+  },
+  {
+    "id": "2026-12-14-roterfleck",
+    "postedAt": "2026-12-14T11:21:13.522Z",
+    "topic": "weltraum",
+    "tone": "staunen",
+    "sourceUrl": "https://science.nasa.gov/missions/juno/nasas-juno-probes-the-depths-of-jupiters-great-red-spot/",
+    "mediaId": "18653297329029851",
+    "format": "video"
   }
 ]
