@@ -1,0 +1,80 @@
+[
+ {
+  "text": "Auf welchem Planeten springst du am höchsten?",
+  "start": 0.0,
+  "end": 3.0,
+  "score": 1.0
+ },
+ {
+  "text": "Angenommen, du springst auf der Erde fünfzig Zentimeter hoch.",
+  "start": 3.45,
+  "end": 7.85,
+  "score": 1.0
+ },
+ {
+  "text": "Auf dem Jupiter schaffst du dann nur einundzwanzig Zentimeter, seine Schwerkraft ist mehr als doppelt so stark.",
+  "start": 8.3,
+  "end": 15.98,
+  "score": 0.94
+ },
+ {
+  "text": "Auf dem Neptun sind es fünfundvierzig Zentimeter.",
+  "start": 16.43,
+  "end": 20.56,
+  "score": 1.0
+ },
+ {
+  "text": "Auf Saturn, Venus und Uranus springst du fast genauso hoch wie zu Hause, rund fünfundfünfzig Zentimeter.",
+  "start": 21.01,
+  "end": 29.05,
+  "score": 0.93
+ },
+ {
+  "text": "Und jetzt wird es spannend.",
+  "start": 29.5,
+  "end": 31.34,
+  "score": 1.0
+ },
+ {
+  "text": "Auf dem Mars fliegst du über einen Meter dreißig hoch.",
+  "start": 31.79,
+  "end": 35.91,
+  "score": 1.0
+ },
+ {
+  "text": "Auf dem Merkur genauso, obwohl er viel kleiner ist als der Mars.",
+  "start": 36.36,
+  "end": 41.04,
+  "score": 1.0
+ },
+ {
+  "text": "Der Grund: Merkur ist viel dichter, deshalb zieht er genauso stark.",
+  "start": 41.49,
+  "end": 46.29,
+  "score": 1.0
+ },
+ {
+  "text": "Und auf unserem Mond? Dort springst du sogar über drei Meter hoch.",
+  "start": 46.74,
+  "end": 51.53,
+  "score": 1.0
+ },
+ {
+  "text": "Auf den Gasplaneten gibt es allerdings keinen festen Boden, dort bleibt es ein Gedankenexperiment.",
+  "start": 51.98,
+  "end": 59.06,
+  "score": 1.0
+ },
+ {
+  "text": "Gerechnet haben wir mit den Werten der NASA.",
+  "start": 59.51,
+  "end": 63.55,
+  "score": 1.0
+ },
+ {
+  "text": "Auf welchem Planeten würdest du am liebsten springen? Schreib es in die Kommentare.",
+  "start": 64.0,
+  "end": 68.64,
+  "score": 1.0
+ }
+]
