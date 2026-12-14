@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-14-planetensprung",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "art": "weltall3d",
+ "test": "yt-lang",
+ "source": {
+  "name": "NASA Planetary Fact Sheet (NSSDCA): Schwerkraft und Dichte der Planeten; Sprunghöhen selbst berechnet (Höhe ∝ 1/Schwerkraft)",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+ },
+ "image": {
+  "file": "images/2026-12-14-planetensprung.jpg",
+  "credit": "Eigene Animation mit Texturen von Solar System Scope (CC BY 4.0)",
+  "short": "Animation: krass.erforscht · Texturen: Solar System Scope, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://www.solarsystemscope.com/textures/"
+ },
+ "video": {
+  "file": "out/2026-12-14-planetensprung/video-reel.mp4",
+  "start": 0,
+  "vollbild": true,
+  "credit": "Eigene Animation (nicht maßstabsgetreu) mit Planeten-Texturen von Solar System Scope (CC BY 4.0)",
+  "short": "Animation: krass.erforscht · Texturen: Solar System Scope, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://www.solarsystemscope.com/textures/",
+  "symbolisch": false,
+  "headline": "Auf diesem Planeten springst du über 3 Meter hoch 🚀",
+  "captions": [],
+  "voice": [
+   "Auf welchem Planeten springst du am höchsten?",
+   "Angenommen, du springst auf der Erde fünfzig Zentimeter hoch.",
+   "Auf dem Jupiter schaffst du dann nur einundzwanzig Zentimeter, seine Schwerkraft ist mehr als doppelt so stark.",
+   "Auf dem Neptun sind es fünfundvierzig Zentimeter.",
+   "Auf Saturn, Venus und Uranus springst du fast genauso hoch wie zu Hause, rund fünfundfünfzig Zentimeter.",
+   "Und jetzt wird es spannend.",
+   "Auf dem Mars fliegst du über einen Meter dreißig hoch.",
+   "Auf dem Merkur genauso, obwohl er viel kleiner ist als der Mars.",
+   "Der Grund: Merkur ist viel dichter, deshalb zieht er genauso stark.",
+   "Und auf unserem Mond? Dort springst du sogar über drei Meter hoch.",
+   "Auf den Gasplaneten gibt es allerdings keinen festen Boden, dort bleibt es ein Gedankenexperiment.",
+   "Gerechnet haben wir mit den Werten der NASA.",
+   "Auf welchem Planeten würdest du am liebsten springen? Schreib es in die Kommentare."
+  ],
+  "voiceText": [
+   "Auf welchem Planeten springst du am höchsten?",
+   "Angenommen, du springst auf der Erde 50 Zentimeter hoch.",
+   "Auf dem Jupiter schaffst du dann nur 21 Zentimeter, seine Schwerkraft ist mehr als doppelt so stark.",
+   "Auf dem Neptun sind es 45 Zentimeter.",
+   "Auf Saturn, Venus und Uranus springst du fast genauso hoch wie zu Hause, rund 55 Zentimeter.",
+   "Und jetzt wird es spannend.",
+   "Auf dem Mars fliegst du über 1,30 Meter hoch.",
+   "Auf dem Merkur genauso, obwohl er viel kleiner ist als der Mars.",
+   "Der Grund: Merkur ist viel dichter, deshalb zieht er genauso stark.",
+   "Und auf unserem Mond? Dort springst du sogar über 3 Meter hoch.",
+   "Auf den Gasplaneten gibt es allerdings keinen festen Boden, dort bleibt es ein Gedankenexperiment.",
+   "Gerechnet haben wir mit den Werten der NASA.",
+   "Auf welchem Planeten würdest du am liebsten springen? Schreib es in die Kommentare."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "Auf diesem Planeten springst du über 3 Meter hoch 🚀"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Wie hoch springst du auf den anderen Planeten? 🚀 Wer auf der Erde 50 Zentimeter hoch springt, schafft mit gleicher Kraft auf dem Jupiter nur 21 Zentimeter – seine Schwerkraft ist mehr als doppelt so stark. Auf Mars und Merkur sind es über 1,30 Meter (beide haben dieselbe Schwerkraft, weil der kleinere Merkur viel dichter ist), auf dem Mond sogar über 3 Meter. Die Gasplaneten haben allerdings keinen festen Boden – dort ist es nur ein Gedankenexperiment.\n\nAuf welchem Planeten würdest du am liebsten springen? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA Planetary Fact Sheet (NSSDCA), Sprunghöhen daraus berechnet · Text und Stimme mit KI erstellt, Animation selbst berechnet (nicht maßstabsgetreu)\nPlaneten-Texturen: Solar System Scope (CC BY 4.0)\n#weltall #planeten #schwerkraft #astronomie #wissenschaft"
+}

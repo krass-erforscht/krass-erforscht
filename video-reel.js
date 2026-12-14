@@ -140,6 +140,7 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
     // Erst auf Tempo bringen, DANN Knackser entfernen: das Zeitstrecken erzeugt manchmal neue Klicks (Befund 12./14.12.),
     // die in voice.wav noch nicht da sind. Danach wird die schon schnelle Datei ohne weiteres atempo verwendet.
     try {
+      execFileSync(process.env.STIMME_PY || '/tmp/cb/bin/python', [path.join(__dirname, 'stimmcheck.py'), '--reparieren', vf], { stdio: ['ignore', 'inherit', 'inherit'] });
       const vt = path.join(require('os').tmpdir(), `voice-tempo-${post.id}.wav`);
       execFileSync('ffmpeg', ['-nostdin', '-y', '-v', 'error', '-i', vf, '-af', `atempo=${speed},aresample=44100`, '-ac', '1', vt]);
       execFileSync(process.env.STIMME_PY || '/tmp/cb/bin/python', [path.join(__dirname, 'stimmcheck.py'), '--reparieren', vt], { stdio: ['ignore', 'inherit', 'inherit'] });

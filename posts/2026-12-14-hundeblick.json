@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-14-hundeblick",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "witzig",
+ "format": "video",
+ "test": "teilbar",
+ "source": {
+  "name": "Kaminski et al., „Evolution of facial muscle anatomy in dogs“, PNAS 2019 (University of Portsmouth); Waller et al., PLOS ONE 2013",
+  "url": "https://doi.org/10.1073/pnas.1820653116"
+ },
+ "image": {
+  "file": "images/2026-12-14-hundeblick.jpg",
+  "credit": "MythicSeabass, via Flickr",
+  "short": "Foto: MythicSeabass, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/36875575@N00/4939588185"
+ },
+ "video": {
+  "file": "videos/2026-12-14-hundeblick.mp4",
+  "start": 0,
+  "duration": 32.38,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Fotos: MythicSeabass („White Boxer Dog Loki Puppy“, CC BY 2.0), Martin Cathrae („Sad Puppy Dog Eyes“, CC BY-SA 2.0), ETersigni („My Dog“, CC BY 2.0), MiikaS („Trust“, CC BY-SA 2.0), Jeffrey Beall („Siberian Husky Puppies“, CC BY 2.0), alle via Flickr; Wolf: National Park Service (gemeinfrei)",
+  "short": "Fotos: MythicSeabass, ETersigni, J. Beall (CC BY 2.0), M. Cathrae, MiikaS (CC BY-SA 2.0); Wolf: NPS",
+  "license": "CC BY 2.0 / CC BY-SA 2.0 / gemeinfrei",
+  "page": "https://www.flickr.com/photos/36875575@N00/4939588185",
+  "symbolisch": false,
+  "headline": "Diesen Blick hat dein Hund **nicht zufällig** 🥺",
+  "captions": [
+   "Kein **Zufall** 🥺",
+   "Hund: **Augenbrauen-Muskel**",
+   "In nur **33.000 Jahren**",
+   "Von **uns** herangezüchtet",
+   "Schneller **adoptiert**",
+   "Schick's weiter! 🐶"
+  ],
+  "voice": [
+   "Dein Hund schaut dich manchmal mit diesem einen Blick an, und das ist kein Zufall.",
+   "Ein Hund hat einen Muskel, der die inneren Augenbrauen hebt. Ein Wolf hat ihn nicht.",
+   "Entstanden ist er in nur dreiunddreißigtausend Jahren, seit Hunde mit uns Menschen zusammenleben.",
+   "Den Hundeblick haben also wir Menschen herangezüchtet, vermuten Forschende.",
+   "Im Tierheim fanden Hunde, die solche Blicke oft zeigen, sogar schneller ein neues Zuhause.",
+   "Schick das jemandem, dessen Hund diesen Blick perfekt kann! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Dein Hund schaut dich manchmal mit diesem einen Blick an, und das ist kein Zufall.",
+   "Ein Hund hat einen Muskel, der die inneren Augenbrauen hebt. Ein Wolf hat ihn nicht.",
+   "Entstanden ist er in nur 33.000 Jahren, seit Hunde mit uns Menschen zusammenleben.",
+   "Den Hundeblick haben also wir Menschen herangezüchtet, vermuten Forschende.",
+   "Im Tierheim fanden Hunde, die solche Blicke oft zeigen, sogar schneller ein neues Zuhause.",
+   "Schick das jemandem, dessen Hund diesen Blick perfekt kann! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Diesen Blick hat dein Hund **nicht zufällig** 🥺"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Der Hundeblick ist kein Zufall 🥺 Hunde haben einen Muskel, der die inneren Augenbrauen anhebt – bei Wölfen fehlt er. Das fanden Forschende der University of Portsmouth heraus (Fachjournal PNAS, 2019). Entstanden ist er in nur rund 33.000 Jahren Zusammenleben mit uns Menschen; die Forschenden vermuten, dass Menschen Hunde mit ausdrucksstarken Augenbrauen bevorzugt haben. Passend dazu: Im Tierheim wurden Hunde, die solche Welpen-Blicke oft zeigten, schneller adoptiert (PLOS ONE, 2013).\n\nSchick das jemandem, dessen Hund diesen Blick perfekt kann 🐶\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: Kaminski et al., PNAS 2019; Waller et al., PLOS ONE 2013 · Text und Stimme mit KI erstellt\nFotos: MythicSeabass („White Boxer Dog Loki Puppy“, CC BY 2.0), Martin Cathrae („Sad Puppy Dog Eyes“, CC BY-SA 2.0), ETersigni („My Dog“, CC BY 2.0), MiikaS („Trust“, CC BY-SA 2.0), Jeffrey Beall („Siberian Husky Puppies“, CC BY 2.0), alle via Flickr; Wolf: National Park Service (gemeinfrei)\n#hund #hunde #tiere #hundeliebe #wissenschaft"
+}

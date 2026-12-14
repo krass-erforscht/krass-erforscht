@@ -119,6 +119,33 @@ def ringe(img, k, szene_t, vorne):
     hell = 0.85 if vorne else 0.6
     img[y0:y1, x0:x1] = img[y0:y1, x0:x1] * (1 - a[..., None]) + (c[..., :3] * hell) * a[..., None]
 
+PX_PRO_M = 180   # Maßstab der Sprung-Figur: 1 m = 180 Pixel (Figur 1,7 m groß)
+
+def springer(fr, sp, t, szene_start):
+    """Strichfigur, die auf einer Oberfläche (sp["boden"] = y-Pixel) immer wieder sp["h"] Meter hoch springt,
+    mit gestrichelter Linie und Höhenangabe am höchsten Punkt. Gleiche Flugzeit für alle Höhen (nur Anschauung, kein Zeitmaßstab)."""
+    d = ImageDraw.Draw(fr); boden = sp.get('boden', 1380); x = W // 2 + int(sp.get('dx', 0))
+    hpx = sp['h'] * PX_PRO_M; zyklus = 1.9; tt = (t - szene_start) % zyklus
+    if 0.35 <= tt <= 1.55:                       # in der Luft: Parabel
+        u = (tt - 0.35) / 1.2; y_off = 4 * hpx * u * (1 - u); hocke = 0
+    else:
+        y_off = 0; hocke = 14 if tt < 0.35 and tt > 0.12 else 0
+    gross = 1.7 * PX_PRO_M; fuss = boden - y_off
+    kopf_r = gross * 0.11; huefte = fuss - gross * 0.48 + hocke; schulter = fuss - gross * 0.80 + hocke
+    w = 11; weiss = (255, 255, 255, 255)
+    # Linie + Beschriftung am Gipfel
+    gipfel = boden - hpx
+    for xx in range(x - 260, x + 260, 34): d.line([(xx, gipfel), (xx + 18, gipfel)], fill=(255, 225, 77, 230), width=5)
+    lab = textbild(sp.get('label', ''), 46, FONT, (255, 225, 77))
+    fr.alpha_composite(lab, (x + 200, int(gipfel - lab.height + 8)))
+    # Figur
+    d.line([(x, huefte), (x, schulter)], fill=weiss, width=w)
+    beine = 26 if y_off > 0 else 34
+    d.line([(x, huefte), (x - beine, fuss)], fill=weiss, width=w); d.line([(x, huefte), (x + beine, fuss)], fill=weiss, width=w)
+    arm = -60 if y_off > 0 else 30
+    d.line([(x, schulter + 20), (x - 55, schulter + 20 + arm)], fill=weiss, width=w); d.line([(x, schulter + 20), (x + 55, schulter + 20 + arm)], fill=weiss, width=w)
+    d.ellipse([x - kopf_r, schulter - 2 * kopf_r - 6, x + kopf_r, schulter - 6], outline=weiss, width=w)
+
 def textbild(text, groesse, font=FONT, farbe=(255, 255, 255), kasten=None, pad=(26, 14), schatten=True):
     fnt = ImageFont.truetype(font, groesse)
     bb = fnt.getbbox(text); tw, th = bb[2] - bb[0], bb[3] - bb[1]
@@ -204,7 +231,8 @@ def main():
                 hl = bool(re.search(r'\d', wort))
                 wort_cache[wort] = textbild(wort, 74, FONT, (255, 225, 77) if hl else (255, 255, 255))
             wi = wort_cache[wort]
-            fr.alpha_composite(wi, (W // 2 - wi.width // 2, int(H * 0.74) - wi.height // 2))
+            fr.alpha_composite(wi, (W // 2 - wi.width // 2, int(H * cfg.get('untertitel_y', 0.74)) - wi.height // 2))
+        if sz.get('springer'): springer(fr, sz['springer'], t, grenzen[si])
         fr.alpha_composite(marke, (26, H - 330))
         fr.alpha_composite(fuss, (26, H - 330 + marke.height - 6))
         ff.stdin.write(np.asarray(fr.convert('RGB')).tobytes())

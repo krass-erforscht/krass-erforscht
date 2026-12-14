@@ -1,0 +1,61 @@
+{
+ "post": "2026-12-14-planetensprung",
+ "musik_datei": "music/files/incompetech-Kevin_MacLeod-Colorless_Aura.mp3",
+ "musik_json": {"title": "Colorless Aura", "artist": "Kevin MacLeod", "source": "incompetech", "license": "CC BY 4.0", "credit": "Musik: „Colorless Aura“ von Kevin MacLeod (incompetech), CC BY 4.0"},
+ "untertitel_y": 0.80,
+ "fuss": "Texturen: Solar System Scope (CC BY 4.0) · Rechnung mit NASA-Werten, Animation nicht maßstabsgetreu",
+ "untertitel": [
+  "Auf welchem Planeten springst du am höchsten?",
+  "Angenommen, du springst auf der Erde 50 Zentimeter hoch.",
+  "Auf dem Jupiter schaffst du dann nur 21 Zentimeter, seine Schwerkraft ist mehr als doppelt so stark.",
+  "Auf dem Neptun sind es 45 Zentimeter.",
+  "Auf Saturn, Venus und Uranus springst du fast genauso hoch wie zu Hause, rund 55 Zentimeter.",
+  "Und jetzt wird es spannend.",
+  "Auf dem Mars fliegst du über 1,30 Meter hoch.",
+  "Auf dem Merkur genauso, obwohl er viel kleiner ist als der Mars.",
+  "Der Grund: Merkur ist viel dichter, deshalb zieht er genauso stark.",
+  "Und auf unserem Mond? Dort springst du sogar über 3 Meter hoch.",
+  "Auf den Gasplaneten gibt es allerdings keinen festen Boden, dort bleibt es ein Gedankenexperiment.",
+  "Gerechnet haben wir mit den Werten der NASA.",
+  "Auf welchem Planeten würdest du am liebsten springen? Schreib es in die Kommentare."
+ ],
+ "szenen": [
+  {"box": "WIE HOCH?", "koerper": [
+    {"tex": "mercury", "x": 0.2, "y": 0.36, "r": 0.06, "tage": 58.6, "saum": [0.8,0.8,0.8]},
+    {"tex": "venus_atmosphere", "x": 0.4, "y": 0.36, "r": 0.08, "tage": -243, "saum": [1.0,0.85,0.5]},
+    {"tex": "earth_daymap", "x": 0.6, "y": 0.36, "r": 0.08, "tage": 1.0, "neigung": 23.4},
+    {"tex": "mars", "x": 0.8, "y": 0.36, "r": 0.065, "tage": 1.03, "neigung": 25.2, "saum": [1.0,0.6,0.4]},
+    {"tex": "jupiter", "x": 0.15, "y": 0.52, "r": 0.09, "tage": 0.41, "neigung": 3.1, "saum": [1.0,0.85,0.6]},
+    {"tex": "saturn", "x": 0.42, "y": 0.52, "r": 0.06, "tage": 0.44, "neigung": 26.7, "ringe": true, "saum": [1.0,0.9,0.6]},
+    {"tex": "uranus", "x": 0.66, "y": 0.52, "r": 0.07, "tage": -0.72, "neigung": 97.8, "saum": [0.6,0.9,1.0]},
+    {"tex": "neptune", "x": 0.86, "y": 0.52, "r": 0.07, "tage": 0.67, "neigung": 28.3}
+  ]},
+  {"box": "ERDE", "springer": {"h": 0.5, "label": "50 cm", "boden": 1380}, "koerper": [{"tex": "earth_daymap", "x": 0.5, "y": 1.3375, "r": 1.1, "tage": 4, "neigung": 0}]},
+  {"box": "JUPITER", "springer": {"h": 0.21, "label": "21 cm", "boden": 1380}, "koerper": [{"tex": "jupiter", "x": 0.5, "y": 1.3375, "r": 1.1, "tage": 3, "saum": [1.0, 0.85, 0.6]}]},
+  {"box": "NEPTUN", "springer": {"h": 0.45, "label": "45 cm", "boden": 1380}, "koerper": [{"tex": "neptune", "x": 0.5, "y": 1.3375, "r": 1.1, "tage": 4}]},
+  {"box": "SATURN · VENUS · URANUS", "springer": {"h": 0.55, "label": "≈ 55 cm", "boden": 1380}, "koerper": [
+    {"tex": "saturn", "x": 0.2, "y": 0.33, "r": 0.06, "tage": 0.44, "neigung": 26.7, "ringe": true, "saum": [1.0,0.9,0.6]},
+    {"tex": "venus_atmosphere", "x": 0.5, "y": 0.33, "r": 0.07, "tage": -243, "saum": [1.0,0.85,0.5]},
+    {"tex": "uranus", "x": 0.8, "y": 0.33, "r": 0.07, "tage": -0.72, "neigung": 97.8, "saum": [0.6,0.9,1.0]},
+    {"tex": "uranus", "x": 0.5, "y": 1.3375, "r": 1.1, "tage": 4, "saum": [0.6,0.9,1.0]}]},
+  {"box": "ACHTUNG", "koerper": [{"tex": "mars", "x": 0.5, "y": 0.47, "r": 0.33, "tage": 1.03, "neigung": 25.2, "zoom": [0.85, 1.1], "saum": [1.0, 0.6, 0.4]}]},
+  {"box": "MARS", "springer": {"h": 1.32, "label": "1,32 m", "boden": 1380}, "koerper": [{"tex": "mars", "x": 0.5, "y": 1.3375, "r": 1.1, "tage": 4, "saum": [1.0, 0.6, 0.4]}]},
+  {"box": "MERKUR", "springer": {"h": 1.32, "label": "1,32 m", "boden": 1380}, "koerper": [{"tex": "mercury", "x": 0.5, "y": 1.3375, "r": 1.1, "tage": 4, "saum": [0.8, 0.8, 0.8]}]},
+  {"box": "MERKUR IST DICHTER", "koerper": [
+    {"tex": "mercury", "x": 0.3, "y": 0.47, "r": 0.17, "tage": 3, "saum": [0.8, 0.8, 0.8]},
+    {"tex": "mars", "x": 0.7, "y": 0.47, "r": 0.236, "tage": 1.03, "neigung": 25.2, "saum": [1.0, 0.6, 0.4]}]},
+  {"box": "MOND", "springer": {"h": 3.06, "label": "3 m", "boden": 1380}, "koerper": [{"tex": "moon", "x": 0.5, "y": 1.3375, "r": 1.1, "tage": 6, "saum": [0.8, 0.8, 0.8]}]},
+  {"box": "KEIN BODEN", "koerper": [{"tex": "jupiter", "x": 0.5, "y": 0.47, "r": 0.36, "tage": 0.41, "neigung": 3.1, "zoom": [0.95, 1.05], "saum": [1.0, 0.85, 0.6]}]},
+  {"box": "NASA-DATEN", "koerper": [{"tex": "earth_daymap", "x": 0.5, "y": 0.47, "r": 0.34, "tage": 1.0, "neigung": 23.4, "zoom": [0.95, 1.05]}]},
+  {"box": "DEIN FAVORIT?", "koerper": [
+    {"tex": "mercury", "x": 0.2, "y": 0.36, "r": 0.06, "tage": 58.6, "saum": [0.8,0.8,0.8]},
+    {"tex": "venus_atmosphere", "x": 0.4, "y": 0.36, "r": 0.08, "tage": -243, "saum": [1.0,0.85,0.5]},
+    {"tex": "earth_daymap", "x": 0.6, "y": 0.36, "r": 0.08, "tage": 1.0, "neigung": 23.4},
+    {"tex": "mars", "x": 0.8, "y": 0.36, "r": 0.065, "tage": 1.03, "neigung": 25.2, "saum": [1.0,0.6,0.4]},
+    {"tex": "jupiter", "x": 0.15, "y": 0.52, "r": 0.09, "tage": 0.41, "neigung": 3.1, "saum": [1.0,0.85,0.6]},
+    {"tex": "saturn", "x": 0.42, "y": 0.52, "r": 0.06, "tage": 0.44, "neigung": 26.7, "ringe": true, "saum": [1.0,0.9,0.6]},
+    {"tex": "uranus", "x": 0.66, "y": 0.52, "r": 0.07, "tage": -0.72, "neigung": 97.8, "saum": [0.6,0.9,1.0]},
+    {"tex": "neptune", "x": 0.86, "y": 0.52, "r": 0.07, "tage": 0.67, "neigung": 28.3}
+  ]}
+ ]
+}
