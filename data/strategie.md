@@ -106,6 +106,8 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 4. **Eigene Gestaltung statt reiner Fremdclips** (falls Fremdclip-Reels öfter wie Rotkehlchen abstürzen).
 
 ## Tipps-Tagebuch (montags Websuche zu Instagram/YouTube, Quelle nennen)
+
+- **14.12.** (Websuche): Keine bestätigte Algorithmus-Änderung im Dezember 2026. Wichtig weiterhin: Nutzer steuern Reels-Interessen selbst („Your Algorithm“) → Reichweite hängt am **Thema**, das Leute aktiv wollen; Hashtags kann man nicht mehr folgen → **Beschreibung/Suchbegriff wichtiger**; Konten, die viel Fremdmaterial ohne Bearbeitung posten, werden aus Empfehlungen genommen → eigene Animationen/Bearbeitung stärken (Quellen: socialpilot.co, netinfluencer.com, keywordseverywhere.com).
 - **07.12.:** Mosseri (Instagram-Chef, laut Social Media Today): wichtigste Signale sind Wiedergabezeit (relativ **und** absolut), Likes pro Reichweite,
   **Teilungen pro Reichweite**; Originalinhalte werden bevorzugt. YouTube Shorts (nur Fachblogs wie vidIQ, nicht offiziell): neue Shorts gehen erst an
   200–500 Testzuschauer, entscheidend ist, wie viele in den ersten 1–2 s wegwischen; 15–35 s gut für Fertigschauen, Untertitel helfen.
