@@ -59,6 +59,13 @@ Aufforderung „Schick das jemandem, der …“. Messen: (Likes + Teilungen + Ge
 | 10.12. | Gepard (teilbar) | 22 s | 32 % (7,2 s) | 105 | YouTube nur 33 nach 16 h |
 | 10.12. | Chaser (Geschichte, teilbar) | 55 s | 14 % (7,4 s) | **33** | Geschichte schwach ausgespielt |
 | 12.12. | **YouTube-Abos 17** (06.12.: 11) | | | | +6 in 6 Tagen, seit Serie „Krasse Rekorde“ |
+| 11.12. | Elefanten (teilbar) | 19 s | 21 % (4,3 s) | 116 | 2 Likes; YouTube 659 |
+| 11.12. | Axolotl (Teil 6, yt-kurz) | 22 s | 21 % (4,7 s) | 106 | YouTube 721 |
+| 11.12. | Delfin (teilbar, Fotos) | 24 s | 14 % (3,4 s) | 107 | YouTube 195 (Fotos, neu gebaut) |
+| 12.12. | Blauwal (Teil 7, teilbar) | 19 s | **36 %** (7,0 s) | 112 | YouTube **911, 13 Likes** (beste Like-Quote) |
+| 12.12. | Planetentag (3D, yt-lang) | 75 s | 22 % (**16,9 s**) | 105 | YouTube 355 in 2 Tagen (echte Videos 600–900) |
+| 12.12. | Flamingo (teilbar) | 21 s | 16 % (3,2 s) | 101 | YouTube 636 |
+| 14.12. | **YouTube-Abos 17** (unverändert seit 12.12.) | | | | 13.12. ausgefallen (Worker-Neustarts) |
 
 ## Vorbild-Radar (seit 11.12., Nutzer: „Recherche viel weiter öffnen … genau sowas brauchen wir“)
 
@@ -131,6 +138,10 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 - **12.12.** (174 Shorts): Tiere in 9 der Top-25-Titel, „Warum …?“-Fragen zu Tieren vorn („Warum opfern diese Tiere ihre eigenen Körperteile?“ AntonsFakten, **3D-Animation**, 62 s, 254.000;
   „Wilde Tiere: Warum du dich langsam entfernen solltest“, 106.000 in 15 h). 0–20 s 691/h, aber 61–180 s (99/h) schlägt 36–60 s (50/h) – lange Erklär-Shorts holen auf.
   **Heute übernommen:** (1) Probe im Stil „Ab ins Weltall“ (3D-Weltall, „Was passiert, wenn …?“, 60–90 s, Test „yt-lang“), (2) Tier-„Warum“-Frage mit echtem Video, (3) Krasse Rekorde Teil 7.
+
+- **14.12.** (182 Shorts): Hype fast nur Unterhaltung (Hunde-Reaktionen, Weihnachten/Silvester, Sternzeichen-Fakten zum Mitmachen); 0–20 s 648/h, 36–60 s 44/h, 61–180 s 82/h.
+  Nischen-Radar: **Psychologie** zum 3. Mal Platz 1 (kleine Kanäle Median 24.778, 11 s), Rekorde Platz 3. Vorbild „Ab ins Weltall“: **+1.720 Abos in 3 Tagen** (jetzt 5.000).
+  **Heute übernommen:** Hunde + „teilbar“ (Hundeblick, PNAS-Studie), Mitmach-Frage im Weltall-3D-Video (Sprunghöhen), Krasse Rekorde Teil 8 (Großer Roter Fleck, NASA/Juno).
 
 ## Befunde 08.12. (Reel-Aufmachung)
 - **Rotkehlchen-Reel nur 8 Konten** (alle anderen Reels ≥ 80). Mögliche Ursachen: Instagram erkennt das Video als bereits woanders veröffentlicht (Flickr/Commons-Clip, „nicht original“) oder Zufall. Beobachten: Wenn reine Fremdclips öfter abstürzen, mehr eigene Gestaltung (Zeichnung, Montage, Text) einbauen.
