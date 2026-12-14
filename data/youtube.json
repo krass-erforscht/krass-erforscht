@@ -1049,5 +1049,15 @@
     "publishedAt": "2026-12-14T18:00:00.000Z",
     "ytSlot": "abends",
     "uploadedAt": "2026-12-14T07:21:41.863Z"
+  },
+  {
+    "id": "2026-12-14-hundeblick",
+    "type": "short",
+    "videoId": "rHH7jP7IWdE",
+    "privacy": "private",
+    "publishAt": "2026-12-14T11:00:00.000Z",
+    "publishedAt": "2026-12-14T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2026-12-14T07:39:47.025Z"
   }
 ]
