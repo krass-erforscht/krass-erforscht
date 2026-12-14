@@ -1,72 +1,71 @@
-# Nischen-Radar 2026-12-07 (deutsche Shorts der letzten 7 Tage)
+# Nischen-Radar 2026-12-14 (deutsche Shorts der letzten 7 Tage)
 
 Frage: In welcher Nische schaffen **kleine Kanäle (< 20.000 Abos)** gerade die meisten Aufrufe? „Chance“ = Median-Aufrufe kleiner Kanäle,
 gewichtet mit dem Anteil, der ≥ 10.000 Aufrufe erreicht. Nur Nischen, die mit unseren Grundregeln machbar sind.
 
 | # | Nische | Chance | Median klein | klein ≥10k | klein ≥100k | Median alle | Länge | Ø Platz bisher |
 |---|---|---|---|---|---|---|---|---|
-| 1 | psychologie | 150124 | 28072 | 20/23 | 0 | 28335 | 11 s | 1.0 (1×) |
-| 2 | rekorde/superlative | 10318 | 3752 | 7/20 | 2 | 5010 | 31.5 s | 2.0 (1×) |
-| 3 | geschichte | 5854 | 3144 | 5/29 | 0 | 4109 | 54 s | 3.0 (1×) |
-| 4 | tiere | 2833 | 1700 | 4/30 | 0 | 1727 | 51 s | 4.0 (1×) |
-| 5 | natur | 1947 | 1351 | 3/34 | 0 | 1357 | 46 s | 5.0 (1×) |
-| 6 | körper (ohne Gesundheitstipps) | 1557 | 865 | 8/50 | 0 | 865 | 41.5 s | 6.0 (1×) |
-| 7 | wissenschaft (aktuell) | 1556 | 1077 | 4/45 | 0 | 1077 | 40 s | 7.0 (1×) |
-| 8 | weltall | 844 | 701 | 2/49 | 0 | 701 | 50 s | 8.0 (1×) |
-| 9 | technik | 235 | 178 | 2/31 | 0 | 404 | 54 s | 9.0 (1×) |
-| 10 | rätsel/illusion | zu wenig Daten | 39722 | 2/3 | 0 | 39722 | 62 s | 10.0 (1×) |
+| 1 | psychologie | 148668 | 24778 | 24/24 | 4 | 25429 | 11 s | 1.0 (2×) |
+| 2 | geschichte | 10097 | 3599 | 13/36 | 0 | 4880 | 60 s | 2.5 (2×) |
+| 3 | rekorde/superlative | 4764 | 1859 | 10/32 | 1 | 3136 | 48 s | 2.5 (2×) |
+| 4 | tiere | 1442 | 1442 | 0/28 | 0 | 1587 | 52 s | 4.0 (2×) |
+| 5 | natur | 1256 | 1256 | 0/35 | 0 | 1284 | 39.5 s | 5.0 (2×) |
+| 6 | wissenschaft (aktuell) | 1017 | 904 | 1/40 | 0 | 904 | 43.5 s | 6.5 (2×) |
+| 7 | weltall | 870 | 870 | 0/49 | 0 | 844 | 41 s | 7.5 (2×) |
+| 8 | körper (ohne Gesundheitstipps) | 302 | 302 | 0/30 | 0 | 179 | 42 s | 7.0 (2×) |
+| 9 | technik | 270 | 270 | 0/31 | 0 | 298 | 46 s | 9.0 (2×) |
+| 10 | rätsel/illusion | zu wenig Daten | 31620 | 1/2 | 0 | 31620 | 69.5 s | 10.0 (2×) |
 
 ## Beste Shorts kleiner Kanäle je Nische (Muster abschauen, nie kopieren)
 
 **psychologie**
-- Psychologie: So erkennst du falsche Menschen sofort! #psychologie #men (Mind Code, 5890 Abos, 95933 Aufrufe)
-- 7 Sätze nach denen DU leben solltest...!!! #psychologie #mindset #moti (Jenkz Motivation , 1940 Abos, 62121 Aufrufe)
-- 8 Wege, wie du dich SOFORT wertvoller fühlst,!! #motivation #psycholog (Jenkz Motivation , 1940 Abos, 61298 Aufrufe)
-
-**rekorde/superlative**
-- Die größte Kanone der Welt war fast nutzlos (Geschichte einfach animiert, 1520 Abos, 431761 Aufrufe)
-- Der größte Heuhaufen der Welt (Solv, 1820 Abos, 196090 Aufrufe)
-- Der Größte Weiße Hai der Welt?! (Ocean Collective, 4470 Abos, 57778 Aufrufe)
+- 6 Dinge, die du erst mit 40 verstehst!#psychologie #mindset #motivatio (Mind Code, 6220 Abos, 348814 Aufrufe)
+- Psychologie: So erkennst du falsche Menschen sofort!.. #psychologie #m (Mind Code, 6220 Abos, 214600 Aufrufe)
+- Diese 7 Fakten verändern dein Gehirn für IMMER #mindset #motivation #p (Jenkz Motivation , 2480 Abos, 131557 Aufrufe)
 
 **geschichte**
-- Heroin von Bayer: Was kam WIRKLICH 11 Tage vorher? 💊 (Nais2Knaun / Geschichte & Fakten, 1540 Abos, 56102 Aufrufe)
-- Name Mustang verboten? Die wahre Geschichte #automobile #fakten #anima (Dr. Wühl & Dr. Grub, 81 Abos, 42135 Aufrufe)
-- Ohne diesen Bug gäbe es kein GTA 6 😳 #fakten #foryou #gaming #geschic (Little Big Stories, 17 Abos, 31189 Aufrufe)
+- Der WAHRE Grund für das Schweinefleischverbot! (Es ist nicht nur Relig (Geschichte, 587 Abos, 89356 Aufrufe)
+- Gewinne nicht im Lotto, bevor du das gesehen hast!!  #fakten #geschich (Geschichtsgeheimnisse, 1980 Abos, 50208 Aufrufe)
+- Sie hat die Sonne für einen Euro verkauft #geschichte #fakten #shorts  (A&LShorts, 46 Abos, 48054 Aufrufe)
+
+**rekorde/superlative**
+- Die 4 größten Bagger der Welt! (RE:MADE, 13800 Abos, 195742 Aufrufe)
+- Dieser Dackel hat das größte Ego der Welt #dachshund #hund #pets #pupp (Kurz & Aha, 564 Abos, 80500 Aufrufe)
+- Musk baut das größte Gebäude der Welt: die Terafab (Denkbit, 1780 Abos, 72862 Aufrufe)
 
 **tiere**
-- Bienen, Wölfe und der Tod: Was passiert wirklich? #tiere #fakten #shor (Kern, 13300 Abos, 84528 Aufrufe)
-- 👀 So sehen Tiere die Welt – unglaublich, was sie wahrnehmen! 😱 #Tier (Fakten König, 9280 Abos, 37996 Aufrufe)
-- Pferde Haben Gefühle – Und Diese Szenen Beweisen Es! (WissenKurz, 4700 Abos, 35635 Aufrufe)
+- Pinguine kacken 1 Meter weit?! / Tiere sind komisch #2 (Wie jetzt ?!, 36 Abos, 4012 Aufrufe)
+- Der härteste Schlag im Tierreich 🥊 #shorts #natur #tiere #doku (Staunologik, 64 Abos, 3982 Aufrufe)
+- Wels 10 Fakten in Sekunden 🐟  #angeln #fishing #fischfakten (Fisch Fakten, 5940 Abos, 3124 Aufrufe)
 
 **natur**
-- Bienen, Wölfe und der Tod: Was passiert wirklich? #tiere #fakten #shor (Kern, 13300 Abos, 84528 Aufrufe)
-- Pferde Haben Gefühle – Und Diese Szenen Beweisen Es! (WissenKurz, 4700 Abos, 35635 Aufrufe)
-- Dieses Tier hat den Weltraum überlebt 🌍 (Staunologik, 42 Abos, 29586 Aufrufe)
-
-**körper (ohne Gesundheitstipps)**
-- 10 Körperveränderungen ab 60, die du niemals ignorieren solltest! 😳 / (Fit Fakten, 14200 Abos, 47099 Aufrufe)
-- 12 Körpergeräusche und was sie über deine Gesundheit verraten können! (Fit Fakten, 14200 Abos, 38827 Aufrufe)
-- 7 einfache Gesundheitsgewohnheiten 🍎💧 – Kleine Dinge, die deinen Kör (Fit Fakten, 14200 Abos, 29967 Aufrufe)
+- Der härteste Schlag im Tierreich 🥊 #shorts #natur #tiere #doku (Staunologik, 64 Abos, 3982 Aufrufe)
+- Wels 10 Fakten in Sekunden 🐟  #angeln #fishing #fischfakten (Fisch Fakten, 5940 Abos, 3124 Aufrufe)
+- Das traurige Schicksal der Islandpferde #islandpferd #shorts #fakten (Welt zum Staunen, 61 Abos, 2446 Aufrufe)
 
 **wissenschaft (aktuell)**
-- 5 Fakten über das Universum, die kein Kopf begreift 🌌 #shorts (Mik0, 677 Abos, 35400 Aufrufe)
-- Wie alt wäre dein Hund auf jedem Planeten? 🐶🪐 #shorts (Lumo, 170 Abos, 27591 Aufrufe)
-- Wie lange dauert dein Schultag auf jedem Planeten? 🎒🪐 #shorts (Lumo, 170 Abos, 18313 Aufrufe)
+- 5 unglaubliche Fakten aus Wissenschaft, Geschichte und Geografie – wie (Deutsch Quiz Master, 17300 Abos, 17252 Aufrufe)
+- Warum Bahnhöfe auf Hügeln plötzlich einen Zug ohne Bremsen besiegten # (Komisch eigentlich., 11 Abos, 3569 Aufrufe)
+- Als die USA versuchten, Pi per Gesetz zu ändern 📐 (Das war wirklich so?!, 51 Abos, 2601 Aufrufe)
 
 **weltall**
-- 5 Fakten über das Universum, die kein Kopf begreift 🌌 #shorts (Mik0, 677 Abos, 35400 Aufrufe)
-- Wie alt wäre deine Oma auf jedem Planeten? 👵🪐 #shorts (Lumo, 170 Abos, 13840 Aufrufe)
-- Nur 15 Sekunden ohne Anzug im All 😳 Würdest du trotzdem fliegen? #wel (WissenVonSeite, 7 Abos, 1988 Aufrufe)
+- Die gesamte Menschheit dauert nur 11 Sekunden?! 🌌⏳ #universum #weltal (Blickwinkel X, 73 Abos, 6682 Aufrufe)
+- Der kälteste Ort im Universum: −272 °C 🥶 #shorts (Faktenschock, 49 Abos, 4561 Aufrufe)
+- Wie riecht das Weltall? #shorts (Brainbite Daily DE, 38 Abos, 1741 Aufrufe)
+
+**körper (ohne Gesundheitstipps)**
+- 8 mögliche Anzeichen eines Vitaminmangels, die viele Menschen übersehe (Fit Fakten, 14700 Abos, 9586 Aufrufe)
+- 15 wichtige Nährstoffe, die dein Körper jeden Tag braucht! 😳 / FitFak (Fit Fakten, 14700 Abos, 9462 Aufrufe)
+- 10 überraschende Fakten über deinen Körper, die kaum jemand kennt! 😲 (Fit Fakten, 14700 Abos, 5054 Aufrufe)
 
 **technik**
-- Dieser Ohrenreiniger ist genial! 😳 (WissenKurz, 4700 Abos, 20897 Aufrufe)
-- Wie stark ist LEDER? Der Trick des ersten U-Boots ⚓ (Lost History, 163 Abos, 15404 Aufrufe)
-- Dieses geniale Werkzeug spart Bauarbeitern Stunden! 😱 (F@ktenFunke, 2450 Abos, 4879 Aufrufe)
+- Disney hat einen Boden erfunden, der unter dir fährt (Das ist Fakt, 7000 Abos, 9151 Aufrufe)
+- Warum macht dein Wasserkocher von selbst KLACK? 🫖 #shorts (Ron Films, 6520 Abos, 8172 Aufrufe)
+- Ein Auto, das mit Kaffee fährt? ☕🚗 #shorts (AutoKram, 3930 Abos, 4402 Aufrufe)
 
 **rätsel/illusion**
-- Selbsttest: Kannst du das Rätsel lösen? Es zeigt den psychologischen . (derwissenschafft, 3360 Abos, 51550 Aufrufe)
-- Kannst du das Rätsel lösen? Dieser Trick zeigt der psychologischen Ef. (derwissenschafft, 3360 Abos, 39722 Aufrufe)
-- Sprichwörter-Test: Schaffst du alle 5? 📜 Wer kennt den Maulaffen? (Zwischendurch, 32 Abos, 3304 Aufrufe)
+- Überlebst du diesen Test? #logik #rätsel #challenge (mathebiest, 2910 Abos, 60719 Aufrufe)
+- Deutschland-Quiz: Erkennst du alle 5? 🇩🇪 Frage 5 überrascht! (Zwischendurch, 35 Abos, 2520 Aufrufe)
 
 **Entscheidungsregel (data/strategie.md, „Account-Konzept“):** Liegt eine Nische, die wir NICHT bedienen, in 3 Wochen-Messungen hintereinander
 deutlich (≥ 2×) vor unseren Nischen, schlage ich dem Nutzer einen Schwenk vor – erst als Testreihe auf dem jetzigen Account, ein neuer Account nur mit seiner Zustimmung.

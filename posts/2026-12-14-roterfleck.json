@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-14-roterfleck",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 8
+ },
+ "source": {
+  "name": "NASA: „NASA's Juno Probes the Depths of Jupiter's Great Red Spot“ (2017) · NASA Science: Jupiter Facts",
+  "url": "https://science.nasa.gov/missions/juno/nasas-juno-probes-the-depths-of-jupiters-great-red-spot/"
+ },
+ "image": {
+  "file": "images/2026-12-14-roterfleck.jpg",
+  "credit": "Kevin M. Gill (Juno-Daten NASA/JPL-Caltech/SwRI/MSSS), via Wikimedia Commons",
+  "short": "Video: Kevin M. Gill, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flight_over_Jupiter%27s_Great_Red_Spot_(48082837777).webm"
+ },
+ "video": {
+  "file": "videos/2026-12-14-roterfleck.mp4",
+  "start": 0,
+  "duration": 40.97,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: Kevin M. Gill („Flight over Jupiter's Great Red Spot“, „Jupiter – PJ7 – Great Red Spot Flyover“, CC BY 2.0, via Wikimedia Commons, nach Juno-Daten von NASA/JPL-Caltech/SwRI/MSSS) und NASA/GSFC („Jupiter's Great Red Spot Shrinks and Grows“, gemeinfrei)",
+  "short": "Videos: Kevin M. Gill (CC BY 2.0), NASA/GSFC (gemeinfrei)",
+  "license": "CC BY 2.0 / gemeinfrei",
+  "page": "https://commons.wikimedia.org/wiki/File:Flight_over_Jupiter%27s_Great_Red_Spot_(48082837777).webm",
+  "symbolisch": false,
+  "headline": "In diesen Sturm passt die **ganze Erde** 😱",
+  "captions": [
+   "Die **ganze Erde** passt rein 😱",
+   "Fast **1,5× so breit** wie die Erde",
+   "Beobachtet seit **1830**",
+   "Älter als **jeder Mensch**",
+   "Wurzeln **300 km** tief",
+   "1979: **doppelt** so breit",
+   "Verschwindet er?",
+   "Teil 9 – abonnieren! 🔔"
+  ],
+  "voice": [
+   "Auf Jupiter tobt ein Sturm, in den unsere ganze Erde hineinpassen würde.",
+   "Der Große Rote Fleck ist fast anderthalbmal so breit wie unser Planet.",
+   "Beobachtet wird er seit dem Jahr achtzehnhundertdreißig, vielleicht gibt es ihn sogar schon seit über dreihundertfünfzig Jahren.",
+   "Ein Sturm, älter als jeder Mensch, der heute lebt, und größer als die Erde.",
+   "Die Raumsonde Juno hat gemessen: Seine Wurzeln reichen etwa dreihundert Kilometer tief.",
+   "Doch er schrumpft: Neunzehnhundertneunundsiebzig war er noch doppelt so breit wie die Erde.",
+   "Ob er irgendwann ganz verschwindet, wissen Forschende noch nicht.",
+   "Teil neun kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "voiceText": [
+   "Auf Jupiter tobt ein Sturm, in den unsere ganze Erde hineinpassen würde.",
+   "Der Große Rote Fleck ist fast 1,5-mal so breit wie unser Planet.",
+   "Beobachtet wird er seit dem Jahr 1830, vielleicht gibt es ihn sogar schon seit über 350 Jahren.",
+   "Ein Sturm, älter als jeder Mensch, der heute lebt, und größer als die Erde.",
+   "Die Raumsonde Juno hat gemessen: Seine Wurzeln reichen etwa 300 Kilometer tief.",
+   "Doch er schrumpft: 1979 war er noch doppelt so breit wie die Erde.",
+   "Ob er irgendwann ganz verschwindet, wissen Forschende noch nicht.",
+   "Teil 9 kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "In diesen Sturm passt die **ganze Erde** 😱"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Auf dem Jupiter tobt ein Sturm, größer als die ganze Erde 😱 Der Große Rote Fleck ist laut NASA fast anderthalbmal so breit wie unser Planet und wird seit 1830 beobachtet – vielleicht existiert er sogar seit mehr als 350 Jahren. Die Raumsonde Juno hat gemessen, dass seine Wurzeln rund 300 Kilometer tief in die Atmosphäre reichen. Doch er schrumpft: 1979, beim Vorbeiflug der Voyager-Sonden, war er noch doppelt so breit wie die Erde. Wie es mit ihm weitergeht, ist offen.\n\nWürdest du gern einmal über diesen Sturm fliegen? 🌪️\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: NASA, „NASA's Juno Probes the Depths of Jupiter's Great Red Spot“ (2017); NASA Science „Jupiter Facts“ · Text und Stimme mit KI erstellt\nVideos: Kevin M. Gill („Flight over Jupiter's Great Red Spot“, „Jupiter – PJ7 – Great Red Spot Flyover“, CC BY 2.0, via Wikimedia Commons, nach Juno-Daten von NASA/JPL-Caltech/SwRI/MSSS) und NASA/GSFC („Jupiter's Great Red Spot Shrinks and Grows“, gemeinfrei)\n#jupiter #weltall #sturm #nasa #wissenschaft"
+}

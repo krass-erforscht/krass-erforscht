@@ -137,6 +137,14 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
     const times = JSON.parse(fs.readFileSync(vf.replace(/\.wav$/, '.json'))).map(t => ({ ...t, start: t.start / speed, end: t.end / speed }));
     // Die Stimme setzt fast sofort ein: gesprochene Worte in den ersten Sekunden halten mehr Leute am Video
     voice = { file: vf, times, lead: 0.15, speed };
+    // Erst auf Tempo bringen, DANN Knackser entfernen: das Zeitstrecken erzeugt manchmal neue Klicks (Befund 12./14.12.),
+    // die in voice.wav noch nicht da sind. Danach wird die schon schnelle Datei ohne weiteres atempo verwendet.
+    try {
+      const vt = path.join(require('os').tmpdir(), `voice-tempo-${post.id}.wav`);
+      execFileSync('ffmpeg', ['-nostdin', '-y', '-v', 'error', '-i', vf, '-af', `atempo=${speed},aresample=44100`, '-ac', '1', vt]);
+      execFileSync(process.env.STIMME_PY || '/tmp/cb/bin/python', [path.join(__dirname, 'stimmcheck.py'), '--reparieren', vt], { stdio: ['ignore', 'inherit', 'inherit'] });
+      voice = { ...voice, file: vt, speed: 1 };
+    } catch (e) { console.log('Knackser-Reparatur nach Tempo übersprungen: ' + e.message.split('\n')[0]); }
     v.duration = Math.min(Math.max(v.duration, times.at(-1).end + voice.lead + 0.8), 45);
     // Untertitel zur Stimme: der gesprochene Text in Stücken von 2–3 Wörtern, genau dann, wenn er gesprochen wird
     // (viele schauen ohne Ton; mitlaufende Untertitel halten laut Plattformdaten länger). Angezeigt wird "voiceText"

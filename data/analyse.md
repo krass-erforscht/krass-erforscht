@@ -1,15 +1,15 @@
-# Algorithmus-Analyse (2026-12-12)
+# Algorithmus-Analyse (2026-12-14)
 
-58 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
-Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
+64 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
+Gesamtreichweite: 11.959 Konten, Median pro Post: 112.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Format: „video“ erreicht im Mittel 119,5 Konten, „bilder“ nur 13 (50 bzw. 3 Posts).
+- Format: „video“ erreicht im Mittel 112,5 Konten, „bilder“ nur 13 (56 bzw. 3 Posts).
 - Thema: „technik“ erreicht im Mittel 211 Konten, „natur“ nur 99 (2 bzw. 3 Posts).
-- Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „witzig“ nur 107 (5 bzw. 7 Posts).
-- Uhrzeit: „20 Uhr“ erreicht im Mittel 125,5 Konten, „7 Uhr“ nur 44 (16 bzw. 5 Posts).
-- Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 107 (8 bzw. 15 Posts).
+- Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „witzig“ nur 107 (5 bzw. 8 Posts).
+- Uhrzeit: „12 Uhr“ erreicht im Mittel 118 Konten, „7 Uhr“ nur 44 (18 bzw. 5 Posts).
+- Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 107 (8 bzw. 20 Posts).
 - Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „kurz“ nur 55,5 (2 bzw. 2 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,3 (schwacher Zusammenhang).
 
@@ -31,7 +31,7 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| video | 50 | 119,5 | 7,4 | 1,3 | 7,2 |
+| video | 56 | 112,5 | 7,3 | 1,2 | 7,1 |
 | zusammen | 5 | 107 | 35,8 | 0 | 3 |
 | bilder | 3 | 13 | 263,2 | 0 | 3,7 |
 
@@ -41,9 +41,9 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 |---|---|---|---|---|---|
 | technik | 2 | 211 | 9,5 | 0 | 6,8 |
 | kurios | 8 | 125 | 9,1 | 0 | 8,5 |
-| weltraum | 20 | 123 | 9,9 | 1,3 | 6,8 |
+| weltraum | 21 | 122 | 9,6 | 1,2 | 6,8 |
 | geschichte | 5 | 109 | 9,5 | 1,9 | 11,1 |
-| tiere | 17 | 106 | 5,2 | 1 | 6,2 |
+| tiere | 22 | 106,5 | 5,3 | 0,8 | 5,4 |
 | koerper | 3 | 104 | 15,9 | 0 | 4,5 |
 | natur | 3 | 99 | 23,3 | 0 | 3,7 |
 
@@ -52,8 +52,8 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | nuetzlich | 5 | 175 | 16,1 | 0 | 4,6 |
-| staunen | 46 | 112 | 7,5 | 1,4 | 7,3 |
-| witzig | 7 | 107 | 29,5 | 0 | 3,7 |
+| staunen | 51 | 112 | 7,4 | 1,3 | 7,2 |
+| witzig | 8 | 107 | 25,3 | 0 | 3,7 |
 
 ### Uhrzeit
 
@@ -62,9 +62,9 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 | 16 Uhr | 1 | 217 | 4,6 | 0 | 9,7 |
 | 21 Uhr | 1 | 152 | 0 | 0 | 8,9 |
 | 17 Uhr | 1 | 150 | 0 | 0 | 8,8 |
-| 20 Uhr | 16 | 125,5 | 6,8 | 2,5 | 7,3 |
-| 12 Uhr | 16 | 121 | 9,8 | 0 | 6 |
-| 18 Uhr | 15 | 107 | 10,7 | 0 | 6,5 |
+| 12 Uhr | 18 | 118 | 9,7 | 0 | 6 |
+| 20 Uhr | 18 | 118 | 6,7 | 2,3 | 7 |
+| 18 Uhr | 17 | 107 | 9,5 | 0 | 6,5 |
 | 8 Uhr | 2 | 104,5 | 14,4 | 0 | 6,9 |
 | 7 Uhr | 5 | 44 | 10,1 | 1,7 | 3,7 |
 | 15 Uhr | 1 | 6 | 500 | 0 | – |
@@ -73,11 +73,11 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Fr | 6 | 131 | 10,3 | 0 | 6,6 |
 | So | 6 | 125 | 7,7 | 1,1 | 5,6 |
 | Mi | 12 | 119,5 | 8,7 | 0,7 | 6,2 |
+| Fr | 9 | 116 | 10 | 0 | 5,2 |
 | Di | 12 | 110,5 | 9,8 | 2,2 | 7,2 |
-| Sa | 5 | 109 | 9,1 | 1,6 | 9,2 |
+| Sa | 8 | 107 | 8,5 | 1,5 | 8,4 |
 | Mo | 7 | 107 | 11,1 | 0 | 5,9 |
 | Do | 10 | 105,5 | 9 | 0,9 | 7,3 |
 
@@ -85,36 +85,36 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| kurz (≤45 Zeichen) | 20 | 123 | 8,2 | 0 | 6,1 |
-| lang (>45 Zeichen) | 38 | 110 | 9,6 | 1,6 | 6,9 |
+| kurz (≤45 Zeichen) | 23 | 120 | 7,9 | 0 | 6 |
+| lang (>45 Zeichen) | 41 | 107 | 9,4 | 1,5 | 6,8 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 42 | 120,5 | 10,3 | 1,2 | 6,7 |
-| mit Zahl | 16 | 108 | 8,3 | 1,2 | 7 |
+| ohne Zahl | 47 | 112 | 9,9 | 1,1 | 6,5 |
+| mit Zahl | 17 | 109 | 8,1 | 1,2 | 7 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 51 | 113 | 8,8 | 1,3 | 7,1 |
-| Frage | 7 | 104 | 16 | 0 | 6 |
+| Aussage | 56 | 112 | 8,7 | 1,3 | 7 |
+| Frage | 8 | 102,5 | 13,9 | 0 | 5,7 |
 
 ### Videolänge
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | bis 15 s | 8 | 185,5 | 8,8 | 1,3 | 5,2 |
-| über 25 s | 32 | 121 | 5,1 | 1,6 | 8,6 |
-| 16–25 s | 15 | 107 | 16,4 | 0 | 5,4 |
+| über 25 s | 33 | 120 | 5 | 1,5 | 8,7 |
+| 16–25 s | 20 | 107 | 13,6 | 0 | 4,9 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| echtes Video | 37 | 122 | 8,5 | 1,3 | 6,5 |
+| echtes Video | 43 | 113 | 8,2 | 1,2 | 6,4 |
 | Symbolvideo | 7 | 107 | 12 | 0 | 4,6 |
 
 ### Getestete Regel (Feld „test“ im Post)
@@ -127,14 +127,15 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 | schnelle-schnitte | 11 | 139 | 5,1 | 2,3 | 7,2 |
 | frage-titel-ohne | 1 | 122 | 8,2 | 0 | 6,1 |
 | geschichte | 10 | 115 | 6 | 1,7 | 10,7 |
-| yt-kurz | 1 | 113 | 26,5 | 0 | 6,8 |
 | vollbild | 1 | 112 | 0 | 0 | 7 |
 | frage-titel | 2 | 111,5 | 4,5 | 0 | 6,8 |
+| yt-kurz | 2 | 109,5 | 13,7 | 0 | 5,8 |
 | zahl-im-titel | 5 | 109 | 4,9 | 0 | 6,5 |
 | psychologie | 1 | 107 | 0 | 0 | 7,8 |
 | ranking | 1 | 105 | 0 | 0 | 12,1 |
+| teilbar | 7 | 105 | 5,9 | 0 | 5,1 |
+| yt-lang | 1 | 105 | 0 | 0 | 16,9 |
 | mitmachen | 1 | 103 | 0 | 0 | 5,9 |
-| teilbar | 3 | 103 | 4,1 | 0 | 7,2 |
 | kurz | 2 | 55,5 | 0 | 0 | 5,9 |
 
 ## Alle Posts
@@ -183,7 +184,7 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 | 2026-12-04 | Dieses Pferd konnte angeblich rechnen – die W | video | 123 | 131 | 0 | 0 | 0 | – | 10,2 s | 12 % |
 | 2026-12-05 | Dein Sonnenlicht ist 40.000 Jahre alt 🤯 | video | 109 | 121 | 0 | 0 | 0 | – | 9,4 s | 26 % |
 | 2026-12-05 | Warum schießen diese Blitze nach oben? 😱 | video | 99 | 105 | 1 | 0 | 0 | – | 7,7 s | 22 % |
-| 2026-12-05 | Seit fast 100 Jahren wartet die Welt auf dies | video | 152 | 169 | 2 | 0 | 0 | – | 24 s | 28 % |
+| 2026-12-05 | Seit fast 100 Jahren wartet die Welt auf dies | video | 153 | 170 | 2 | 0 | 0 | – | 24 s | 28 % |
 | 2026-12-06 | Dieses Tier muss nur 1× pro Woche aufs Klo 😳 | video | 126 | 128 | 0 | 0 | 0 | – | 4,4 s | 12 % |
 | 2026-12-06 | Tischtennis mit einem Ball aus Wasser 🤯 | video | 124 | 132 | 0 | 0 | 0 | – | 7,2 s | 18 % |
 | 2026-12-06 | Er maß die ganze Erde – nur mit einem Stock � | video | 111 | 124 | 1 | 0 | 1 | – | 13,3 s | 17 % |
@@ -199,14 +200,20 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 | 2026-12-10 | Das dichteste Fell aller Säugetiere 🦦 | video | 103 | 106 | 1 | 0 | 0 | – | 5,1 s | 27 % |
 | 2026-12-10 | 100 Meter in 5,95 Sekunden – schneller als Us | video | 105 | 124 | 0 | 0 | 0 | – | 7,2 s | 32 % |
 | 2026-12-10 | Dieser Hund kannte 1.022 Wörter – und dann wu | video | 33 | 36 | 0 | 0 | 0 | – | 7,4 s | 14 % |
+| 2026-12-11 | Elefanten rufen sich beim Namen 😳 | video | 116 | 126 | 2 | 0 | 0 | – | 4,3 s | 21 % |
+| 2026-12-11 | Diesem Tier wächst ein ganzes Bein einfach na | video | 106 | 114 | 0 | 0 | 0 | – | 4,7 s | 21 % |
+| 2026-12-11 | Delfine schlafen mit halbem Gehirn – und du m | video | 107 | 109 | 1 | 0 | 0 | – | 3,4 s | 14 % |
+| 2026-12-12 | Dieses Herz schlägt nur 2× pro Minute 😳 | video | 112 | 129 | 0 | 0 | 0 | – | 7 s | 36 % |
+| 2026-12-12 | Auf diesem Planeten ist ein Tag länger als ei | video | 105 | 119 | 0 | 0 | 0 | – | 16,9 s | 22 % |
+| 2026-12-12 | Warum schlafen Flamingos auf einem Bein? 🦩 | video | 101 | 107 | 0 | 0 | 0 | – | 3,2 s | 16 % |
 
 ## YouTube
 
-63 Videos, 26.897 Aufrufe gesamt (Stand: `node youtube.js statistik`).
+66 Videos, 30.121 Aufrufe gesamt (Stand: `node youtube.js statistik`).
 
 | Art | Videos | Aufrufe (Median) | Likes gesamt |
 |---|---|---|---|
-| Video-Short (echtes Video) | 54 | 566 | 180 |
+| Video-Short (echtes Video) | 57 | 636 | 211 |
 | Folien-Reel | 5 | 1 | 0 |
 | Kurz-Doku | 4 | 14,5 | 5 |
 
@@ -214,15 +221,15 @@ Gesamtreichweite: 11.311 Konten, Median pro Post: 112.
 |---|---|---|
 | 7 Uhr | 5 | 54 |
 | 8 Uhr | 6 | 1 |
-| 12 Uhr | 7 | 182 |
-| 16 Uhr | 14 | 656 |
+| 12 Uhr | 8 | 235 |
+| 16 Uhr | 16 | 679 |
 | 18 Uhr | 2 | 614 |
-| 19 Uhr | 8 | 305,5 |
-| 21 Uhr | 19 | 636 |
+| 19 Uhr | 8 | 307 |
+| 21 Uhr | 21 | 659 |
 
 Top 5:
 - 2026-11-07-dino-blut (Video-Short (echtes Video)): 1411 Aufrufe, 9 Likes – https://youtube.com/shorts/QTh1Djisqq4
 - 2026-11-09-co2-atmen (Video-Short (echtes Video)): 1211 Aufrufe, 2 Likes – https://youtube.com/shorts/2ZNAge38YsE
 - 2026-10-29-feuersalamander (Video-Short (echtes Video)): 1200 Aufrufe, 9 Likes – https://youtube.com/shorts/VzJz3SaGiFs
 - 2026-11-06-satelliten-stau (Video-Short (echtes Video)): 1184 Aufrufe, 5 Likes – https://youtube.com/shorts/Bz6kea_1BZc
-- 2026-12-09-capybara (Video-Short (echtes Video)): 1181 Aufrufe, 10 Likes – https://youtube.com/shorts/W9WH38_DY3w
+- 2026-12-09-capybara (Video-Short (echtes Video)): 1184 Aufrufe, 11 Likes – https://youtube.com/shorts/W9WH38_DY3w

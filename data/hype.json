@@ -1,87 +1,75 @@
 {
- "datum": "2026-12-12",
+ "datum": "2026-12-14",
  "musterVergleich": [
   {
    "muster": "Frage",
-   "top": 24,
-   "rest": 25
+   "top": 16,
+   "rest": 32
   },
   {
    "muster": "Warum",
-   "top": 12,
-   "rest": 9
+   "top": 8,
+   "rest": 10
   },
   {
    "muster": "Liste",
-   "top": 4,
+   "top": 8,
    "rest": 9
   },
   {
    "muster": "Was-wäre-wenn",
    "top": 0,
-   "rest": 1
+   "rest": 2
   },
   {
    "muster": "Superlativ",
    "top": 4,
-   "rest": 2
+   "rest": 1
   },
   {
    "muster": "Neugier-Wort",
-   "top": 12,
-   "rest": 10
+   "top": 16,
+   "rest": 9
   },
   {
    "muster": "Zahl",
    "top": 8,
-   "rest": 36
+   "rest": 28
   },
   {
    "muster": "Emoji",
-   "top": 60,
-   "rest": 48
+   "top": 48,
+   "rest": 50
   },
   {
    "muster": "GROSS",
-   "top": 24,
-   "rest": 7
+   "top": 16,
+   "rest": 8
   }
  ],
  "topWoerter": [
   [
    "tiere",
-   9
-  ],
-  [
-   "warum",
-   3
-  ],
-  [
-   "diese",
-   3
+   7
   ],
   [
    "wusstest",
    3
   ],
   [
-   "glänzt",
+   "einer",
    2
   ],
   [
-   "heute",
+   "warum",
    2
   ],
   [
-   "völlig",
+   "solltest",
    2
   ],
   [
-   "absurd",
-   2
-  ],
-  [
-   "neue",
+   "hund",
    2
   ],
   [
@@ -89,46 +77,112 @@
    2
   ],
   [
-   "schon",
+   "riesen",
+   2
+  ],
+  [
+   "reaktion",
    2
   ]
  ],
  "laengen": {
-  "top": 54,
-  "rest": 59
+  "top": 47,
+  "rest": 56
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 13,
-   "medianProStunde": 691
+   "anzahl": 23,
+   "medianProStunde": 648
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 24,
-   "medianProStunde": 128
+   "anzahl": 19,
+   "medianProStunde": 103
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 62,
-   "medianProStunde": 50
+   "anzahl": 61,
+   "medianProStunde": 44
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 75,
-   "medianProStunde": 99
+   "anzahl": 79,
+   "medianProStunde": 82
   }
  ],
  "top": [
   {
+   "id": "Nk1ISM2t_cw",
+   "title": "Krasse Tierbesitzer Momente vs der Letzte",
+   "channel": "Shordinator",
+   "views": 654134,
+   "likes": 13114,
+   "h": 67.8,
+   "proStunde": 9651,
+   "likeQuote": 2,
+   "s": 56,
+   "muster": [
+    "Neugier-Wort"
+   ],
+   "thumb": "https://i.ytimg.com/vi/Nk1ISM2t_cw/hqdefault.jpg"
+  },
+  {
+   "id": "8u-DX4UhR3Y",
+   "title": "WEIHNACHTS FAKTEN 🤭 #cleangirl #aesthetic #explore #shorts #beauty #makeup #skincare",
+   "channel": "chaaunhi ",
+   "views": 95685,
+   "likes": 2465,
+   "h": 17.3,
+   "proStunde": 5533,
+   "likeQuote": 2.6,
+   "s": 25,
+   "muster": [
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/8u-DX4UhR3Y/hqdefault.jpg"
+  },
+  {
+   "id": "6JB7Tu3OidE",
+   "title": "😱 Plötzlich tauchten gefährliche Tiere bei einer Kindershow auf!",
+   "channel": "Datenblatt",
+   "views": 106676,
+   "likes": 929,
+   "h": 20.7,
+   "proStunde": 5164,
+   "likeQuote": 0.9,
+   "s": 40,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/6JB7Tu3OidE/hqdefault.jpg"
+  },
+  {
+   "id": "4m-eVwvfY-Q",
+   "title": "Das wusstest du in Minecraft SAFE noch nicht! #minecraft #minecrafttipsandtricks #minecraftdeutsch",
+   "channel": "Clickbaiter",
+   "views": 203462,
+   "likes": 5914,
+   "h": 39.8,
+   "proStunde": 5115,
+   "likeQuote": 2.9,
+   "s": 66,
+   "muster": [
+    "Neugier-Wort",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/4m-eVwvfY-Q/hqdefault.jpg"
+  },
+  {
    "id": "8iatzpFnQy4",
    "title": "Wilde Tiere: Warum du dich langsam entfernen solltest",
    "channel": "Wilde Welt",
-   "views": 105842,
-   "likes": 1222,
-   "h": 15.2,
-   "proStunde": 6967,
-   "likeQuote": 1.2,
+   "views": 293626,
+   "likes": 2511,
+   "h": 63.2,
+   "proStunde": 4647,
+   "likeQuote": 0.9,
    "s": 55,
    "muster": [
     "Warum"
@@ -136,244 +190,174 @@
    "thumb": "https://i.ytimg.com/vi/8iatzpFnQy4/hqdefault.jpg"
   },
   {
-   "id": "tAJRz6GusUk",
-   "title": "Sind das Tiere?🙈 #fyp #squishy #tier #trend #nanunana",
-   "channel": "Anastasia",
-   "views": 249474,
-   "likes": 4389,
-   "h": 41.2,
-   "proStunde": 6060,
-   "likeQuote": 1.8,
-   "s": 94,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/tAJRz6GusUk/hqdefault.jpg"
+   "id": "8i_qK9fScX0",
+   "title": "Lass deinen Hund an Silvester niemals allein #hunde #hund",
+   "channel": "SoneMaschine",
+   "views": 206697,
+   "likes": 5677,
+   "h": 60.5,
+   "proStunde": 3414,
+   "likeQuote": 2.7,
+   "s": 136,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/8i_qK9fScX0/hqdefault.jpg"
   },
   {
-   "id": "tSpXxCQV0os",
-   "title": "Diese Wildkatze fleht um Hilfe – doch die Murmeltiere sagen NEIN! 🐱😳 #katze #wildtiere #natur #sh...",
-   "channel": "WildPulseTv",
-   "views": 270836,
-   "likes": 3772,
-   "h": 61.1,
-   "proStunde": 4429,
-   "likeQuote": 1.4,
-   "s": 180,
-   "muster": [
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/tSpXxCQV0os/hqdefault.jpg"
-  },
-  {
-   "id": "xD7AJInCU10",
-   "title": "Survival Skills: SMART idea and USEFUL in forest #bushcraft #camping #outdoors #survival #shorts",
-   "channel": "Giahuytv",
-   "views": 305966,
-   "likes": 1361,
-   "h": 71.8,
-   "proStunde": 4262,
-   "likeQuote": 0.4,
+   "id": "nf-r2TJAAG8",
+   "title": "Sein erstes Mal in einem Luxusrestaurant! 😂",
+   "channel": "Shooni Gamerzzz",
+   "views": 98071,
+   "likes": 533,
+   "h": 35.3,
+   "proStunde": 2776,
+   "likeQuote": 0.5,
    "s": 19,
    "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/xD7AJInCU10/hqdefault.jpg"
-  },
-  {
-   "id": "X_taZ4p_ss0",
-   "title": "Warum opfern diese Tiere ihre eigenen Körperteile? 🐌 #Wissen #Tiere #Regeneration",
-   "channel": "AntonsFakten",
-   "views": 254195,
-   "likes": 2793,
-   "h": 65.8,
-   "proStunde": 3864,
-   "likeQuote": 1.1,
-   "s": 62,
-   "muster": [
-    "Frage",
-    "Warum",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/X_taZ4p_ss0/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/nf-r2TJAAG8/hqdefault.jpg"
   },
   {
-   "id": "-RmF9DC-lwY",
-   "title": "Wusstest du, dass in \"Truman Show\"...",
-   "channel": "extraFakten",
-   "views": 174957,
-   "likes": 2057,
-   "h": 60.1,
-   "proStunde": 2909,
-   "likeQuote": 1.2,
-   "s": 89,
+   "id": "OUh8PvGRaaU",
+   "title": "Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie  #tiktoktanz #sternzeichencheck",
+   "channel": "SternzeichenBaddies1",
+   "views": 111244,
+   "likes": 422,
+   "h": 42.2,
+   "proStunde": 2633,
+   "likeQuote": 0.4,
+   "s": 10,
    "muster": [
-    "Neugier-Wort"
+    "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/-RmF9DC-lwY/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/OUh8PvGRaaU/hqdefault.jpg"
   },
   {
-   "id": "uyRbEs7CqB0",
-   "title": "Grünbrücke: Autobahnbrücken nur für Tiere",
-   "channel": "Auf dem Papier",
-   "views": 58209,
-   "likes": 674,
-   "h": 20.8,
-   "proStunde": 2801,
-   "likeQuote": 1.2,
-   "s": 50,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/uyRbEs7CqB0/hqdefault.jpg"
-  },
-  {
-   "id": "Yp3Bby1YtJo",
-   "title": "Die gefährlichsten Tiere in verschiedenen Ländern #countryballs",
-   "channel": "Herr Globus",
-   "views": 175031,
-   "likes": 3144,
-   "h": 66.8,
-   "proStunde": 2621,
-   "likeQuote": 1.8,
-   "s": 51,
+   "id": "x5RBfqDAS2A",
+   "title": "Dackel vs. Riesen-Haufen: Die Reaktion ist unbezahlbar 😂 #shorts #lustig #tiere",
+   "channel": "SchnellGelacht",
+   "views": 40865,
+   "likes": 342,
+   "h": 16.7,
+   "proStunde": 2452,
+   "likeQuote": 0.8,
+   "s": 10,
    "muster": [
-    "Superlativ"
+    "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/Yp3Bby1YtJo/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/x5RBfqDAS2A/hqdefault.jpg"
   },
   {
-   "id": "Z_zG96OOdmE",
-   "title": "Für die Wissenschaft",
-   "channel": "Hushtrail Clips",
-   "views": 102021,
-   "likes": 3967,
-   "h": 44.7,
-   "proStunde": 2285,
-   "likeQuote": 3.9,
-   "s": 80,
+   "id": "brbliUD73YU",
+   "title": "Seine Reaktion, nachdem Karen ihn dafür konfrontierte! 😳\n#lustig #tiere #hunde",
+   "channel": "Tierisch Gut!",
+   "views": 98482,
+   "likes": 426,
+   "h": 41.8,
+   "proStunde": 2357,
+   "likeQuote": 0.4,
+   "s": 44,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/brbliUD73YU/hqdefault.jpg"
+  },
+  {
+   "id": "rLQWd4OfB1k",
+   "title": "Reden wir nicht weiter drüber💀 #assistenzhund #hund #tiere",
+   "channel": "Assistenzhund Jules",
+   "views": 84779,
+   "likes": 1912,
+   "h": 39.5,
+   "proStunde": 2147,
+   "likeQuote": 2.3,
+   "s": 22,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/rLQWd4OfB1k/hqdefault.jpg"
+  },
+  {
+   "id": "eDbvX7dvoBY",
+   "title": "Dieser Riesen-Hund bricht jeden Preisrekord der Welt #tiere",
+   "channel": "EchtWild",
+   "views": 121399,
+   "likes": 1839,
+   "h": 62.2,
+   "proStunde": 1952,
+   "likeQuote": 1.5,
+   "s": 125,
    "muster": [],
-   "thumb": "https://i.ytimg.com/vi/Z_zG96OOdmE/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/eDbvX7dvoBY/hqdefault.jpg"
   },
   {
    "id": "QGOBTo--Blk",
    "title": "Herrlich, Rausch AfD glänzt bei Illner mit Fakten!",
    "channel": "Satirisch, politisch, faktisch",
-   "views": 44864,
-   "likes": 1761,
-   "h": 20.6,
-   "proStunde": 2180,
-   "likeQuote": 3.9,
+   "views": 126193,
+   "likes": 5311,
+   "h": 68.6,
+   "proStunde": 1840,
+   "likeQuote": 4.2,
    "s": 133,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/QGOBTo--Blk/hqdefault.jpg"
   },
   {
-   "id": "WZ-vd3UiYX0",
-   "title": "Warum dieses seltene Wüstenpferd wie flüssiges Gold glänzt #tiere",
-   "channel": "EchtWild",
-   "views": 83910,
-   "likes": 2735,
-   "h": 39.9,
-   "proStunde": 2100,
-   "likeQuote": 3.3,
-   "s": 151,
-   "muster": [
-    "Warum"
-   ],
-   "thumb": "https://i.ytimg.com/vi/WZ-vd3UiYX0/hqdefault.jpg"
-  },
-  {
-   "id": "rR6TiCTLpvg",
-   "title": "5 bizarre Fakten über die Boxlegende Mike Tyson 🥊",
-   "channel": "Herr V",
-   "views": 74235,
-   "likes": 705,
-   "h": 37.8,
-   "proStunde": 1965,
-   "likeQuote": 0.9,
-   "s": 48,
-   "muster": [
-    "Liste",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/rR6TiCTLpvg/hqdefault.jpg"
-  },
-  {
-   "id": "wRFU9DtLeWc",
-   "title": "Motor OHNE Sprit im Lada – geht das wirklich? 🤯🚗 #shorts",
-   "channel": "SuperAuto",
-   "views": 71482,
-   "likes": 771,
-   "h": 36.8,
-   "proStunde": 1943,
+   "id": "mGuhZZmrq64",
+   "title": "WARUM GREIFEN DIE TIERE AUF EINER SAFARI EIGENTLICH NICHT AN?",
+   "channel": "Jan",
+   "views": 80054,
+   "likes": 846,
+   "h": 43.6,
+   "proStunde": 1836,
    "likeQuote": 1.1,
-   "s": 45,
+   "s": 62,
    "muster": [
     "Frage",
-    "Emoji",
+    "Warum",
     "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/wRFU9DtLeWc/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/mGuhZZmrq64/hqdefault.jpg"
   },
   {
-   "id": "X0Eevz5BGJk",
-   "title": "Hättest du das getestet? 😳",
-   "channel": "Mia Cazzoo",
-   "views": 76222,
-   "likes": 528,
-   "h": 39.8,
-   "proStunde": 1916,
-   "likeQuote": 0.7,
-   "s": 15,
+   "id": "f2gmChrGJ_Y",
+   "title": "Witze! #bordercollie #dogshort #dogs #dog #hundeliebe #hunde #tiere #hundeleben #handicap #tier",
+   "channel": "The Amazing Hazel",
+   "views": 22943,
+   "likes": 1113,
+   "h": 13,
+   "proStunde": 1762,
+   "likeQuote": 4.9,
+   "s": 37,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/f2gmChrGJ_Y/hqdefault.jpg"
+  },
+  {
+   "id": "96RvVCIfzlk",
+   "title": "wusstest du dass das saarland mal ein eigenes land war?  #geographie #adventskalender #saarland",
+   "channel": "Lonell",
+   "views": 15717,
+   "likes": 875,
+   "h": 9,
+   "proStunde": 1741,
+   "likeQuote": 5.6,
+   "s": 94,
    "muster": [
     "Frage",
-    "Emoji"
+    "Neugier-Wort"
    ],
-   "thumb": "https://i.ytimg.com/vi/X0Eevz5BGJk/hqdefault.jpg"
-  },
-  {
-   "id": "9i12OMn48xA",
-   "title": "Unser Tiere machen den Alltag schön ❤️",
-   "channel": "HeidrunArt",
-   "views": 32227,
-   "likes": 676,
-   "h": 16.9,
-   "proStunde": 1906,
-   "likeQuote": 2.1,
-   "s": 11,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/9i12OMn48xA/hqdefault.jpg"
-  },
-  {
-   "id": "m-Cf-7uszyA",
-   "title": "ANDERER TIERE VS DAS LETZTEN!?!...😭 (Reaction) #minecraftshorts",
-   "channel": "Opa Rico Shorts",
-   "views": 29476,
-   "likes": 629,
-   "h": 18.7,
-   "proStunde": 1579,
-   "likeQuote": 2.1,
-   "s": 56,
-   "muster": [
-    "Frage",
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/m-Cf-7uszyA/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/96RvVCIfzlk/hqdefault.jpg"
   },
   {
    "id": "NdHQTui4VSo",
    "title": "DDR Gerichte, deren Namen heute völlig absurd klingen 🤯 #history #fakten #fyp",
    "channel": "Historische Zeit",
-   "views": 28639,
-   "likes": 994,
-   "h": 18.8,
-   "proStunde": 1524,
-   "likeQuote": 3.5,
+   "views": 89607,
+   "likes": 2330,
+   "h": 66.8,
+   "proStunde": 1342,
+   "likeQuote": 2.6,
    "s": 85,
    "muster": [
     "Emoji"
@@ -381,127 +365,127 @@
    "thumb": "https://i.ytimg.com/vi/NdHQTui4VSo/hqdefault.jpg"
   },
   {
-   "id": "g31T3JZjeck",
-   "title": "Neue Waffen im Weltall",
-   "channel": "tagesschau",
-   "views": 58078,
-   "likes": 1448,
-   "h": 39.8,
-   "proStunde": 1460,
-   "likeQuote": 2.5,
-   "s": 54,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/g31T3JZjeck/hqdefault.jpg"
-  },
-  {
-   "id": "D7LHn-ZH_hY",
-   "title": "Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie  #tiktoktanz #sternzeichencheck",
-   "channel": "SternzeichenBaddies1",
-   "views": 29364,
-   "likes": 0,
-   "h": 21,
-   "proStunde": 1396,
-   "likeQuote": 0,
-   "s": 10,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/D7LHn-ZH_hY/hqdefault.jpg"
-  },
-  {
-   "id": "vgXRk_fklzI",
-   "title": "Diese Tiere TRICKSEN deine AUGEN aus😨⁉️ #illusion #opticalillusion #eyes #animals #shorts",
-   "channel": "Albin",
-   "views": 41842,
-   "likes": 0,
-   "h": 34.5,
-   "proStunde": 1213,
-   "likeQuote": 0,
-   "s": 52,
-   "muster": [
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/vgXRk_fklzI/hqdefault.jpg"
-  },
-  {
-   "id": "21HewhK7mXQ",
-   "title": "Handys von damals, die heute völlig absurd aussehen 🤯 #history #fakten #fyp",
-   "channel": "Historische Zeit",
-   "views": 51618,
-   "likes": 955,
-   "h": 42.8,
-   "proStunde": 1206,
+   "id": "LDQy8ZZWk_Y",
+   "title": "Wer hat die Tiere mit dem meisten Gewicht ?",
+   "channel": "noah",
+   "views": 23819,
+   "likes": 445,
+   "h": 18.1,
+   "proStunde": 1314,
    "likeQuote": 1.9,
-   "s": 100,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/21HewhK7mXQ/hqdefault.jpg"
-  },
-  {
-   "id": "MiuuBKzkSBE",
-   "title": "Wusstest du schon, dass bei TITANIC…🎬😱#shorts #foryou #movie #titanic #fyp",
-   "channel": "Thuc Nhung",
-   "views": 48051,
-   "likes": 472,
-   "h": 41.1,
-   "proStunde": 1168,
-   "likeQuote": 1,
-   "s": 99,
-   "muster": [
-    "Neugier-Wort",
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/MiuuBKzkSBE/hqdefault.jpg"
-  },
-  {
-   "id": "51-G_xZTQZs",
-   "title": "Die Pinksten Tiere der Welt und Nummer 1 sieht echt fake aus!#tiere #pink",
-   "channel": "Relic Echo",
-   "views": 26854,
-   "likes": 558,
-   "h": 24.8,
-   "proStunde": 1083,
-   "likeQuote": 2.1,
-   "s": 44,
-   "muster": [
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/51-G_xZTQZs/hqdefault.jpg"
-  },
-  {
-   "id": "uu3S8JXhR-0",
-   "title": "Wusstest du das schon? 🤓| ZDFsportstudio | #shorts",
-   "channel": "sportstudio",
-   "views": 14074,
-   "likes": 265,
-   "h": 14.3,
-   "proStunde": 985,
-   "likeQuote": 1.9,
-   "s": 29,
+   "s": 124,
    "muster": [
     "Frage",
-    "Neugier-Wort",
-    "Emoji"
+    "Superlativ"
    ],
-   "thumb": "https://i.ytimg.com/vi/uu3S8JXhR-0/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/LDQy8ZZWk_Y/hqdefault.jpg"
   },
   {
-   "id": "M3P7gBgjcgU",
-   "title": "Neue Sternzeichen-Fakten 💞✨  #sternzeichen #astrology  #sternzeichenfakten",
-   "channel": "SternzeichenBaddies1",
-   "views": 56087,
-   "likes": 0,
-   "h": 58.2,
-   "proStunde": 965,
-   "likeQuote": 0,
-   "s": 10,
+   "id": "sgXCCGedXKE",
+   "title": "Nachts leuchten hier alle Fußspuren: blau für Menschen, grün für Tiere, weiß für die Toten.",
+   "channel": "In dieser Stadt",
+   "views": 46575,
+   "likes": 582,
+   "h": 36.1,
+   "proStunde": 1289,
+   "likeQuote": 1.2,
+   "s": 67,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/sgXCCGedXKE/hqdefault.jpg"
+  },
+  {
+   "id": "AiiUVIAtWSQ",
+   "title": "5 seltsame Fakten über Albert Einstein, die du noch nicht kennst! 🧠",
+   "channel": "Herr V",
+   "views": 73667,
+   "likes": 604,
+   "h": 61.8,
+   "proStunde": 1192,
+   "likeQuote": 0.8,
+   "s": 47,
+   "muster": [
+    "Liste",
+    "Zahl",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/AiiUVIAtWSQ/hqdefault.jpg"
+  },
+  {
+   "id": "gdbSUZV7TP0",
+   "title": "10 ÜBERRASCHENDE LEBENSMITTEL-FAKTEN, DIE DU KENNEN SOLLTEST! 🥑",
+   "channel": "Fit Fakten",
+   "views": 25967,
+   "likes": 59,
+   "h": 22,
+   "proStunde": 1180,
+   "likeQuote": 0.2,
+   "s": 8,
+   "muster": [
+    "Liste",
+    "Zahl",
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/gdbSUZV7TP0/hqdefault.jpg"
+  },
+  {
+   "id": "9i12OMn48xA",
+   "title": "Unser Tiere machen den Alltag schön ❤️",
+   "channel": "Blaues Atelier ",
+   "views": 74499,
+   "likes": 1229,
+   "h": 64.9,
+   "proStunde": 1148,
+   "likeQuote": 1.6,
+   "s": 11,
    "muster": [
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/M3P7gBgjcgU/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/9i12OMn48xA/hqdefault.jpg"
+  },
+  {
+   "id": "62TSm8urC0k",
+   "title": "Wusstest du das??",
+   "channel": "Pina Peach",
+   "views": 24824,
+   "likes": 349,
+   "h": 22.5,
+   "proStunde": 1105,
+   "likeQuote": 1.4,
+   "s": 14,
+   "muster": [
+    "Frage",
+    "Neugier-Wort"
+   ],
+   "thumb": "https://i.ytimg.com/vi/62TSm8urC0k/hqdefault.jpg"
+  },
+  {
+   "id": "NZpTp3fwFRA",
+   "title": "Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie #tiktoktanz #sternzeichencheck",
+   "channel": "SternzeichenBaddies1",
+   "views": 15008,
+   "likes": 0,
+   "h": 13.8,
+   "proStunde": 1088,
+   "likeQuote": 0,
+   "s": 17,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/NZpTp3fwFRA/hqdefault.jpg"
+  },
+  {
+   "id": "uyRbEs7CqB0",
+   "title": "Grünbrücke: Autobahnbrücken nur für Tiere",
+   "channel": "Auf dem Papier",
+   "views": 72342,
+   "likes": 790,
+   "h": 68.8,
+   "proStunde": 1052,
+   "likeQuote": 1.1,
+   "s": 50,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/uyRbEs7CqB0/hqdefault.jpg"
   }
  ]
 }
