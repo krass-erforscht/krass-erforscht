@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-15-sonnenrekord",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "art": "weltall3d",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 9
+ },
+ "source": {
+  "name": "NASA Science: Sun Facts",
+  "url": "https://science.nasa.gov/sun/facts/"
+ },
+ "image": {
+  "file": "images/2026-12-15-sonnenrekord.jpg",
+  "credit": "Eigene Animation mit Texturen von Solar System Scope (CC BY 4.0)",
+  "short": "Animation: krass.erforscht · Texturen: Solar System Scope, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://www.solarsystemscope.com/textures/"
+ },
+ "video": {
+  "file": "out/2026-12-15-sonnenrekord/video-reel.mp4",
+  "start": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation (nicht maßstabsgetreu) mit Texturen von Solar System Scope (CC BY 4.0)",
+  "short": "Animation: krass.erforscht · Texturen: Solar System Scope, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://www.solarsystemscope.com/textures/",
+  "symbolisch": false,
+  "headline": "In diesen Stern passen 1,3 Millionen Erden 🤯",
+  "captions": [],
+  "voice": [
+   "Dieser Riese bricht in unserem Sonnensystem gleich mehrere Rekorde.",
+   "Es ist die Sonne, und in ihrem Kern herrschen fünfzehn Millionen Grad.",
+   "Um sie zu füllen, bräuchte man eine Million dreihunderttausend Erden.",
+   "Und sie allein bringt neunundneunzig Komma acht Prozent der Masse unseres ganzen Sonnensystems auf die Waage.",
+   "Alle Planeten, Monde und Asteroiden zusammen sind nur der kleine Rest.",
+   "Trotzdem gibt es da draußen viele Sterne, die noch viel größer sind.",
+   "Unsere Sonne ist rund vier Komma sechs Milliarden Jahre alt.",
+   "Teil zehn kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "voiceText": [
+   "Dieser Riese bricht in unserem Sonnensystem gleich mehrere Rekorde.",
+   "Es ist die Sonne, und in ihrem Kern herrschen 15 Millionen Grad.",
+   "Um sie zu füllen, bräuchte man 1,3 Millionen Erden.",
+   "Und sie allein bringt 99,8 Prozent der Masse unseres ganzen Sonnensystems auf die Waage.",
+   "Alle Planeten, Monde und Asteroiden zusammen sind nur der kleine Rest.",
+   "Trotzdem gibt es da draußen viele Sterne, die noch viel größer sind.",
+   "Unsere Sonne ist rund 4,6 Milliarden Jahre alt.",
+   "Teil 10 kommt morgen, abonnier, damit du ihn nicht verpasst."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "In diesen Stern passen 1,3 Millionen Erden 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "In die Sonne würden 1,3 Millionen Erden passen 🤯 Laut NASA ist sie der Rekordhalter unseres Sonnensystems: In ihrem Kern herrschen rund 15 Millionen Grad Celsius, und sie allein vereint 99,8 Prozent der gesamten Masse des Sonnensystems – alle Planeten, Monde und Asteroiden zusammen sind nur der kleine Rest. Trotzdem gibt es viele Sterne, die noch viel größer sind. Unsere Sonne ist rund 4,6 Milliarden Jahre alt.\n\nKrasse Rekorde Teil 9 – Teil 10 kommt morgen 🔔\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA Science „Sun Facts“ · Text und Stimme mit KI erstellt, Animation selbst berechnet (nicht maßstabsgetreu)\nPlaneten-Texturen: Solar System Scope (CC BY 4.0)\n#sonne #weltall #astronomie #nasa #wissenschaft"
+}

@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-14T06:46:34.431Z",
+  "aktualisiert": "2026-12-15T06:46:18.257Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -66,30 +66,23 @@
     },
     {
       "gruppe": "thema:weltraum",
-      "posts": 20,
-      "punkte": 1.26,
-      "reichweite": 161,
+      "posts": 22,
+      "punkte": 1.19,
+      "reichweite": 155,
       "follower": 0
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 48,
-      "punkte": 1.02,
-      "reichweite": 217,
+      "posts": 50,
+      "punkte": 1,
+      "reichweite": 212,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 55,
-      "punkte": 0.95,
-      "reichweite": 209,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:12",
-      "posts": 17,
+      "posts": 57,
       "punkte": 0.93,
-      "reichweite": 133,
+      "reichweite": 206,
       "follower": 0
     },
     {
@@ -97,6 +90,13 @@
       "posts": 8,
       "punkte": 0.89,
       "reichweite": 123,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:12",
+      "posts": 18,
+      "punkte": 0.88,
+      "reichweite": 131,
       "follower": 0
     },
     {
@@ -115,8 +115,8 @@
     },
     {
       "gruppe": "uhrzeit:18",
-      "posts": 16,
-      "punkte": 0.73,
+      "posts": 17,
+      "punkte": 0.74,
       "reichweite": 111,
       "follower": 0
     },

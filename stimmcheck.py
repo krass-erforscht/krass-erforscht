@@ -21,6 +21,7 @@ ZAHL = {'null': 0, 'eins': 1, 'ein': 1, 'eine': 1, 'zwei': 2, 'drei': 3, 'vier':
 def norm(t):
     t = t.lower().replace('ß', 'ss')
     t = re.sub(r'(\d)[.,](\d)', r'\1\2', t)                # 9,58 / 1.022 → 958 / 1022
+    t = re.sub(r'(\d) (\d{3})\b', r'\1\2', t)             # „300 000“ (so schreibt Whisper große Zahlen) → 300000
     t = re.sub(r'[^a-zäöü0-9 ]+', ' ', t)
     return [w for w in t.split() if w]
 
@@ -62,22 +63,33 @@ def clicks(a, sr):
     return out
 
 def reparieren(wav):
-    """Klicks in der Sprachaufnahme (voice.wav / stimme.wav) leise schalten: ±5 ms um jeden Klick mit weichen Rändern ausblenden.
-    Klicks stehen in Pausen (siehe clicks), daher geht dabei nichts Hörbares verloren."""
+    """Klicks in der Sprachaufnahme leise schalten. Seit 15.12.: weiche Kosinus-Blende (20 ms aus, 8 ms Stille, 8 ms ein) statt
+    eines 10-ms-Lochs – sonst entstand am Rand des Lochs manchmal ein neuer Klick (Satzenden mit hartem Schnitt).
+    Bis zu 3 Durchgänge, bis keine Klicks mehr gefunden werden. Klicks stehen in Pausen/Satzenden, hörbar geht nichts verloren."""
     import soundfile as sf
-    a, sr = sf.read(wav); mono = a if a.ndim == 1 else a.mean(1)
-    # gemessen wird wie bei der Prüfung mit 16 kHz (dafür sind die Schwellen geeicht)
-    tmp = tempfile.mktemp(suffix='.wav')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-ac', '1', '-ar', '16000', tmp], check=True)
-    m16, _ = sf.read(tmp); os.remove(tmp)
-    ks = clicks(m16.astype(np.float32), 16000)
-    for t in ks:
-        i = int(t * sr); h = int(sr * 0.005); f = int(sr * 0.002)
-        lo, hi = max(0, i - h), min(len(a), i + h)
-        env = np.ones(hi - lo); env[f:-f] = 0; env[:f] = np.linspace(1, 0, f); env[-f:] = np.linspace(0, 1, f)
-        a[lo:hi] = (a[lo:hi].T * env).T
+    a, sr = sf.read(wav)
+    alle = []
+    for _ in range(3):
+        tmp = tempfile.mktemp(suffix='.wav')        # gemessen wird wie bei der Prüfung mit 16 kHz (dafür sind die Schwellen geeicht)
+        sf.write(tmp, a, sr)
+        tmp16 = tempfile.mktemp(suffix='.wav')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-ac', '1', '-ar', '16000', tmp16], check=True)
+        m16, _ = sf.read(tmp16); os.remove(tmp); os.remove(tmp16)
+        ks = clicks(m16.astype(np.float32), 16000)
+        if not ks: break
+        for t in ks:
+            i = int(t * sr); aus, still, ein = int(sr * 0.020), int(sr * 0.008), int(sr * 0.008)
+            lo, hi = max(0, i - aus), min(len(a), i + still + ein)
+            env = np.ones(hi - lo)
+            k = i - lo
+            env[:k] = 0.5 * (1 + np.cos(np.linspace(0, np.pi, k))) if k > 0 else env[:k]
+            env[k:k + still] = 0
+            r = hi - lo - k - still
+            if r > 0: env[k + still:] = 0.5 * (1 - np.cos(np.linspace(0, np.pi, r)))
+            a[lo:hi] = (a[lo:hi].T * env).T
+        alle += ks
     sf.write(wav, a, sr)
-    print(f'{len(ks)} Klick(s) entfernt in {wav}: {ks}')
+    print(f'{len(alle)} Klick(s) entfernt in {wav}: {alle}')
 
 def main():
     if len(sys.argv) >= 3 and sys.argv[1] == '--reparieren': reparieren(sys.argv[2]); return

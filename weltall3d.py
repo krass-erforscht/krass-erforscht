@@ -210,7 +210,9 @@ def main():
         img = bg[oy:oy + H, ox:ox + W].copy()
         for k in sz['koerper']:
             glanz(img, k, st)
-        for k in sz['koerper']:
+        # Körper auf der Umlaufbahn „hinter“ dem Zentrum (obere Bahnhälfte) zuerst zeichnen, damit sie verdeckt werden
+        hinten = lambda k: bool(k.get('umlauf')) and math.sin(2 * math.pi * t / k['umlauf']['sek']) < 0
+        for k in sorted(sz['koerper'], key=lambda k: 0 if hinten(k) else 1):
             if k.get('ringe'): ringe(img, k, st, False)
             kugel(img, k, t, st)
             if k.get('ringe'): ringe(img, k, st, True)
@@ -233,6 +235,11 @@ def main():
             wi = wort_cache[wort]
             fr.alpha_composite(wi, (W // 2 - wi.width // 2, int(H * cfg.get('untertitel_y', 0.74)) - wi.height // 2))
         if sz.get('springer'): springer(fr, sz['springer'], t, grenzen[si])
+        for k in sz['koerper']:          # "markieren": gelber Ring um sehr kleine Körper (z. B. die Erde neben der Sonne)
+            if k.get('markieren'):
+                d = ImageDraw.Draw(fr); cx, cy = k['x'] * W, k['y'] * H; rr = 34
+                d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], outline=(255, 225, 77, 255), width=5)
+                lab = textbild(k['markieren'], 40, FONT, (255, 225, 77)); fr.alpha_composite(lab, (int(cx - lab.width / 2), int(cy + rr + 4)))
         fr.alpha_composite(marke, (26, H - 330))
         fr.alpha_composite(fuss, (26, H - 330 + marke.height - 6))
         ff.stdin.write(np.asarray(fr.convert('RGB')).tobytes())

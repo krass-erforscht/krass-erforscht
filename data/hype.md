@@ -1,61 +1,61 @@
-# Hype-Check 2026-12-14 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
+# Hype-Check 2026-12-15 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
 
-182 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
+188 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
 
 ## Was die Top 25 anders machen als der Rest
 
 | Titel-Muster | Top 25 | Rest |
 |---|---|---|
-| Frage | 16 % | 32 % |
-| Warum | 8 % | 10 % |
-| Liste | 8 % | 9 % |
-| Was-wäre-wenn | 0 % | 2 % |
+| Frage | 12 % | 37 % |
+| Warum | 16 % | 9 % |
+| Liste | 0 % | 9 % |
+| Was-wäre-wenn | 4 % | 2 % |
 | Superlativ | 4 % | 1 % |
-| Neugier-Wort | 16 % | 9 % |
-| Zahl | 8 % | 28 % |
-| Emoji | 48 % | 50 % |
-| GROSS | 16 % | 8 % |
+| Neugier-Wort | 12 % | 11 % |
+| Zahl | 4 % | 26 % |
+| Emoji | 64 % | 51 % |
+| GROSS | 20 % | 12 % |
 
-Länge (Median): Top 25 47 s, Rest 56 s.
+Länge (Median): Top 25 25 s, Rest 54 s.
 
 | Länge | Shorts | Median Aufrufe/Stunde |
 |---|---|---|
-| 0–20 s | 23 | 648 |
-| 21–35 s | 19 | 103 |
-| 36–60 s | 61 | 44 |
-| 61–180 s | 79 | 82 |
+| 0–20 s | 28 | 481 |
+| 21–35 s | 30 | 81 |
+| 36–60 s | 59 | 48 |
+| 61–180 s | 71 | 44 |
 
-Häufige Wörter in Top-Titeln: tiere (7), wusstest (3), einer (2), warum (2), solltest (2), hund (2), sternzeichen (2), riesen (2), reaktion (2)
+Häufige Wörter in Top-Titeln: tiere (4), warum (4), sternzeichen (3), wusstest (2), trifft (2), einer (2), reaktion (2)
 
 ## Top 25
 
 | # | Aufrufe/h | Aufrufe | Alter | Länge | Likes % | Titel | Kanal |
 |---|---|---|---|---|---|---|---|
-| 1 | 9651 | 654134 | 68 h | 56 s | 2 | Krasse Tierbesitzer Momente vs der Letzte | Shordinator |
-| 2 | 5533 | 95685 | 17 h | 25 s | 2.6 | WEIHNACHTS FAKTEN 🤭 #cleangirl #aesthetic #explore #shorts #beauty #makeup #skincare | chaaunhi  |
-| 3 | 5164 | 106676 | 21 h | 40 s | 0.9 | 😱 Plötzlich tauchten gefährliche Tiere bei einer Kindershow auf! | Datenblatt |
-| 4 | 5115 | 203462 | 40 h | 66 s | 2.9 | Das wusstest du in Minecraft SAFE noch nicht! #minecraft #minecrafttipsandtricks #minecraftdeutsch | Clickbaiter |
-| 5 | 4647 | 293626 | 63 h | 55 s | 0.9 | Wilde Tiere: Warum du dich langsam entfernen solltest | Wilde Welt |
-| 6 | 3414 | 206697 | 61 h | 136 s | 2.7 | Lass deinen Hund an Silvester niemals allein #hunde #hund | SoneMaschine |
-| 7 | 2776 | 98071 | 35 h | 19 s | 0.5 | Sein erstes Mal in einem Luxusrestaurant! 😂 | Shooni Gamerzzz |
-| 8 | 2633 | 111244 | 42 h | 10 s | 0.4 | Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie  #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
-| 9 | 2452 | 40865 | 17 h | 10 s | 0.8 | Dackel vs. Riesen-Haufen: Die Reaktion ist unbezahlbar 😂 #shorts #lustig #tiere | SchnellGelacht |
-| 10 | 2357 | 98482 | 42 h | 44 s | 0.4 | Seine Reaktion, nachdem Karen ihn dafür konfrontierte! 😳
+| 1 | 12513 | 478929 | 38 h | 19 s | 2 | Nur kurz die Spitze berühren und schon steigt das Wasser! #natur #kurios #shorts | Lo Que No Te Tradujeron |
+| 2 | 6003 | 301927 | 50 h | 19 s | 0.5 | Habilidades de sobrevivência:INTELIGENTE e ÚTIL na floresta#Bushcraft #Camping #Outdoor#Surviva | Mr Bom |
+| 3 | 3924 | 52099 | 13 h | 23 s | 1.6 | wie TIERE die Welt sehen 😱🌏 | AviveHD |
+| 4 | 3745 | 238816 | 64 h | 66 s | 2.8 | Das wusstest du in Minecraft SAFE noch nicht! #minecraft #minecrafttipsandtricks #minecraftdeutsch | Clickbaiter |
+| 5 | 3691 | 152409 | 41 h | 25 s | 2.2 | WEIHNACHTS FAKTEN 🤭 #cleangirl #aesthetic #explore #shorts #beauty #makeup #skincare | chaaunhi  |
+| 6 | 3521 | 133209 | 38 h | 24 s | 0.8 | Polizeihund trifft auf echte Zombies! | Shooni Gamerzzz |
+| 7 | 3197 | 128634 | 40 h | 47 s | 2.9 | 🐕 Nach der Explosion in Baric/Serbien | PULS 24 |
+| 8 | 2823 | 126054 | 45 h | 40 s | 0.8 | 😱 Plötzlich tauchten gefährliche Tiere bei einer Kindershow auf! | Datenblatt |
+| 9 | 2444 | 99941 | 41 h | 76 s | 0 | -60 °C! 5 krasse Fakten über das kälteste Dorf ❄️ #shorts #Oimjakon #KältestesDorf #Sibirien #Wissen | Entsperrer Zeitnehmer |
+| 10 | 2220 | 28963 | 13 h | 8 s | 0 | Neu! Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
+| 11 | 2082 | 84642 | 41 h | 10 s | 0.8 | Dackel vs. Riesen-Haufen: Die Reaktion ist unbezahlbar 😂 #shorts #lustig #tiere | SchnellGelacht |
+| 12 | 1840 | 121008 | 66 h | 44 s | 0.4 | Seine Reaktion, nachdem Karen ihn dafür konfrontierte! 😳
 #lustig #tiere #hunde | Tierisch Gut! |
-| 11 | 2147 | 84779 | 40 h | 22 s | 2.3 | Reden wir nicht weiter drüber💀 #assistenzhund #hund #tiere | Assistenzhund Jules |
-| 12 | 1952 | 121399 | 62 h | 125 s | 1.5 | Dieser Riesen-Hund bricht jeden Preisrekord der Welt #tiere | EchtWild |
-| 13 | 1840 | 126193 | 69 h | 133 s | 4.2 | Herrlich, Rausch AfD glänzt bei Illner mit Fakten! | Satirisch, politisch, faktisch |
-| 14 | 1836 | 80054 | 44 h | 62 s | 1.1 | WARUM GREIFEN DIE TIERE AUF EINER SAFARI EIGENTLICH NICHT AN? | Jan |
-| 15 | 1762 | 22943 | 13 h | 37 s | 4.9 | Witze! #bordercollie #dogshort #dogs #dog #hundeliebe #hunde #tiere #hundeleben #handicap #tier | The Amazing Hazel |
-| 16 | 1741 | 15717 | 9 h | 94 s | 5.6 | wusstest du dass das saarland mal ein eigenes land war?  #geographie #adventskalender #saarland | Lonell |
-| 17 | 1342 | 89607 | 67 h | 85 s | 2.6 | DDR Gerichte, deren Namen heute völlig absurd klingen 🤯 #history #fakten #fyp | Historische Zeit |
-| 18 | 1314 | 23819 | 18 h | 124 s | 1.9 | Wer hat die Tiere mit dem meisten Gewicht ? | noah |
-| 19 | 1289 | 46575 | 36 h | 67 s | 1.2 | Nachts leuchten hier alle Fußspuren: blau für Menschen, grün für Tiere, weiß für die Toten. | In dieser Stadt |
-| 20 | 1192 | 73667 | 62 h | 47 s | 0.8 | 5 seltsame Fakten über Albert Einstein, die du noch nicht kennst! 🧠 | Herr V |
-| 21 | 1180 | 25967 | 22 h | 8 s | 0.2 | 10 ÜBERRASCHENDE LEBENSMITTEL-FAKTEN, DIE DU KENNEN SOLLTEST! 🥑 | Fit Fakten |
-| 22 | 1148 | 74499 | 65 h | 11 s | 1.6 | Unser Tiere machen den Alltag schön ❤️ | Blaues Atelier  |
-| 23 | 1105 | 24824 | 23 h | 14 s | 1.4 | Wusstest du das?? | Pina Peach |
-| 24 | 1088 | 15008 | 14 h | 17 s | 0 | Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
-| 25 | 1052 | 72342 | 69 h | 50 s | 1.1 | Grünbrücke: Autobahnbrücken nur für Tiere | Auf dem Papier |
+| 13 | 1763 | 116805 | 66 h | 10 s | 0.4 | Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie  #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
+| 14 | 1747 | 110917 | 64 h | 22 s | 2.2 | Reden wir nicht weiter drüber💀 #assistenzhund #hund #tiere | Assistenzhund Jules |
+| 15 | 1665 | 98781 | 59 h | 19 s | 0.5 | Sein erstes Mal in einem Luxusrestaurant! 😂 | Shooni Gamerzzz |
+| 16 | 1605 | 60452 | 38 h | 103 s | 2.1 | Befestigung GPS Tracker😊 #shorts #papageien #parrot #vogel #birds #tiere #macaw #freeflight #papagei | Ankes Papageienwelt |
+| 17 | 1546 | 51037 | 33 h | 94 s | 3.7 | wusstest du dass das saarland mal ein eigenes land war?  #geographie #adventskalender #saarland | Lonell |
+| 18 | 1291 | 18197 | 14 h | 38 s | 0.5 | Warum diese Arbeiter ihr Boot mit Glas überziehen! 😱 | F@ktenFunke |
+| 19 | 1234 | 45671 | 37 h | 37 s | 4 | Witze! #bordercollie #dogshort #dogs #dog #hundeliebe #hunde #tiere #hundeleben #handicap #tier | The Amazing Hazel |
+| 20 | 1197 | 80926 | 68 h | 62 s | 1.1 | WARUM GREIFEN DIE TIERE AUF EINER SAFARI EIGENTLICH NICHT AN? | Jan |
+| 21 | 1193 | 32676 | 27 h | 20 s | 0.3 | Was passiert, wenn geschmolzenes Aluminium auf Eis trifft? 😱🧊 #Wissenschaft #Experimente #Shorts | Weltgeheimnisse |
+| 22 | 1167 | 19874 | 17 h | 25 s | 0.9 | Warum Japaner Menschen einen Roboter-Schwanz bauen! 🤯🦾 #shorts | Doch die Wahrheit |
+| 23 | 1128 | 42336 | 38 h | 17 s | 0 | Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
+| 24 | 1113 | 22006 | 20 h | 30 s | 2.6 | Tiere Memes | MemeGalaxy |
+| 25 | 1099 | 61864 | 56 h | 50 s | 0.9 | Warum Astronauten nicht ohne Ventilator schlafen können | Denk Nochmal |
 
 **So nutzen:** Hook-Muster, Länge, Thema und Bildaufbau übernehmen, nie Inhalte, Texte oder Bilder kopieren. Fakten immer aus eigener seriöser Quelle.

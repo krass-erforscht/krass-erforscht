@@ -1,0 +1,354 @@
+{
+  "titel": "Warum wir Selbstgebautes so lieben 🤯",
+  "post": "2026-12-15-ikea",
+  "thema": "hell",
+  "hook": "Gleiche Kiste –\nwarum ist meine mehr wert?",
+  "quelle": "Norton, Mochon & Ariely (2012): The IKEA effect – When labor leads to love, Journal of Consumer Psychology 22(3)",
+  "musik": "music/files/incompetech-Kevin_MacLeod-Colorless_Aura.mp3",
+  "musikNachweis": "Musik: „Colorless Aura“ von Kevin MacLeod (incompetech), CC BY 4.0",
+  "musikLautstaerke": 0.08,
+  "szenen": [
+    {
+      "ab": 0,
+      "els": [
+        {
+          "typ": "kiste",
+          "x": 540,
+          "y": 1250,
+          "s": 1.4
+        },
+        {
+          "typ": "frage",
+          "x": 540,
+          "y": 600,
+          "rein": 0.45
+        }
+      ]
+    },
+    {
+      "ab": 1,
+      "els": [
+        {
+          "typ": "figur",
+          "name": "forscherin",
+          "x": 270,
+          "y": 1400,
+          "h": 680,
+          "spricht": true
+        },
+        {
+          "typ": "kiste",
+          "x": 680,
+          "y": 1300,
+          "s": 1.0,
+          "teile": true
+        },
+        {
+          "typ": "figur",
+          "name": "person",
+          "x": 920,
+          "y": 1400,
+          "h": 480,
+          "gesicht": "froh",
+          "rein": 0.5
+        }
+      ]
+    },
+    {
+      "ab": 2,
+      "els": [
+        {
+          "typ": "figur",
+          "name": "mann",
+          "x": 300,
+          "y": 1400,
+          "h": 600,
+          "gesicht": "neutral"
+        },
+        {
+          "typ": "kiste",
+          "x": 760,
+          "y": 1300,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "ab": 3,
+      "els": [
+        {
+          "typ": "kiste",
+          "x": 300,
+          "y": 1150,
+          "s": 0.9
+        },
+        {
+          "typ": "kiste",
+          "x": 790,
+          "y": 1150,
+          "s": 0.9
+        },
+        {
+          "typ": "text",
+          "x": 540,
+          "y": 560,
+          "t": "Wie viel bietest du?",
+          "gr": 72
+        }
+      ]
+    },
+    {
+      "ab": 4,
+      "els": [
+        {
+          "typ": "kiste",
+          "x": 300,
+          "y": 1150,
+          "s": 0.9,
+          "preis": "78 Cent",
+          "farbe": [
+            90,
+            200,
+            120
+          ]
+        },
+        {
+          "typ": "text",
+          "x": 300,
+          "y": 1300,
+          "t": "selbst gebaut",
+          "gr": 44
+        },
+        {
+          "typ": "kiste",
+          "x": 790,
+          "y": 1150,
+          "s": 0.9,
+          "preis": "48 Cent",
+          "farbe": [
+            230,
+            80,
+            80
+          ],
+          "rein": 0.5
+        },
+        {
+          "typ": "text",
+          "x": 790,
+          "y": 1300,
+          "t": "fertig gekauft",
+          "gr": 44,
+          "rein": 0.5
+        }
+      ]
+    },
+    {
+      "ab": 5,
+      "els": [
+        {
+          "typ": "figur",
+          "name": "zeigend",
+          "x": 540,
+          "y": 1400,
+          "h": 700,
+          "gesicht": "staunen"
+        },
+        {
+          "typ": "text",
+          "x": 540,
+          "y": 560,
+          "t": "Noch verrückter…",
+          "gr": 80,
+          "farbe": [
+            240,
+            140,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "ab": 6,
+      "els": [
+        {
+          "typ": "origami",
+          "x": 330,
+          "y": 1000,
+          "s": 1.0,
+          "schief": true,
+          "farbe": [
+            235,
+            120,
+            150
+          ]
+        },
+        {
+          "typ": "origami",
+          "x": 760,
+          "y": 1050,
+          "s": 0.85,
+          "schief": true,
+          "farbe": [
+            110,
+            170,
+            235
+          ],
+          "rein": 0.4
+        },
+        {
+          "typ": "figur",
+          "name": "person",
+          "x": 540,
+          "y": 1420,
+          "h": 420,
+          "gesicht": "froh"
+        }
+      ]
+    },
+    {
+      "ab": 7,
+      "els": [
+        {
+          "typ": "origami",
+          "x": 540,
+          "y": 1000,
+          "s": 1.3,
+          "schief": true,
+          "preis": "5 Cent",
+          "pfarbe": [
+            230,
+            80,
+            80
+          ]
+        },
+        {
+          "typ": "text",
+          "x": 540,
+          "y": 1300,
+          "t": "Bieten Fremde",
+          "gr": 50
+        }
+      ]
+    },
+    {
+      "ab": 8,
+      "els": [
+        {
+          "typ": "origami",
+          "x": 300,
+          "y": 1050,
+          "s": 0.85,
+          "schief": true,
+          "preis": "23 Cent",
+          "pfarbe": [
+            90,
+            200,
+            120
+          ]
+        },
+        {
+          "typ": "text",
+          "x": 300,
+          "y": 1300,
+          "t": "eigenes",
+          "gr": 46
+        },
+        {
+          "typ": "origami",
+          "x": 790,
+          "y": 1050,
+          "s": 0.85,
+          "farbe": [
+            240,
+            200,
+            90
+          ],
+          "preis": "27 Cent",
+          "pfarbe": [
+            90,
+            170,
+            235
+          ],
+          "rein": 0.45
+        },
+        {
+          "typ": "text",
+          "x": 790,
+          "y": 1300,
+          "t": "vom Profi",
+          "gr": 46,
+          "rein": 0.45
+        }
+      ]
+    },
+    {
+      "ab": 9,
+      "els": [
+        {
+          "typ": "text",
+          "x": 540,
+          "y": 640,
+          "t": "IKEA-Effekt",
+          "gr": 110,
+          "farbe": [
+            240,
+            140,
+            60
+          ]
+        },
+        {
+          "typ": "kiste",
+          "x": 540,
+          "y": 1300,
+          "s": 1.1,
+          "rein": 0.3
+        }
+      ]
+    },
+    {
+      "ab": 10,
+      "els": [
+        {
+          "typ": "kiste",
+          "x": 540,
+          "y": 1250,
+          "s": 1.0,
+          "teile": true
+        },
+        {
+          "typ": "kreuz",
+          "x": 540,
+          "y": 800,
+          "rein": 0.5
+        },
+        {
+          "typ": "figur",
+          "name": "sitzend",
+          "x": 860,
+          "y": 1420,
+          "h": 440,
+          "gesicht": "traurig"
+        }
+      ]
+    },
+    {
+      "ab": 11,
+      "els": [
+        {
+          "typ": "figur",
+          "name": "person",
+          "x": 540,
+          "y": 1420,
+          "h": 640,
+          "gesicht": "froh"
+        },
+        {
+          "typ": "frage",
+          "x": 540,
+          "y": 600,
+          "rein": 0.3
+        }
+      ]
+    }
+  ]
+}

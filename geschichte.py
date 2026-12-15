@@ -6,7 +6,7 @@
 #
 # szenen.json: { "musik": "<datei>", "musikNachweis": "...", "szenen": [ { "ab": <Satznummer>, "els": [ {typ, ...}, ... ] }, ... ] }
 # Jede Szene beginnt mit dem Satz „ab“ und läuft bis zur nächsten Szene. Elemente:
-#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes), kuehlschrank, becher, thermometer (Mpemba), ratte, labyrinth (Rosenthal), hund, spielzeug (Chaser)
+#   tisch, kind, erwachsene, marshmallow, tuer, zaehler, uhr, text, balken, gruppe, kreuz, haken, stifte, sticker, frage, linien (Asch-Test), schimpanse, touchscreen, pferd, karte, trichter (Pech-Tropfen), hammer, kamera, dunkel, sonne, stab, brunnen, erde (Eratosthenes), kuehlschrank, becher, thermometer (Mpemba), ratte, labyrinth (Rosenthal), hund, spielzeug (Chaser), kiste, origami (IKEA-Effekt)
 #   gemeinsame Felder: x, y (Mitte, 1080×1920), s (Größe), rein (0–1: wann es in der Szene erscheint), nach [x, y] (Bewegung)
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -620,6 +620,30 @@ def touchscreen(dr, x, y, s, e, p):
 # Open-Peeps-Figur (assets/figuren/<name>-<gesicht>.png, CC0): Füße bei (x, y), Höhe h; spricht=true → Mund bewegt sich,
 # solange die Stimme spricht; blinzelt alle paar Sekunden. gesicht: neutral | froh | traurig | staunen; spiegeln=true
 FIG = {}
+def kiste(dr, x, y, s, e, p):
+    """Schlichte schwarze Aufbewahrungskiste (Unterkante bei y); "teile": true = noch flach in Einzelteilen."""
+    if e.get('teile'):
+        for i, (dx, dy, w, h) in enumerate([(-170, -40, 200, 26), (40, -40, 200, 26), (-170, -90, 200, 26), (40, -90, 200, 26), (-80, -140, 260, 26)]):
+            dr.rectangle((x + dx * s, y + dy * s, x + (dx + w) * s, y + (dy + h) * s), fill=(45, 45, 52), outline=(20, 20, 24), width=int(3 * s))
+        for dx in (-140, -60, 30, 110): dr.ellipse((x + dx * s, y - 18 * s, x + (dx + 14) * s, y - 4 * s), fill=(190, 190, 200))
+        return
+    w, h = 300 * s, 210 * s
+    dr.polygon([(x - w / 2, y - h), (x - w / 2 + 60 * s, y - h - 50 * s), (x + w / 2 + 60 * s, y - h - 50 * s), (x + w / 2, y - h)], fill=(70, 70, 80), outline=(20, 20, 24))
+    dr.polygon([(x + w / 2, y - h), (x + w / 2 + 60 * s, y - h - 50 * s), (x + w / 2 + 60 * s, y - 50 * s), (x + w / 2, y)], fill=(35, 35, 42), outline=(20, 20, 24))
+    dr.rectangle((x - w / 2, y - h, x + w / 2, y), fill=(50, 50, 58), outline=(20, 20, 24), width=int(4 * s))
+    dr.rounded_rectangle((x - 40 * s, y - h / 2 - 12 * s, x + 40 * s, y - h / 2 + 12 * s), 10 * s, fill=(25, 25, 30))
+    if e.get('preis'): dr.text((x, y - h - 110 * s), e['preis'], font=font(70 * s), fill=tuple(e.get('farbe', (240, 140, 60))), anchor='mm')
+
+def origami(dr, x, y, s, e, p):
+    """Gefalteter Papiervogel (Kranich, Mitte bei x/y); "schief": true = krumpelige Anfänger-Version."""
+    c = tuple(e.get('farbe', (235, 120, 150))); d = tuple(max(0, v - 50) for v in c)
+    j = (lambda v: v + (18 if e.get('schief') else 0) * s)
+    dr.polygon([(x - 160 * s, y - 20 * s), (x, y - j(140)), (x + 20 * s, y + 10 * s)], fill=c, outline=d)
+    dr.polygon([(x + 20 * s, y + 10 * s), (x + 150 * s, y - j(120)), (x + 40 * s, y + 40 * s)], fill=d, outline=d)
+    dr.polygon([(x - 160 * s, y - 20 * s), (x - 210 * s, y - j(110)), (x - 130 * s, y - 10 * s)], fill=c, outline=d)
+    dr.polygon([(x - 40 * s, y + 20 * s), (x + 40 * s, y + 40 * s), (x, y + 70 * s)], fill=d)
+    if e.get('preis'): dr.text((x, y - 210 * s), e['preis'], font=font(66 * s), fill=tuple(e.get('pfarbe', (240, 140, 60))), anchor='mm')
+
 def fig_img(name, mood, h, flip):
     key = (name, mood, int(h), flip)
     if key not in FIG:
@@ -636,7 +660,7 @@ def figur(dr, x, y, s, e, p):
     im = fig_img(e['name'], mood, e.get('h', 700) * s, e.get('spiegeln', False))
     CANVAS.paste(im, (int(x - im.width / 2), int(y - im.height)), im)
 
-DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde kuehlschrank becher thermometer ratte labyrinth hund spielzeug'.split()}
+DRAW = {k: v for k, v in globals().items() if k in 'kind erwachsene tisch marshmallow tuer zaehler uhr text balken gruppe kreuz haken stifte sticker frage figur glaeser bildschirm kasse ball gorilla handy linien schimpanse touchscreen pferd karte trichter hammer kamera dunkel sonne stab brunnen erde kuehlschrank becher thermometer ratte labyrinth hund spielzeug kiste origami'.split()}
 
 # ---------- Untertitel: 2–3 Wörter, mittig, Wort für Wort zeitlich verteilt ----------
 chunks = []
