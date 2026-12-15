@@ -130,8 +130,11 @@ def main():
         if len(txt.split()) >= 3: probleme.append(f'Fehlt in der Aufnahme: „{txt}“')
     if ratio < 0.8: probleme.append(f'Aufnahme passt schlecht zum Text (Übereinstimmung {ratio:.0%})')
 
-    # 1. Knackser
-    for t in clicks(a, sr): probleme.append(f'Knackser/Klick bei {t:.2f} s')
+    # 1. Knackser (--ok 33.04,…: von Hand geprüfte Fehlalarme, z. B. ein hartes „b“ – steht mit Begründung in der Post-Datei)
+    ok = [float(x) for x in sys.argv[sys.argv.index('--ok') + 1].split(',')] if '--ok' in sys.argv else []
+    for t in clicks(a, sr):
+        if any(abs(t - o) < 0.1 for o in ok): print(f'  (Klick bei {t:.2f} s ist als geprüfter Fehlalarm eingetragen)'); continue
+        probleme.append(f'Knackser/Klick bei {t:.2f} s')
 
     # 4. Ende
     if words:

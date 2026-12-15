@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-15-ikea",
+ "category": "Psychologie",
+ "topic": "kurios",
+ "tone": "staunen",
+ "format": "video",
+ "art": "geschichte",
+ "test": "psychologie",
+ "source": {
+  "name": "Norton, Mochon & Ariely: „The IKEA effect: When labor leads to love“, Journal of Consumer Psychology 22 (2012); Harvard Business School Working Paper 11-091",
+  "url": "https://www.hbs.edu/ris/Publication%20Files/11-091.pdf"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Psychologie",
+   "title": "Warum wir Selbstgebautes so lieben 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Warum lieben wir Dinge, die wir selbst gebaut haben, so sehr? 🤯 In einem Experiment bauten Studierende eine schlichte IKEA-Kiste zusammen und boten dann im Schnitt 78 Cent dafür – wer dieselbe Kiste fertig bekam, nur 48 Cent. Bei selbst gefalteten Origami-Kranichen und -Fröschen boten die Bastler 23 Cent, fast so viel wie Fremde für Origami von Profis (27 Cent) – während Fremde für die Bastelei nur 5 Cent geben wollten. Die Forschenden nannten das den IKEA-Effekt. Er wirkt nur, wenn man fertig wird: Wer die Kiste nicht zu Ende baute, bot deutlich weniger.\n\nWelches selbst gebaute Ding würdest du nie hergeben? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Norton, Mochon & Ariely, „The IKEA effect: When labor leads to love“, Journal of Consumer Psychology (2012) · Text, Stimme und Animation mit KI erstellt · Figuren: Open Peeps (Pablo Stanley, CC0)\n#psychologie #ikeaeffekt #wissenschaft #fakten #studie",
+ "stimmcheckOk": [
+  {
+   "zeit": 33.04,
+   "grund": "Wortanfang „boten“ (hartes B nach „selbst“), per Whisper-Wortzeiten geprüft: Sprache, kein Störgeräusch; tritt auch in der reinen Stimmspur auf (Sprung 0,31)"
+  }
+ ]
+}

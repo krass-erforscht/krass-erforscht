@@ -741,7 +741,9 @@ def sfx(name):
     return a.reshape(-1, w.getnchannels()).mean(1)
 SR = 48000; track = np.zeros(int((total + 2) * SR), np.float32); last_pop = -1
 def put(name, t, vol):
-    a = sfx(name) * vol; i = int(t * SR); track[i:i + len(a)] += a[:max(0, len(track) - i)]
+    a = sfx(name) * vol
+    f = min(len(a), int(SR * 0.006)); a[:f] *= np.linspace(0, 1, f)   # 6 ms weicher Einstieg: harte Effekt-Anfänge klangen wie Knackser (15.12.)
+    i = int(t * SR); track[i:i + len(a)] += a[:max(0, len(track) - i)]
 for k, sc in enumerate(scenes):
     if k: put('wusch', sc['t0'], 0.35)
     for e in sc['els']:
@@ -756,6 +758,9 @@ with wave.open(os.path.join(d, 'sfx.wav'), 'w') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(track, -1, 1) * 32767).astype(np.int16).tobytes())
 mus = spec['musik']
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(d, 'stimme.wav'), '-af', f'atempo={SPEED}' + (',' + KLAR if spec.get('stimmeKlar', True) else ''), os.path.join(d, 'stimme-schnell.wav')], check=True)
+# Knackser nach dem Zeitstrecken entfernen (seit 15.12., wie in video-reel.js/weltall3d.py)
+try: subprocess.run(['/tmp/cb/bin/python', os.path.join(ROOT, 'stimmcheck.py'), '--reparieren', os.path.join(d, 'stimme-schnell.wav')], check=True)
+except Exception as e: print('Knackser-Reparatur übersprungen:', e)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-i', os.path.join(d, 'stimme-schnell.wav'), '-stream_loop', '-1', '-i', mus, '-i', os.path.join(d, 'sfx.wav'), '-filter_complex',
                 f'[1:a]adelay={int(LEAD*1000)}|{int(LEAD*1000)},aresample=48000,pan=stereo|c0=c0|c1=c0,apad=pad_dur=3[v];'
                 f'[2:a]aresample=48000,volume={spec.get("musikLautstaerke", 0.08)},afade=t=in:d=1.5,afade=t=out:st={total-2:.2f}:d=2[m];'

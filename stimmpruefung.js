@@ -20,7 +20,8 @@ function pruefeStimme(post, file, { kurz = 0 } = {}) {
   const q = textQuelle(post);
   if (!q) { console.log(`Hörprüfung: kein Sprechertext für ${post.id} gefunden – übersprungen`); return; }
   if (!fs.existsSync(PY)) throw new Error(`Hörprüfung nicht möglich: ${PY} fehlt (Stimm-Umgebung einrichten) – nicht posten`);
-  const args = [path.join(__dirname, 'stimmcheck.py'), file, q.src, ...(kurz ? ['--kurz', String(kurz)] : [])];
+  const ok = (post.stimmcheckOk || []).map(o => o.zeit).filter(z => typeof z === 'number');   // von Hand geprüfte Fehlalarme mit Begründung
+  const args = [path.join(__dirname, 'stimmcheck.py'), file, q.src, ...(kurz ? ['--kurz', String(kurz)] : []), ...(ok.length ? ['--ok', ok.join(',')] : [])];
   const r = spawnSync(PY, args, { encoding: 'utf8' });
   const out = (r.stdout || '').trim();
   console.log(out);
