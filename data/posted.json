@@ -1422,5 +1422,14 @@
     "sourceUrl": "https://science.nasa.gov/sun/facts/",
     "mediaId": "18611483107066789",
     "format": "video"
+  },
+  {
+    "id": "2026-12-15-hundesicht",
+    "postedAt": "2026-12-15T17:22:10.726Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://doi.org/10.1098/rsos.170869",
+    "mediaId": "18084347123734093",
+    "format": "video"
   }
 ]
