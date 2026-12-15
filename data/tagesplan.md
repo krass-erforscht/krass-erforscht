@@ -16,7 +16,7 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 4. **Tagesplan festlegen** (3 Posts): 2 Fakten-Videos + 1 Geschichte (Geschichte 3–4×/Woche, sonst 3 Fakten-Videos).
    **Serie „Krasse Rekorde“:** jeden Tag mindestens ein Teil (nächste Nummer: **Teil 10**, auf YouTube versprochen für 16.12. (Teil 9 = Sonne, YouTube 15.12.) – nach jedem Teil hier hochzählen).
    Mindestens **ein Post greift ein Hype-Muster auf** (z. B. Mitmach-Test, Entscheidungsfrage, Saison-Thema). Pro Post genau ein Test (`"test"`).
-5. **Produzieren** nach CLAUDE.md (Quelle ganz lesen → Video suchen → Stimme → Rendern → **Stimme abhören + `stimmcheck.py` (Pflicht, Knackser/fremde Töne/Ende)** → Standbilder prüfen).
+5. **Produzieren** nach CLAUDE.md (Quelle ganz lesen → Video suchen → Stimme → Rendern → **Stimme abhören + `stimmcheck.py` (Pflicht, Knackser/fremde Töne/Ende, seit 15.12. auch Übersteuerung/Verzerrung/Rauschen – ohne „in Ordnung“ kein Post)** → Standbilder prüfen).
    Fakten-Videos: 7–8 Sätze, `"kurz": 4` (IG 12–18 s, YouTube voll). Erstes Bild = stärkstes Bewegtbild.
    Fertige Posts in `data/warteschlange.md` eintragen, committen, pushen.
 6. **Posten**, falls das Morgenfenster dran ist (`node slot.js morgens`).

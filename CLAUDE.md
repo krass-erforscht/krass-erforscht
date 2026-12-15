@@ -179,6 +179,12 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
    (Wörter mit Umlaut müssen exakt erkannt werden, z. B. nicht „laiser“ statt „leiser“) und das Ende des fertigen Reels mit Whisper abhören:
    der Schlusssatz muss vollständig sein, danach mindestens eine halbe Sekunde Ruhe. Bei WARNUNG den Satz umformulieren
    (schwieriges Wort ersetzen) und neu bauen (`out/<id>/voice.wav` löschen).
+   **OBERSTE QUALITÄTSREGEL (Nutzer, 15.12.: „erst wenn das geprüft ist, darf das Video verwendet werden – super wichtig“):** Kein Video wird gepostet oder hochgeladen,
+   bevor die Hörprüfung für **genau die Datei, die hochgeladen wird,** ohne PROBLEM durchgelaufen ist. Seit 15.12. prüft sie zusätzlich **Übersteuerung** (Samples am Anschlag),
+   **Verzerrung und Rauschen** (Qualitätsmodell DNSMOS je 3 s: Sprachqualität ≥ 2,9, Hintergrund ≥ 2,2) und **vernuschelte Stellen** (zwei kaum verstandene Wörter hintereinander).
+   Bei PROBLEM: Ursache beheben (Satz neu aufnehmen, Knackser reparieren, Lautstärke/Limiter) und neu prüfen – nie posten, nie „STIMMCHECK=aus“.
+   Ausnahmen (`stimmcheckOk` in der Post-Datei) nur für einzelne Klick-Fehlalarme, die nachweislich ein Sprachlaut sind, mit Begründung – nie für Verzerrung, Rauschen oder Übersteuerung.
+   Werkzeug einrichten (nach Neustart): `/tmp/cb/bin/pip install "torchmetrics[audio]" librosa requests` – fehlt es, meldet die Prüfung PROBLEM.
    **Pflicht-Hörprüfung (Nutzer, 11.12.: „immer prüfen, ob die Stimme ohne Probleme läuft“):** `/tmp/cb/bin/python stimmcheck.py out/<id>/video-reel.mp4 posts/<datei>.json --kurz 4`
    und dasselbe für `video-short.mp4` (ohne `--kurz`); bei Geschichten mit `geschichten/<name>/text.txt`. Prüft Knackser, fremde Töne/Wörter, fehlende Wörter und das Ende.
    `publish.js --video` und `youtube.js` rufen die Prüfung automatisch auf und posten bei einem Problem **nicht**.

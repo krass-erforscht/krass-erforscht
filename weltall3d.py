@@ -257,10 +257,10 @@ def main():
     fil = '[0:a]pan=stereo|c0=c0|c1=c0[voc]'
     if musik:
         cmd += ['-i', musik]
-        fil += f';[1:a]atrim=0:{dauer:.2f},volume=0.07,afade=t=in:d=0.6,afade=t=out:st={dauer-1.2:.2f}:d=1.2,aformat=sample_rates=44100:channel_layouts=stereo[mus];[voc][mus]amix=inputs=2:duration=first:normalize=0[a]'
+        fil += f';[1:a]atrim=0:{dauer:.2f},volume=0.07,afade=t=in:d=0.6,afade=t=out:st={dauer-1.2:.2f}:d=1.2,aformat=sample_rates=44100:channel_layouts=stereo[mus];[voc][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=0.89:level=false[a]'  # seit 15.12.: ohne Lautheits-Ausgleich übersteuerte die Mischung (Verzerrung)
     else:
-        fil += ';[voc]anull[a]'
-    subprocess.run(cmd + ['-filter_complex', fil, '-map', '[a]', '-t', f'{dauer:.2f}', ton], check=True)
+        fil += ';[voc]loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=0.89:level=false[a]'
+    subprocess.run(cmd + ['-filter_complex', fil, '-map', '[a]', '-ar', '44100', '-t', f'{dauer:.2f}', ton], check=True)
     subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-i', roh, '-i', ton, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                     '-c:a', 'aac', '-b:a', '160k', '-t', f'{dauer:.2f}', f'{od}/video-reel.mp4'], check=True)
     os.remove(ton); os.remove(vt)

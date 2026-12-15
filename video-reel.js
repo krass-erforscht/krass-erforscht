@@ -101,7 +101,7 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
     // Stimme vorne, Musik leise darunter
     f.push(`[${musicIdx}:a]atrim=0:${dur},volume=0.07,afade=t=in:d=0.6,afade=t=out:st=${(dur - 1.2).toFixed(2)}:d=1.2,aformat=sample_rates=44100:channel_layouts=stereo[mus]`);
     f.push(`[${musicIdx + 1}:a]atempo=${voice.speed},adelay=${Math.round(voice.lead * 1000)}|${Math.round(voice.lead * 1000)},aresample=44100,pan=stereo|c0=c0|c1=c0,apad=pad_dur=${dur}[voc]`);
-    f.push(`[voc][mus]amix=inputs=2:duration=longest:normalize=0,atrim=0:${dur},loudnorm=I=-15:TP=-1.5:LRA=11,aformat=sample_rates=44100:channel_layouts=stereo[aout]`);
+    f.push(`[voc][mus]amix=inputs=2:duration=longest:normalize=0,atrim=0:${dur},loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=0.89:level=false,aformat=sample_rates=44100:channel_layouts=stereo[aout]`);
   } else {
     f.push(`[${musicIdx}:a]atrim=0:${dur},afade=t=in:d=0.6,afade=t=out:st=${(dur - 1.2).toFixed(2)}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aformat=sample_rates=44100:channel_layouts=stereo[aout]`);
   }
