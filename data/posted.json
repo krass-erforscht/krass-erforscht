@@ -1431,5 +1431,14 @@
     "sourceUrl": "https://doi.org/10.1098/rsos.170869",
     "mediaId": "18084347123734093",
     "format": "video"
+  },
+  {
+    "id": "2026-12-15-ikea",
+    "postedAt": "2026-12-15T19:54:05.046Z",
+    "topic": "kurios",
+    "tone": "staunen",
+    "sourceUrl": "https://www.hbs.edu/ris/Publication%20Files/11-091.pdf",
+    "mediaId": "18110751437346127",
+    "format": "video"
   }
 ]
