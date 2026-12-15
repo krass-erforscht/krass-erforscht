@@ -1413,5 +1413,14 @@
       "ig_reels_video_view_total_time": 1861019
     },
     "statsAt": "2026-12-15T06:46:18.084Z"
+  },
+  {
+    "id": "2026-12-15-sonnenrekord",
+    "postedAt": "2026-12-15T11:20:41.731Z",
+    "topic": "weltraum",
+    "tone": "staunen",
+    "sourceUrl": "https://science.nasa.gov/sun/facts/",
+    "mediaId": "18611483107066789",
+    "format": "video"
   }
 ]
