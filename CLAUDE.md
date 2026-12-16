@@ -36,6 +36,8 @@ deutschen Wissens-Shorts (siehe `data/strategie.md`, Abschnitt „Vorbilder“, 
   Mehrere Szenen mit `node clips.js --hoch videos/<id>.mp4 "<datei>|<start>|<dauer>|<fokus>" …` zusammensetzen (Videos und Fotos gemischt möglich).
   **Kein Zoom** (Nutzer, 12.12.: wackelt). **Je Szene den Ausschnitt so wählen, dass das ganze Motiv zu sehen ist** (Nutzer, 12.12.: Delfin war nur in der Mitte):
   `fokus` 0–1 verschiebt den Hochformat-Ausschnitt (Motiv bei Anteil s der Bildbreite → fokus ≈ (s·Breite_skaliert − 540)/(Breite_skaliert − 1080)), `ganz` zeigt breite Motive vollständig vor unscharfem Hintergrund. Standbilder jeder Szene ansehen.
+- **Feste Nische Tiere (seit 17.12., Nutzer 16.12.: „Mach alles, was du meinst“):** 2 von 3 Videos pro Tag sind Tier-Fakten mit echten Aufnahmen, das dritte Weltall/Rekord.
+  Neue Shorts landen automatisch in YouTube-Playlists (`node youtube.js playlists`, Zustand `data/youtube-playlists.json`). Hochrechnung und Prüfpunkt 23.12. in `data/strategie.md` („PLAN AB 17.12.“).
 - **Thema nach Trend:** was laut `data/trends.md` gerade die meisten Aufrufe holt (oft Tiere, Physik-Rätsel, Weltall, „Was wäre wenn …?“).
   Neben aktuellen News sind **zeitlose Wow-Fakten** ausdrücklich erlaubt und erwünscht – aber immer aus einer seriösen Quelle
   (Uni, Forschungsinstitut, Museum, NASA/ESA, Wissenschaftsmagazin), nichts erfinden, nichts übertreiben.

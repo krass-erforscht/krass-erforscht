@@ -78,6 +78,43 @@ function log(entry) {
 }
 
 const ABO = '🔔 Jeden Tag eine echte, kuriose Entdeckung aus der Wissenschaft – abonnier @krass.erforscht!';
+
+// Playlists (seit 16.12., Plan „Abo lohnt sich“): jede Serie/Nische bekommt eine öffentliche Playlist, neue Shorts landen automatisch darin.
+// Zustand in data/youtube-playlists.json (Playlist-ID + schon eingetragene Videos). Kostet 50 Kontingent-Einheiten je Eintrag.
+const PL_LOG = 'data/youtube-playlists.json';
+const PLAYLISTS = [
+  { key: 'rekorde', title: 'Krasse Rekorde 🏆', text: 'Die Serie „Krasse Rekorde“ der Reihe nach: das Größte, Schnellste und Extremste aus Natur und Weltall – echte Fakten aus seriösen Quellen.', match: p => p.serie?.name === 'Krasse Rekorde' },
+  { key: 'tiere', title: 'Krasse Tierfakten 🐾', text: 'Echte, kuriose Fakten über Tiere – mit Quellen aus der Forschung. Jeden Tag neu.', match: p => p.topic === 'tiere' },
+  { key: 'weltall', title: 'Krasse Weltall-Fakten 🌌', text: 'Planeten, Sterne und Rekorde aus dem All – Fakten von NASA und ESA.', match: p => p.topic === 'weltraum' },
+];
+async function playlistsSync(token, done) {
+  const st = fs.existsSync(PL_LOG) ? JSON.parse(fs.readFileSync(PL_LOG)) : {};
+  const H = { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' };
+  const shorts = done.filter(d => d.type === 'short' && !d.deleted && d.videoId);
+  for (const pl of PLAYLISTS) {
+    const items = shorts.map(d => { try { return { d, p: JSON.parse(fs.readFileSync(`posts/${d.id}.json`, 'utf8')) }; } catch { return null; } })
+      .filter(x => x && pl.match(x.p))
+      .sort((a, b) => pl.key === 'rekorde' ? a.p.serie.teil - b.p.serie.teil : String(a.d.publishedAt).localeCompare(String(b.d.publishedAt)));
+    if (!items.length) continue;
+    if (!st[pl.key]) {
+      const r = await fetch(`${API}/playlists?part=snippet,status`, { method: 'POST', headers: H,
+        body: JSON.stringify({ snippet: { title: pl.title, description: pl.text + '\n\n' + ABO, defaultLanguage: 'de' }, status: { privacyStatus: 'public' } }) });
+      const j = await r.json();
+      if (!r.ok) { console.error('Playlist anlegen fehlgeschlagen', r.status, JSON.stringify(j).slice(0, 200)); return; }
+      st[pl.key] = { id: j.id, title: pl.title, videos: [] };
+      console.log(`Playlist angelegt: ${pl.title} https://www.youtube.com/playlist?list=${j.id}`);
+    }
+    const e = st[pl.key];
+    for (const { d } of items) {
+      if (e.videos.includes(d.videoId)) continue;
+      const r = await fetch(`${API}/playlistItems?part=snippet`, { method: 'POST', headers: H,
+        body: JSON.stringify({ snippet: { playlistId: e.id, resourceId: { kind: 'youtube#video', videoId: d.videoId } } }) });
+      if (!r.ok) { console.error(`  ${d.id}: Eintrag fehlgeschlagen ${r.status} ${(await r.text()).slice(0, 150)}`); continue; }
+      e.videos.push(d.videoId); console.log(`  ${pl.title} + ${d.id}`);
+    }
+    fs.writeFileSync(PL_LOG, JSON.stringify(st, null, 2));
+  }
+}
 const PER_DAY = 6; // YouTube erlaubt pro Tag ca. 6 Uploads (10.000 Quota-Einheiten, 1.600 pro Upload)
 
 // Hashtags: die des Instagram-Posts, dazu #Shorts und #wissenschaft, höchstens 6 (YouTube zeigt die ersten 3 über dem Titel)
@@ -223,6 +260,7 @@ const ptDay = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/
     // Folien-Reels laufen auf YouTube kaum (1–22 Aufrufe gegenüber 755–1.085 bei echten Videos) – nur noch mit --mit-folien
     const post = JSON.parse(fs.readFileSync(file));
     await uploadPost(token, post, process.argv.includes('--mit-folien') ? ['short', 'reel'] : ['short'], done);
+    await playlistsSync(token, JSON.parse(fs.readFileSync(LOG)));
   } else if (mode === 'nachholen') {
     // Ältere Video-Shorts nachträglich einplanen (auch von YouTube gelöschte), so dass höchstens 2 pro Tag erscheinen
     const left = Math.min(+(file || PER_DAY), PER_DAY - done.filter(d => d.uploadedAt && ptDay(d.uploadedAt) === ptDay(Date.now())).length);
@@ -296,6 +334,9 @@ const ptDay = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/
     const r = await fetch(`${API}/videos?part=snippet`, { method: 'PUT', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ id: file, snippet: m.snippet }) });
     console.log(r.ok ? `Beschreibung aktualisiert: https://youtube.com/shorts/${file}` : `Fehler: ${r.status} ${(await r.text()).slice(0, 200)}`);
+  } else if (mode === 'playlists') {
+    // Alle Shorts den passenden Playlists zuordnen (legt fehlende Playlists an): node youtube.js playlists
+    await playlistsSync(token, done);
   } else if (mode === 'vorschau') {
     // Zeigt Titel und Beschreibung, ohne hochzuladen
     for (const u of uploadsFor(JSON.parse(fs.readFileSync(file)))) console.log(`--- ${u.type}: ${u.title}\n${u.description}\n`);

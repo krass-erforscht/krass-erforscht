@@ -6,14 +6,16 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 ## Morgenlauf (morgens) – Messen, Hype abschauen, Tagesproduktion
 
 1. **Kommentare** IG + YouTube (Schritt A in CLAUDE.md).
-2. **Messen:** `node insights.js`, `node youtube.js statistik`, `node analyse.js`.
+2. **Messen:** `node insights.js`, `node youtube.js statistik`, `node analyse.js`, `node youtube.js playlists` (fehlende Shorts in die Playlists).
+   → Hochrechnungs-Tabelle („PLAN AB 17.12.“) in `data/strategie.md`: Abos, Abos pro 1.000 Aufrufe, Median Aufrufe/Short – sonntags fortschreiben.
    → Messtabelle oben in `data/strategie.md` um die Posts von gestern ergänzen (Länge IG, Zuschau-Anteil, Reichweite).
 3. **Hype-Check:** `node hype.js` → `data/hype.md` lesen **und** `out/hype/titelbilder.jpg` ansehen.
    Dazu `node trends.js` (7-Tage-Blick). Zwei Sätze notieren (in `data/strategie.md`, Abschnitt „Hype-Tagebuch“):
    Welches Thema/Muster geht gerade am schnellsten? Was übernehmen wir heute davon?
    Übernehmen dürfen wir: **Format, Hook-Muster, Länge, Thema, Bildaufbau, Untertitel-Stil.** Nie: Texte, Bilder, Videos, Fakten anderer Kanäle.
    Grenze: Wir sehen nur öffentliche Titel, Zahlen und offizielle Vorschaubilder – Videos fremder Kanäle werden nicht heruntergeladen oder abgespielt.
-4. **Tagesplan festlegen** (3 Posts): 2 Fakten-Videos + 1 Geschichte (Geschichte 3–4×/Woche, sonst 3 Fakten-Videos).
+4. **Tagesplan festlegen** (3 Posts) – **seit 17.12. feste Nische Tiere** (Plan „Nische + Abo lohnt sich“ in `data/strategie.md`):
+   2 Tier-Fakten-Videos mit echten Aufnahmen + 1 Weltall/Rekord-Video. Geschichten nur noch für Instagram, höchstens 2×/Woche (statt eines Tier-Videos).
    **Serie „Krasse Rekorde“:** jeden Tag mindestens ein Teil (nächste Nummer: **Teil 11** – seit Prüfpunkt 16.12. **ohne „morgen“-Versprechen** (Abos stiegen nicht); Schlusssatz „Das war Teil N der krassen Rekorde, folge, damit du den nächsten nicht verpasst.“ – nach jedem Teil hier hochzählen).
    Mindestens **ein Post greift ein Hype-Muster auf** (z. B. Mitmach-Test, Entscheidungsfrage, Saison-Thema). Pro Post genau ein Test (`"test"`).
 5. **Produzieren** nach CLAUDE.md (Quelle ganz lesen → Video suchen → Stimme → Rendern → **Stimme abhören + `stimmcheck.py` (Pflicht, Knackser/fremde Töne/Ende, seit 15.12. auch Übersteuerung/Verzerrung/Rauschen – ohne „in Ordnung“ kein Post) + `abhoeren.py` und Spektrogramm-Bild ansehen** → Standbilder prüfen).
@@ -42,5 +44,6 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 - **17.12.:** Hypothese „teilbar“ (Tiere mit Gefühl/Bewegung, „Schick das jemandem, der …“): Interaktionen pro 100 Konten ≥ 2 oder Reichweite > 160?
 - **14.12.:** Mitmach-/Entscheidungsformat (Hype-Muster vom 06.12.) gegen normale Fakten-Videos: Kommentare und Reichweite vergleichen.
   **Ergebnis 14.12.:** Nachbild-Test (07.12.) 102 Konten, 0 Kommentare, YouTube 183 Aufrufe; die Schlussfragen der anderen Videos brachten ebenfalls ≈ 0 Kommentare → **kein Vorteil**, eigenes Mitmach-Format pausiert. Weiter nur eine Frage am Ende (kostet nichts).
+- **23.12.:** Plan „Nische + Abo lohnt sich“: YouTube ≥ 25 Abos und Median ≥ 800 Aufrufe/Short? Sonst Ansatz ändern (Vorschlag: 60–90-s-Videos wie „Ab ins Weltall“). Ziel 31.12.: 50 Abos.
 - **21.12.:** Test „psychologie“ (echte Studien, ≤ 15 s) gegen die übrigen Fakten-Videos + 3. Nischen-Radar-Messung → Entscheidung über das Hauptthema (bei Bedarf Vorschlag an den Nutzer).
 - **Danach alle 7 Tage:** eine Hypothese prüfen, eine neue starten. Nie zwei Dinge gleichzeitig ändern.

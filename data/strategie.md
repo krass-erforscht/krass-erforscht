@@ -4,6 +4,29 @@ Lebendes Dokument. Wird nach jeder Analyse (`node analyse.js`) aktualisiert.
 Status: **bestätigt** (immer anwenden) · **im Test** (abwechselnd anwenden und vergleichen) · **verworfen**.
 Höchstens 6 Regeln. Eine Regel gilt erst als bestätigt, wenn sie in mindestens 3 Posts mit und 3 ohne getestet wurde und klar besser ist.
 
+## PLAN AB 17.12. – „Nische + Abo lohnt sich“ (Nutzer 16.12.: „Mach alles, was du meinst“)
+
+**Hochrechnung 16.12. (ehrlich):** YouTube 16 Abos (06.12.: 11 → ≈ 0,5/Tag), 5.000–9.700 Aufrufe/Woche, Umwandlung ≈ 0,05 % (1 Abo / 2.000 Aufrufe).
+Bei diesem Tempo: 50 Abos erst ≈ Ende Februar. Für 50 bis 31.12. nötig: ≈ 2,3 Abos/Tag (5× heute).
+Instagram: 5 Follower seit 10.11., 70 Posts, ≈ 100 Konten/Post → keine Hochrechnung möglich, Kurve flach.
+**Engpass:** nicht Aufrufe, sondern Umwandlung in Abos (YouTube) bzw. Ausspielung über die Testgruppe hinaus (Instagram).
+
+**Maßnahmen:**
+1. **Feste Nische Tiere (echte Aufnahmen):** 2 von 3 Videos pro Tag sind Tier-Fakten (beste YouTube-Werte: Capybara 1.181, Blauwal 911/13 Likes,
+   Hundeblick 637/11 Likes). Drittes Video: Weltall/Rekord als Ergänzung. Geschichten nur noch für Instagram, höchstens 2×/Woche.
+2. **Playlists** (`node youtube.js playlists`, läuft nach jedem Upload automatisch): „Krasse Rekorde 🏆“, „Krasse Tierfakten 🐾“, „Krasse Weltall-Fakten 🌌“.
+3. **Kein „kommt morgen“-Versprechen** (Prüfpunkt 16.12.), dafür Schlusssatz mit Serien-/Nischenbezug („Folge für mehr …“).
+4. **Instagram:** Nutzer prüft Kontostatus (Empfehlungsberechtigung). Nur wenn gesperrt, Kontowechsel erwägen (Entscheidung beim Nutzer).
+5. **Stimme:** stärkere Stimme auf dem PC des Nutzers erst, wenn ein Ordner für Cloud-Sitzungen freigegeben ist.
+
+**Messung (wöchentlich, Tabelle unten):** Abos, Abos pro 1.000 Aufrufe, Median Aufrufe/Short.
+**Zwischenziel 23.12.:** ≥ 25 Abos (Tempo verdoppelt) und Median ≥ 800 Aufrufe/Short. Sonst Ansatz ändern (z. B. längere 60–90-s-Videos wie Vorbild „Ab ins Weltall“).
+**Ziel 31.12.:** 50 Abos.
+
+| Datum | Abos | Aufrufe/Woche | Abos/1.000 Aufrufe | Median Aufrufe/Short (Woche) | IG Konten/Post |
+|---|---|---|---|---|---|
+| 16.12. | 16 | ≈ 8.200 (KW 50) | ≈ 0,5 | ≈ 640 | ≈ 105 |
+
 ## PLAN AB 07.12. (Nutzer: „Plan, der auf Grundlage unserer Daten wirklich funktioniert“ – täglich weiter verbessern)
 
 **Ausgangslage 06.12.:** Instagram 5 Follower (seit 10.11. +0), Median 124 Konten/Post, kaum geteilt/gespeichert.
