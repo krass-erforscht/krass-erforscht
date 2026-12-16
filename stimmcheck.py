@@ -157,7 +157,9 @@ def main():
             seg = a[s0:s0 + sr * 3]
             if len(seg) < sr * 3: break
             _, sig, bak, _ = dnsmos(torch.tensor(seg), sr, False).tolist()
-            if sig < 2.9: probleme.append(f'Stimme klingt verzerrt bei {s0 / sr:.0f}–{s0 / sr + 3:.0f} s (Sprachqualität {sig:.2f} < 2,9)')
+            # Sprachqualität nur werten, wenn im Fenster überwiegend gesprochen wird (≥ 2 s Wörter) – Pausen senken den Wert ohne Fehler (16.12.)
+            sprache = sum(max(0, min(w.end, (s0 + sr * 3) / sr) - max(w.start, s0 / sr)) for w in words)
+            if sig < 2.9 and sprache >= 2.0: probleme.append(f'Stimme klingt verzerrt bei {s0 / sr:.0f}–{s0 / sr + 3:.0f} s (Sprachqualität {sig:.2f} < 2,9)')
             if bak < 2.2: probleme.append(f'Rauschen/Störgeräusch bei {s0 / sr:.0f}–{s0 / sr + 3:.0f} s (Hintergrund {bak:.2f} < 2,2)')
     except ImportError:
         probleme.append('Qualitätsmodell fehlt: /tmp/cb/bin/pip install "torchmetrics[audio]" librosa requests')

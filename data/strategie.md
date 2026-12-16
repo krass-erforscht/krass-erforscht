@@ -88,6 +88,13 @@ Gemeinsam: **eine** Bildwelt pro Kanal (animierte Karten / 3D-Weltall / einfache
 („VORBEI“, „DENKFEHLER“, „+2,3 Mrd. Jahre“), Titel = Frage. Das widerspricht unserem Test „yt-kurz“ → **neuer Test „yt-lang“: Weltall „Was passiert, wenn …?“ 60–90 s
 im Stil 3D-Weltall** (eigene Kugel-Animationen aus gemeinfreien NASA-Texturen, Schlagwort-Kasten). Vergleich nach 3 Videos (Aufrufe nach 48 h, Abos).
 
+## Prüfpunkt 16.12.: Serie „Krasse Rekorde“ und Abos
+
+Ziel war ≥ 0,3 % Abos pro Aufruf. Ergebnis: seit 08.12. rund 10.000 YouTube-Aufrufe, Abos von 11 auf 16 (+5) → **0,05 %**, Ziel klar verfehlt.
+Die Serien-Videos laufen aber gut (Blauwal 1.007 Aufrufe/15 Likes, Roter Fleck 466, Sonne 417/9 Likes). **Entscheidung:** Serie bleibt als Etikett für Rekord-Videos,
+das tägliche Versprechen „Teil N+1 kommt morgen“ entfällt (bindet uns an feste Termine, bringt keine Abos). Nächste Hypothese für Abos: wiedererkennbares Format
+mit eigener Bildwelt (Weltall-3D, Hundesicht-Simulation) statt Fremdclips – Instagram stuft laut Fachseiten unbearbeitetes Fremdmaterial herunter (Hundeblick: nur 12 Konten).
+
 ## Account-Konzept: Wäre ein anderer Account besser? (Nutzer, 07.12.: „wenn ein anderer Account besser wäre, dann machen wir das“)
 
 Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. Gemessen wird, was **kleine Kanäle (< 20.000 Abos)** je Nische schaffen.

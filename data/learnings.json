@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-15T06:46:18.257Z",
+  "aktualisiert": "2026-12-16T06:46:20.996Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -30,10 +30,24 @@
       "follower": 0
     },
     {
+      "gruppe": "uhrzeit:20",
+      "posts": 19,
+      "punkte": 1.87,
+      "reichweite": 163,
+      "follower": 0
+    },
+    {
       "gruppe": "ton:nuetzlich",
       "posts": 5,
       "punkte": 1.83,
       "reichweite": 162,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:kurios",
+      "posts": 9,
+      "punkte": 1.72,
+      "reichweite": 119,
       "follower": 0
     },
     {
@@ -51,13 +65,6 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:20",
-      "posts": 18,
-      "punkte": 1.51,
-      "reichweite": 167,
-      "follower": 0
-    },
-    {
       "gruppe": "uhrzeit:8",
       "posts": 2,
       "punkte": 1.43,
@@ -66,36 +73,29 @@
     },
     {
       "gruppe": "thema:weltraum",
-      "posts": 22,
-      "punkte": 1.19,
-      "reichweite": 155,
+      "posts": 23,
+      "punkte": 1.21,
+      "reichweite": 154,
       "follower": 0
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 50,
-      "punkte": 1,
-      "reichweite": 212,
+      "posts": 53,
+      "punkte": 1.13,
+      "reichweite": 207,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 57,
-      "punkte": 0.93,
-      "reichweite": 206,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:kurios",
-      "posts": 8,
-      "punkte": 0.89,
-      "reichweite": 123,
+      "posts": 60,
+      "punkte": 1.05,
+      "reichweite": 201,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:12",
-      "posts": 18,
-      "punkte": 0.88,
+      "posts": 19,
+      "punkte": 0.92,
       "reichweite": 131,
       "follower": 0
     },
@@ -108,16 +108,16 @@
     },
     {
       "gruppe": "thema:tiere",
-      "posts": 20,
-      "punkte": 0.84,
-      "reichweite": 123,
+      "posts": 21,
+      "punkte": 0.8,
+      "reichweite": 124,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:18",
-      "posts": 17,
-      "punkte": 0.74,
-      "reichweite": 111,
+      "posts": 18,
+      "punkte": 0.7,
+      "reichweite": 113,
       "follower": 0
     },
     {

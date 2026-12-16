@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-16-saturnsturm",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 10
+ },
+ "source": {
+  "name": "NASA Goddard: „Saturn's Record-Setting Storm“ (2012, mit Planetenforscherin Brigette Hesman, Cassini-Daten)",
+  "url": "https://science.nasa.gov/svs/saturns-record-setting-storm/"
+ },
+ "image": {
+  "file": "images/2026-12-16-saturnsturm.jpg",
+  "credit": "NASA/Goddard Space Flight Center",
+  "short": "Video: NASA/GSFC (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://images.nasa.gov/details/GSFC_20121025_Saturn_m11038_Storm"
+ },
+ "video": {
+  "file": "videos/2026-12-16-saturnsturm.mp4",
+  "start": 0,
+  "duration": 42.34,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Video: NASA/Goddard Space Flight Center („Saturn's Record-Setting Storm“, gemeinfrei)",
+  "short": "Video: NASA/GSFC (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://images.nasa.gov/details/GSFC_20121025_Saturn_m11038_Storm",
+  "symbolisch": false,
+  "headline": "Dieser Sturm reichte **einmal um den Planeten** 😱",
+  "captions": [
+   "Einmal **rundherum** 😱",
+   "Dezember **2010**",
+   "Nur alle **~30 Jahre**",
+   "Rekord: **+80 Grad**",
+   "Winter → **Wüste**",
+   "So breit wie **Nordamerika**",
+   "**Cassini** war dabei",
+   "Folgen! 🔔"
+  ],
+  "voice": [
+   "Auf dem Saturn tobte ein Sturm, der einmal um den ganzen Planeten reichte.",
+   "Er brach im Dezember zweitausendzehn aus, zehn Jahre früher als erwartet.",
+   "So ein Unwetter gibt es dort nur ungefähr alle dreißig Jahre.",
+   "Und dieser stellte einen Rekord auf: Die Temperatur stieg um über achtzig Grad.",
+   "Das ist, als würde aus tiefstem Winter in Alaska plötzlich Hochsommer in der Wüste.",
+   "Auf die Erde übertragen wäre das ein Sturm so breit wie Nordamerika, einmal rund um den Globus.",
+   "Die Raumsonde Cassini war zum Glück gerade dort und hat alles aufgezeichnet.",
+   "Das war Teil zehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Auf dem Saturn tobte ein Sturm, der einmal um den ganzen Planeten reichte.",
+   "Er brach im Dezember 2010 aus, zehn Jahre früher als erwartet.",
+   "So ein Unwetter gibt es dort nur ungefähr alle 30 Jahre.",
+   "Und dieser stellte einen Rekord auf: Die Temperatur stieg um über 80 Grad.",
+   "Das ist, als würde aus tiefstem Winter in Alaska plötzlich Hochsommer in der Wüste.",
+   "Auf die Erde übertragen wäre das ein Sturm so breit wie Nordamerika, einmal rund um den Globus.",
+   "Die Raumsonde Cassini war zum Glück gerade dort und hat alles aufgezeichnet.",
+   "Das war Teil 10 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "Dieser Sturm reichte **einmal um den Planeten** 😱"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Auf dem Saturn tobte ein Sturm, der einmal um den ganzen Planeten reichte 😱 Der „Große Weiße Fleck“ brach im Dezember 2010 aus – rund zehn Jahre früher als erwartet; solche Riesenstürme gibt es dort nur etwa einmal pro Saturnjahr. Die NASA-Sonde Cassini maß einen Rekord: Die Temperatur in der Stratosphäre stieg um über 80 Grad über normal – wie ein Sprung vom tiefsten Winter in Alaska in den Hochsommer der Mojave-Wüste. Auf die Erde übertragen wäre das ein Sturm so breit wie Nordamerika, einmal rund um den Globus.\n\nKrasse Rekorde Teil 10 🔔\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA Goddard Space Flight Center, „Saturn's Record-Setting Storm“ (2012) · Text und Stimme mit KI erstellt\nVideo: NASA/Goddard Space Flight Center („Saturn's Record-Setting Storm“, gemeinfrei)\n#saturn #weltall #sturm #nasa #wissenschaft"
+}
