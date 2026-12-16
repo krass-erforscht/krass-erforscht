@@ -185,6 +185,10 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
    Bei PROBLEM: Ursache beheben (Satz neu aufnehmen, Knackser reparieren, Lautstärke/Limiter) und neu prüfen – nie posten, nie „STIMMCHECK=aus“.
    Ausnahmen (`stimmcheckOk` in der Post-Datei) nur für einzelne Klick-Fehlalarme, die nachweislich ein Sprachlaut sind, mit Begründung – nie für Verzerrung, Rauschen oder Übersteuerung.
    Werkzeug einrichten (nach Neustart): `/tmp/cb/bin/pip install "torchmetrics[audio]" librosa requests` – fehlt es, meldet die Prüfung PROBLEM.
+   **Abhören mit den Augen (seit 16.12., Wunsch des Nutzers):** vor jedem Post zusätzlich `/tmp/cb/bin/python abhoeren.py out/<id>/video-reel.mp4 <scratchpad>/hoer`
+   und das erzeugte Spektrogramm-Bild **ansehen** (Read). Pausen müssen dunkel sein; senkrechte Striche bis 16 kHz (Knall/Ticken/Summer), heller Schleier oben
+   in Pausen (Rauschen), waagerechte Linien in Pausen (Summen/Pfeifen) oder rote Marken (Übersteuerung) = nicht posten, Ursache beheben.
+   Gezeichnete Geschichten ohne Soundeffekte (seit 16.12. aus: Ticken/Summer/Wusch waren die Störgeräusche).
    **Pflicht-Hörprüfung (Nutzer, 11.12.: „immer prüfen, ob die Stimme ohne Probleme läuft“):** `/tmp/cb/bin/python stimmcheck.py out/<id>/video-reel.mp4 posts/<datei>.json --kurz 4`
    und dasselbe für `video-short.mp4` (ohne `--kurz`); bei Geschichten mit `geschichten/<name>/text.txt`. Prüft Knackser, fremde Töne/Wörter, fehlende Wörter und das Ende.
    `publish.js --video` und `youtube.js` rufen die Prüfung automatisch auf und posten bei einem Problem **nicht**.

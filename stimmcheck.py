@@ -167,6 +167,17 @@ def main():
         if w1.probability < 0.35 and w2.probability < 0.35:
             probleme.append(f'Unklar/vernuschelt bei {w1.start:.1f} s: „{w1.word.strip()} {w2.word.strip()}“'); break
 
+    # 8. Fremdgeräusche (seit 16.12., im Spektrogramm entdeckt): Ticken, Summer, Wusch-Effekte und Knalle reichen bis 16 kHz,
+    #    gesprochene Sprache nur bis ca. 13 kHz. Energie im Band 13,5–16 kHz: saubere Videos max. −17 dB, Videos mit Effekten +6 bis +20 dB.
+    n, hop = 1024, 441; fr = np.fft.rfftfreq(n, 1 / 44100); band = (fr >= 13500) & (fr <= 16000); w = np.hanning(n)
+    laut = []
+    for i in range(0, len(a44) - n, hop):
+        e = 10 * np.log10((np.abs(np.fft.rfft(a44[i:i + n] * w)) ** 2)[band].sum() + 1e-12)
+        if e > -8: laut.append(i / 44100)
+    if laut:
+        gruppen = [laut[0]] + [t for p, t in zip(laut, laut[1:]) if t - p > 0.3]
+        probleme.append('Fremdgeräusch (Knall/Ticken/Summer, bis 16 kHz) bei ' + ', '.join(f'{t:.1f} s' for t in gruppen[:6]))
+
     # 4. Ende
     if words:
         last = words[-1].end

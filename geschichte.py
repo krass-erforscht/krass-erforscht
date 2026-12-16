@@ -744,7 +744,10 @@ def put(name, t, vol):
     a = sfx(name) * vol
     f = min(len(a), int(SR * 0.006)); a[:f] *= np.linspace(0, 1, f)   # 6 ms weicher Einstieg: harte Effekt-Anfänge klangen wie Knackser (15.12.)
     i = int(t * SR); track[i:i + len(a)] += a[:max(0, len(track) - i)]
-for k, sc in enumerate(scenes):
+# Soundeffekte seit 16.12. standardmäßig AUS: im Spektrogramm waren Ticken, Summer („falsch“) und Wusch als grelle Störgeräusche
+# bis 16 kHz zu sehen – vermutlich die „Töne, die nicht reingehören“, die der Nutzer gehört hat. Nur mit "soundeffekte": true in szenen.json.
+EFFEKTE = spec.get('soundeffekte', False)
+for k, sc in enumerate(scenes if EFFEKTE else []):
     if k: put('wusch', sc['t0'], 0.35)
     for e in sc['els']:
         t = sc['t0'] + e.get('rein', 0) * (sc['t1'] - sc['t0'])
