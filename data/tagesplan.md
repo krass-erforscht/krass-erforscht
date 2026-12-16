@@ -16,7 +16,7 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
    Grenze: Wir sehen nur öffentliche Titel, Zahlen und offizielle Vorschaubilder – Videos fremder Kanäle werden nicht heruntergeladen oder abgespielt.
 4. **Tagesplan festlegen** (3 Posts) – **seit 17.12. feste Nische Tiere** (Plan „Nische + Abo lohnt sich“ in `data/strategie.md`):
    2 Tier-Fakten-Videos mit echten Aufnahmen + 1 Weltall/Rekord-Video. Geschichten nur noch für Instagram, höchstens 2×/Woche (statt eines Tier-Videos).
-   **Serie „Krasse Rekorde“:** jeden Tag mindestens ein Teil (nächste Nummer: **Teil 11** – seit Prüfpunkt 16.12. **ohne „morgen“-Versprechen** (Abos stiegen nicht); Schlusssatz „Das war Teil N der krassen Rekorde, folge, damit du den nächsten nicht verpasst.“ – nach jedem Teil hier hochzählen).
+   **Serie „Krasse Rekorde“:** jeden Tag mindestens ein Teil (nächste Nummer: **Teil 12** – seit Prüfpunkt 16.12. **ohne „morgen“-Versprechen** (Abos stiegen nicht); Schlusssatz „Das war Teil N der krassen Rekorde, folge, damit du den nächsten nicht verpasst.“ – nach jedem Teil hier hochzählen).
    Mindestens **ein Post greift ein Hype-Muster auf** (z. B. Mitmach-Test, Entscheidungsfrage, Saison-Thema). Pro Post genau ein Test (`"test"`).
 5. **Produzieren** nach CLAUDE.md (Quelle ganz lesen → Video suchen → Stimme → Rendern → **Stimme abhören + `stimmcheck.py` (Pflicht, Knackser/fremde Töne/Ende, seit 15.12. auch Übersteuerung/Verzerrung/Rauschen – ohne „in Ordnung“ kein Post) + `abhoeren.py` und Spektrogramm-Bild ansehen** → Standbilder prüfen).
    Fakten-Videos: 7–8 Sätze, `"kurz": 4` (IG 12–18 s, YouTube voll). Erstes Bild = stärkstes Bewegtbild.
