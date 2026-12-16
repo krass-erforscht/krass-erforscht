@@ -189,6 +189,10 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
    und das erzeugte Spektrogramm-Bild **ansehen** (Read). Pausen müssen dunkel sein; senkrechte Striche bis 16 kHz (Knall/Ticken/Summer), heller Schleier oben
    in Pausen (Rauschen), waagerechte Linien in Pausen (Summen/Pfeifen) oder rote Marken (Übersteuerung) = nicht posten, Ursache beheben.
    Gezeichnete Geschichten ohne Soundeffekte (seit 16.12. aus: Ticken/Summer/Wusch waren die Störgeräusche).
+   **Natürliche Aussprache (Nutzer, 16.12.: „Forschende in den Usa“ – auch solche Wörter müssen sich natürlich anhören):** Abkürzungen stehen in
+   `stimme/aussprache.json` (USA → „U-Ess-A“); `sprechen.py` bricht ab, wenn ein großgeschriebenes Kürzel fehlt. Jedes Wort ab 4 Buchstaben muss von der
+   Spracherkennung genau so verstanden werden, sonst wird der Satz neu gesprochen (Audit 16.12.: „verhüllte“ statt „verrückte“, „Mercury“ statt „Merkur“ u. v. m.).
+   Bleibt eine WARNUNG „Wort unklar“, den Satz umformulieren (anderes Wort) – nicht einfach übernehmen.
    **Pflicht-Hörprüfung (Nutzer, 11.12.: „immer prüfen, ob die Stimme ohne Probleme läuft“):** `/tmp/cb/bin/python stimmcheck.py out/<id>/video-reel.mp4 posts/<datei>.json --kurz 4`
    und dasselbe für `video-short.mp4` (ohne `--kurz`); bei Geschichten mit `geschichten/<name>/text.txt`. Prüft Knackser, fremde Töne/Wörter, fehlende Wörter und das Ende.
    `publish.js --video` und `youtube.js` rufen die Prüfung automatisch auf und posten bei einem Problem **nicht**.

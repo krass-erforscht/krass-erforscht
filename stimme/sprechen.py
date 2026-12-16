@@ -36,6 +36,11 @@ def check(line, wav):
     missing = [x for x in exp if re.search('[äöüß]', x) and x not in hyp]
     if missing: score = min(score, GOOD - 0.01); heard += f'   [Umlaut falsch: {", ".join(missing)}]'
     if len(hyp) > len(exp) + 1: score = min(score, GOOD - 0.01); heard += '   [Wiederholung]'
+    # Seit 16.12. (Nutzer: Wörter müssen sich natürlich anhören, „Forschende in den Usa“): jedes längere Wort muss als genau dieses Wort
+    # verstanden werden – Audit aller alten Aufnahmen fand „verhüllte“ statt „verrückte“, „Mercury“ statt „Merkur“, „Saubenstation“ …
+    joined = ''.join(hyp)
+    unklar = [x for x in exp if len(x) >= 4 and x not in hyp and x not in joined]
+    if unklar: score = min(score, GOOD - 0.01); heard += f'   [Wort unklar: {", ".join(unklar)}]'
     # Ende: nicht nach Whisper-Wortzeit schneiden (beim letzten Wort oft zu früh), sondern nach dem echten Ausklingen
     x = wav[0]; fr = int(m.sr * 0.02); n = x.shape[0] // fr
     rms = x[:n * fr].reshape(n, fr).pow(2).mean(1).sqrt()
@@ -43,6 +48,15 @@ def check(line, wav):
     end = (int(loud[-1]) + 1) * fr / m.sr + 0.25 if len(loud) else wav.shape[1] / m.sr
     if ws: end = max(end, ws[-1].end + 0.45)
     return score, heard, min(end, wav.shape[1] / m.sr)
+
+# Aussprache-Wörterbuch (seit 16.12.): Abkürzungen buchstabieren lassen statt als Wort lesen („USA“ klang wie „Usa“)
+LEX = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'aussprache.json'), encoding='utf-8')).items() if not k.startswith('_')}
+def aussprache(t):
+    for k, v in LEX.items(): t = re.sub(rf'(?<![\wÄÖÜäöü-]){re.escape(k)}(?![\wÄÖÜäöü])', v, t)
+    return t
+_fehlt = sorted({w for w in re.findall(r'(?<![\wÄÖÜäöü-])[A-ZÄÖÜ]{2,}[0-9]?(?![\wÄÖÜäöü])', open(src, encoding='utf-8').read()) if w not in LEX})
+if _fehlt:
+    sys.exit(f'Aussprache unklar für {", ".join(_fehlt)} – bitte in stimme/aussprache.json eintragen (buchstabiert wie „U-Ess-A“ oder als Wort wie „Nasa“).')
 
 # NUR=3,10: nur diese Sätze (Zählung ab 0, ohne Leerzeilen) neu sprechen, alle anderen aus der vorhandenen Aufnahme übernehmen
 NUR = {int(x) for x in os.environ.get('NUR', '').split(',') if x.strip().isdigit()} or ({-1} if os.environ.get('NUR', '').strip() == 'auto' else set())
@@ -67,8 +81,10 @@ for line in open(src, encoding='utf-8').read().split('\n'):
         pos += w.shape[1] / m.sr + 0.45; parts += [w, torch.zeros(1, int(m.sr * 0.45))]
         continue
     best = None
+    gesprochen = aussprache(line)
+    if gesprochen != line: print(f'  Aussprache: „{gesprochen}“', file=sys.stderr)
     for i in range(TRIES):
-        w = m.generate(line, language_id='de', audio_prompt_path=ref, exaggeration=float(os.environ.get('CB_EXAG', 0.4)), cfg_weight=float(os.environ.get('CB_CFG', 0.4)))
+        w = m.generate(gesprochen, language_id='de', audio_prompt_path=ref, exaggeration=float(os.environ.get('CB_EXAG', 0.4)), cfg_weight=float(os.environ.get('CB_CFG', 0.4)))
         score, heard, end = check(line, w)
         if not best or score > best[0]: best = (score, w, heard, end)
         if score >= GOOD: break

@@ -1,0 +1,23 @@
+{
+ "_info": "Aussprache-Wörterbuch (seit 16.12., Nutzer: „Forschende in den Usa“ – die Stimme las USA als ein Wort). Links: so steht es im Text/Untertitel, rechts: so bekommt es die Stimme. Abkürzungen, die man buchstabiert, IMMER hier eintragen. sprechen.py bricht ab, wenn ein großgeschriebenes Kürzel fehlt.",
+ "USA": "U-Ess-A",
+ "ISS": "I-Ess-Ess",
+ "DNA": "De-En-A",
+ "DNS": "De-En-Ess",
+ "EKG": "E-Ka-Ge",
+ "KI": "Ka-I",
+ "UV": "U-Fau",
+ "TV": "Te-Fau",
+ "EU": "E-U",
+ "UK": "U-Ka",
+ "CO2": "Ze-O-zwei",
+ "NASA": "Nasa",
+ "ESA": "Esa",
+ "IKEA": "Ikea",
+ "ESO": "Eso",
+ "SETI": "Seti",
+ "MRT": "Em-Er-Te",
+ "LED": "El-E-De",
+ "GPS": "Ge-Pe-Ess",
+ "IQ": "I-Ku"
+}
