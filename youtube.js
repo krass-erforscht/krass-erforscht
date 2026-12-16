@@ -109,6 +109,7 @@ async function playlistsSync(token, done) {
       if (e.videos.includes(d.videoId)) continue;
       const r = await fetch(`${API}/playlistItems?part=snippet`, { method: 'POST', headers: H,
         body: JSON.stringify({ snippet: { playlistId: e.id, resourceId: { kind: 'youtube#video', videoId: d.videoId } } }) });
+      if (r.status === 409) { e.videos.push(d.videoId); continue; } // schon in der Playlist
       if (!r.ok) { console.error(`  ${d.id}: Eintrag fehlgeschlagen ${r.status} ${(await r.text()).slice(0, 150)}`); continue; }
       e.videos.push(d.videoId); console.log(`  ${pl.title} + ${d.id}`);
     }
