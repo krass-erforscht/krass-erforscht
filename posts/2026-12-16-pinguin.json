@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-16-pinguin",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "teilbar",
+ "source": {
+  "name": "Libourel et al., „Nesting chinstrap penguins accrue large quantities of sleep through seconds-long microsleeps“, Science 2023 (Max-Planck-Institut für biologische Intelligenz / Lyon Neuroscience Research Center)",
+  "url": "https://doi.org/10.1126/science.adh0771"
+ },
+ "image": {
+  "file": "images/2026-12-16-pinguin.jpg",
+  "credit": "Christopher Michel, via Flickr/Wikimedia Commons",
+  "short": "Foto: Christopher Michel, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/cmichel67/1124663722"
+ },
+ "video": {
+  "file": "videos/2026-12-16-pinguin.mp4",
+  "start": 0,
+  "duration": 30.5,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Fotos: Christopher Michel (CC BY 2.0, via Flickr/Wikimedia Commons), NOAA Photo Library (CC BY 2.0, via Flickr), mckaysavage (CC BY 2.0, via Flickr), D-Stanley (CC BY 2.0, via Flickr), Liam Quinn (CC BY-SA 2.0, via Flickr), Charlotte Kirchner (CC BY) und María Regina Silva (CC BY) via iNaturalist; Video: Brocken Inaglory („Pygoscelis antarctica trying to get to iceberg“, CC BY-SA 3.0, via Wikimedia Commons)",
+  "short": "Fotos: C. Michel, NOAA, mckaysavage, D-Stanley (CC BY 2.0), L. Quinn (CC BY-SA 2.0), C. Kirchner, M. R. Silva (CC BY); Video: Brocken Inaglory (CC BY-SA 3.0)",
+  "license": "CC BY 2.0 / CC BY-SA 2.0 / CC BY / CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pygoscelis_antarctica_trying_to_get_to_iceberg_edit1.ogv",
+  "symbolisch": false,
+  "headline": "Dieser Pinguin schläft **10.000 Mal** am Tag ein 😳",
+  "captions": [
+   "**10.000 Mal** am Tag 😴",
+   "Nur **4 Sekunden** lang",
+   "Über **11 Stunden** Schlaf",
+   "Am Nest lauern **Räuber**",
+   "Gemessen mit **Hirnströmen**",
+   "Schick's weiter! 🐧"
+  ],
+  "voice": [
+   "Dieser Pinguin schläft über zehntausend Mal am Tag ein.",
+   "Jedes Nickerchen dauert im Schnitt nur vier Sekunden.",
+   "Zusammen kommt trotzdem jede Gehirnhälfte auf mehr als elf Stunden Schlaf.",
+   "Der Grund: Am Nest lauern Räuber, die Eier stehlen, da darf er nie lange wegdösen.",
+   "Gemessen haben Forschende das mit Hirnstrom-Messungen bei Zügelpinguinen in der Antarktis.",
+   "Schick das jemandem, der überall einnicken kann! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Dieser Pinguin schläft über 10.000 Mal am Tag ein.",
+   "Jedes Nickerchen dauert im Schnitt nur 4 Sekunden.",
+   "Zusammen kommt trotzdem jede Gehirnhälfte auf mehr als 11 Stunden Schlaf.",
+   "Der Grund: Am Nest lauern Räuber, die Eier stehlen, da darf er nie lange wegdösen.",
+   "Gemessen haben Forschende das mit Hirnstrom-Messungen bei Zügelpinguinen in der Antarktis.",
+   "Schick das jemandem, der überall einnicken kann! Folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "musik": "Colorless Aura"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dieser Pinguin schläft **10.000 Mal** am Tag ein 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Dieser Pinguin schläft über 10.000 Mal am Tag ein 😳 Zügelpinguine in der Antarktis machen beim Brüten Sekundenschläfchen von im Schnitt nur rund 4 Sekunden – und kommen so pro Gehirnhälfte trotzdem auf mehr als 11 Stunden Schlaf am Tag. Das zeigten Hirnstrom-Messungen eines Teams um das Max-Planck-Institut für biologische Intelligenz und das Lyon Neuroscience Research Center (Fachjournal Science, 2023). Die Forschenden vermuten: Weil am Nest Raubmöwen auf Eier lauern und Nachbarn streiten, können sich die Pinguine keinen langen Schlaf leisten.\n\nSchick das jemandem, der überall einnicken kann 😴\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Libourel et al., Science 2023 · Text und Stimme mit KI erstellt\nFotos: Christopher Michel (CC BY 2.0, via Flickr/Wikimedia Commons), NOAA Photo Library (CC BY 2.0, via Flickr), mckaysavage (CC BY 2.0, via Flickr), D-Stanley (CC BY 2.0, via Flickr), Liam Quinn (CC BY-SA 2.0, via Flickr), Charlotte Kirchner (CC BY) und María Regina Silva (CC BY) via iNaturalist; Video: Brocken Inaglory („Pygoscelis antarctica trying to get to iceberg“, CC BY-SA 3.0, via Wikimedia Commons)\n#pinguin #tiere #schlaf #antarktis #wissenschaft"
+}
