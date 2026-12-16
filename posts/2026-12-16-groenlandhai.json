@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-16-groenlandhai",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 11
+ },
+ "source": {
+  "name": "NOAA National Ocean Service, „How long do Greenland sharks live?“ (Studie: Altersbestimmung über Augenlinsen-Proteine, Science 2016)",
+  "url": "https://oceanservice.noaa.gov/facts/greenland-shark.html"
+ },
+ "image": {
+  "file": "images/2026-12-16-groenlandhai.jpg",
+  "credit": "Hemming1952, via Wikimedia Commons",
+  "short": "Foto: Hemming1952, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Greenland_shark_profile.jpg"
+ },
+ "video": {
+  "file": "videos/2026-12-16-groenlandhai.mp4",
+  "start": 0,
+  "duration": 32.9,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "musik": "Colorless Aura",
+  "credit": "Fotos: Hemming1952 („Greenland shark profile“, CC BY-SA 4.0) und NOAA Okeanos Explorer Program (gemeinfrei), via Wikimedia Commons; Julian Idrobo („Arctic Jaws“, CC BY 2.0, via Wikimedia Commons); Julien Savoie (CC BY) via iNaturalist",
+  "short": "Fotos: Hemming1952 (CC BY-SA 4.0), NOAA (gemeinfrei), J. Idrobo (CC BY 2.0), J. Savoie (CC BY)",
+  "license": "CC BY-SA 4.0 / gemeinfrei / CC BY 2.0 / CC BY",
+  "page": "https://commons.wikimedia.org/wiki/File:Greenland_shark_profile.jpg",
+  "symbolisch": false,
+  "headline": "Dieser Hai wird über **270 Jahre** alt 🤯",
+  "captions": [
+   "Kein Wirbeltier lebt **länger**",
+   "Unter **1 cm** pro Jahr",
+   "**272 bis 512** Jahre",
+   "Älter als die **Eisenbahn**",
+   "Alter aus den **Augen**",
+   "Erwachsen mit **100+**",
+   "Krasse Rekorde **Teil 11** 🏆"
+  ],
+  "voice": [
+   "Kein Wirbeltier der Welt lebt länger als dieser Hai.",
+   "Er wächst nicht einmal einen Zentimeter pro Jahr.",
+   "Forschende schätzten ein fünf Meter langes Weibchen auf zweihundertzweiundsiebzig bis fünfhundertzwölf Jahre.",
+   "Es könnte also schon geschwommen sein, bevor die erste Eisenbahn fuhr.",
+   "Das Alter verraten Eiweiße in seinen Augen, die schon vor der Geburt entstehen.",
+   "Erwachsen wird er vermutlich erst mit über hundert Jahren.",
+   "Das war Teil elf der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Kein Wirbeltier der Welt lebt länger als dieser Hai.",
+   "Er wächst nicht einmal 1 Zentimeter pro Jahr.",
+   "Forschende schätzten ein 5 Meter langes Weibchen auf 272 bis 512 Jahre.",
+   "Es könnte also schon geschwommen sein, bevor die erste Eisenbahn fuhr.",
+   "Das Alter verraten Eiweiße in seinen Augen, die schon vor der Geburt entstehen.",
+   "Erwachsen wird er vermutlich erst mit über 100 Jahren.",
+   "Das war Teil 11 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dieser Hai wird über **270 Jahre** alt 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Grönlandhai: Kein Wirbeltier lebt länger 🤯 Laut der US-Meeresbehörde NOAA wird der Grönlandhai mindestens 250 Jahre alt, vielleicht über 500. Er wächst weniger als 1 cm pro Jahr. Ein 5 Meter langes Weibchen wurde per Radiokarbon-Datierung von Eiweißen in seinen Augen, die schon vor der Geburt entstehen, auf 272 bis 512 Jahre geschätzt – die Methode liefert nur Schätzungen. Geschlechtsreif wird er vermutlich erst mit über 100 Jahren.\n\nWelches Tier hättest du als Rekordhalter getippt? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NOAA National Ocean Service · Text und Stimme mit KI erstellt\nFotos: Hemming1952 („Greenland shark profile“, CC BY-SA 4.0) und NOAA Okeanos Explorer Program (gemeinfrei), via Wikimedia Commons; Julian Idrobo („Arctic Jaws“, CC BY 2.0, via Wikimedia Commons); Julien Savoie (CC BY) via iNaturalist\n#grönlandhai #hai #tiere #rekord #wissenschaft"
+}
