@@ -1482,5 +1482,14 @@
     "sourceUrl": "https://science.nasa.gov/svs/saturns-record-setting-storm/",
     "mediaId": "17880570117638884",
     "format": "video"
+  },
+  {
+    "id": "2026-12-16-pinguin",
+    "postedAt": "2026-12-16T17:20:38.351Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://doi.org/10.1126/science.adh0771",
+    "mediaId": "18405793789166161",
+    "format": "video"
   }
 ]
