@@ -1542,5 +1542,14 @@
     "sourceUrl": "https://doi.org/10.1038/s41598-019-40616-4",
     "mediaId": "18097167113696193",
     "format": "video"
+  },
+  {
+    "id": "2026-12-17-wuerfelqualle",
+    "postedAt": "2026-12-17T11:22:54.324Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://oceanservice.noaa.gov/facts/box-jellyfish.html",
+    "mediaId": "18479919046190526",
+    "format": "video"
   }
 ]
