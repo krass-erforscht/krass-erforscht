@@ -2,43 +2,43 @@
  {
   "text": "Kein Ort im Sonnensystem ist vulkanisch so aktiv wie dieser Mond.",
   "start": 0.0,
-  "end": 4.8,
+  "end": 5.27,
   "score": 1.0
  },
  {
   "text": "Es ist Io, ein Mond des Jupiter, nur etwas größer als unser Mond.",
-  "start": 5.25,
-  "end": 11.06,
+  "start": 5.72,
+  "end": 11.44,
   "score": 1.0
  },
  {
-  "text": "Hunderte Vulkane schleudern dort Lava dutzende Kilometer hoch.",
-  "start": 11.51,
-  "end": 16.63,
-  "score": 0.88
+  "text": "Dort gibt es hunderte Vulkane, ihre Lava spritzt dutzende Kilometer hoch.",
+  "start": 11.89,
+  "end": 17.25,
+  "score": 1.0
  },
  {
-  "text": "Manche Ausbrüche sind so stark, dass man sie mit großen Teleskopen sogar von der Erde aus sieht.",
-  "start": 17.08,
-  "end": 23.92,
-  "score": 0.91
+  "text": "Manche Ausbrüche sind so stark, dass man sie sogar von der Erde aus mit großen Teleskopen sieht.",
+  "start": 17.7,
+  "end": 24.1,
+  "score": 1.0
  },
  {
-  "text": "Der Grund: Jupiter und die Monde Europa und Ganymed zerren ständig an ihm.",
-  "start": 24.37,
-  "end": 30.42,
-  "score": 0.87
+  "text": "Der Grund: Jupiter und zwei andere Monde ziehen ständig an ihm.",
+  "start": 24.55,
+  "end": 29.86,
+  "score": 1.0
  },
  {
-  "text": "Neue Lava bedeckt seine Oberfläche schneller, als Kometen und Asteroiden Krater schlagen können.",
-  "start": 30.87,
-  "end": 38.11,
-  "score": 0.87
+  "text": "Neue Lava bedeckt seine Oberfläche schneller, als Einschläge dort Krater hinterlassen können.",
+  "start": 30.31,
+  "end": 36.34,
+  "score": 1.0
  },
  {
   "text": "Folge für mehr verrückte Fakten aus dem Weltall.",
-  "start": 38.56,
-  "end": 42.08,
+  "start": 36.79,
+  "end": 40.19,
   "score": 1.0
  }
 ]

@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-17-io",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "io-fotos",
+ "source": {
+  "name": "NASA Science, „Io“ (Facts About Io)",
+  "url": "https://science.nasa.gov/jupiter/moons/io/"
+ },
+ "image": {
+  "file": "images/2026-12-17-io.jpg",
+  "credit": "NASA/JPL",
+  "short": "Bild: NASA/JPL",
+  "license": "gemeinfrei",
+  "page": "https://images.nasa.gov/details/PIA01081"
+ },
+ "video": {
+  "file": "videos/2026-12-17-io.mp4",
+  "start": 0,
+  "duration": 35.0,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "musik": "Colorless Aura",
+  "credit": "Bilder: NASA/JPL (Galileo: PIA01081, PIA00703, PIA01362), NASA/JPL-Caltech/SwRI/MSSS (Juno: PIA26234, PIA25885, PIA25032), NASA/JHUAPL/SwRI (New Horizons: PIA09665, PIA09359) – gemeinfrei; Lavasee-Szene: künstlerische Darstellung NASA/JPL-Caltech/SwRI (PIA26293)",
+  "short": "Bilder: NASA/JPL, Juno, New Horizons (gemeinfrei); Lavasee: Illustration NASA",
+  "license": "gemeinfrei",
+  "page": "https://images.nasa.gov/details/PIA01081",
+  "symbolisch": false,
+  "headline": "Auf diesem Mond brodeln **hunderte Vulkane** 🌋",
+  "captions": [
+   "Der **vulkanischste** Ort 🌋",
+   "**Io**, Mond des Jupiter",
+   "**Hunderte** Vulkane",
+   "Sichtbar von der **Erde**",
+   "Jupiter **zieht** an ihm",
+   "Lava schneller als **Krater**",
+   "Mehr aus dem **Weltall** 🌌"
+  ],
+  "voice": [
+   "Kein Ort im Sonnensystem ist vulkanisch so aktiv wie dieser Mond.",
+   "Es ist Io, ein Mond des Jupiter, nur etwas größer als unser Mond.",
+   "Dort gibt es hunderte Vulkane, ihre Lava spritzt dutzende Kilometer hoch.",
+   "Manche Ausbrüche sind so stark, dass man sie sogar von der Erde aus mit großen Teleskopen sieht.",
+   "Der Grund: Jupiter und zwei andere Monde ziehen ständig an ihm.",
+   "Neue Lava bedeckt seine Oberfläche schneller, als Einschläge dort Krater hinterlassen können.",
+   "Folge für mehr verrückte Fakten aus dem Weltall."
+  ],
+  "voiceText": [
+   "Kein Ort im Sonnensystem ist vulkanisch so aktiv wie dieser Mond.",
+   "Es ist Io, ein Mond des Jupiter, nur etwas größer als unser Mond.",
+   "Dort gibt es hunderte Vulkane, ihre Lava spritzt dutzende Kilometer hoch.",
+   "Manche Ausbrüche sind so stark, dass man sie sogar von der Erde aus mit großen Teleskopen sieht.",
+   "Der Grund: Jupiter und zwei andere Monde ziehen ständig an ihm.",
+   "Neue Lava bedeckt seine Oberfläche schneller, als Einschläge dort Krater hinterlassen können.",
+   "Folge für mehr verrückte Fakten aus dem Weltall."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Auf diesem Mond brodeln **hunderte Vulkane** 🌋"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Jupitermond Io: der vulkanisch aktivste Ort im Sonnensystem 🌋 Laut NASA hat Io hunderte Vulkane, manche schleudern Lavafontänen dutzende Kilometer hoch, und einige Ausbrüche sind so stark, dass man sie mit großen Teleskopen von der Erde aus sieht. Der Grund: Jupiters Schwerkraft und die Anziehung der Monde Europa und Ganymed zerren ständig an Io. Neue Lava bedeckt die Oberfläche schneller, als Einschläge große Krater hinterlassen können.\n\nWürdest du Io lieber durchs Teleskop oder aus einer Raumsonde sehen? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA Science · Text und Stimme mit KI erstellt\nBilder: NASA/JPL (Galileo: PIA01081, PIA00703, PIA01362), NASA/JPL-Caltech/SwRI/MSSS (Juno: PIA26234, PIA25885, PIA25032), NASA/JHUAPL/SwRI (New Horizons: PIA09665, PIA09359) – gemeinfrei; Lavasee-Szene: künstlerische Darstellung NASA/JPL-Caltech/SwRI (PIA26293)\n#io #jupiter #vulkan #weltall #wissenschaft"
+}

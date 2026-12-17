@@ -100,7 +100,9 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   if (voice) {
     // Stimme vorne, Musik leise darunter
     f.push(`[${musicIdx}:a]atrim=0:${dur},volume=0.07,afade=t=in:d=0.6,afade=t=out:st=${(dur - 1.2).toFixed(2)}:d=1.2,aformat=sample_rates=44100:channel_layouts=stereo[mus]`);
-    f.push(`[${musicIdx + 1}:a]atempo=${voice.speed},adelay=${Math.round(voice.lead * 1000)}|${Math.round(voice.lead * 1000)},aresample=44100,pan=stereo|c0=c0|c1=c0,apad=pad_dur=${dur}[voc]`);
+    // Kurzfassung: Stimme endet vor dem nächsten Satz (sonst ragt dessen Anfang hinein, 17.12. Io), danach Ruhe bis Videoende
+    const cutV = voice.audioEnd ? `,atrim=0:${voice.audioEnd.toFixed(2)},afade=t=out:st=${(voice.audioEnd - 0.06).toFixed(2)}:d=0.06` : '';
+    f.push(`[${musicIdx + 1}:a]atempo=${voice.speed},adelay=${Math.round(voice.lead * 1000)}|${Math.round(voice.lead * 1000)},aresample=44100${cutV},pan=stereo|c0=c0|c1=c0,apad=pad_dur=${dur}[voc]`);
     f.push(`[voc][mus]amix=inputs=2:duration=longest:normalize=0,atrim=0:${dur},loudnorm=I=-15:TP=-1.5:LRA=11,alimiter=limit=0.89:level=false,aformat=sample_rates=44100:channel_layouts=stereo[aout]`);
   } else {
     f.push(`[${musicIdx}:a]atrim=0:${dur},afade=t=in:d=0.6,afade=t=out:st=${(dur - 1.2).toFixed(2)}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aformat=sample_rates=44100:channel_layouts=stereo[aout]`);
@@ -198,9 +200,11 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   // Zuschau-Anteil und Reichweite korrelieren mit 0,7, Videos bis 15 s erreichten die meisten Konten). YouTube behält die volle Fassung.
   const kurz = voice && v.kurz > 0 && v.kurz < voice.times.length ? v.kurz : 0;
   if (kurz) {
-    const cut = +(voice.times[kurz - 1].end + voice.lead + 0.35).toFixed(2);
+    // Nach dem letzten Satz mind. 0,5 s Ruhe (Regel Hörprüfung); der Ton endet spätestens kurz vor dem nächsten Satz
+    const cut = +(voice.times[kurz - 1].end + voice.lead + 0.6).toFixed(2);
+    const audioEnd = Math.min(cut, voice.times[kurz].start + voice.lead - 0.06);
     const n = voice.spans.filter(sp => sp[0] < cut - 0.05).length;
-    const vk = { ...voice, spans: voice.spans.slice(0, n).map((sp, i) => i === n - 1 ? [sp[0], cut] : sp) };
+    const vk = { ...voice, audioEnd, spans: voice.spans.slice(0, n).map((sp, i) => i === n - 1 ? [sp[0], cut] : sp) };
     render(LAYOUTS.reel, { ...post, video: { ...v, duration: cut } }, captions.slice(0, n), music, tmp, 'reel', path.join(dir, 'video-reel.mp4'), vk);
     console.log(`Instagram-Fassung gekürzt auf ${kurz} Sätze (${cut.toFixed(1)} s)`);
   } else render(LAYOUTS.reel, post, captions, music, tmp, 'reel', path.join(dir, 'video-reel.mp4'), voice);

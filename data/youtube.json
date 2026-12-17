@@ -1190,5 +1190,15 @@
     "publishedAt": "2026-12-18T20:00:00.000Z",
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-17T08:15:39.422Z"
+  },
+  {
+    "id": "2026-12-17-io",
+    "type": "short",
+    "videoId": "DCCFgqoLTz8",
+    "privacy": "private",
+    "publishAt": "2026-12-18T11:00:00.000Z",
+    "publishedAt": "2026-12-18T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2026-12-17T08:35:56.787Z"
   }
 ]
