@@ -23,6 +23,7 @@ NUM = re.compile(r'^(und|ein|eins|zwei|drei|vier|fünf|sechs|sech|sieben|sieb|ac
 def words(s):
     s = s.replace(' -', '').replace('- ', '').replace('-', '')   # „Gorilla -Kostüm“ = „Gorillakostüm“
     s = re.sub(r'\bkm\b', 'kilometer', s, flags=re.I)
+    s = s.replace('%', ' prozent ').replace('°C', ' grad ').replace('°', ' grad ')   # Whisper schreibt „10 %“ – 17.12. Fehlalarm „Prozent unklar“
     return [x for x in re.findall(r'[a-zäöüß]+|\d+', s.lower()) if not x.isdigit() and not NUM.match(x)]
 
 def check(line, wav):

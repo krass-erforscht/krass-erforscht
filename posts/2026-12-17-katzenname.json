@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-17-katzenname",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "witzig",
+ "format": "video",
+ "test": "haustier",
+ "source": {
+  "name": "Saito, Shinozuka, Ito & Hasegawa, „Domestic cats (Felis catus) discriminate their names from other words“, Scientific Reports 2019 (Open Access, CC BY 4.0)",
+  "url": "https://doi.org/10.1038/s41598-019-40616-4"
+ },
+ "image": {
+  "file": "images/2026-12-17-katzenname.jpg",
+  "credit": "FASTILY, via Wikimedia Commons",
+  "short": "Video: FASTILY, CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:8_month_old_Siamese_Tabby_kitten_1_2014-11-02.ogv"
+ },
+ "video": {
+  "file": "videos/2026-12-17-katzenname.mp4",
+  "start": 0,
+  "duration": 32.7,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "musik": "Colorless Aura",
+  "credit": "Videos: FASTILY („8 month old Siamese Tabby kitten“, CC BY-SA 4.0), Eteil („Black and tuxedo kittens“, CC BY-SA 4.0) und Vitaly Zdanevich („Sphynx kitten from Belarus“, CC0), via Wikimedia Commons",
+  "short": "Videos: FASTILY, Eteil (CC BY-SA 4.0), V. Zdanevich (CC0)",
+  "license": "CC BY-SA 4.0 / CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_and_tuxedo_kittens.webm",
+  "symbolisch": false,
+  "headline": "Deine Katze kennt ihren Namen 😼",
+  "captions": [
+   "Sie kennt ihren **Namen** 😼",
+   "**4 Wörter** gleicher Länge",
+   "Reaktion wird **schwächer**",
+   "Beim Namen: **Ohren hoch**",
+   "Auch bei **Fremden**",
+   "Unter **10 %** antworten",
+   "Ja oder nein? 🐱"
+  ],
+  "voice": [
+   "Deine Katze kennt ihren Namen, sie zeigt es dir nur kaum.",
+   "Forschende in Japan spielten Katzen vier Wörter vor, die genauso lang klangen wie ihr Name.",
+   "Mit jedem Wort reagierten die Katzen weniger, bis ihr eigener Name kam.",
+   "Dann bewegten sie plötzlich wieder Ohren und Kopf.",
+   "Das klappte sogar, wenn eine fremde Person den Namen sagte.",
+   "Miaut oder mit dem Schwanz geantwortet haben aber weniger als zehn Prozent der Katzen.",
+   "Hört deine Katze auf ihren Namen, ja oder nein?"
+  ],
+  "voiceText": [
+   "Deine Katze kennt ihren Namen, sie zeigt es dir nur kaum.",
+   "Forschende in Japan spielten Katzen 4 Wörter vor, die genauso lang klangen wie ihr Name.",
+   "Mit jedem Wort reagierten die Katzen weniger, bis ihr eigener Name kam.",
+   "Dann bewegten sie plötzlich wieder Ohren und Kopf.",
+   "Das klappte sogar, wenn eine fremde Person den Namen sagte.",
+   "Miaut oder mit dem Schwanz geantwortet haben aber weniger als 10 % der Katzen.",
+   "Hört deine Katze auf ihren Namen, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Deine Katze kennt ihren Namen 😼"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Katze ignoriert dich? Sie kennt ihren Namen trotzdem 😼 Forschende in Japan spielten Katzen vier Wörter vor, die genauso lang und ähnlich betont waren wie ihr Name. Die Reaktion wurde von Wort zu Wort schwächer – beim eigenen Namen bewegten die Katzen wieder Ohren und Kopf, sogar wenn eine fremde Person ihn sagte (Fachjournal Scientific Reports, 2019). Miaut oder mit dem Schwanz geantwortet haben aber weniger als 10 % der Katzen.\n\nHört deine Katze auf ihren Namen – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Saito et al., Scientific Reports 2019 · Text und Stimme mit KI erstellt\nVideos: FASTILY („8 month old Siamese Tabby kitten“, CC BY-SA 4.0), Eteil („Black and tuxedo kittens“, CC BY-SA 4.0) und Vitaly Zdanevich („Sphynx kitten from Belarus“, CC0), via Wikimedia Commons\n#katze #katzen #haustiere #tiere #wissenschaft"
+}
