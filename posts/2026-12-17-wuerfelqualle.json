@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-17-wuerfelqualle",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 12
+ },
+ "source": {
+  "name": "NOAA National Ocean Service, „What is the most venomous marine animal?“",
+  "url": "https://oceanservice.noaa.gov/facts/box-jellyfish.html"
+ },
+ "image": {
+  "file": "images/2026-12-17-wuerfelqualle.jpg",
+  "credit": "Alessandro Sabucci, via Wikimedia Commons",
+  "short": "Video: A. Sabucci, CC BY-SA 3.0",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Carybdea_Civitavecchia_(2013).webm"
+ },
+ "video": {
+  "file": "videos/2026-12-17-wuerfelqualle.mp4",
+  "start": 0,
+  "duration": 36.4,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "musik": "Colorless Aura",
+  "credit": "Video: Alessandro Sabucci („Carybdea Civitavecchia (2013)“, CC BY-SA 3.0, via Wikimedia Commons) – Würfelqualle der Gattung Carybdea aus dem Mittelmeer, nicht die Australische Würfelqualle",
+  "short": "Symbolvideo: Würfelqualle (Carybdea), A. Sabucci, CC BY-SA 3.0",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Carybdea_Civitavecchia_(2013).webm",
+  "symbolisch": true,
+  "headline": "Das giftigste Tier im Meer ist ein **Würfel** 😱",
+  "captions": [
+   "Das **giftigste** Tier im Meer",
+   "Tentakel voller **Giftpfeile**",
+   "Bis zu **3 Meter** lang",
+   "Echte **Augen** 👀",
+   "Fast **7 km/h** schnell",
+   "Nur **wenige** tödlich",
+   "Krasse Rekorde **Teil 12** 🏆"
+  ],
+  "voice": [
+   "Das giftigste Tier im Meer ist eine Qualle, die aussieht wie ein Würfel.",
+   "Ihre Tentakel sind voller winziger Pfeile, die Gift verschießen.",
+   "Bei der gefährlichsten Art aus Australien werden sie bis zu drei Meter lang.",
+   "Und das Verrückte: Würfelquallen haben Augen, mit Linse, Hornhaut und Netzhaut.",
+   "Anders als ihre meisten Verwandten treiben sie nicht nur, sie schwimmen fast sieben Kilometer pro Stunde schnell.",
+   "Von rund fünfzig Arten sind aber nur wenige für Menschen tödlich.",
+   "Das war Teil zwölf der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Das giftigste Tier im Meer ist eine Qualle, die aussieht wie ein Würfel.",
+   "Ihre Tentakel sind voller winziger Pfeile, die Gift verschießen.",
+   "Bei der gefährlichsten Art aus Australien werden sie bis zu 3 Meter lang.",
+   "Und das Verrückte: Würfelquallen haben Augen, mit Linse, Hornhaut und Netzhaut.",
+   "Anders als ihre meisten Verwandten treiben sie nicht nur, sie schwimmen fast 7 km pro Stunde schnell.",
+   "Von rund 50 Arten sind aber nur wenige für Menschen tödlich.",
+   "Das war Teil 12 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Das giftigste Tier im Meer ist ein **Würfel** 😱"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Würfelqualle: das giftigste Tier im Meer 😱 Laut der US-Meeresbehörde NOAA gilt die Australische Würfelqualle (Chironex fleckeri) als giftigstes Meerestier. Ihre Tentakel – bis zu etwa 3 Meter lang – tragen winzige Giftpfeile (Nesselkapseln). Würfelquallen können schwimmen, fast vier Knoten schnell (rund 7 km/h), und haben Augen mit Linse, Hornhaut, Iris und Netzhaut. Von rund 50 Arten sind nur wenige für Menschen tödlich.\n\nWelches Meerestier findest du gruseliger – Würfelqualle oder Hai? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NOAA National Ocean Service · Text und Stimme mit KI erstellt\nVideo: Alessandro Sabucci („Carybdea Civitavecchia (2013)“, CC BY-SA 3.0, via Wikimedia Commons) – Würfelqualle der Gattung Carybdea aus dem Mittelmeer, nicht die Australische Würfelqualle\n#würfelqualle #qualle #meer #tiere #wissenschaft"
+}
