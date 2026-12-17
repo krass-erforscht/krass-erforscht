@@ -1,60 +1,60 @@
-# Hype-Check 2026-12-16 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
+# Hype-Check 2026-12-17 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
 
-170 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
+182 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
 
 ## Was die Top 25 anders machen als der Rest
 
 | Titel-Muster | Top 25 | Rest |
 |---|---|---|
-| Frage | 8 % | 40 % |
-| Warum | 8 % | 8 % |
-| Liste | 0 % | 6 % |
-| Was-wäre-wenn | 0 % | 3 % |
-| Superlativ | 4 % | 2 % |
-| Neugier-Wort | 12 % | 11 % |
-| Zahl | 4 % | 28 % |
-| Emoji | 64 % | 50 % |
-| GROSS | 12 % | 10 % |
+| Frage | 12 % | 31 % |
+| Warum | 12 % | 4 % |
+| Liste | 8 % | 6 % |
+| Was-wäre-wenn | 0 % | 2 % |
+| Superlativ | 0 % | 1 % |
+| Neugier-Wort | 16 % | 9 % |
+| Zahl | 28 % | 29 % |
+| Emoji | 64 % | 51 % |
+| GROSS | 12 % | 5 % |
 
-Länge (Median): Top 25 37 s, Rest 51 s.
+Länge (Median): Top 25 42 s, Rest 45 s.
 
 | Länge | Shorts | Median Aufrufe/Stunde |
 |---|---|---|
-| 0–20 s | 22 | 533 |
-| 21–35 s | 37 | 36 |
+| 0–20 s | 16 | 348 |
+| 21–35 s | 49 | 44 |
 | 36–60 s | 50 | 33 |
-| 61–180 s | 61 | 38 |
+| 61–180 s | 67 | 62 |
 
-Häufige Wörter in Top-Titeln: tiere (3), warum (2), einer (2), riesen (2), sternzeichen (2), dieser (2)
+Häufige Wörter in Top-Titeln: tiere (4), diese (4), warum (3), welt (3), einen (2), wusstest (2), pferde (2), sternzeichen (2), höhe (2)
 
 ## Top 25
 
 | # | Aufrufe/h | Aufrufe | Alter | Länge | Likes % | Titel | Kanal |
 |---|---|---|---|---|---|---|---|
-| 1 | 8292 | 516402 | 62 h | 19 s | 2 | Nur kurz die Spitze berühren und schon steigt das Wasser! #natur #kurios #shorts | Lo Que No Te Tradujeron |
-| 2 | 3607 | 223025 | 62 h | 24 s | 0.8 | Polizeihund trifft auf echte Zombies! | Shooni Gamerzzz |
-| 3 | 3268 | 121820 | 37 h | 23 s | 1.3 | wie TIERE die Welt sehen 😱🌏 | AviveHD |
-| 4 | 2770 | 49245 | 18 h | 23 s | 1.3 | Das hat euch die SCHULE falsch beigebracht … #robloxdeutsch #fakten #roblox #rant | Takuto |
-| 5 | 2626 | 171420 | 65 h | 25 s | 2.2 | WEIHNACHTS FAKTEN 🤭 #cleangirl #aesthetic #explore #shorts #beauty #makeup #skincare | chaaunhi  |
-| 6 | 2471 | 94386 | 38 h | 8 s | 1.8 | Warum manche Menschen Tiere lieber mögen als Menschen … 🐾 | PsyLume |
-| 7 | 2302 | 149400 | 65 h | 76 s | 0 | -60 °C! 5 krasse Fakten über das kälteste Dorf ❄️ #shorts #Oimjakon #KältestesDorf #Sibirien #Wissen | Entsperrer Zeitnehmer |
-| 8 | 2069 | 132876 | 64 h | 47 s | 2.9 | 🐕 Nach der Explosion in Baric/Serbien | PULS 24 |
-| 9 | 1959 | 134507 | 69 h | 40 s | 0.8 | 😱 Plötzlich tauchten gefährliche Tiere bei einer Kindershow auf! | Datenblatt |
-| 10 | 1958 | 44251 | 23 h | 23 s | 0.7 | Wenn du Tropfen vom Himmel spürst ohne Regen! 😱🪂 #shorts | Doch die Wahrheit |
-| 11 | 1955 | 27928 | 14 h | 141 s | 2 | Warum niemand plekative Zahlen versteht #mathematik #wissenschaft | mathebiest |
-| 12 | 1698 | 34684 | 20 h | 125 s | 2.7 | 🔥 Diese Riesen-Hauskatzen sprengen jeden Größenvergleich! #tiere | EchtWild |
-| 13 | 1629 | 21491 | 13 h | 20 s | 0.4 | Ein einfacher Trick mit erstaunlichem Ergebnis! 🔥 | F@ktenFunke |
-| 14 | 1565 | 57991 | 37 h | 8 s | 0 | Neu! Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
-| 15 | 1555 | 54389 | 35 h | 8 s | 0 | Neu! Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie  #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
-| 16 | 1461 | 79136 | 54 h | 63 s | 3.1 | Was passiert alles gleichzeitig in einer Sekunde im Universum? | derwissenschafft |
-| 17 | 1391 | 89924 | 65 h | 10 s | 0.8 | Dackel vs. Riesen-Haufen: Die Reaktion ist unbezahlbar 😂 #shorts #lustig #tiere | SchnellGelacht |
-| 18 | 1251 | 77287 | 62 h | 60 s | 2.7 | 🐱 So wird deine Katze das Baden lieben! 💦#Katzen #Katzenliebe #Katzentipps #Haustiere #Tiere | Tierlexikon |
-| 19 | 1223 | 75449 | 62 h | 103 s | 2 | Befestigung GPS Tracker😊 #shorts #papageien #parrot #vogel #birds #tiere #macaw #freeflight #papagei | Ankes Papageienwelt |
-| 20 | 1150 | 47056 | 41 h | 66 s | 1.3 | Dieser Wolfswelpe wächst, bis er den Berg überragt | politique2france |
-| 21 | 997 | 56860 | 57 h | 94 s | 3.7 | wusstest du dass das saarland mal ein eigenes land war?  #geographie #adventskalender #saarland | Lonell |
-| 22 | 919 | 56056 | 61 h | 37 s | 3.6 | Witze! #bordercollie #dogshort #dogs #dog #hundeliebe #hunde #tiere #hundeleben #handicap #tier | The Amazing Hazel |
-| 23 | 914 | 37251 | 41 h | 52 s | 2.3 | Forscherverkleidete Kuhe als Zebars | Brandgefahr |
-| 24 | 817 | 57075 | 70 h | 136 s | 6.2 | Federn gestutzt - Das hat kein Vogel verdient !!! 🤮 #tierschutz #papagei #tiere | Pacolito |
-| 25 | 816 | 36134 | 44 h | 19 s | 0.7 | Dieser Fehler färbte ihre Zähne rosa! 😂 | Shooni Gamerzzz |
+| 1 | 8199 | 195041 | 24 h | 134 s | 1.9 | Du hast aus einer Ente einen Flamingo gemacht | politique2france |
+| 2 | 6437 | 227486 | 35 h | 90 s | 2.1 | Echte Tiere, die wie erfunden aussehen..🫪🤔 #interessant #wissenswertes #unglaublich | Itssavagelupusbaby |
+| 3 | 6169 | 109735 | 18 h | 35 s | 2.7 | Wusstest du, dass jedes KATSEYE-Mitglied einen eigenen Fanbase-Namen hat? 🥰 | PromiSpot ⭐ |
+| 4 | 6128 | 396998 | 65 h | 87 s | 1.1 | 🐶 Bei diesem Hund ist Vorsicht geboten!  / Martin Rütters Tierheimhelden | Tierisch VOX |
+| 5 | 5709 | 89928 | 16 h | 24 s | 0.6 | Warum Marines diese Bonbons niemals essen wollen! | Militär Prime |
+| 6 | 3160 | 192762 | 61 h | 156 s | 1.1 | Animal Moments You've Probably Never Seen Before. pt3 #animals | Epic_RK |
+| 7 | 3028 | 47119 | 16 h | 27 s | 2.8 | 5 Traurige Fakten über Pferde…🐴💔 / #traurige #fakten #pferde #sad #facts #shorts #crazy #horse #fy | LaLeLu |
+| 8 | 2860 | 71080 | 25 h | 8 s | 0 | Neu! Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
+| 9 | 2303 | 43941 | 19 h | 71 s | 3.1 | 3 Tricks die du noch nicht wusstest!🫵 #gta | JackpotJulian |
+| 10 | 2279 | 144705 | 64 h | 58 s | 1.6 | Der Rottweiler ist der Beste hunde der Welt #fakten #puppy #hundefutteranalyse #tierwelt #viralvideo | Lustige Tierwelt  |
+| 11 | 2214 | 110239 | 50 h | 21 s | 0 | Der Riesenbulle, der es ins Weltrekordbuch schaffte! ‼️🐂 | EduFakten |
+| 12 | 2147 | 131613 | 61 h | 23 s | 1.3 | wie TIERE die Welt sehen 😱🌏 | AviveHD |
+| 13 | 1866 | 128345 | 69 h | 98 s | 0.8 | Er springt auf eine Glasbrücke in 200m Höhe… 😱 (Teil 1/3) | Wusstest du schon? |
+| 14 | 1833 | 30931 | 17 h | 64 s | 3.4 | Zu wenig Schlaf? Dein Gehirn isst sich selbst auf 😳 | HirnWirbel |
+| 15 | 1729 | 39409 | 23 h | 42 s | 3.1 | Die Klügsten Pferde der Welt und Nummer 1 ist schlauer als du!#tiere #pferde | Relic Echo |
+| 16 | 1630 | 101442 | 62 h | 8 s | 1.8 | Warum manche Menschen Tiere lieber mögen als Menschen … 🐾 | PsyLume |
+| 17 | 1596 | 74395 | 47 h | 23 s | 0.6 | Wenn du Tropfen vom Himmel spürst ohne Regen! 😱🪂 #shorts | Doch die Wahrheit |
+| 18 | 1579 | 70190 | 44 h | 125 s | 2.4 | 🔥 Diese Riesen-Hauskatzen sprengen jeden Größenvergleich! #tiere | EchtWild |
+| 19 | 1454 | 55684 | 38 h | 141 s | 1.8 | Warum niemand plekative Zahlen versteht #mathematik #wissenschaft | mathebiest |
+| 20 | 1409 | 58899 | 42 h | 23 s | 1.2 | Das hat euch die SCHULE falsch beigebracht … #robloxdeutsch #fakten #roblox #rant | Takuto |
+| 21 | 1396 | 87668 | 63 h | 100 s | 0.9 | Letzter Ausweg: Balancieren in 200m Höhe! 😳 (Finale 3/3) | Wusstest du schon? |
+| 22 | 1266 | 30835 | 24 h | 25 s | 0.3 | Diese Bautechnik ist einfach unglaublich! | F@ktenFunke |
+| 23 | 1247 | 62402 | 50 h | 83 s | 2.5 | Qualzucht – Was kostet es diese 3 Tiere, süß zu sein? | Fakta |
+| 24 | 1180 | 30722 | 26 h | 21 s | 0.6 | Sie klaute heimlich das Wasser ihres Nachbarn! 😱 | Shooni Gamerzzz |
+| 25 | 1042 | 61461 | 59 h | 8 s | 0 | Neu! Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie  #tiktoktanz #sternzeichencheck | SternzeichenBaddies1 |
 
 **So nutzen:** Hook-Muster, Länge, Thema und Bildaufbau übernehmen, nie Inhalte, Texte oder Bilder kopieren. Fakten immer aus eigener seriöser Quelle.

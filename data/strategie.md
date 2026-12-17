@@ -23,9 +23,16 @@ Instagram: 5 Follower seit 10.11., 70 Posts, ≈ 100 Konten/Post → keine Hochr
 **Zwischenziel 23.12.:** ≥ 25 Abos (Tempo verdoppelt) und Median ≥ 800 Aufrufe/Short. Sonst Ansatz ändern (z. B. längere 60–90-s-Videos wie Vorbild „Ab ins Weltall“).
 **Ziel 31.12.:** 50 Abos.
 
+**PRÜFPUNKT 17.12. – „teilbar“ VERWORFEN:** 9 teilbar-Posts (10.–16.12.) Median-Reichweite 105, Interaktionen 0,48 pro 100 Konten; 15 andere Posts 105 bzw. 0,6.
+Ziel (≥ 2 pro 100 Konten oder Reichweite > 160) klar verfehlt. „Schick das jemandem …“ bleibt erlaubt, ist aber kein Test mehr.
+**Vorbild-Radar 17.12.:** Tier-Kanäle wachsen mit **Haustieren** (Tierlexikon 28k Abos: „5 Früchte für Hunde“, „5 Dinge, die du deiner Katze nie antun solltest“, 60 s, Listen;
+Fakten Punkt 33k: Tier-Rettungsgeschichten). Eigene Daten passen: Hundeblick 949, Hundesicht-Vorgänger 885 – unsere besten Tier-Shorts betreffen Haustiere.
+→ **Neuer Test ab 17.12.: „haustier“** – eines der 2 Tier-Videos pro Tag über Hund/Katze (Wissenschaft zu Verhalten/Sinnen, Quelle Studie), Vergleich YouTube-Aufrufe und Abos.
+
 | Datum | Abos | Aufrufe/Woche | Abos/1.000 Aufrufe | Median Aufrufe/Short (Woche) | IG Konten/Post |
 |---|---|---|---|---|---|
 | 16.12. | 16 | ≈ 8.200 (KW 50) | ≈ 0,5 | ≈ 640 | ≈ 105 |
+| 17.12. | 16 | 32.555 gesamt | ≈ 0,5 | Pinguin 645; Saturnsturm 3 (16 h), Hundesicht 1 (10 h) – Status normal, beobachten | Grönlandhai 107, Saturn 43, Pinguin 19 |
 
 ## PLAN AB 07.12. (Nutzer: „Plan, der auf Grundlage unserer Daten wirklich funktioniert“ – täglich weiter verbessern)
 
@@ -149,6 +156,8 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
   das ginge nur mit Facebook-Seite + Meta-App (Vorschlag an Nutzer, siehe `data/offene-bitten.md`). Bis dahin: YouTube als Trend-Spiegel.
 
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
+
+- **17.12.** (182 Shorts): Tiere dominieren die Top 25 („Echte Tiere, die wie erfunden aussehen“ 6.400/h, „wie TIERE die Welt sehen“, „Die klügsten Pferde der Welt – Nummer 1 …“, Rekord-Bulle). 0–20 s weiter am schnellsten (348/h). **Übernehmen:** Haustier-Thema (Test „haustier“) und Listen-/Ranking-Hook („Nummer 1 …“) bei Tier-Videos.
 
 - **06.12.** (173 deutsche Shorts): Länge entscheidet am stärksten: **0–20 s Median 761 Aufrufe/h, 21–35 s 202, 36–60 s nur 83** → stützt Maßnahme A (kurz).
   Die schnellsten Shorts sind **Mitmach-Formate** („Hat's bei dir geklappt? Ich lese mit!“ mit 30-s-Countdown, 176.000 in 24 h; „Welches Tier darf bleiben?“,

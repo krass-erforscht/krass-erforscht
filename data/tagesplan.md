@@ -41,7 +41,7 @@ Ziel bleibt Reichweite. Die Grundregeln bleiben immer: kostenlos, freie Lizenzen
 ## Prüfpunkte
 
 - **10.12.:** kurze IG-Reels (`kurz: 4`) – Median-Reichweite > 160 oder Zuschau-Anteil > 40 % → bestätigt, sonst zurück und nächste Hypothese.
-- **17.12.:** Hypothese „teilbar“ (Tiere mit Gefühl/Bewegung, „Schick das jemandem, der …“): Interaktionen pro 100 Konten ≥ 2 oder Reichweite > 160?
+- **17.12.:** Hypothese „teilbar“ → **verworfen** (0,48 Interaktionen/100 Konten, Reichweite 105 wie ohne). Neu: Test „haustier“ (Prüfpunkt 24.12.: YouTube-Aufrufe Hund/Katze vs. andere Tiere).
 - **14.12.:** Mitmach-/Entscheidungsformat (Hype-Muster vom 06.12.) gegen normale Fakten-Videos: Kommentare und Reichweite vergleichen.
   **Ergebnis 14.12.:** Nachbild-Test (07.12.) 102 Konten, 0 Kommentare, YouTube 183 Aufrufe; die Schlussfragen der anderen Videos brachten ebenfalls ≈ 0 Kommentare → **kein Vorteil**, eigenes Mitmach-Format pausiert. Weiter nur eine Frage am Ende (kostet nichts).
 - **23.12.:** Plan „Nische + Abo lohnt sich“: YouTube ≥ 25 Abos und Median ≥ 800 Aufrufe/Short? Sonst Ansatz ändern (Vorschlag: 60–90-s-Videos wie „Ab ins Weltall“). Ziel 31.12.: 50 Abos.
