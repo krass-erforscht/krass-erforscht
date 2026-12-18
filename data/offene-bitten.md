@@ -13,3 +13,4 @@ Sobald der Nutzer einen Testkommentar meldet: den Kommentar beantworten. Nach Fr
 - 2026-11-24: Direktnachrichten-Berechtigung – war schon vorhanden, Stichwort-Antwort gebaut (erledigt).
 
 - 2026-12-07 (optional): Für einen echten Instagram-Trend-Scan (Hashtag-Suche, Zahlen fremder Konten) müsste der Account mit einer Facebook-Seite verknüpft und eine Meta-App mit Facebook-Login eingerichtet werden. Nur auf Wunsch des Nutzers; bis dahin YouTube als Trend-Spiegel.
+- **18.12.:** YouTube Studio prüfen (Benachrichtigungen, E-Mail, youtube.com/features „Kanalstatus und Funktionen“) – seit 16.12. mittags fast keine Aufrufe mehr. Status: offen.

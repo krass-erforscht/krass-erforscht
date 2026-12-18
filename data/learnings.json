@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-17T06:46:23.851Z",
+  "aktualisiert": "2026-12-18T06:46:21.989Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -38,9 +38,9 @@
     },
     {
       "gruppe": "uhrzeit:20",
-      "posts": 19,
-      "punkte": 1.82,
-      "reichweite": 163,
+      "posts": 20,
+      "punkte": 1.73,
+      "reichweite": 157,
       "follower": 0
     },
     {
@@ -51,13 +51,6 @@
       "follower": 0
     },
     {
-      "gruppe": "ton:witzig",
-      "posts": 6,
-      "punkte": 1.58,
-      "reichweite": 116,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:koerper",
       "posts": 3,
       "punkte": 1.58,
@@ -65,31 +58,52 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:8",
-      "posts": 2,
-      "punkte": 1.43,
-      "reichweite": 105,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:weltraum",
-      "posts": 24,
-      "punkte": 1.16,
-      "reichweite": 149,
+      "gruppe": "ton:witzig",
+      "posts": 7,
+      "punkte": 1.36,
+      "reichweite": 114,
       "follower": 0
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 55,
-      "punkte": 1.09,
-      "reichweite": 202,
+      "posts": 58,
+      "punkte": 1.11,
+      "reichweite": 197,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:weltraum",
+      "posts": 25,
+      "punkte": 1.11,
+      "reichweite": 146,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 62,
+      "posts": 66,
       "punkte": 1.02,
-      "reichweite": 197,
+      "reichweite": 191,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:8",
+      "posts": 3,
+      "punkte": 0.95,
+      "reichweite": 106,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:18",
+      "posts": 19,
+      "punkte": 0.91,
+      "reichweite": 112,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:tiere",
+      "posts": 25,
+      "punkte": 0.89,
+      "reichweite": 122,
       "follower": 0
     },
     {
@@ -101,30 +115,16 @@
     },
     {
       "gruppe": "uhrzeit:12",
-      "posts": 20,
-      "punkte": 0.87,
-      "reichweite": 126,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:tiere",
-      "posts": 22,
-      "punkte": 0.8,
-      "reichweite": 123,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:18",
-      "posts": 18,
-      "punkte": 0.7,
-      "reichweite": 113,
+      "posts": 21,
+      "punkte": 0.83,
+      "reichweite": 127,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:21",
       "posts": 2,
-      "punkte": 0.47,
-      "reichweite": 130,
+      "punkte": 0.46,
+      "reichweite": 131,
       "follower": 0
     },
     {

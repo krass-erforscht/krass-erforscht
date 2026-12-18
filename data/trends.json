@@ -1,48 +1,48 @@
 {
-  "datum": "2026-12-17T06:47:37.373Z",
+  "datum": "2026-12-18T06:47:40.432Z",
   "themen": [
     {
-      "thema": "tiere",
-      "videos": 11,
-      "aufrufe": 539732
+      "thema": "physik",
+      "videos": 6,
+      "aufrufe": 715450
     },
     {
       "thema": "natur",
-      "videos": 8,
-      "aufrufe": 492580
-    },
-    {
-      "thema": "physik",
-      "videos": 5,
-      "aufrufe": 461216
+      "videos": 10,
+      "aufrufe": 663669
     },
     {
       "thema": "sonstiges",
-      "videos": 8,
-      "aufrufe": 446904
+      "videos": 10,
+      "aufrufe": 395217
     },
     {
-      "thema": "weltraum",
-      "videos": 2,
-      "aufrufe": 157462
+      "thema": "tiere",
+      "videos": 8,
+      "aufrufe": 391183
     },
     {
       "thema": "koerper",
-      "videos": 3,
-      "aufrufe": 109903
+      "videos": 4,
+      "aufrufe": 150658
+    },
+    {
+      "thema": "weltraum",
+      "videos": 1,
+      "aufrufe": 95962
     },
     {
       "thema": "geschichte",
-      "videos": 3,
-      "aufrufe": 86245
+      "videos": 1,
+      "aufrufe": 24431
     }
   ],
   "top": [
     {
       "title": "Der geheime deutsche Pfeil von 1944, der die Physik veränderte",
       "channel": "Gefreiter Hans",
-      "views": 246174,
-      "likes": 2710,
+      "views": 270345,
+      "likes": 2974,
       "s": 43,
       "id": "siSNIGOJJEg",
       "topic": "physik"
@@ -50,44 +50,35 @@
     {
       "title": "Eine Wüste voller Seen?! 😱 Dieses Naturwunder gibt es wirklich!",
       "channel": "3Krass",
-      "views": 245356,
-      "likes": 3004,
+      "views": 246870,
+      "likes": 3044,
       "s": 22,
       "id": "ClQu4iEsvRc",
       "topic": "natur"
     },
     {
-      "title": "Warum dieses seltene Wüstenpferd wie flüssiges Gold glänzt #tiere",
-      "channel": "EchtWild",
-      "views": 143614,
-      "likes": 4355,
-      "s": 151,
-      "id": "WZ-vd3UiYX0",
-      "topic": "tiere"
+      "title": "Die krassesten unter Wasser Physik Momente vs der Letzte",
+      "channel": "Shordinator",
+      "views": 182661,
+      "likes": 3214,
+      "s": 34,
+      "id": "PB7PYeCz9wo",
+      "topic": "physik"
     },
     {
       "title": "Dieser Riesen-Hund bricht jeden Preisrekord der Welt #tiere",
       "channel": "EchtWild",
-      "views": 141956,
-      "likes": 2056,
+      "views": 144468,
+      "likes": 2096,
       "s": 125,
       "id": "eDbvX7dvoBY",
       "topic": "tiere"
     },
     {
-      "title": "Motor OHNE Sprit im Lada – geht das wirklich? 🤯🚗 #shorts",
-      "channel": "SuperAuto",
-      "views": 105259,
-      "likes": 1023,
-      "s": 45,
-      "id": "wRFU9DtLeWc",
-      "topic": "sonstiges"
-    },
-    {
       "title": "Sein erstes Mal in einem Luxusrestaurant! 😂",
       "channel": "Shooni Gamerzzz",
-      "views": 100068,
-      "likes": 542,
+      "views": 100727,
+      "likes": 546,
       "s": 19,
       "id": "nf-r2TJAAG8",
       "topic": "sonstiges"
@@ -95,62 +86,62 @@
     {
       "title": "Sonne 5 Sekunden weg: Was wirklich passiert #sonne  #weltall  #shorts",
       "channel": "ZeitEvolution",
-      "views": 92392,
-      "likes": 389,
+      "views": 95962,
+      "likes": 400,
       "s": 122,
       "id": "NyjK6TnofKY",
       "topic": "weltraum"
     },
     {
-      "title": "Der klügste Weg, Wasser ohne Feuer zu erhitzen",
-      "channel": "Querschnitt",
-      "views": 82613,
-      "likes": 740,
-      "s": 84,
-      "id": "hoE0ba0gjZw",
-      "topic": "sonstiges"
-    },
-    {
       "title": "🔥 Diese Riesen-Hauskatzen sprengen jeden Größenvergleich! #tiere",
       "channel": "EchtWild",
-      "views": 70190,
-      "likes": 1703,
+      "views": 92761,
+      "likes": 2042,
       "s": 125,
       "id": "r1LyYWOcE60",
       "topic": "tiere"
     },
     {
-      "title": "Wurde der Urknall im Koran beschrieben? #shorts #deutsch #physik",
-      "channel": "Tim Vollert",
-      "views": 65070,
-      "likes": 1486,
-      "s": 180,
-      "id": "qjV8BdCw4gE",
-      "topic": "weltraum"
+      "title": "Dreht sich dieses Rad ewig? 🔋 #shorts",
+      "channel": "SystemwerkTechnik",
+      "views": 85809,
+      "likes": 353,
+      "s": 37,
+      "id": "wxW5rpsftR8",
+      "topic": "physik"
+    },
+    {
+      "title": "1. Warum diese Arbeiter Beton auf Stoff gießen, ist unglaublich!",
+      "channel": "F@ktenFunke",
+      "views": 85061,
+      "likes": 202,
+      "s": 33,
+      "id": "0iQjX13zPLE",
+      "topic": "natur"
+    },
+    {
+      "title": "Sie vergessen ihre eigene Hochzeit wegen Physik?!🔥#edit  #fyp  #movie  #foryou   #shorts",
+      "channel": "AI Munia",
+      "views": 63464,
+      "likes": 886,
+      "s": 125,
+      "id": "R6zmStfOniE",
+      "topic": "physik"
     },
     {
       "title": "Mit diesem Physik-Trick verteilt er Saft gerecht",
       "channel": "Wissensspur",
-      "views": 59368,
+      "views": 60034,
       "likes": 192,
       "s": 42,
       "id": "E9u1nNTsRJU",
       "topic": "physik"
     },
     {
-      "title": "Sie vergessen ihre eigene Hochzeit wegen Physik?!🔥#edit  #fyp  #movie  #foryou   #shorts",
-      "channel": "AI Munia",
-      "views": 57347,
-      "likes": 826,
-      "s": 125,
-      "id": "R6zmStfOniE",
-      "topic": "physik"
-    },
-    {
       "title": "Die gefährliche Kunst der Lavash-Herstellung!",
       "channel": "F@ktenFunke",
-      "views": 53853,
-      "likes": 449,
+      "views": 53925,
+      "likes": 450,
       "s": 27,
       "id": "5UCsRpxLjzs",
       "topic": "natur"
@@ -158,7 +149,7 @@
     {
       "title": "Es ist so furchtbar…🤬 #schule #mathe #physik #schwer #viral",
       "channel": "MuggaTV",
-      "views": 53114,
+      "views": 53137,
       "likes": 923,
       "s": 7,
       "id": "3tb9hPXwMDY",
@@ -167,8 +158,8 @@
     {
       "title": "Dieser Arbeiter riskiert sein Leben unter der Straße!",
       "channel": "F@ktenFunke",
-      "views": 50331,
-      "likes": 109,
+      "views": 53045,
+      "likes": 111,
       "s": 28,
       "id": "pzKoDb1NcTo",
       "topic": "natur"
@@ -176,227 +167,236 @@
     {
       "title": "Warum dürfen manche Soldaten nicht zu groß sein",
       "channel": "Militär Prime",
-      "views": 46839,
-      "likes": 365,
+      "views": 50526,
+      "likes": 381,
       "s": 23,
       "id": "_43qeFpYql0",
       "topic": "koerper"
     },
     {
-      "title": "Dreht sich dieses Rad ewig? 🔋 #shorts",
-      "channel": "SystemwerkTechnik",
-      "views": 45213,
-      "likes": 204,
-      "s": 37,
-      "id": "wxW5rpsftR8",
-      "topic": "physik"
-    },
-    {
-      "title": "7 verrückte Regeln im Bootcamp der US Marines!",
-      "channel": "Militär Prime",
-      "views": 41802,
-      "likes": 402,
-      "s": 31,
-      "id": "N0RVirv8FBU",
-      "topic": "sonstiges"
-    },
-    {
-      "title": "Papa testet seine Tochter – ihre Reaktion überrascht alle! 🥹",
-      "channel": "Shooni Gamerzzz",
-      "views": 38127,
-      "likes": 300,
-      "s": 21,
-      "id": "5_UwkLx2grk",
-      "topic": "koerper"
-    },
-    {
-      "title": "Diese Maschine bringt Radfahrer mühelos auf den Berg! 😱",
-      "channel": "MindFakten",
-      "views": 36844,
-      "likes": 171,
-      "s": 29,
-      "id": "l6-R1rqOfhg",
-      "topic": "geschichte"
-    },
-    {
-      "title": "Dieser Fehler färbte ihre Zähne rosa! 😂",
-      "channel": "Shooni Gamerzzz",
-      "views": 36382,
-      "likes": 272,
-      "s": 19,
-      "id": "ULersRfxwU0",
-      "topic": "sonstiges"
-    },
-    {
-      "title": "😱 Dieses 26-Dollar-Handtuch ist unglaublich!",
-      "channel": "WissenKurz",
-      "views": 35356,
-      "likes": 324,
-      "s": 25,
-      "id": "Tjxg41zA3t0",
-      "topic": "natur"
-    },
-    {
-      "title": "Diese Tür kann fast niemand öffnen! 😱",
-      "channel": "WissenKurz",
-      "views": 32273,
-      "likes": 262,
-      "s": 21,
-      "id": "ezpgU4TVrTU",
-      "topic": "natur"
-    },
-    {
-      "title": "Diese Bautechnik ist einfach unglaublich!",
-      "channel": "F@ktenFunke",
-      "views": 30835,
-      "likes": 93,
-      "s": 25,
-      "id": "NaFunQ-m8kA",
-      "topic": "natur"
-    },
-    {
       "title": "Sie klaute heimlich das Wasser ihres Nachbarn! 😱",
       "channel": "Shooni Gamerzzz",
-      "views": 30722,
-      "likes": 187,
+      "views": 50083,
+      "likes": 218,
       "s": 21,
       "id": "DXEwIx8V4eg",
       "topic": "sonstiges"
     },
     {
+      "title": "Dieser Unfall veränderte die Schifffahrt für immer! 😱",
+      "channel": "F@ktenFunke",
+      "views": 49533,
+      "likes": 147,
+      "s": 31,
+      "id": "VoQ-sj-Jplc",
+      "topic": "natur"
+    },
+    {
+      "title": "7 verrückte Regeln im Bootcamp der US Marines!",
+      "channel": "Militär Prime",
+      "views": 43300,
+      "likes": 410,
+      "s": 31,
+      "id": "N0RVirv8FBU",
+      "topic": "sonstiges"
+    },
+    {
+      "title": "😂 Er versteckte seine Schlüssel zu gut!",
+      "channel": "WissenKurz",
+      "views": 41363,
+      "likes": 158,
+      "s": 20,
+      "id": "3kTAJuyvQKM",
+      "topic": "natur"
+    },
+    {
+      "title": "Papa testet seine Tochter – ihre Reaktion überrascht alle! 🥹",
+      "channel": "Shooni Gamerzzz",
+      "views": 39719,
+      "likes": 303,
+      "s": 21,
+      "id": "5_UwkLx2grk",
+      "topic": "koerper"
+    },
+    {
+      "title": "Diese Bautechnik ist einfach unglaublich!",
+      "channel": "F@ktenFunke",
+      "views": 39504,
+      "likes": 107,
+      "s": 25,
+      "id": "NaFunQ-m8kA",
+      "topic": "natur"
+    },
+    {
+      "title": "Dieser Fehler färbte ihre Zähne rosa! 😂",
+      "channel": "Shooni Gamerzzz",
+      "views": 36525,
+      "likes": 274,
+      "s": 19,
+      "id": "ULersRfxwU0",
+      "topic": "sonstiges"
+    },
+    {
+      "title": "Dieser geniale Trick spart Tausende Euro für neue Fenster! 😱",
+      "channel": "WissenKurz",
+      "views": 35592,
+      "likes": 76,
+      "s": 19,
+      "id": "skDKXMxsIGk",
+      "topic": "natur"
+    },
+    {
+      "title": "Du kannst Lava anfassen, nur nicht diese",
+      "channel": "WISSENWELTT",
+      "views": 34212,
+      "likes": 464,
+      "s": 61,
+      "id": "JdNAg2Rm4bU",
+      "topic": "sonstiges"
+    },
+    {
       "title": "Die Biesoversität 😍 #fyp #shorts #abi #science #viral #physics #math #school",
       "channel": "Bieso- Mathe-Physik",
-      "views": 29045,
-      "likes": 2019,
+      "views": 32103,
+      "likes": 2168,
       "s": 52,
       "id": "XaFpMuuAjhk",
       "topic": "sonstiges"
     },
     {
+      "title": "U-Boot gesunken: Warum er absichtlich das Meer hereinließ",
+      "channel": "Wasserbär",
+      "views": 31139,
+      "likes": 271,
+      "s": 41,
+      "id": "2DoB6szSO7I",
+      "topic": "natur"
+    },
+    {
+      "title": "In 500 Metern fällt sein Motor aus – doch der Hubschrauber landet",
+      "channel": "Tiefenschnitt",
+      "views": 31122,
+      "likes": 351,
+      "s": 48,
+      "id": "M3spmO_3h7k",
+      "topic": "koerper"
+    },
+    {
+      "title": "Sogar der Elefant versuchte, ihr zu helfen",
+      "channel": "FaktenMystery",
+      "views": 30934,
+      "likes": 270,
+      "s": 24,
+      "id": "vrfdhMjz2F8",
+      "topic": "tiere"
+    },
+    {
+      "title": "Wie oft kannst du Gold halbieren? 🤔",
+      "channel": "3D Filmo",
+      "views": 29291,
+      "likes": 246,
+      "s": 31,
+      "id": "M2JFR2EjfBg",
+      "topic": "koerper"
+    },
+    {
       "title": "PiA® - Physik im Advent 2026 - Aufgabe 12",
       "channel": "Physik im Advent",
-      "views": 28115,
+      "views": 28415,
       "likes": 9,
       "s": 123,
       "id": "c3DwyowoAIs",
       "topic": "tiere"
     },
     {
-      "title": "😂 Er versteckte seine Schlüssel zu gut!",
-      "channel": "WissenKurz",
-      "views": 26197,
-      "likes": 115,
-      "s": 20,
-      "id": "3kTAJuyvQKM",
+      "title": "4 Kugeln gegen 1 – was passiert jetzt? 😳",
+      "channel": "Kunos Kopfkino",
+      "views": 27953,
+      "likes": 293,
+      "s": 38,
+      "id": "mabGgE0aC2w",
+      "topic": "sonstiges"
+    },
+    {
+      "title": "Diese Ziegen kennen ihren eigenen Bade-Trick! 🐐",
+      "channel": "F@ktenFunke",
+      "views": 27637,
+      "likes": 269,
+      "s": 31,
+      "id": "RYDqBUBcP-Y",
       "topic": "natur"
+    },
+    {
+      "title": "Das verrückteste Spiel Vietnams!",
+      "channel": "Shooni Gamerzzz",
+      "views": 27439,
+      "likes": 150,
+      "s": 24,
+      "id": "KqXpOpUrvzs",
+      "topic": "sonstiges"
     },
     {
       "title": "Diese Hunde Warten Jeden Tag Auf Ihre Kleine Freundin ❤️",
       "channel": "FaktenMystery",
-      "views": 26168,
-      "likes": 570,
+      "views": 26725,
+      "likes": 578,
       "s": 25,
       "id": "EkdofW0kdAE",
       "topic": "tiere"
     },
     {
-      "title": "Dieser Bauer hat eine geniale Idee für seine Schafe! 😱",
+      "title": "Diese alte Maurer-Technik verschwindet langsam!",
       "channel": "MindFakten",
-      "views": 25763,
-      "likes": 155,
-      "s": 24,
-      "id": "Uk-qhlRTdDM",
+      "views": 24431,
+      "likes": 61,
+      "s": 23,
+      "id": "U8oxNybPGWg",
       "topic": "geschichte"
-    },
-    {
-      "title": "Wie oft kannst du Gold halbieren? 🤔",
-      "channel": "3D Filmo",
-      "views": 24937,
-      "likes": 236,
-      "s": 31,
-      "id": "M2JFR2EjfBg",
-      "topic": "koerper"
     },
     {
       "title": "PiA® - Physik im Advent 2026 - Aufgabe 13",
       "channel": "Physik im Advent",
-      "views": 23697,
+      "views": 23981,
       "likes": 11,
       "s": 99,
       "id": "xZlPl1hR8eo",
       "topic": "tiere"
     },
     {
-      "title": "Diese alte Maurer-Technik verschwindet langsam!",
-      "channel": "MindFakten",
-      "views": 23638,
-      "likes": 59,
-      "s": 23,
-      "id": "U8oxNybPGWg",
-      "topic": "geschichte"
-    },
-    {
-      "title": "PiA® - Physik im Advent 2026 - Aufgabe 10",
-      "channel": "Physik im Advent",
-      "views": 22727,
-      "likes": 12,
-      "s": 108,
-      "id": "vFycbZFuMaI",
-      "topic": "tiere"
-    },
-    {
       "title": "PiA® - Physik im Advent 2026 - Aufgabe 14",
       "channel": "Physik im Advent",
-      "views": 21925,
+      "views": 22221,
       "likes": 12,
       "s": 84,
       "id": "GAMs206QXXc",
       "topic": "tiere"
     },
     {
-      "title": "6 UNGLAUBLICHE Psychologie-Fakten, die fast niemand kennt! #psychologie #liebe",
-      "channel": "Seelen Klar",
-      "views": 21013,
-      "likes": 62,
-      "s": 11,
-      "id": "O27DSH2CSds",
-      "topic": "sonstiges"
-    },
-    {
-      "title": "PiA® - Physik im Advent 2026 - Aufgabe 11",
-      "channel": "Physik im Advent",
-      "views": 20984,
-      "likes": 14,
-      "s": 104,
-      "id": "AjXQHaso21M",
-      "topic": "tiere"
-    },
-    {
       "title": "3 Vögel mit den UNHEIMLICHSTEN Geräuschen! Der letzte ist unglaublich! 😱",
       "channel": "FactRush1-1b",
-      "views": 20364,
+      "views": 21678,
       "likes": 0,
       "s": 55,
       "id": "C-EJuKfb6dE",
       "topic": "tiere"
     },
     {
-      "title": "PiA® - Physik im Advent 2026 - Aufgabe 15",
-      "channel": "Physik im Advent",
-      "views": 19992,
-      "likes": 10,
-      "s": 87,
-      "id": "m7zw_HVZe6o",
-      "topic": "tiere"
+      "title": "Das Geheimnis Des Erschießungskommandos! 😱 Ein Gewehr Ist Nicht Echt!#virel #viralvideo #youtubesho",
+      "channel": "Stories of Life",
+      "views": 21530,
+      "likes": 76,
+      "s": 28,
+      "id": "GnbsN2fXu8k",
+      "topic": "sonstiges"
     },
     {
-      "title": "Warum diese Arbeiter ihr Boot mit Glas überziehen! 😱",
-      "channel": "F@ktenFunke",
-      "views": 18379,
-      "likes": 92,
-      "s": 38,
-      "id": "zrd6YSJn_l8",
-      "topic": "natur"
+      "title": "6 UNGLAUBLICHE Psychologie-Fakten, die fast niemand kennt! #psychologie #liebe",
+      "channel": "Seelen Klar",
+      "views": 21345,
+      "likes": 62,
+      "s": 11,
+      "id": "O27DSH2CSds",
+      "topic": "sonstiges"
     }
   ]
 }

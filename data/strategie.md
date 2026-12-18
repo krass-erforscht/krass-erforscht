@@ -33,6 +33,7 @@ Fakten Punkt 33k: Tier-Rettungsgeschichten). Eigene Daten passen: Hundeblick 949
 |---|---|---|---|---|---|
 | 16.12. | 16 | ≈ 8.200 (KW 50) | ≈ 0,5 | ≈ 640 | ≈ 105 |
 | 17.12. | 16 | 32.555 gesamt | ≈ 0,5 | Pinguin 645; Saturnsturm 3 (16 h), Hundesicht 1 (10 h) – Status normal, beobachten | Grönlandhai 107, Saturn 43, Pinguin 19 |
+| 18.12. | 16 | 32.611 gesamt (+109 in 24 h!) | – | **YouTube spielt seit 16.12. mittags kaum aus** (Grönlandhai 2, Sonnenrekord 0, Planetentag 3) – Nutzer prüft Studio | Würfelqualle 127, Katze 107, Io 43 |
 
 ## PLAN AB 07.12. (Nutzer: „Plan, der auf Grundlage unserer Daten wirklich funktioniert“ – täglich weiter verbessern)
 
@@ -156,6 +157,8 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
   das ginge nur mit Facebook-Seite + Meta-App (Vorschlag an Nutzer, siehe `data/offene-bitten.md`). Bis dahin: YouTube als Trend-Spiegel.
 
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
+
+- **18.12.** (168 Shorts): „Echte Tiere, die wie erfunden aussehen“ läuft als Serie (Folge 1: 4.400/h, Folge 2 nach 13 h 2.600/h); Katzen stark („5 traurige Fakten über Katzen“, „Riesen-Hauskatzen“, „Katzenbett“). 0–20 s weiter vorn (266/h). **Übernehmen:** Listen-Video „Echte Meerestiere, die wie erfunden aussehen“ (NOAA-Fakten, echte Aufnahmen) + Haustier-Test weiter.
 
 - **17.12.** (182 Shorts): Tiere dominieren die Top 25 („Echte Tiere, die wie erfunden aussehen“ 6.400/h, „wie TIERE die Welt sehen“, „Die klügsten Pferde der Welt – Nummer 1 …“, Rekord-Bulle). 0–20 s weiter am schnellsten (348/h). **Übernehmen:** Haustier-Thema (Test „haustier“) und Listen-/Ranking-Hook („Nummer 1 …“) bei Tier-Videos.
 
