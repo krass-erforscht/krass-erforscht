@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-18-walhai",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 13
+ },
+ "source": {
+  "name": "NOAA National Ocean Service, „What is the biggest fish in the ocean?“",
+  "url": "https://oceanservice.noaa.gov/facts/bigfish.html"
+ },
+ "image": {
+  "file": "images/2026-12-18-walhai.jpg",
+  "credit": "Jaontiveros, via Wikimedia Commons",
+  "short": "Video: Jaontiveros, CC BY-SA 3.0",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_Ballena,_Isla_Blanca,_M%C3%A9xico.ogv"
+ },
+ "video": {
+  "file": "videos/2026-12-18-walhai.mp4",
+  "start": 0,
+  "duration": 34.1,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "musik": "Colorless Aura",
+  "credit": "Videos: Jaontiveros („Tiburón Ballena, Isla Blanca, México“, CC BY-SA 3.0), David Rojo („Swimming with a whale shark“, CC BY 3.0) und Christopher Eden („Whale Sharks – Osaka Aquarium“, CC BY 2.0), via Wikimedia Commons",
+  "short": "Videos: Jaontiveros (CC BY-SA 3.0), D. Rojo (CC BY 3.0), C. Eden (CC BY 2.0)",
+  "license": "CC BY-SA 3.0 / CC BY 3.0 / CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swimming_with_a_whale_shark_(Rhincodon_typus)_(no_audio).webm",
+  "symbolisch": false,
+  "headline": "Der größte Fisch der Welt frisst **winzige Tiere** 😳",
+  "captions": [
+   "Der **größte Fisch** der Welt",
+   "**Walhai** – kein Wal!",
+   "**12 m**, bis **40 t**",
+   "Meist **friedlich**",
+   "Siebt **Plankton** 🦐",
+   "**60–100** Jahre alt",
+   "Krasse Rekorde **Teil 13** 🏆"
+  ],
+  "voice": [
+   "Der größte Fisch der Welt frisst fast nur winzige Tiere.",
+   "Es ist der Walhai, und er ist kein Wal, sondern ein Hai.",
+   "Er kann rund zwölf Meter lang werden, nach manchen Schätzungen sogar vierzig Tonnen schwer.",
+   "Trotzdem ist dieser Riese meist ganz friedlich.",
+   "Mit seinem meterlangen Maul siebt er Plankton, kleine Fische und Tintenfische aus dem Wasser.",
+   "Forschende vermuten, dass diese Riesen sechzig bis hundert Jahre alt werden.",
+   "Das war Teil dreizehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Der größte Fisch der Welt frisst fast nur winzige Tiere.",
+   "Es ist der Walhai, und er ist kein Wal, sondern ein Hai.",
+   "Er kann rund 12 Meter lang werden, nach manchen Schätzungen sogar 40 Tonnen schwer.",
+   "Trotzdem ist dieser Riese meist ganz friedlich.",
+   "Mit seinem meterlangen Maul siebt er Plankton, kleine Fische und Tintenfische aus dem Wasser.",
+   "Forschende vermuten, dass diese Riesen 60 bis 100 Jahre alt werden.",
+   "Das war Teil 13 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Der größte Fisch der Welt frisst **winzige Tiere** 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Walhai: der größte Fisch der Welt 😳 Laut der US-Meeresbehörde NOAA wird der Walhai (Rhincodon typus) bis zu rund 12 Meter lang und nach manchen Schätzungen bis zu 40 Tonnen schwer. Trotzdem ist er meist friedlich: Mit seinem meterlangen Maul siebt er Plankton, kleine Fische und Tintenfische aus dem Wasser. Forschende vermuten, dass Walhaie 60 bis 100 Jahre alt werden.\n\nWürdest du mit einem Walhai schwimmen – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NOAA National Ocean Service · Text und Stimme mit KI erstellt\nVideos: Jaontiveros („Tiburón Ballena, Isla Blanca, México“, CC BY-SA 3.0), David Rojo („Swimming with a whale shark“, CC BY 3.0) und Christopher Eden („Whale Sharks – Osaka Aquarium“, CC BY 2.0), via Wikimedia Commons\n#walhai #hai #meer #tiere #wissenschaft"
+}

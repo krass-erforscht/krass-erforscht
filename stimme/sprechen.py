@@ -24,7 +24,9 @@ def words(s):
     s = s.replace(' -', '').replace('- ', '').replace('-', '')   # „Gorilla -Kostüm“ = „Gorillakostüm“
     s = re.sub(r'\bkm\b', 'kilometer', s, flags=re.I)
     s = s.replace('%', ' prozent ').replace('°C', ' grad ').replace('°', ' grad ')   # Whisper schreibt „10 %“ – 17.12. Fehlalarm „Prozent unklar“
-    return [x for x in re.findall(r'[a-zäöüß]+|\d+', s.lower()) if not x.isdigit() and not NUM.match(x)]
+    ws = [x for x in re.findall(r'[a-zäöüß]+|\d+', s.lower()) if not x.isdigit() and not NUM.match(x)]
+    # Gleich klingende Schreibweisen (Whisper wählt oft die häufigere): „Wahlhai“ = „Walhai“ – 18.12.
+    return [re.sub(r'^wahl', 'wal', x) for x in ws]
 
 def check(line, wav):
     a = ta.functional.resample(wav, m.sr, 16000)[0].numpy()
