@@ -1228,5 +1228,15 @@
     "publishedAt": "2026-12-19T20:00:00.000Z",
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-18T07:21:45.490Z"
+  },
+  {
+    "id": "2026-12-18-hundstress",
+    "type": "short",
+    "videoId": "g-UisV1wcdA",
+    "privacy": "private",
+    "publishAt": "2026-12-19T15:00:00.000Z",
+    "publishedAt": "2026-12-19T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2026-12-18T07:30:54.307Z"
   }
 ]
