@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-18-saeulen",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "weltall-webb",
+ "source": {
+  "name": "ESA/Webb weic2216 „Webb Takes a Stunning, Star-Filled Portrait of the Pillars of Creation“ (2022) und ESO eso1518 „3D view of the Pillars of Creation“ (2015)",
+  "url": "https://esawebb.org/news/weic2216/"
+ },
+ "image": {
+  "file": "images/2026-12-18-saeulen.jpg",
+  "credit": "ESA/Webb, NASA & CSA",
+  "short": "Video: ESA/Webb, NASA & CSA, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://esawebb.org/videos/weic2216b/"
+ },
+ "video": {
+  "file": "videos/2026-12-18-saeulen.mp4",
+  "start": 0,
+  "duration": 33.1,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "musik": "Colorless Aura",
+  "credit": "Videos: ESA/Webb, NASA & CSA, J. DePasquale (STScI) („Hubble and Webb Showcase the Pillars of Creation“, CC BY 4.0); ESO/M. Kornmesser („3D data visualisation of the Pillars of Creation“, CC BY 4.0)",
+  "short": "Videos: ESA/Webb, NASA & CSA; ESO/M. Kornmesser (CC BY 4.0)",
+  "license": "CC BY 4.0",
+  "page": "https://esawebb.org/videos/weic2216b/",
+  "symbolisch": false,
+  "headline": "Licht braucht **4 Jahre** durch diese Säule 🌌",
+  "captions": [
+   "**4 Jahre** für das Licht 🌌",
+   "Säulen der **Schöpfung**",
+   "Hier entstehen **Sterne**",
+   "Ausstöße **junger Sterne**",
+   "Strahlung **frisst** sie auf",
+   "Weg in **3 Mio.** Jahren",
+   "Mehr aus dem **Weltall** 🚀"
+  ],
+  "voice": [
+   "Licht braucht etwa vier Jahre, um diese Säule im All einmal zu durchqueren.",
+   "Es sind die Säulen der Schöpfung, rund sechstausendfünfhundert Lichtjahre von uns entfernt.",
+   "In ihrem Inneren entstehen gerade neue Sterne, manche erst wenige hunderttausend Jahre alt.",
+   "Die roten, welligen Linien sind Ausstöße dieser jungen Sterne.",
+   "Doch die Strahlung von Sternen in der Nähe frisst die Säulen langsam auf.",
+   "In etwa drei Millionen Jahren dürften sie ganz verschwunden sein.",
+   "Folge für mehr verrückte Fakten aus dem Weltall."
+  ],
+  "voiceText": [
+   "Licht braucht etwa 4 Jahre, um diese Säule im All einmal zu durchqueren.",
+   "Es sind die Säulen der Schöpfung, rund 6.500 Lichtjahre von uns entfernt.",
+   "In ihrem Inneren entstehen gerade neue Sterne, manche erst wenige hunderttausend Jahre alt.",
+   "Die roten, welligen Linien sind Ausstöße dieser jungen Sterne.",
+   "Doch die Strahlung von Sternen in der Nähe frisst die Säulen langsam auf.",
+   "In etwa 3 Millionen Jahren dürften sie ganz verschwunden sein.",
+   "Folge für mehr verrückte Fakten aus dem Weltall."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Licht braucht **4 Jahre** durch diese Säule 🌌"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Säulen der Schöpfung: Die längste dieser Gas- und Staubsäulen ist laut ESO etwa vier Lichtjahre lang 🌌 Sie liegen rund 6.500 Lichtjahre entfernt im Adlernebel (ESA/Webb). In ihrem Inneren entstehen neue Sterne, manche erst wenige hunderttausend Jahre alt – die roten, welligen Linien im Webb-Bild sind Ausstöße dieser jungen Sterne. Strahlung und Sternwinde naher Sterne tragen die Säulen langsam ab: In etwa drei Millionen Jahren dürften sie verdampft sein (ESO).\n\nHubble oder Webb – welches Bild gefällt dir besser? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuellen: ESA/Webb (weic2216), ESO (eso1518) · Text und Stimme mit KI erstellt\nVideos: ESA/Webb, NASA & CSA, J. DePasquale (STScI) („Hubble and Webb Showcase the Pillars of Creation“, CC BY 4.0); ESO/M. Kornmesser („3D data visualisation of the Pillars of Creation“, CC BY 4.0)\n#weltall #webb #nebel #sterne #wissenschaft"
+}

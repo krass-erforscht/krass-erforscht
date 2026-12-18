@@ -202,7 +202,7 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   if (kurz) {
     // Nach dem letzten Satz mind. 0,5 s Ruhe (Regel Hörprüfung); der Ton endet spätestens kurz vor dem nächsten Satz
     const cut = +(voice.times[kurz - 1].end + voice.lead + 0.6).toFixed(2);
-    const audioEnd = Math.min(cut, voice.times[kurz].start + voice.lead - 0.06);
+    const audioEnd = Math.min(cut, voice.times[kurz].start + voice.lead - 0.15);
     const n = voice.spans.filter(sp => sp[0] < cut - 0.05).length;
     const vk = { ...voice, audioEnd, spans: voice.spans.slice(0, n).map((sp, i) => i === n - 1 ? [sp[0], cut] : sp) };
     render(LAYOUTS.reel, { ...post, video: { ...v, duration: cut } }, captions.slice(0, n), music, tmp, 'reel', path.join(dir, 'video-reel.mp4'), vk);
