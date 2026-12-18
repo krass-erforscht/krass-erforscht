@@ -171,7 +171,9 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
      `publish.js` kürzt überzählige automatisch, aber besser gleich 5 passende wählen.
    Bildbeschreibungen (Alternativtext) für jede Folie und der Musiknachweis beim Reel werden automatisch ergänzt.
 8. **Rendern:** `node render.js posts/<datei>.json`, dann jede Folie ansehen. Text abgeschnitten oder unlesbar: korrigieren und neu rendern.
-   Danach das Reel mit Musik: `node reel.js posts/<datei>.json` (1–3 Minuten). Die Musik passt sich dem `tone` an
+   Danach das Reel mit Musik: `node reel.js posts/<datei>.json` (1–3 Minuten).
+   **Musik abwechseln (Nutzer, 18.12.: „sehr oft die gleiche“):** kein festes `"musik"` in die Post-Datei schreiben – `music.js` rotiert durch die Bibliothek (am längsten nicht genutztes Stück zuerst)
+   und prüft jedes Stück vorher mit `musikcheck.py` auf harte Schläge/Zischen (gesperrte Stücke: `"schlag": true` in `music/library.json`). Nur kommerziell nutzbare Lizenzen: incompetech (CC BY 4.0) und ccMixter (CC BY), nie NC/ND. Die Musik passt sich dem `tone` an
    (incompetech, ccMixter, notfalls Internet Archive oder selbst erzeugte Klangfläche) und steht in `out/<id>/music.json`.
    Zwei, drei Standbilder prüfen, z. B. `ffmpeg -ss 5 -i out/<id>/reel.mp4 -frames:v 1 <scratchpad>/frame.jpg`.
    Bei Format `video` oder `zusammen` außerdem: `node video-reel.js posts/<datei>.json` (macht `video-reel.mp4` für Instagram mit großem Video,

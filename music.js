@@ -12,7 +12,7 @@ const MIN_PER_MOOD = 8; // so viele Titel pro Stimmung vorrätig halten, damit s
 
 // Stimmungen: Suchbegriffe pro Quelle
 const MOODS = {
-  staunen: { ccmixter: ['ambient', 'cinematic', 'atmospheric'], incompetech: /mysterious|calming|epic|dreamy|eerie|grooving/i, archive: 'ambient' },
+  staunen: { ccmixter: ['ambient', 'cinematic', 'atmospheric'], incompetech: /mysterious|calming|dreamy|eerie|grooving/i, archive: 'ambient' },
   witzig: { ccmixter: ['funky', 'upbeat', 'quirky'], incompetech: /bouncy|humorous|silly|playful|quirky|light/i, archive: 'happy' },
   nuetzlich: { ccmixter: ['chill', 'lounge', 'downtempo'], incompetech: /relaxed|calming|bright|uplifting/i, archive: 'chill' },
 };
@@ -97,6 +97,10 @@ async function pick(mood, minSec) {
   // Nur sicher lizenzierte Quellen (Nutzer, 08.12.: „ganz wichtig“): incompetech (CC BY 4.0) und ccMixter (CC BY ohne NC/ND).
   // Internet Archive gesperrt – dort kann jeder fremde Musik mit falscher CC0-Angabe hochladen.
   const SICHER = new Set(['incompetech', 'ccMixter', 'ccmixter']);
+  // Geprüfte Stücke nach einem Neustart wieder laden (music/files liegt nicht im Repo)
+  for (const t of lib.filter(t => t.mood === mood && t.musikcheck?.ok && !t.schlag && !fs.existsSync(t.file) && SICHER.has(t.source)).slice(0, 8)) {
+    try { await download(t.url, path.basename(t.file, '.mp3')); } catch (e) { console.error(`${t.title}: ${e.message}`); }
+  }
   const usable = lib.filter(t => t.mood === mood && t.seconds >= minSec && fs.existsSync(t.file) && SICHER.has(t.source) && !t.gesperrt);
   if (usable.length < MIN_PER_MOOD) {
     // Das Internet Archive nur, wenn sonst gar nichts da ist: dort ist nicht sicher erkennbar, ob ein Stück Gesang enthält
@@ -119,7 +123,19 @@ async function pick(mood, minSec) {
     }
   }
   // Den am längsten nicht genutzten Titel nehmen, damit sich die Musik nicht wiederholt
-  const track = usable.filter(t => t.seconds >= minSec).sort((a, b) => (a.lastUsed || '').localeCompare(b.lastUsed || ''))[0];
+  // Seit 18.12. (Nutzer: „sehr oft die gleiche Musik“): rotieren und jedes Stück vorher auf harte Schläge/Zischen prüfen
+  // (musikcheck.py, gleiche Messung wie die Hörprüfung) – durchgefallene Stücke werden dauerhaft gesperrt.
+  let track = null;
+  for (const t of usable.filter(t => t.seconds >= minSec && !t.schlag).sort((a, b) => (a.lastUsed || '').localeCompare(b.lastUsed || ''))) {
+    if (!t.musikcheck) {
+      const start = t.seconds > minSec + 30 ? Math.min(15, Math.round(t.seconds * 0.1)) : 0;
+      try { t.musikcheck = JSON.parse(execFileSync('python3', ['musikcheck.py', t.file, String(start), String(Math.max(60, minSec))]).toString()); }
+      catch (e) { t.musikcheck = { ok: false, grund: e.message.slice(0, 80) }; }
+      if (!t.musikcheck.ok) t.schlag = true;
+      save();
+    }
+    if (t.musikcheck.ok) { track = t; break; }
+  }
   if (!track) return synth(mood, minSec);
   track.used++; track.lastUsed = new Date().toISOString(); save();
   return { ...track, credit: `Musik: „${track.title}“ von ${track.artist} (${track.source}), ${track.license}` };

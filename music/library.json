@@ -11,7 +11,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Ossuary_4_-_Animate.mp3",
     "seconds": 197,
     "used": 5,
-    "lastUsed": "2026-11-17T07:25:49.795Z"
+    "lastUsed": "2026-11-17T07:25:49.795Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -21.8,
+      "max_sprung_db": 18.6
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -25,7 +32,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Past_the_Edge.mp3",
     "seconds": 78,
     "used": 5,
-    "lastUsed": "2026-11-18T06:57:43.344Z"
+    "lastUsed": "2026-11-18T06:57:43.344Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -62.3,
+      "max_sprung_db": 13.3
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -39,7 +53,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Music_for_Manatees.mp3",
     "seconds": 1056,
     "used": 5,
-    "lastUsed": "2026-11-19T07:07:16.076Z"
+    "lastUsed": "2026-11-19T07:07:16.076Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -28.2,
+      "max_sprung_db": 38
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -53,7 +74,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Electrodoodle.mp3",
     "seconds": 166,
     "used": 2,
-    "lastUsed": "2026-11-09T17:28:06.817Z"
+    "lastUsed": "2026-11-09T17:28:06.817Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 98,
+      "max_rel_db": -8.9,
+      "max_sprung_db": 35.3
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -67,7 +95,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Aurea_Carmina.mp3",
     "seconds": 211,
     "used": 2,
-    "lastUsed": "2026-11-09T17:28:38.257Z"
+    "lastUsed": "2026-11-09T17:28:38.257Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 81,
+      "max_rel_db": -12.6,
+      "max_sprung_db": 18.5
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -81,7 +116,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Mariachi_Snooze.mp3",
     "seconds": 41,
     "used": 2,
-    "lastUsed": "2026-11-11T19:55:16.446Z"
+    "lastUsed": "2026-11-11T19:55:16.446Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 11,
+      "max_rel_db": -11.6,
+      "max_sprung_db": 40.8
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -95,7 +137,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Northern_Glade.mp3",
     "seconds": 315,
     "used": 2,
-    "lastUsed": "2026-11-12T17:24:56.614Z"
+    "lastUsed": "2026-11-12T17:24:56.614Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -68.4,
+      "max_sprung_db": 29.5
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -109,7 +158,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Ossuary_1_-_A_Beginning.mp3",
     "seconds": 188,
     "used": 1,
-    "lastUsed": "2026-10-28T07:31:40.847Z"
+    "lastUsed": "2026-10-28T07:31:40.847Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -43.7,
+      "max_sprung_db": 11.6
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -123,7 +179,13 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Cattails.mp3",
     "seconds": 159,
     "used": 1,
-    "lastUsed": "2026-11-03T17:25:19.469Z"
+    "lastUsed": "2026-11-03T17:25:19.469Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -19.8,
+      "max_sprung_db": 39.3
+    }
   },
   {
     "source": "incompetech",
@@ -137,7 +199,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Confused_State.mp3",
     "seconds": 174,
     "used": 4,
-    "lastUsed": "2026-11-16T14:16:16.602Z"
+    "lastUsed": "2026-11-16T14:16:16.602Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -26.4,
+      "max_sprung_db": 30.9
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -151,7 +220,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Cretaceous_Dawn.mp3",
     "seconds": 245,
     "used": 4,
-    "lastUsed": "2026-11-16T17:33:04.389Z"
+    "lastUsed": "2026-11-16T17:33:04.389Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -21.9,
+      "max_sprung_db": 27
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -165,7 +241,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Cut_and_Dry.mp3",
     "seconds": 222,
     "used": 4,
-    "lastUsed": "2026-11-16T17:55:17.316Z"
+    "lastUsed": "2026-11-16T17:55:17.316Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 164,
+      "max_rel_db": -4.9,
+      "max_sprung_db": 26
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -179,7 +262,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Zanzibar.mp3",
     "seconds": 219,
     "used": 2,
-    "lastUsed": "2026-11-11T19:55:45.695Z"
+    "lastUsed": "2026-11-11T19:55:45.695Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 34,
+      "max_rel_db": -11.7,
+      "max_sprung_db": 28.6
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -193,7 +283,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Umbrella_Pants.mp3",
     "seconds": 70,
     "used": 2,
-    "lastUsed": "2026-11-11T19:56:32.947Z"
+    "lastUsed": "2026-11-11T19:56:32.947Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 25,
+      "max_rel_db": -4.6,
+      "max_sprung_db": 63.5
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -207,7 +304,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Doobly_Doo.mp3",
     "seconds": 208,
     "used": 1,
-    "lastUsed": "2026-11-01T11:20:54.074Z"
+    "lastUsed": "2026-11-01T11:20:54.074Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 133,
+      "max_rel_db": -9.5,
+      "max_sprung_db": 35.5
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -221,7 +325,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Joey_s_Formal_Waltz_-_Scented.mp3",
     "seconds": 301,
     "used": 4,
-    "lastUsed": "2026-11-16T17:56:59.437Z"
+    "lastUsed": "2026-11-16T17:56:59.437Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -36.1,
+      "max_sprung_db": 38.4
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -235,7 +346,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Gypsy_Shoegazer_No_Voices.mp3",
     "seconds": 262,
     "used": 4,
-    "lastUsed": "2026-11-16T21:08:59.489Z"
+    "lastUsed": "2026-11-16T21:08:59.489Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 2,
+      "max_rel_db": -14,
+      "max_sprung_db": 42
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -249,7 +367,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Cloud_Dancer.mp3",
     "seconds": 220,
     "used": 1,
-    "lastUsed": "2026-11-02T17:32:25.903Z"
+    "lastUsed": "2026-11-02T17:32:25.903Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 304,
+      "max_rel_db": 2.2,
+      "max_sprung_db": 27.3
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -263,7 +388,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Blobby_Samba.mp3",
     "seconds": 233,
     "used": 1,
-    "lastUsed": "2026-11-02T17:33:14.644Z"
+    "lastUsed": "2026-11-02T17:33:14.644Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -18.8,
+      "max_sprung_db": 26
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -277,7 +409,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Rainbows.mp3",
     "seconds": 219,
     "used": 1,
-    "lastUsed": "2026-11-03T17:26:42.334Z"
+    "lastUsed": "2026-11-03T17:26:42.334Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 179,
+      "max_rel_db": -5.4,
+      "max_sprung_db": 24.4
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -291,7 +430,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Anamalie.mp3",
     "seconds": 208,
     "used": 1,
-    "lastUsed": "2026-11-04T11:20:51.497Z"
+    "lastUsed": "2026-11-04T11:20:51.497Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 1,
+      "max_rel_db": -17.7,
+      "max_sprung_db": 42.5
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -305,7 +451,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Space_Jazz.mp3",
     "seconds": 370,
     "used": 1,
-    "lastUsed": "2026-11-05T11:31:25.206Z"
+    "lastUsed": "2026-11-05T11:31:25.206Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -29.8,
+      "max_sprung_db": 17.7
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -319,7 +472,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Circus_Waltz.mp3",
     "seconds": 41,
     "used": 1,
-    "lastUsed": "2026-11-06T11:22:29.639Z"
+    "lastUsed": "2026-11-06T11:22:29.639Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -54.7,
+      "max_sprung_db": 27.3
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -333,7 +493,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Glitter_Blast.mp3",
     "seconds": 178,
     "used": 1,
-    "lastUsed": "2026-11-12T17:24:28.455Z"
+    "lastUsed": "2026-11-12T17:24:28.455Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 34,
+      "max_rel_db": -13.7,
+      "max_sprung_db": 30.7
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -347,7 +514,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Tafi_Maradi_no_voice.mp3",
     "seconds": 159,
     "used": 3,
-    "lastUsed": "2026-12-05T07:42:14.287Z"
+    "lastUsed": "2026-12-05T07:42:14.287Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 15,
+      "max_rel_db": -12.1,
+      "max_sprung_db": 17.4
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -361,7 +535,13 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Colorless_Aura.mp3",
     "seconds": 158,
     "used": 3,
-    "lastUsed": "2026-12-05T07:44:52.684Z"
+    "lastUsed": "2026-12-05T07:44:52.684Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -78.5,
+      "max_sprung_db": 5
+    }
   },
   {
     "source": "incompetech",
@@ -375,7 +555,13 @@
     "file": "music/files/incompetech-Kevin_MacLeod-The_Descent.mp3",
     "seconds": 192,
     "used": 3,
-    "lastUsed": "2026-12-06T08:10:20.208Z"
+    "lastUsed": "2026-12-06T08:10:20.208Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -27.3,
+      "max_sprung_db": 37.7
+    }
   },
   {
     "source": "Internet Archive",
@@ -434,7 +620,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Day_of_Chaos.mp3",
     "seconds": 250,
     "used": 3,
-    "lastUsed": "2026-12-16T07:36:26.247Z"
+    "lastUsed": "2026-12-16T07:36:26.247Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 15,
+      "max_rel_db": -8.8,
+      "max_sprung_db": 37.7
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -448,7 +641,14 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Voxel_Revolution.mp3",
     "seconds": 130,
     "used": 2,
-    "lastUsed": "2026-12-05T07:39:16.192Z"
+    "lastUsed": "2026-12-05T07:39:16.192Z",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 81,
+      "max_rel_db": -7.7,
+      "max_sprung_db": 20.1
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -462,7 +662,13 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Maple_Leaf_Rag.mp3",
     "seconds": 179,
     "used": 1,
-    "lastUsed": "2026-12-06T08:03:29.623Z"
+    "lastUsed": "2026-12-06T08:03:29.623Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -42.4,
+      "max_sprung_db": 26.4
+    }
   },
   {
     "source": "incompetech",
@@ -476,6 +682,73 @@
     "file": "music/files/incompetech-Kevin_MacLeod-Hyperfun.mp3",
     "seconds": 233,
     "used": 0,
-    "lastUsed": null
+    "lastUsed": null,
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -27.5,
+      "max_sprung_db": 20.4
+    }
+  },
+  {
+    "source": "incompetech",
+    "title": "Impact Lento",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Lento.mp3",
+    "mood": "staunen",
+    "file": "music/files/incompetech-Kevin_MacLeod-Impact_Lento.mp3",
+    "seconds": 211,
+    "used": 1,
+    "lastUsed": "2026-12-18T17:12:02.124Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -56.9,
+      "max_sprung_db": 5.5
+    }
+  },
+  {
+    "source": "incompetech",
+    "title": "Dark Hallway (clean)",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Hallway.mp3",
+    "mood": "staunen",
+    "file": "music/files/incompetech-Kevin_MacLeod-Dark_Hallway_clean_.mp3",
+    "seconds": 47,
+    "used": 1,
+    "lastUsed": "2026-12-18T17:13:23.802Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -49,
+      "max_sprung_db": 21.6
+    }
+  },
+  {
+    "source": "incompetech",
+    "title": "Tafi Maradi",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tafi%20Maradi.mp3",
+    "mood": "staunen",
+    "file": "music/files/incompetech-Kevin_MacLeod-Tafi_Maradi.mp3",
+    "seconds": 159,
+    "used": 0,
+    "lastUsed": null,
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 13,
+      "max_rel_db": -12.4,
+      "max_sprung_db": 17.3
+    },
+    "schlag": true
   }
 ]

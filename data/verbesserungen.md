@@ -62,3 +62,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 17.12.: sprechen.py – „%“, „°C“ und „°“ aus der Spracherkennung werden als „prozent“/„grad“ gelesen (Fehlalarm „Wort unklar: prozent“ beim Katzen-Video; getestet).
 - 17.12.: video-reel.js – Instagram-Kurzfassung: 0,6 s Ruhe nach dem letzten Satz, Stimme endet aber vor dem nächsten Satz (eigenes Tonende mit Ausblenden). Vorher ragte bei 0,35 s Puffer nichts, aber die Hörprüfung meldete „Ende zu knapp“; mit längerem Puffer ragte der nächste Satz hinein (Io, im Spektrogramm gesehen).
 - 18.12.: sprechen.py – gleich klingende Schreibweisen „Wahl…“ = „Wal…“ (Walhai wurde als „Wahlhai“ erkannt und fälschlich als unklar gemeldet; getestet).
+- 18.12.: Musik-Rotation wieder aktiv + Vorabprüfung jedes Stücks auf Schläge/Zischen (musikcheck.py; 13 Stücke gesperrt, u. a. Day of Chaos, Voxel Revolution); geprüfte Stücke werden nach Neustart automatisch neu geladen. Anlass: Nutzer – immer dieselbe Musik.
