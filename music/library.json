@@ -13,12 +13,12 @@
     "used": 5,
     "lastUsed": "2026-11-17T07:25:49.795Z",
     "musikcheck": {
-      "ok": true,
-      "spitzen": 0,
+      "ok": false,
+      "spitzen": 15,
       "max_rel_db": -21.8,
       "max_sprung_db": 18.6
     },
-    "schlag": false
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -77,7 +77,7 @@
     "lastUsed": "2026-11-09T17:28:06.817Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 98,
+      "spitzen": 116,
       "max_rel_db": -8.9,
       "max_sprung_db": 35.3
     },
@@ -119,7 +119,7 @@
     "lastUsed": "2026-11-11T19:55:16.446Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 11,
+      "spitzen": 36,
       "max_rel_db": -11.6,
       "max_sprung_db": 40.8
     },
@@ -181,11 +181,12 @@
     "used": 1,
     "lastUsed": "2026-11-03T17:25:19.469Z",
     "musikcheck": {
-      "ok": true,
-      "spitzen": 0,
+      "ok": false,
+      "spitzen": 3,
       "max_rel_db": -19.8,
       "max_sprung_db": 39.3
-    }
+    },
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -198,8 +199,8 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Confused_State.mp3",
     "seconds": 174,
-    "used": 4,
-    "lastUsed": "2026-11-16T14:16:16.602Z",
+    "used": 5,
+    "lastUsed": "2026-12-18T17:13:42.571Z",
     "musikcheck": {
       "ok": true,
       "spitzen": 0,
@@ -219,15 +220,15 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Cretaceous_Dawn.mp3",
     "seconds": 245,
-    "used": 4,
-    "lastUsed": "2026-11-16T17:33:04.389Z",
+    "used": 5,
+    "lastUsed": "2026-12-18T17:17:11.648Z",
     "musikcheck": {
-      "ok": true,
-      "spitzen": 0,
+      "ok": false,
+      "spitzen": 12,
       "max_rel_db": -21.9,
       "max_sprung_db": 27
     },
-    "schlag": false
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -265,7 +266,7 @@
     "lastUsed": "2026-11-11T19:55:45.695Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 34,
+      "spitzen": 106,
       "max_rel_db": -11.7,
       "max_sprung_db": 28.6
     },
@@ -286,7 +287,7 @@
     "lastUsed": "2026-11-11T19:56:32.947Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 25,
+      "spitzen": 62,
       "max_rel_db": -4.6,
       "max_sprung_db": 63.5
     },
@@ -307,7 +308,7 @@
     "lastUsed": "2026-11-01T11:20:54.074Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 133,
+      "spitzen": 251,
       "max_rel_db": -9.5,
       "max_sprung_db": 35.5
     },
@@ -324,8 +325,8 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Joey_s_Formal_Waltz_-_Scented.mp3",
     "seconds": 301,
-    "used": 4,
-    "lastUsed": "2026-11-16T17:56:59.437Z",
+    "used": 5,
+    "lastUsed": "2026-12-18T17:20:01.598Z",
     "musikcheck": {
       "ok": true,
       "spitzen": 0,
@@ -349,7 +350,7 @@
     "lastUsed": "2026-11-16T21:08:59.489Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 2,
+      "spitzen": 23,
       "max_rel_db": -14,
       "max_sprung_db": 42
     },
@@ -390,12 +391,12 @@
     "used": 1,
     "lastUsed": "2026-11-02T17:33:14.644Z",
     "musikcheck": {
-      "ok": true,
-      "spitzen": 0,
+      "ok": false,
+      "spitzen": 10,
       "max_rel_db": -18.8,
       "max_sprung_db": 26
     },
-    "schlag": false
+    "schlag": true
   },
   {
     "source": "incompetech",
@@ -433,7 +434,7 @@
     "lastUsed": "2026-11-04T11:20:51.497Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 1,
+      "spitzen": 5,
       "max_rel_db": -17.7,
       "max_sprung_db": 42.5
     },
@@ -496,7 +497,7 @@
     "lastUsed": "2026-11-12T17:24:28.455Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 34,
+      "spitzen": 87,
       "max_rel_db": -13.7,
       "max_sprung_db": 30.7
     },
@@ -541,7 +542,8 @@
       "spitzen": 0,
       "max_rel_db": -78.5,
       "max_sprung_db": 5
-    }
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -561,7 +563,8 @@
       "spitzen": 0,
       "max_rel_db": -27.3,
       "max_sprung_db": 37.7
-    }
+    },
+    "schlag": false
   },
   {
     "source": "Internet Archive",
@@ -576,7 +579,14 @@
     "seconds": 70,
     "used": 3,
     "lastUsed": "2026-12-06T08:13:55.180Z",
-    "gesperrt": "08.12.: Internet Archive gesperrt (Lizenzangaben nicht verlässlich)"
+    "gesperrt": "08.12.: Internet Archive gesperrt (Lizenzangaben nicht verlässlich)",
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 298,
+      "max_rel_db": -10.4,
+      "max_sprung_db": 26.7
+    },
+    "schlag": true
   },
   {
     "source": "Internet Archive",
@@ -591,7 +601,14 @@
     "seconds": 73,
     "used": 3,
     "lastUsed": "2026-12-06T08:17:19.683Z",
-    "gesperrt": "08.12.: Internet Archive gesperrt (Lizenzangaben nicht verlässlich)"
+    "gesperrt": "08.12.: Internet Archive gesperrt (Lizenzangaben nicht verlässlich)",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -31.8,
+      "max_sprung_db": 10.8
+    },
+    "schlag": false
   },
   {
     "source": "Internet Archive",
@@ -606,7 +623,14 @@
     "seconds": 318,
     "used": 3,
     "lastUsed": "2026-12-07T17:34:44.918Z",
-    "gesperrt": "08.12.: Internet Archive gesperrt (Lizenzangaben nicht verlässlich)"
+    "gesperrt": "08.12.: Internet Archive gesperrt (Lizenzangaben nicht verlässlich)",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -39,
+      "max_sprung_db": 50.6
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -623,7 +647,7 @@
     "lastUsed": "2026-12-16T07:36:26.247Z",
     "musikcheck": {
       "ok": false,
-      "spitzen": 15,
+      "spitzen": 182,
       "max_rel_db": -8.8,
       "max_sprung_db": 37.7
     },
@@ -668,7 +692,8 @@
       "spitzen": 0,
       "max_rel_db": -42.4,
       "max_sprung_db": 26.4
-    }
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -688,7 +713,8 @@
       "spitzen": 0,
       "max_rel_db": -27.5,
       "max_sprung_db": 20.4
-    }
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -708,7 +734,8 @@
       "spitzen": 0,
       "max_rel_db": -56.9,
       "max_sprung_db": 5.5
-    }
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",
@@ -728,7 +755,8 @@
       "spitzen": 0,
       "max_rel_db": -49,
       "max_sprung_db": 21.6
-    }
+    },
+    "schlag": false
   },
   {
     "source": "incompetech",

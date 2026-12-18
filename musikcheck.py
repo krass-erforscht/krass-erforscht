@@ -15,5 +15,5 @@ tot = 10 * np.log10(S.sum(1) + 1e-12)
 ref = np.median(tot)
 rel = hi - ref                     # Hochband-Energie relativ zum typischen Gesamtpegel
 jump = hi - np.median(hi)          # plötzliche Spitzen gegenüber dem eigenen Hochband-Grundpegel
-spitzen = int(((rel > -18) & (jump > 15)).sum())
+spitzen = int(((rel > -24) & (jump > 15)).sum())   # Grenze geeicht 18.12.: Cretaceous Dawn (−21,9) fiel in der Hörprüfung durch, Confused State (−26,4) nicht
 print(json.dumps({'ok': spitzen == 0, 'spitzen': spitzen, 'max_rel_db': round(float(rel.max()), 1), 'max_sprung_db': round(float(jump.max()), 1)}))
