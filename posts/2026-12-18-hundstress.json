@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-18-hundstress",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "haustier",
+ "source": {
+  "name": "Wilson, Campbell, Petzel & Reeve, „Dogs can discriminate between human baseline and psychological stress condition odours“, PLOS ONE 2022 (Queen's University Belfast, Open Access CC BY)",
+  "url": "https://doi.org/10.1371/journal.pone.0274143"
+ },
+ "image": {
+  "file": "images/2026-12-18-hundstress.jpg",
+  "credit": "Polgár et al., PLOS ONE 2016, via Wikimedia Commons",
+  "short": "Symbolvideo: Polgár et al., CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A-Test-of-Canine-Olfactory-Capacity-Comparing-Various-Dog-Breeds-and-Wolves-in-a-Natural-Detection-pone.0154087.s003.ogv"
+ },
+ "video": {
+  "file": "videos/2026-12-18-hundstress.mp4",
+  "start": 0,
+  "duration": 30.4,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "musik": "Colorless Aura",
+  "credit": "Video (Symbolvideo, andere Geruchsstudie): Polgár, Kinnunen, Újváry, Miklósi & Gácsi, „A Test of Canine Olfactory Capacity“, PLOS ONE 2016, S2 Video (CC BY 4.0, via Wikimedia Commons); Fotos: MythicSeabass („White Boxer Dog Loki Puppy“, CC BY 2.0), Jeffrey Beall („Siberian Husky Puppies“, CC BY 2.0), via Flickr",
+  "short": "Symbolvideo: Polgár et al. (CC BY 4.0); Fotos: MythicSeabass, J. Beall (CC BY 2.0)",
+  "license": "CC BY 4.0 / CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A-Test-of-Canine-Olfactory-Capacity-Comparing-Various-Dog-Breeds-and-Wolves-in-a-Natural-Detection-pone.0154087.s003.ogv",
+  "symbolisch": true,
+  "headline": "Dein Hund riecht, wenn du **gestresst** bist 🐶",
+  "captions": [
+   "Er **riecht** deinen Stress 🐶",
+   "Test: **Kopfrechnen**",
+   "**Atem** und **Schweiß**",
+   "Über **90 %** richtig",
+   "**4** Familienhunde",
+   "Hilfe für **Assistenzhunde**",
+   "Ja oder nein? 🐕"
+  ],
+  "voice": [
+   "Dein Hund kann riechen, wenn du gestresst bist.",
+   "Forschende in Nordirland ließen Menschen schwierige Kopfrechenaufgaben lösen.",
+   "Vorher und nachher sammelten sie Atem und Schweiß der Testpersonen.",
+   "Die Hunde fanden die Stressprobe in über neunzig Prozent der Versuche.",
+   "Getestet wurden vier ganz normale Familienhunde.",
+   "Das Wissen könnte künftig Assistenzhunden bei ihrer Arbeit helfen.",
+   "Merkt dein Hund, wenn du gestresst bist, ja oder nein?"
+  ],
+  "voiceText": [
+   "Dein Hund kann riechen, wenn du gestresst bist.",
+   "Forschende in Nordirland ließen Menschen schwierige Kopfrechenaufgaben lösen.",
+   "Vorher und nachher sammelten sie Atem und Schweiß der Testpersonen.",
+   "Die Hunde fanden die Stressprobe in über 90 % der Versuche.",
+   "Getestet wurden 4 ganz normale Familienhunde.",
+   "Das Wissen könnte künftig Assistenzhunden bei ihrer Arbeit helfen.",
+   "Merkt dein Hund, wenn du gestresst bist, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dein Hund riecht, wenn du **gestresst** bist 🐶"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Hund riecht Stress: Forschende der Queen's University Belfast ließen Menschen schwierige Kopfrechenaufgaben lösen und sammelten vorher und nachher Proben von Atem und Schweiß. Vier Familienhunde erkannten die Stressprobe in 93,75 % der Durchgänge (675 von 720) – Fachjournal PLOS ONE, 2022. Die Forschenden schreiben, das könnte künftig Assistenzhunden helfen. 🐶\n\nMerkt dein Hund, wenn du gestresst bist – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Wilson et al., PLOS ONE 2022 · Text und Stimme mit KI erstellt\nVideo (Symbolvideo, andere Geruchsstudie): Polgár, Kinnunen, Újváry, Miklósi & Gácsi, „A Test of Canine Olfactory Capacity“, PLOS ONE 2016, S2 Video (CC BY 4.0, via Wikimedia Commons); Fotos: MythicSeabass („White Boxer Dog Loki Puppy“, CC BY 2.0), Jeffrey Beall („Siberian Husky Puppies“, CC BY 2.0), via Flickr\n#hund #hunde #haustiere #tiere #wissenschaft"
+}
