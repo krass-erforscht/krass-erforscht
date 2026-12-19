@@ -37,3 +37,5 @@ Die geplante Aufgabe „spät“ (20:45) wurde erst am 23.11. um 07:46 zugestell
 - Kanal gesamt +109 Aufrufe in 24 h (sonst > 1.000/Tag); auch ältere Videos wachsen nicht mehr (Pinguin 645 → 646).
 - API: Kanal öffentlich, `longUploadsStatus: allowed`, Videos „processed/public“, keine Einschränkung sichtbar. Ursache unbekannt (Verwarnung/Hinweis nur in YouTube Studio sichtbar).
 - Nutzer gebeten, YouTube Studio (Glocke, „Kanal“ → Funktionen/Status, E-Mail) zu prüfen. Bis dahin: Uploads laufen weiter, keine Löschungen/Neu-Uploads mehr (am 16.12. abends zwei öffentliche Videos gelöscht und neu hochgeladen – möglicher, aber zeitlich nicht passender Auslöser).
+
+- **19.12. Auflösung:** Kein Sperr-/Strafproblem. Die Shorts vom 16.–18.12. wurden nur verzögert ausgespielt (Grönlandhai 2 → 1.107 Aufrufe, Planetentag 3 → 321, Sonnenrekord 0 → 266, Hundesicht 1 → 346; Abos 16 → 24). Lehre: neue Shorts erst nach 48 h bewerten.

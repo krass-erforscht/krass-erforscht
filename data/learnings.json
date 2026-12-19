@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-18T06:46:21.989Z",
+  "aktualisiert": "2026-12-19T06:46:32.936Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -38,8 +38,8 @@
     },
     {
       "gruppe": "uhrzeit:20",
-      "posts": 20,
-      "punkte": 1.73,
+      "posts": 21,
+      "punkte": 1.77,
       "reichweite": 157,
       "follower": 0
     },
@@ -61,28 +61,28 @@
       "gruppe": "ton:witzig",
       "posts": 7,
       "punkte": 1.36,
-      "reichweite": 114,
-      "follower": 0
-    },
-    {
-      "gruppe": "ton:staunen",
-      "posts": 58,
-      "punkte": 1.11,
-      "reichweite": 197,
+      "reichweite": 115,
       "follower": 0
     },
     {
       "gruppe": "thema:weltraum",
-      "posts": 25,
-      "punkte": 1.11,
+      "posts": 26,
+      "punkte": 1.16,
       "reichweite": 146,
       "follower": 0
     },
     {
+      "gruppe": "ton:staunen",
+      "posts": 61,
+      "punkte": 1.1,
+      "reichweite": 193,
+      "follower": 0
+    },
+    {
       "gruppe": "format:video",
-      "posts": 66,
+      "posts": 69,
       "punkte": 1.02,
-      "reichweite": 191,
+      "reichweite": 188,
       "follower": 0
     },
     {
@@ -93,20 +93,6 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:18",
-      "posts": 19,
-      "punkte": 0.91,
-      "reichweite": 112,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:tiere",
-      "posts": 25,
-      "punkte": 0.89,
-      "reichweite": 122,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:technik",
       "posts": 2,
       "punkte": 0.88,
@@ -114,10 +100,24 @@
       "follower": 0
     },
     {
+      "gruppe": "uhrzeit:18",
+      "posts": 20,
+      "punkte": 0.86,
+      "reichweite": 111,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:tiere",
+      "posts": 27,
+      "punkte": 0.82,
+      "reichweite": 120,
+      "follower": 0
+    },
+    {
       "gruppe": "uhrzeit:12",
-      "posts": 21,
-      "punkte": 0.83,
-      "reichweite": 127,
+      "posts": 22,
+      "punkte": 0.79,
+      "reichweite": 126,
       "follower": 0
     },
     {
