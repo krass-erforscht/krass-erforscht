@@ -1288,5 +1288,15 @@
     "publishedAt": "2026-12-20T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-19T07:56:10.979Z"
+  },
+  {
+    "id": "2026-12-19-olympus",
+    "type": "short",
+    "videoId": "ZbxzyWWC6ws",
+    "privacy": "private",
+    "publishAt": "2026-12-20T11:00:00.000Z",
+    "publishedAt": "2026-12-20T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2026-12-19T08:11:48.507Z"
   }
 ]
