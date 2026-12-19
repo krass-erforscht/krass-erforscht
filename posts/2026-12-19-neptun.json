@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-19-neptun",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "weltall-webb",
+ "source": {
+  "name": "ESA/Webb weic2214 „New Webb Image Captures Clearest View of Neptune’s Rings in Decades“ (2022)",
+  "url": "https://esawebb.org/news/weic2214/"
+ },
+ "image": {
+  "file": "images/2026-12-19-neptun.jpg",
+  "credit": "ESA/Webb, NASA & CSA",
+  "short": "Video: ESA/Webb, NASA & CSA, CC BY 4.0",
+  "license": "CC BY 4.0",
+  "page": "https://esawebb.org/videos/weic2214b/"
+ },
+ "video": {
+  "file": "videos/2026-12-19-neptun.mp4",
+  "start": 0,
+  "duration": 35.4,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: ESA/Webb, NASA & CSA, STScI („Pan of Webb’s First Views of Neptune“ und „Space Sparks Episode 6“, CC BY 4.0)",
+  "short": "Videos: ESA/Webb, NASA & CSA (CC BY 4.0)",
+  "license": "CC BY 4.0",
+  "page": "https://esawebb.org/videos/weic2214b/",
+  "symbolisch": false,
+  "headline": "Auf **Neptun** ist es mittags wie bei uns in der Dämmerung 🌌",
+  "captions": [
+   "Mittags **Dämmerung** 🌌",
+   "**30-mal** weiter weg",
+   "**164 Jahre** pro Runde",
+   "Ringe so klar wie **nie**",
+   "Kein Stern: Mond **Triton**",
+   "Kreist **rückwärts**",
+   "Mehr aus dem **Weltall** 🚀"
+  ],
+  "voice": [
+   "Auf diesem Planeten ist es mittags so dunkel wie bei uns in der Dämmerung.",
+   "Es ist der achte Planet, dreißigmal weiter von der Sonne entfernt als die Erde.",
+   "Für eine Runde um die Sonne braucht er hundertvierundsechzig Jahre.",
+   "Das Webb-Teleskop zeigt seine Ringe so klar wie seit über dreißig Jahren nicht mehr.",
+   "Der hellste Punkt im Bild ist kein Stern, sondern sein Mond Triton.",
+   "Dieser Mond kreist rückwärts und war vielleicht einmal ein eingefangenes Objekt vom Rand des Sonnensystems.",
+   "Folge für mehr verrückte Fakten aus dem Weltall."
+  ],
+  "voiceText": [
+   "Auf diesem Planeten ist es mittags so dunkel wie bei uns in der Dämmerung.",
+   "Es ist der achte Planet, 30-mal weiter von der Sonne entfernt als die Erde.",
+   "Für eine Runde um die Sonne braucht er 164 Jahre.",
+   "Das Webb-Teleskop zeigt seine Ringe so klar wie seit über 30 Jahren nicht mehr.",
+   "Der hellste Punkt im Bild ist kein Stern, sondern sein Mond Triton.",
+   "Dieser Mond kreist rückwärts und war vielleicht einmal ein eingefangenes Objekt vom Rand des Sonnensystems.",
+   "Folge für mehr verrückte Fakten aus dem Weltall."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Auf **Neptun** ist es mittags wie bei uns in der Dämmerung 🌌"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Neptun: Mittags ist es dort so dunkel wie bei uns in der Dämmerung 🌌 Der Planet ist 30-mal weiter von der Sonne entfernt als die Erde und braucht 164 Jahre für eine Runde. Das James-Webb-Teleskop zeigt seine Ringe so klar wie seit dem Voyager-2-Vorbeiflug 1989 nicht mehr. Der hellste Punkt im Bild ist sein Mond Triton – er kreist rückwärts, Forschende vermuten, dass er ein eingefangenes Objekt aus dem Kuipergürtel ist (ESA/Webb).\n\nWürdest du einen Tag auf Neptun verbringen – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: ESA/Webb (weic2214) · Text und Stimme mit KI erstellt\nVideos: ESA/Webb, NASA & CSA, STScI („Pan of Webb’s First Views of Neptune“ und „Space Sparks Episode 6“, CC BY 4.0)\n#neptun #webb #weltall #planeten #wissenschaft"
+}

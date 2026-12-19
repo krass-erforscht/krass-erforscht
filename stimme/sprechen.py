@@ -18,7 +18,7 @@ ref = os.path.join(os.path.dirname(__file__), 'referenz.wav')
 m = ChatterboxMultilingualTTS.from_pretrained(device='cpu')
 ear = WhisperModel('small', device='cpu', compute_type='int8')
 # Zahlwörter schreibt Whisper oft als Ziffern – die werden beim Vergleich ignoriert
-NUM = re.compile(r'^(und|ein|eins|zwei|drei|vier|fünf|sechs|sech|sieben|sieb|acht|neun|zehn|elf|zwölf|zwan|zig|ßig|hundert|tausend|millionen?|milliarden?|komma)+$')
+NUM = re.compile(r'^(und|ein|eins|zwei|drei|vier|fünf|sechs|sech|sieben|sieb|acht|neun|zehn|elf|zwölf|zwan|zig|ßig|hundert|tausend|millionen?|milliarden?|komma)+(mal)?$')
 
 def words(s):
     s = s.replace(' -', '').replace('- ', '').replace('-', '')   # „Gorilla -Kostüm“ = „Gorillakostüm“
@@ -26,7 +26,7 @@ def words(s):
     s = s.replace('%', ' prozent ').replace('°C', ' grad ').replace('°', ' grad ')   # Whisper schreibt „10 %“ – 17.12. Fehlalarm „Prozent unklar“
     ws = [x for x in re.findall(r'[a-zäöüß]+|\d+', s.lower()) if not x.isdigit() and not NUM.match(x)]
     # Gleich klingende Schreibweisen (Whisper wählt oft die häufigere): „Wahlhai“ = „Walhai“ – 18.12.
-    return [re.sub(r'^wahl', 'wal', x) for x in ws]
+    return [re.sub(r'^webb', 'web', re.sub(r'^wahl', 'wal', x)) for x in ws]
 
 def check(line, wav):
     a = ta.functional.resample(wav, m.sr, 16000)[0].numpy()
