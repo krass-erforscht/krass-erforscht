@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-19-olympus",
+ "category": "Weltraum",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 14
+ },
+ "source": {
+  "name": "NASA Science, „Mars: Facts“ (The Largest Volcano)",
+  "url": "https://science.nasa.gov/mars/facts/"
+ },
+ "image": {
+  "file": "images/2026-12-19-olympus.jpg",
+  "credit": "ESA/DLR/FU Berlin, Andrea Luck",
+  "short": "Video: ESA Mars Express / A. Luck, CC BY 2.0",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Video_-_Mars_-_Dust_Storm_on_the_Olympus_Mons_-_ESA_Mars_Express_(53838144560_-_video_download).webm"
+ },
+ "video": {
+  "file": "videos/2026-12-19-olympus.mp4",
+  "start": 0,
+  "duration": 31.8,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: ESA/DLR/FU Berlin (Mars Express), bearbeitet von Andrea Luck („Dust Storm on the Olympus Mons“, CC BY 2.0, via Wikimedia Commons); Bilder: NASA/JPL (Viking: PIA00300, PIA02982, PIA00408), NASA/JPL/University of Arizona (HiRISE: PIA17969, PIA25230, PIA08761) – gemeinfrei",
+  "short": "Videos: ESA Mars Express / A. Luck (CC BY 2.0); Bilder: NASA (gemeinfrei)",
+  "license": "CC BY 2.0 / gemeinfrei",
+  "page": "https://science.nasa.gov/mars/facts/",
+  "symbolisch": false,
+  "headline": "Der größte Vulkan im Sonnensystem steht auf dem **Mars** 🌋",
+  "captions": [
+   "Größter Vulkan **im All** 🌋",
+   "**Olympus Mons**, Mars",
+   "Über **40 km** hoch",
+   "Everest: unter **9 km**",
+   "So groß wie **Arizona**",
+   "**Staubstürme** am Gipfel",
+   "Krasse Rekorde **Teil 14** 🏆"
+  ],
+  "voice": [
+   "Der größte Vulkan im ganzen Sonnensystem steht nicht auf der Erde.",
+   "Es ist Olympus Mons auf dem Mars.",
+   "Vom Fuß bis zum Gipfel ist er mehr als vierzig Kilometer hoch.",
+   "Der Mount Everest kommt nicht einmal auf neun Kilometer.",
+   "Seine Grundfläche ist so groß wie der amerikanische Bundesstaat Arizona.",
+   "Manchmal ziehen über ihm Staubstürme auf, gefilmt von der Raumsonde Mars Express.",
+   "Das war Teil vierzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Der größte Vulkan im ganzen Sonnensystem steht nicht auf der Erde.",
+   "Es ist Olympus Mons auf dem Mars.",
+   "Vom Fuß bis zum Gipfel ist er mehr als 40 Kilometer hoch.",
+   "Der Mount Everest kommt nicht einmal auf 9 Kilometer.",
+   "Seine Grundfläche ist so groß wie der amerikanische Bundesstaat Arizona.",
+   "Manchmal ziehen über ihm Staubstürme auf, gefilmt von der Raumsonde Mars Express.",
+   "Das war Teil 14 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltraum",
+   "title": "Der größte Vulkan im Sonnensystem steht auf dem **Mars** 🌋"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Olympus Mons auf dem Mars ist laut NASA der größte Vulkan im Sonnensystem 🌋 Vom Fuß bis zum Gipfel ist er mehr als 40 Kilometer hoch – der Mount Everest erreicht 8.848 Meter. Seine Grundfläche ist so groß wie der US-Bundesstaat Arizona. Die Raumsonde Mars Express hat Staubstürme über ihm gefilmt.\n\nWelcher Rekord soll als Nächstes kommen? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Quelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA Science (Mars Facts) · Text und Stimme mit KI erstellt\nVideos: ESA/DLR/FU Berlin (Mars Express), bearbeitet von Andrea Luck („Dust Storm on the Olympus Mons“, CC BY 2.0, via Wikimedia Commons); Bilder: NASA/JPL (Viking: PIA00300, PIA02982, PIA00408), NASA/JPL/University of Arizona (HiRISE: PIA17969, PIA25230, PIA08761) – gemeinfrei\n#mars #vulkan #weltall #rekord #wissenschaft"
+}
