@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-19-silvesterhund",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "haustier",
+ "source": {
+  "name": "Riemer, „Not a one-way road – Severity, progression and prevention of firework fears in dogs“, PLOS ONE 2019 (Universität Bern, Open Access CC BY)",
+  "url": "https://doi.org/10.1371/journal.pone.0218150"
+ },
+ "image": {
+  "file": "images/2026-12-19-silvesterhund.jpg",
+  "credit": "Orgio89, via Wikimedia Commons",
+  "short": "Video: Orgio89, CC BY-SA 3.0",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fireworks_closer_view.ogv"
+ },
+ "video": {
+  "file": "videos/2026-12-19-silvesterhund.mp4",
+  "start": 0,
+  "duration": 32.3,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Video: Orgio89 („Fireworks closer view“, CC BY-SA 3.0, via Wikimedia Commons); Fotos: Martin Cathrae („Sad Puppy Dog Eyes“, CC BY-SA 2.0), MiikaS („Trust“, CC BY-SA 2.0), ETersigni („My Dog“, CC BY 2.0), Jeffrey Beall („Siberian Husky Puppies“, CC BY 2.0), MythicSeabass („White Boxer Dog Loki Puppy“, CC BY 2.0), via Flickr",
+  "short": "Video: Orgio89 (CC BY-SA 3.0); Fotos via Flickr (CC BY / CC BY-SA 2.0)",
+  "license": "CC BY-SA 3.0 / CC BY-SA 2.0 / CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fireworks_closer_view.ogv",
+  "symbolisch": false,
+  "headline": "Mehr als jeder 2. Hund hat Angst vor **Feuerwerk** 🐶",
+  "captions": [
+   "Jeder **2. Hund** hat Angst 🎆",
+   "Umfrage: **1.225 Hunde**",
+   "Meist ab dem **1. Jahr**",
+   "Manchmal **wochenlang**",
+   "3 von 4: **morgens ok**",
+   "Welpen **früh gewöhnen**",
+   "Ja oder nein? 🐶"
+  ],
+  "voice": [
+   "Mehr als jeder zweite Hund hat Angst vor Feuerwerk.",
+   "Das zeigt eine Umfrage aus der Schweiz zu über tausend Hunden.",
+   "Die meisten bekamen diese Angst schon in ihrem ersten Lebensjahr.",
+   "Bei manchen hält der Schreck danach noch Wochen oder sogar Monate an.",
+   "Fast drei von vier ängstlichen Hunden waren aber am nächsten Morgen wieder entspannt.",
+   "Und Welpen, die den Knall mit etwas Schönem verbinden, bekommen die Angst viel seltener.",
+   "Hat dein Hund Angst vor Silvester? Schreib ja oder nein in die Kommentare."
+  ],
+  "voiceText": [
+   "Mehr als jeder zweite Hund hat Angst vor Feuerwerk.",
+   "Das zeigt eine Umfrage aus der Schweiz zu über 1.000 Hunden.",
+   "Die meisten bekamen diese Angst schon in ihrem ersten Lebensjahr.",
+   "Bei manchen hält der Schreck danach noch Wochen oder sogar Monate an.",
+   "Fast 3 von 4 ängstlichen Hunden waren aber am nächsten Morgen wieder entspannt.",
+   "Und Welpen, die den Knall mit etwas Schönem verbinden, bekommen die Angst viel seltener.",
+   "Hat dein Hund Angst vor Silvester? Schreib ja oder nein in die Kommentare."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Mehr als jeder 2. Hund hat Angst vor **Feuerwerk** 🐶"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Hund und Silvester: 52 % von 1.225 Hunden einer Umfrage der Universität Bern hatten zumindest teilweise Angst vor Feuerwerk 🎆 Die meisten entwickelten sie im ersten Lebensjahr. Fast drei Viertel der ängstlichen Hunde waren am nächsten Morgen wieder erholt, bei über 3 % dauerte es Wochen oder Monate. Laut Studie hilft es sehr, wenn Welpen den Knall mit etwas Schönem verbinden (PLOS ONE, 2019).\n\nHat dein Hund Angst vor Silvester – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Riemer, PLOS ONE 2019 · Text und Stimme mit KI erstellt\nVideo: Orgio89 („Fireworks closer view“, CC BY-SA 3.0, via Wikimedia Commons); Fotos: Martin Cathrae („Sad Puppy Dog Eyes“, CC BY-SA 2.0), MiikaS („Trust“, CC BY-SA 2.0), ETersigni („My Dog“, CC BY 2.0), Jeffrey Beall („Siberian Husky Puppies“, CC BY 2.0), MythicSeabass („White Boxer Dog Loki Puppy“, CC BY 2.0), via Flickr\n#hund #silvester #feuerwerk #haustiere #wissenschaft"
+}

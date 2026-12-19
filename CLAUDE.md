@@ -245,6 +245,15 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
       in der Tagesnachricht klar und kurz Bescheid geben, was genau und warum, mit einfacher Schritt-für-Schritt-Anleitung auf Deutsch.
       Dieselbe Bitte nicht jeden Tag wiederholen; offene Bitten in `data/offene-bitten.md` führen und erst nach 3 Tagen erneut erinnern.
 
+## Sparsam arbeiten (Nutzer, 19.12.: „so wenig Nutzungslimit wie möglich – konstant beibehalten“)
+
+- Kurze Nachrichten: Läufe ohne Post und ohne beantwortete Kommentare → keine Nachricht; Post-Läufe 2–3 Sätze; Morgenbericht höchstens 4 Sätze.
+- Befehle bündeln (ein Bash-Aufruf statt vieler), Ausgaben mit `tail`/`grep` kürzen, keine langen Dateien komplett lesen.
+- Bilder sparsam ansehen: **ein** Szenen-Bogen pro Video (klein, z. B. 160 px breit), Spektrogramm nur vom Instagram-Video (`video-reel.mp4`); Hörprüfung (`stimmcheck.py`) weiterhin für beide Dateien (kostet nichts).
+- Keine unnötigen Neu-Renderings: Szenen vor dem Rendern einmal prüfen, Musik/Stimme vorher klären.
+- Websuche nur, wenn die Quelle nicht direkt lesbar ist; Hype-Bogen und Vorbild-Radar wie geplant, aber nur das Wichtigste notieren.
+- Qualitätsregeln (Hörprüfung, Lizenzen, Fakten) gelten unverändert – gespart wird nur an Aufwand, nicht an Prüfungen.
+
 ## Ziel und Freiheit (vom Nutzer so festgelegt)
 
 Ziel auf Instagram **und** YouTube: mehr Aufrufe, mehr Likes, mehr Follower bzw. Abonnenten.

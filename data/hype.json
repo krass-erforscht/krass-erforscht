@@ -1,20 +1,20 @@
 {
- "datum": "2026-12-18",
+ "datum": "2026-12-19",
  "musterVergleich": [
   {
    "muster": "Frage",
    "top": 16,
-   "rest": 31
+   "rest": 35
   },
   {
    "muster": "Warum",
-   "top": 16,
-   "rest": 6
+   "top": 4,
+   "rest": 9
   },
   {
    "muster": "Liste",
-   "top": 8,
-   "rest": 5
+   "top": 4,
+   "rest": 6
   },
   {
    "muster": "Was-wäre-wenn",
@@ -23,103 +23,202 @@
   },
   {
    "muster": "Superlativ",
-   "top": 0,
-   "rest": 0
+   "top": 4,
+   "rest": 3
   },
   {
    "muster": "Neugier-Wort",
-   "top": 24,
-   "rest": 8
+   "top": 20,
+   "rest": 13
   },
   {
    "muster": "Zahl",
-   "top": 12,
-   "rest": 30
+   "top": 4,
+   "rest": 23
   },
   {
    "muster": "Emoji",
-   "top": 60,
-   "rest": 50
+   "top": 56,
+   "rest": 48
   },
   {
    "muster": "GROSS",
-   "top": 20,
-   "rest": 7
+   "top": 4,
+   "rest": 9
   }
  ],
  "topWoerter": [
   [
-   "warum",
+   "einen",
    4
   ],
   [
    "wusstest",
-   4
-  ],
-  [
-   "diese",
    3
   ],
   [
-   "einen",
-   2
-  ],
-  [
-   "echte",
-   2
-  ],
-  [
    "tiere",
+   3
+  ],
+  [
+   "kommentiere",
    2
   ],
   [
-   "erfunden",
+   "ruhe",
    2
   ],
   [
-   "aussehen",
+   "brauchst",
    2
   ],
   [
-   "einfach",
+   "ihre",
+   2
+  ],
+  [
+   "diese",
    2
   ]
  ],
  "laengen": {
-  "top": 38,
-  "rest": 49
+  "top": 35,
+  "rest": 56
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 15,
-   "medianProStunde": 266
+   "anzahl": 18,
+   "medianProStunde": 866
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 40,
-   "medianProStunde": 64
+   "anzahl": 48,
+   "medianProStunde": 55
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 40,
-   "medianProStunde": 33
+   "anzahl": 43,
+   "medianProStunde": 39
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 73,
-   "medianProStunde": 59
+   "anzahl": 87,
+   "medianProStunde": 88
   }
  ],
  "top": [
   {
+   "id": "d0hdb2D0m9g",
+   "title": "Ihr findet den Gehörschutz auch auf stillohr.de 🤗🎆  #silvester #hunde #tierschutz #deutschland",
+   "channel": "StillOhr",
+   "views": 4188527,
+   "likes": 14523,
+   "h": 55.8,
+   "proStunde": 75117,
+   "likeQuote": 0.3,
+   "s": 17,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/d0hdb2D0m9g/hqdefault.jpg"
+  },
+  {
+   "id": "fgrFoa3Vvts",
+   "title": "Dieser Hund wartet voller Sehnsucht und Hoffnung ❤️🥹",
+   "channel": "Mia Erzählt",
+   "views": 637350,
+   "likes": 7288,
+   "h": 36.8,
+   "proStunde": 17330,
+   "likeQuote": 1.1,
+   "s": 16,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/fgrFoa3Vvts/hqdefault.jpg"
+  },
+  {
+   "id": "WUMtbwwOEkI",
+   "title": "Peppy bekommt eine Halskrause",
+   "channel": "IamZuckerpuppe",
+   "views": 375167,
+   "likes": 8010,
+   "h": 39.8,
+   "proStunde": 9435,
+   "likeQuote": 2.1,
+   "s": 68,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/WUMtbwwOEkI/hqdefault.jpg"
+  },
+  {
+   "id": "hoejfdn-hJw",
+   "title": "Kommentiere „Ruhe“ wenn du das auch brauchst. 🐶🎆",
+   "channel": "Schlappohr",
+   "views": 478934,
+   "likes": 7561,
+   "h": 59.4,
+   "proStunde": 8063,
+   "likeQuote": 1.6,
+   "s": 23,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/hoejfdn-hJw/hqdefault.jpg"
+  },
+  {
+   "id": "PB7PYeCz9wo",
+   "title": "Die krassesten unter Wasser Physik Momente vs der Letzte",
+   "channel": "Shordinator",
+   "views": 268414,
+   "likes": 4365,
+   "h": 40.8,
+   "proStunde": 6581,
+   "likeQuote": 1.6,
+   "s": 34,
+   "muster": [
+    "Neugier-Wort"
+   ],
+   "thumb": "https://i.ytimg.com/vi/PB7PYeCz9wo/hqdefault.jpg"
+  },
+  {
+   "id": "g-9-CKYeXQc",
+   "title": "Wusstest du: Katzen werden high von Ohr Massagen! ￼CatInfo #cat #katze #catsofyoutube",
+   "channel": "CatInfo by Mirco",
+   "views": 123104,
+   "likes": 3003,
+   "h": 19.8,
+   "proStunde": 6223,
+   "likeQuote": 2.4,
+   "s": 35,
+   "muster": [
+    "Neugier-Wort"
+   ],
+   "thumb": "https://i.ytimg.com/vi/g-9-CKYeXQc/hqdefault.jpg"
+  },
+  {
+   "id": "6DaXqLWP-zg",
+   "title": "Kommentiere „Ruhe“ wenn du das auch brauchst. 🎆🐶",
+   "channel": "Schlappohr",
+   "views": 330674,
+   "likes": 5130,
+   "h": 66.4,
+   "proStunde": 4978,
+   "likeQuote": 1.6,
+   "s": 22,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/6DaXqLWP-zg/hqdefault.jpg"
+  },
+  {
    "id": "XN6B6f2QfyU",
    "title": "Deshalb falten US-Soldaten ihre Kleidung anders! 😳",
    "channel": "Shooni Gamerzzz",
-   "views": 292350,
-   "likes": 1670,
-   "h": 39.9,
-   "proStunde": 7332,
+   "views": 309027,
+   "likes": 1742,
+   "h": 63.9,
+   "proStunde": 4838,
    "likeQuote": 0.6,
    "s": 24,
    "muster": [
@@ -128,57 +227,126 @@
    "thumb": "https://i.ytimg.com/vi/XN6B6f2QfyU/hqdefault.jpg"
   },
   {
+   "id": "BO7nCzSRNck",
+   "title": "Darum haben Igelbabys bei der Geburt keine Stacheln",
+   "channel": "ContentNetGermany",
+   "views": 175018,
+   "likes": 3109,
+   "h": 36.8,
+   "proStunde": 4758,
+   "likeQuote": 1.8,
+   "s": 85,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/BO7nCzSRNck/hqdefault.jpg"
+  },
+  {
+   "id": "xFZJOH7hOzs",
+   "title": "Tiere mit deprimierendem Leben …",
+   "channel": "Querschnitt",
+   "views": 65143,
+   "likes": 558,
+   "h": 14.6,
+   "proStunde": 4465,
+   "likeQuote": 0.9,
+   "s": 68,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/xFZJOH7hOzs/hqdefault.jpg"
+  },
+  {
    "id": "xT79HoPfGcY",
    "title": "Du hast aus einer Ente einen Flamingo gemacht",
    "channel": "politique2france",
-   "views": 278442,
-   "likes": 4933,
-   "h": 47.8,
-   "proStunde": 5826,
-   "likeQuote": 1.8,
+   "views": 296982,
+   "likes": 5182,
+   "h": 71.8,
+   "proStunde": 4137,
+   "likeQuote": 1.7,
    "s": 134,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/xT79HoPfGcY/hqdefault.jpg"
   },
   {
-   "id": "uYjohFAVPnY",
-   "title": "Survival-Fähigkeiten: CLEVER und NÜTZLICH im Wald #Bushcraft #Camping #Outdoor #Survival",
-   "channel": "MrHieuDucVu",
-   "views": 218296,
-   "likes": 991,
-   "h": 42.8,
-   "proStunde": 5101,
-   "likeQuote": 0.5,
-   "s": 19,
+   "id": "cGEF_HW9StI",
+   "title": "Sie Baute Unsere Galaxie Aus Lego 🤯#shorts",
+   "channel": "Kuizt",
+   "views": 229074,
+   "likes": 0,
+   "h": 60.4,
+   "proStunde": 3793,
+   "likeQuote": 0,
+   "s": 15,
    "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/uYjohFAVPnY/hqdefault.jpg"
-  },
-  {
-   "id": "uQYIpTAXkE4",
-   "title": "Echte Tiere, die wie erfunden aussehen..🫪🤔 #interessant #wissenswertes #unglaublich",
-   "channel": "Itssavagelupusbaby",
-   "views": 261921,
-   "likes": 5616,
-   "h": 59.3,
-   "proStunde": 4414,
-   "likeQuote": 2.1,
-   "s": 90,
-   "muster": [
-    "Neugier-Wort",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/uQYIpTAXkE4/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/cGEF_HW9StI/hqdefault.jpg"
+  },
+  {
+   "id": "2S0EdvT2scE",
+   "title": "Wie schützt eine Kaninchenmutter ihre Babys vor dem Fuchs? 🦊🐰",
+   "channel": "Mind.Glow.",
+   "views": 178106,
+   "likes": 2223,
+   "h": 47.8,
+   "proStunde": 3727,
+   "likeQuote": 1.2,
+   "s": 123,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/2S0EdvT2scE/hqdefault.jpg"
+  },
+  {
+   "id": "F4vtgvTVFgk",
+   "title": "So hatten wir uns die Nacht definitiv nicht vorgestellt 😔￼",
+   "channel": "daniel labbi",
+   "views": 135045,
+   "likes": 4532,
+   "h": 41.4,
+   "proStunde": 3266,
+   "likeQuote": 3.4,
+   "s": 63,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/F4vtgvTVFgk/hqdefault.jpg"
+  },
+  {
+   "id": "JUh_eh6K3Og",
+   "title": "Dieses Roboter-Haustier entwickelt sogar Gefühle! 😍",
+   "channel": "PeterWeißAlles",
+   "views": 186571,
+   "likes": 4004,
+   "h": 62.8,
+   "proStunde": 2972,
+   "likeQuote": 2.1,
+   "s": 19,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/JUh_eh6K3Og/hqdefault.jpg"
+  },
+  {
+   "id": "tvx-ldh5Uwg",
+   "title": "Leckschutz ohne Kragen: DIY aus alter Strumpfhose #shorts",
+   "channel": "INSAbenteuerHund",
+   "views": 190336,
+   "likes": 3126,
+   "h": 68.2,
+   "proStunde": 2791,
+   "likeQuote": 1.6,
+   "s": 54,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/tvx-ldh5Uwg/hqdefault.jpg"
   },
   {
    "id": "YZ80uSxbtDE",
    "title": "Warum Marines diese Bonbons niemals essen wollen!",
    "channel": "Militär Prime",
-   "views": 141503,
-   "likes": 871,
-   "h": 39.8,
-   "proStunde": 3560,
+   "views": 174092,
+   "likes": 1034,
+   "h": 63.7,
+   "proStunde": 2731,
    "likeQuote": 0.6,
    "s": 24,
    "muster": [
@@ -187,13 +355,58 @@
    "thumb": "https://i.ytimg.com/vi/YZ80uSxbtDE/hqdefault.jpg"
   },
   {
+   "id": "PC4kGbQsxJU",
+   "title": "Was wäre, wenn Tiere plötzlich sprechen könnten?😨",
+   "channel": "Rom auf Deutsch",
+   "views": 98609,
+   "likes": 595,
+   "h": 36.8,
+   "proStunde": 2681,
+   "likeQuote": 0.6,
+   "s": 24,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/PC4kGbQsxJU/hqdefault.jpg"
+  },
+  {
+   "id": "iCUWVElEQNw",
+   "title": "Der größte See der Welt hat einen Abfluss 😳 #geografie #kaspischesmeer #wissenschaft",
+   "channel": "WeltLupe",
+   "views": 55266,
+   "likes": 265,
+   "h": 21.5,
+   "proStunde": 2573,
+   "likeQuote": 0.5,
+   "s": 78,
+   "muster": [
+    "Superlativ",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/iCUWVElEQNw/hqdefault.jpg"
+  },
+  {
+   "id": "coLrpdNdgo0",
+   "title": "Ein Flusspferd verwandelt sich in einen Buckelwal.",
+   "channel": "Prinzip Daily",
+   "views": 113099,
+   "likes": 812,
+   "h": 46.3,
+   "proStunde": 2443,
+   "likeQuote": 0.7,
+   "s": 67,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/coLrpdNdgo0/hqdefault.jpg"
+  },
+  {
    "id": "wi6e9ebYUDg",
    "title": "Wusstest du, dass jedes KATSEYE-Mitglied einen eigenen Fanbase-Namen hat? 🥰",
    "channel": "PromiSpot ⭐",
-   "views": 146690,
-   "likes": 3842,
-   "h": 41.8,
-   "proStunde": 3510,
+   "views": 155515,
+   "likes": 4042,
+   "h": 65.8,
+   "proStunde": 2364,
    "likeQuote": 2.6,
    "s": 35,
    "muster": [
@@ -205,43 +418,14 @@
    "thumb": "https://i.ytimg.com/vi/wi6e9ebYUDg/hqdefault.jpg"
   },
   {
-   "id": "R_IKhITNL9c",
-   "title": "Echte Tiere, die wie erfunden aussehen..🫪 folge 2",
-   "channel": "Itssavagelupusbaby",
-   "views": 32461,
-   "likes": 846,
-   "h": 12.5,
-   "proStunde": 2590,
-   "likeQuote": 2.6,
-   "s": 87,
-   "muster": [
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/R_IKhITNL9c/hqdefault.jpg"
-  },
-  {
-   "id": "A45eoxbCyjk",
-   "title": "Dieses kleine Mädchen überraschte alle!",
-   "channel": "Shooni Gamerzzz",
-   "views": 54376,
-   "likes": 211,
-   "h": 21.6,
-   "proStunde": 2514,
-   "likeQuote": 0.4,
-   "s": 21,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/A45eoxbCyjk/hqdefault.jpg"
-  },
-  {
    "id": "tT4nbhPoSMI",
    "title": "Wusstest du, dass die deutsche Mama Alisha Taş drei Kinder hat",
    "channel": "famouscel01",
-   "views": 40199,
-   "likes": 829,
-   "h": 17.3,
-   "proStunde": 2321,
-   "likeQuote": 2.1,
+   "views": 94812,
+   "likes": 1228,
+   "h": 41.3,
+   "proStunde": 2295,
+   "likeQuote": 1.3,
    "s": 41,
    "muster": [
     "Neugier-Wort"
@@ -249,255 +433,51 @@
    "thumb": "https://i.ytimg.com/vi/tT4nbhPoSMI/hqdefault.jpg"
   },
   {
-   "id": "Dq-6q44FGm0",
-   "title": "ÜBERRASCHENDE LEBENSMITTEL-FAKTEN, DIE DU UNBEDINGT KENNEN SOLLTEST! 🥑🍯",
-   "channel": "Fit Fakten",
-   "views": 32337,
-   "likes": 102,
-   "h": 17.1,
-   "proStunde": 1892,
-   "likeQuote": 0.3,
-   "s": 8,
-   "muster": [
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/Dq-6q44FGm0/hqdefault.jpg"
-  },
-  {
-   "id": "ykfDpYXbFFg",
-   "title": "Neu! Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie #tiktoktanz #sternzeichencheck",
-   "channel": "SternzeichenBaddies1",
-   "views": 83388,
-   "likes": 0,
-   "h": 48.9,
-   "proStunde": 1707,
-   "likeQuote": 0,
-   "s": 8,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/ykfDpYXbFFg/hqdefault.jpg"
-  },
-  {
-   "id": "AV1pj1M7CzM",
-   "title": "Aus einem alten Katzenbett wurde ein Zuhause🐱#haustier#rettung#katze#tier#shorts",
-   "channel": "Tierwissen",
-   "views": 108893,
-   "likes": 3152,
-   "h": 67.8,
-   "proStunde": 1606,
-   "likeQuote": 2.9,
-   "s": 73,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/AV1pj1M7CzM/hqdefault.jpg"
-  },
-  {
-   "id": "_T16EHpc0ro",
-   "title": "Wenn du Tropfen vom Himmel spürst ohne Regen! 😱🪂 #shorts",
-   "channel": "Doch die Wahrheit",
-   "views": 102073,
-   "likes": 525,
-   "h": 70.6,
-   "proStunde": 1445,
-   "likeQuote": 0.5,
-   "s": 23,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/_T16EHpc0ro/hqdefault.jpg"
-  },
-  {
-   "id": "17KNeGHHcW0",
-   "title": "5 Traurige Fakten über Katzen...🐈‍⬛💔 | #traurige #fakten #katzen #cats #sad #shorts #crazy #fypage",
-   "channel": "LaLeLu",
-   "views": 19160,
-   "likes": 871,
-   "h": 13.3,
-   "proStunde": 1440,
-   "likeQuote": 4.5,
-   "s": 27,
-   "muster": [
-    "Liste",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/17KNeGHHcW0/hqdefault.jpg"
-  },
-  {
-   "id": "r1LyYWOcE60",
-   "title": "🔥 Diese Riesen-Hauskatzen sprengen jeden Größenvergleich! #tiere",
-   "channel": "EchtWild",
-   "views": 92761,
-   "likes": 2042,
-   "h": 68.4,
-   "proStunde": 1355,
-   "likeQuote": 2.2,
-   "s": 125,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/r1LyYWOcE60/hqdefault.jpg"
-  },
-  {
-   "id": "Dblk4cqQSoQ",
-   "title": "3 Tricks die du noch nicht wusstest!🫵 #gta",
-   "channel": "JackpotJulian",
-   "views": 58043,
-   "likes": 1711,
-   "h": 43.1,
-   "proStunde": 1347,
-   "likeQuote": 2.9,
-   "s": 71,
-   "muster": [
-    "Liste",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/Dblk4cqQSoQ/hqdefault.jpg"
-  },
-  {
-   "id": "XmGVfWcLTGU",
-   "title": "Wusstest du, dass es SO EINFACH geht? 🤯💥",
-   "channel": "Empfehlungsfuchs Shorts",
-   "views": 45441,
-   "likes": 537,
-   "h": 37.8,
-   "proStunde": 1202,
-   "likeQuote": 1.2,
-   "s": 69,
-   "muster": [
-    "Frage",
-    "Neugier-Wort",
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/XmGVfWcLTGU/hqdefault.jpg"
-  },
-  {
-   "id": "Gnyr2DnjSjM",
-   "title": "Warum Tierhaltung Sinn macht #farming #landwirtschaft #tiere #kreislauf",
-   "channel": "Philipps_Farmlife",
-   "views": 36157,
-   "likes": 1328,
-   "h": 33.6,
-   "proStunde": 1077,
-   "likeQuote": 3.7,
-   "s": 177,
-   "muster": [
-    "Warum"
-   ],
-   "thumb": "https://i.ytimg.com/vi/Gnyr2DnjSjM/hqdefault.jpg"
-  },
-  {
-   "id": "Zkae_njDTOM",
-   "title": "🤡🚨#Siegmund #Frauenhäuser #Hysterie #SachsenAnhalt #Afd #Argumente #Desinformation #Fakten #Realität",
-   "channel": "Berlin360°",
-   "views": 21895,
-   "likes": 2021,
-   "h": 20.4,
-   "proStunde": 1073,
-   "likeQuote": 9.2,
-   "s": 180,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/Zkae_njDTOM/hqdefault.jpg"
-  },
-  {
-   "id": "mfb_SVIMAG8",
-   "title": "Zu wenig Schlaf? Dein Gehirn isst sich selbst auf 😳",
-   "channel": "HirnWirbel",
-   "views": 42240,
-   "likes": 1316,
-   "h": 40.9,
-   "proStunde": 1033,
-   "likeQuote": 3.1,
-   "s": 64,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/mfb_SVIMAG8/hqdefault.jpg"
-  },
-  {
-   "id": "DXEwIx8V4eg",
-   "title": "Sie klaute heimlich das Wasser ihres Nachbarn! 😱",
+   "id": "8qPwafWhmlo",
+   "title": "Das geheime Rätsel um Aschenputtels Schuh!",
    "channel": "Shooni Gamerzzz",
-   "views": 50083,
-   "likes": 218,
-   "h": 50,
-   "proStunde": 1001,
-   "likeQuote": 0.4,
-   "s": 21,
+   "views": 58769,
+   "likes": 345,
+   "h": 25.8,
+   "proStunde": 2279,
+   "likeQuote": 0.6,
+   "s": 24,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/8qPwafWhmlo/hqdefault.jpg"
+  },
+  {
+   "id": "d_qNNBanCok",
+   "title": "4. Ein unglaublicher Moment zwischen Mensch und Tier! 🥹",
+   "channel": "F@ktenFunke",
+   "views": 29376,
+   "likes": 747,
+   "h": 13.8,
+   "proStunde": 2127,
+   "likeQuote": 2.5,
+   "s": 32,
    "muster": [
+    "Liste",
+    "Neugier-Wort",
+    "Zahl",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/DXEwIx8V4eg/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/d_qNNBanCok/hqdefault.jpg"
   },
   {
-   "id": "CNKdveqjmLI",
-   "title": "Warum kann Mario im Weltall atmen? #supermario #nintendo #mario",
-   "channel": "Dax",
-   "views": 15758,
-   "likes": 564,
-   "h": 16.5,
-   "proStunde": 956,
-   "likeQuote": 3.6,
-   "s": 38,
+   "id": "nL_eimA1ljo",
+   "title": "Sind diese Tiere gerissener als wir? 🐍 #Hakennatter #Brautspinne",
+   "channel": "AntonsFakten",
+   "views": 36539,
+   "likes": 440,
+   "h": 17.8,
+   "proStunde": 2054,
+   "likeQuote": 1.2,
+   "s": 63,
    "muster": [
     "Frage",
-    "Warum"
+    "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/CNKdveqjmLI/hqdefault.jpg"
-  },
-  {
-   "id": "Quv_4ZMJ0W8",
-   "title": "Warum niemand plekative Zahlen versteht #mathematik #wissenschaft",
-   "channel": "mathebiest",
-   "views": 58216,
-   "likes": 1016,
-   "h": 62.3,
-   "proStunde": 934,
-   "likeQuote": 1.7,
-   "s": 141,
-   "muster": [
-    "Warum",
-    "Neugier-Wort"
-   ],
-   "thumb": "https://i.ytimg.com/vi/Quv_4ZMJ0W8/hqdefault.jpg"
-  },
-  {
-   "id": "xAxF1zKWHKI",
-   "title": "Das hat euch die SCHULE falsch beigebracht … #robloxdeutsch #fakten #roblox #rant",
-   "channel": "Takuto",
-   "views": 59253,
-   "likes": 723,
-   "h": 65.8,
-   "proStunde": 901,
-   "likeQuote": 1.2,
-   "s": 23,
-   "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/xAxF1zKWHKI/hqdefault.jpg"
-  },
-  {
-   "id": "NaFunQ-m8kA",
-   "title": "Diese Bautechnik ist einfach unglaublich!",
-   "channel": "F@ktenFunke",
-   "views": 39504,
-   "likes": 107,
-   "h": 48.3,
-   "proStunde": 817,
-   "likeQuote": 0.3,
-   "s": 25,
-   "muster": [
-    "Neugier-Wort"
-   ],
-   "thumb": "https://i.ytimg.com/vi/NaFunQ-m8kA/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/nL_eimA1ljo/hqdefault.jpg"
   }
  ]
 }
