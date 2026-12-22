@@ -39,3 +39,7 @@ Die geplante Aufgabe „spät“ (20:45) wurde erst am 23.11. um 07:46 zugestell
 - Nutzer gebeten, YouTube Studio (Glocke, „Kanal“ → Funktionen/Status, E-Mail) zu prüfen. Bis dahin: Uploads laufen weiter, keine Löschungen/Neu-Uploads mehr (am 16.12. abends zwei öffentliche Videos gelöscht und neu hochgeladen – möglicher, aber zeitlich nicht passender Auslöser).
 
 - **19.12. Auflösung:** Kein Sperr-/Strafproblem. Die Shorts vom 16.–18.12. wurden nur verzögert ausgespielt (Grönlandhai 2 → 1.107 Aufrufe, Planetentag 3 → 321, Sonnenrekord 0 → 266, Hundesicht 1 → 346; Abos 16 → 24). Lehre: neue Shorts erst nach 48 h bewerten.
+
+## 22.12.: Wiederstart nach Pause (19.–21.12.) ging schief
+- Die Wiedereinschalt-Aufgabe lief am 21.12. in einer frischen Sitzung ohne Werkzeug zum Ändern geplanter Aufgaben und konnte nichts einschalten. Meine eigene Erinnerung in dieser Sitzung (die das Werkzeug hat) hatte ich gelöscht, um doppelte Arbeit zu vermeiden.
+- Lehre: Wiedereinschalten nach Pausen immer per Erinnerung in **dieser** Sitzung (send_later), nie per frischer Sitzung. Am 22.12. von Hand wieder eingeschaltet.
