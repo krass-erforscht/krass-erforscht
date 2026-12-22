@@ -1653,5 +1653,14 @@
       "ig_reels_video_view_total_time": 912502
     },
     "statsAt": "2026-12-22T10:18:51.360Z"
+  },
+  {
+    "id": "2026-12-19-silvesterhund",
+    "postedAt": "2026-12-22T11:26:41.995Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0218150",
+    "mediaId": "18128424842516019",
+    "format": "video"
   }
 ]
