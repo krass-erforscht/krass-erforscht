@@ -43,3 +43,4 @@ Die geplante Aufgabe „spät“ (20:45) wurde erst am 23.11. um 07:46 zugestell
 ## 22.12.: Wiederstart nach Pause (19.–21.12.) ging schief
 - Die Wiedereinschalt-Aufgabe lief am 21.12. in einer frischen Sitzung ohne Werkzeug zum Ändern geplanter Aufgaben und konnte nichts einschalten. Meine eigene Erinnerung in dieser Sitzung (die das Werkzeug hat) hatte ich gelöscht, um doppelte Arbeit zu vermeiden.
 - Lehre: Wiedereinschalten nach Pausen immer per Erinnerung in **dieser** Sitzung (send_later), nie per frischer Sitzung. Am 22.12. von Hand wieder eingeschaltet.
+- **22.12.:** YouTube-Shorts vom 19./20.12. bei 0–15 Aufrufen (Status normal). Vermutung: Löschen/Neuhochladen am 16. und 18.12. → Regel: keine YouTube-Videos mehr löschen oder ersetzen (`youtube.js ersetzen` nicht mehr nutzen). Nachprüfen 24.12.

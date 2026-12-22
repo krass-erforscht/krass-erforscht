@@ -26,7 +26,7 @@
       "comments": 0
     },
     "publishedAt": "2026-11-09T17:33:52Z",
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.959Z"
   },
   {
     "id": "2026-11-09-co2-atmen",
@@ -70,7 +70,7 @@
       "comments": 0
     },
     "publishedAt": "2026-11-09T20:53:37Z",
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.963Z"
   },
   {
     "id": "2026-10-30-krokodile",
@@ -191,7 +191,7 @@
       "likes": 2,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-08-asteroid-atombombe",
@@ -207,7 +207,7 @@
       "likes": 3,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-07-dino-blut",
@@ -223,7 +223,7 @@
       "likes": 9,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-06-satelliten-stau",
@@ -235,11 +235,11 @@
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-11-10T11:44:27.589Z",
     "stats": {
-      "views": 1185,
+      "views": 1187,
       "likes": 5,
       "comments": 2
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "dino-blut",
@@ -254,7 +254,8 @@
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-19T06:46:33.817Z",
+    "deleted": true
   },
   {
     "id": "2026-11-11-katzen-miauen",
@@ -270,7 +271,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-05-ueberkreuz-gehirn",
@@ -286,7 +287,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-04-beteigeuze-begleiter",
@@ -302,7 +303,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-03-voyager-lichttag",
@@ -318,7 +319,7 @@
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-12-asteroiden-platin",
@@ -330,11 +331,11 @@
     "ytSlot": "morgens",
     "uploadedAt": "2026-11-12T19:48:10.665Z",
     "stats": {
-      "views": 96,
+      "views": 98,
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-02-vega-schaedel",
@@ -350,7 +351,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-01-baum-muskeln",
@@ -366,7 +367,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-10-31-gluehwuermchen-aliens",
@@ -378,11 +379,11 @@
     "ytSlot": "morgens",
     "uploadedAt": "2026-11-12T19:48:19.813Z",
     "stats": {
-      "views": 41,
+      "views": 42,
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-13-kraehen-schnell",
@@ -398,7 +399,7 @@
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "asteroid-atombombe",
@@ -413,7 +414,8 @@
       "likes": 2,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-19T06:46:33.817Z",
+    "deleted": true
   },
   {
     "id": "2026-11-14-mars-kohlenstoff",
@@ -425,11 +427,11 @@
     "ytSlot": "abends",
     "uploadedAt": "2026-11-15T19:47:00.908Z",
     "stats": {
-      "views": 693,
+      "views": 703,
       "likes": 3,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-16-venus-tag",
@@ -445,7 +447,7 @@
       "likes": 6,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-17-schwarzes-loch",
@@ -461,7 +463,7 @@
       "likes": 3,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-18-mars-blau",
@@ -477,7 +479,7 @@
       "likes": 8,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-19-baertierchen",
@@ -489,11 +491,11 @@
     "ytSlot": "spaet",
     "uploadedAt": "2026-11-19T16:03:18.899Z",
     "stats": {
-      "views": 709,
+      "views": 710,
       "likes": 4,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-20-kaeltester-ort",
@@ -509,7 +511,7 @@
       "likes": 3,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-21-knallkrebs",
@@ -521,11 +523,11 @@
     "ytSlot": "abends",
     "uploadedAt": "2026-11-21T17:16:47.404Z",
     "stats": {
-      "views": 577,
+      "views": 582,
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "kraehen-schnell",
@@ -539,7 +541,8 @@
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-19T06:46:33.817Z",
+    "deleted": true
   },
   {
     "id": "2026-11-24-marshmallow",
@@ -555,7 +558,7 @@
       "likes": 2,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-25-marmelade",
@@ -571,7 +574,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-25-oktopus",
@@ -587,7 +590,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-26-gorilla",
@@ -603,7 +606,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-11-26-saturn",
@@ -619,7 +622,7 @@
       "likes": 9,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-01-fangschreckenkrebs",
@@ -635,7 +638,7 @@
       "likes": 14,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-02-zitteraal",
@@ -651,7 +654,7 @@
       "likes": 5,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-02-neutronenstern",
@@ -667,7 +670,7 @@
       "likes": 13,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-03-mond",
@@ -683,7 +686,7 @@
       "likes": 2,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-03-iss",
@@ -699,7 +702,7 @@
       "likes": 3,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-04-flamme",
@@ -715,7 +718,7 @@
       "likes": 6,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-04-kolibri",
@@ -731,7 +734,7 @@
       "likes": 5,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-05-sonne",
@@ -747,7 +750,7 @@
       "likes": 11,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-05-blitze",
@@ -763,7 +766,7 @@
       "likes": 2,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-06-faultier",
@@ -779,7 +782,7 @@
       "likes": 8,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.817Z"
+    "statsAt": "2026-12-22T10:18:22.964Z"
   },
   {
     "id": "2026-12-06-wasser",
@@ -795,7 +798,7 @@
       "likes": 4,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-07-rotkehlchen",
@@ -811,7 +814,7 @@
       "likes": 9,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-07-farben",
@@ -827,7 +830,7 @@
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-08-gesichter",
@@ -843,7 +846,7 @@
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-08-parker",
@@ -859,7 +862,7 @@
       "likes": 2,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-09-kalt",
@@ -875,7 +878,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-09-capybara",
@@ -891,7 +894,7 @@
       "likes": 11,
       "comments": 3
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-09-roman",
@@ -907,7 +910,7 @@
       "likes": 7,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-10-otter",
@@ -923,7 +926,7 @@
       "likes": 4,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-10-gepard",
@@ -939,7 +942,7 @@
       "likes": 1,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-11-elefanten",
@@ -951,11 +954,11 @@
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-11T11:19:28.899Z",
     "stats": {
-      "views": 658,
+      "views": 659,
       "likes": 5,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-11-axolotl",
@@ -971,7 +974,7 @@
       "likes": 6,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-11-delfin",
@@ -987,7 +990,7 @@
       "likes": 3,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z",
+    "statsAt": "2026-12-22T10:18:23.164Z",
     "ersetzt": "2026-12-12T09:36:06.652Z"
   },
   {
@@ -1005,7 +1008,7 @@
       "likes": 15,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-12-planetentag",
@@ -1016,10 +1019,10 @@
     "publishedAt": "2026-12-17T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-12T07:55:33.276Z",
-    "statsAt": "2026-12-19T06:46:33.978Z",
+    "statsAt": "2026-12-22T10:18:23.164Z",
     "ersetzt": "2026-12-16T17:44:10.378Z",
     "stats": {
-      "views": 321,
+      "views": 339,
       "likes": 7,
       "comments": 0
     }
@@ -1039,7 +1042,7 @@
       "likes": 4,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-14-roterfleck",
@@ -1051,11 +1054,11 @@
     "ytSlot": "abends",
     "uploadedAt": "2026-12-14T07:21:41.863Z",
     "stats": {
-      "views": 510,
+      "views": 512,
       "likes": 6,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-14-hundeblick",
@@ -1071,7 +1074,7 @@
       "likes": 15,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-14-planetensprung",
@@ -1083,11 +1086,11 @@
     "ytSlot": "abends",
     "uploadedAt": "2026-12-14T07:50:00.313Z",
     "stats": {
-      "views": 457,
+      "views": 460,
       "likes": 4,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z",
+    "statsAt": "2026-12-22T10:18:23.164Z",
     "ersetzt": "2026-12-15T16:11:50.081Z"
   },
   {
@@ -1099,10 +1102,10 @@
     "publishedAt": "2026-12-17T20:00:00.000Z",
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-15T07:16:03.483Z",
-    "statsAt": "2026-12-19T06:46:33.978Z",
+    "statsAt": "2026-12-22T10:18:23.164Z",
     "ersetzt": "2026-12-16T17:43:17.477Z",
     "stats": {
-      "views": 266,
+      "views": 279,
       "likes": 1,
       "comments": 0
     }
@@ -1117,11 +1120,11 @@
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-15T07:24:40.712Z",
     "stats": {
-      "views": 346,
+      "views": 359,
       "likes": 6,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-16-saturnsturm",
@@ -1137,7 +1140,7 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-16-pinguin",
@@ -1149,11 +1152,11 @@
     "ytSlot": "mittags",
     "uploadedAt": "2026-12-16T07:48:48.730Z",
     "stats": {
-      "views": 647,
+      "views": 648,
       "likes": 6,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-16-groenlandhai",
@@ -1165,11 +1168,11 @@
     "ytSlot": "mittags",
     "uploadedAt": "2026-12-16T20:31:13.685Z",
     "stats": {
-      "views": 1107,
-      "likes": 10,
+      "views": 1126,
+      "likes": 11,
       "comments": 3
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-17-katzenname",
@@ -1181,11 +1184,11 @@
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-17T07:13:10.671Z",
     "stats": {
-      "views": 870,
-      "likes": 15,
+      "views": 894,
+      "likes": 16,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-17-wuerfelqualle",
@@ -1197,11 +1200,11 @@
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-17T08:15:39.422Z",
     "stats": {
-      "views": 911,
-      "likes": 7,
+      "views": 1006,
+      "likes": 9,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-17-io",
@@ -1213,35 +1216,35 @@
     "ytSlot": "mittags",
     "uploadedAt": "2026-12-17T08:35:56.787Z",
     "stats": {
-      "views": 594,
-      "likes": 1,
+      "views": 673,
+      "likes": 2,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-18-walhai",
     "type": "short",
     "videoId": "XeAURIvvrhE",
-    "privacy": "private",
+    "privacy": "public",
     "publishAt": "2026-12-19T20:00:00.000Z",
-    "publishedAt": "2026-12-19T20:00:00Z",
+    "publishedAt": "2026-12-19T20:00:00.000Z",
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-18T07:21:45.490Z",
     "stats": {
-      "views": 1,
+      "views": 15,
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-18-hundstress",
     "type": "short",
     "videoId": "aBSmbjD2V_g",
-    "privacy": "private",
+    "privacy": "public",
     "publishAt": "2026-12-19T15:00:00.000Z",
-    "publishedAt": "2026-12-19T15:00:00Z",
+    "publishedAt": "2026-12-19T15:00:00.000Z",
     "ytSlot": "nachmittags",
     "uploadedAt": "2026-12-18T07:30:54.307Z",
     "ersetzt": "2026-12-18T17:22:48.986Z",
@@ -1250,53 +1253,71 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-18-saeulen",
     "type": "short",
     "videoId": "3TOExkVfYLE",
-    "privacy": "private",
+    "privacy": "public",
     "publishAt": "2026-12-19T11:00:00.000Z",
-    "publishedAt": "2026-12-19T11:00:00Z",
+    "publishedAt": "2026-12-19T11:00:00.000Z",
     "ytSlot": "mittags",
     "uploadedAt": "2026-12-18T07:47:29.721Z",
     "ersetzt": "2026-12-18T17:23:15.256Z",
     "stats": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2026-12-19T06:46:33.978Z"
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-19-silvesterhund",
     "type": "short",
     "videoId": "90eK2QdMlhU",
-    "privacy": "private",
+    "privacy": "public",
     "publishAt": "2026-12-20T20:00:00.000Z",
     "publishedAt": "2026-12-20T20:00:00.000Z",
     "ytSlot": "spaet",
-    "uploadedAt": "2026-12-19T07:10:08.331Z"
+    "uploadedAt": "2026-12-19T07:10:08.331Z",
+    "stats": {
+      "views": 13,
+      "likes": 0,
+      "comments": 0
+    },
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-19-neptun",
     "type": "short",
     "videoId": "hPtFbl0CO3Q",
-    "privacy": "private",
+    "privacy": "public",
     "publishAt": "2026-12-20T15:00:00.000Z",
     "publishedAt": "2026-12-20T15:00:00.000Z",
     "ytSlot": "nachmittags",
-    "uploadedAt": "2026-12-19T07:56:10.979Z"
+    "uploadedAt": "2026-12-19T07:56:10.979Z",
+    "stats": {
+      "views": 4,
+      "likes": 0,
+      "comments": 0
+    },
+    "statsAt": "2026-12-22T10:18:23.164Z"
   },
   {
     "id": "2026-12-19-olympus",
     "type": "short",
     "videoId": "ZbxzyWWC6ws",
-    "privacy": "private",
+    "privacy": "public",
     "publishAt": "2026-12-20T11:00:00.000Z",
     "publishedAt": "2026-12-20T11:00:00.000Z",
     "ytSlot": "mittags",
-    "uploadedAt": "2026-12-19T08:11:48.507Z"
+    "uploadedAt": "2026-12-19T08:11:48.507Z",
+    "stats": {
+      "views": 9,
+      "likes": 0,
+      "comments": 0
+    },
+    "statsAt": "2026-12-22T10:18:23.164Z"
   }
 ]
