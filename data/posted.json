@@ -1693,5 +1693,14 @@
       "ig_reels_video_view_total_time": 677798
     },
     "statsAt": "2026-12-23T06:46:15.483Z"
+  },
+  {
+    "id": "2026-12-23-rentier",
+    "postedAt": "2026-12-23T11:23:09.483Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://doi.org/10.1098/rspb.2013.2451",
+    "mediaId": "18103343921229572",
+    "format": "video"
   }
 ]
