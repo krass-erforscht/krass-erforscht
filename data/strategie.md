@@ -159,6 +159,7 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
 
+- **23.12.** (207 Shorts): Tier-Rätsel „Tier tut Seltsames – der Grund ist …“ (Kaninchen reißt sich Fell aus 15.300/h, Igel im Schnee 13.400/h, Schlange mit blauen Augen 9.400/h); 0–20 s weiter klar vorn (873/h vs. 61/h bei 36–60 s). **Übernehmen:** Warum-Rätsel mit Wintertier (Rentier-Augen) und Test „yt-kurz“: ein Short nur mit den 4 Kurz-Sätzen.
 - **18.12.** (168 Shorts): „Echte Tiere, die wie erfunden aussehen“ läuft als Serie (Folge 1: 4.400/h, Folge 2 nach 13 h 2.600/h); Katzen stark („5 traurige Fakten über Katzen“, „Riesen-Hauskatzen“, „Katzenbett“). 0–20 s weiter vorn (266/h). **Übernehmen:** Listen-Video „Echte Meerestiere, die wie erfunden aussehen“ (NOAA-Fakten, echte Aufnahmen) + Haustier-Test weiter.
 
 - **17.12.** (182 Shorts): Tiere dominieren die Top 25 („Echte Tiere, die wie erfunden aussehen“ 6.400/h, „wie TIERE die Welt sehen“, „Die klügsten Pferde der Welt – Nummer 1 …“, Rekord-Bulle). 0–20 s weiter am schnellsten (348/h). **Übernehmen:** Haustier-Thema (Test „haustier“) und Listen-/Ranking-Hook („Nummer 1 …“) bei Tier-Videos.

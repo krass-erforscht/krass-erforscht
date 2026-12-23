@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-23-rentier",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "yt-kurz",
+ "source": {
+  "name": "Stokkan et al., „Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer“, Proceedings of the Royal Society B 2013 (Universität Tromsø / UCL, Open Access CC BY)",
+  "url": "https://doi.org/10.1098/rspb.2013.2451"
+ },
+ "image": {
+  "file": "images/2026-12-23-rentier.jpg",
+  "credit": "Doug Suitor, via iNaturalist",
+  "short": "Video: NPS (gemeinfrei); Fotos via iNaturalist (CC BY)",
+  "license": "CC BY",
+  "page": "https://www.inaturalist.org/observations/85723506"
+ },
+ "video": {
+  "file": "videos/2026-12-23-rentier.mp4",
+  "start": 0,
+  "duration": 30.7,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Video: Zachary Richter, NPS Gates of the Arctic („Caribou – The Migration South“, gemeinfrei); Fotos: Doug Suitor, Jake OFlaherty, ainali, Dan Riley (CC BY) und ein iNaturalist-Nutzer (CC0), via iNaturalist",
+  "short": "Video: NPS (gemeinfrei); Fotos via iNaturalist (CC BY/CC0)",
+  "license": "Public Domain / CC BY / CC0",
+  "page": "https://www.nps.gov/media/video/view.htm?id=2E26D434-1049-4ECF-91E1-C7712300426C",
+  "symbolisch": false,
+  "headline": "Rentiere bekommen im Winter **blaue Augen** 😳",
+  "captions": [
+   "Im Winter **blaue Augen?** 🦌",
+   "Sommer: **golden** ✨",
+   "2 Monate **ohne Sonne** 🌑",
+   "**Über 4-mal** empfindlicher",
+   "Pupillen **immer offen**",
+   "Scharf oder im Dunkeln? 👀"
+  ],
+  "voice": [
+   "Warum bekommen Rentiere im Winter blaue Augen?",
+   "Im Sommer schimmert die Spiegelschicht hinter ihrer Netzhaut golden.",
+   "Doch im Winter geht in der Arktis zwei Monate lang die Sonne nicht auf, und die Schicht wird tiefblau.",
+   "In Messungen reagierte ihre Netzhaut dann mehr als viermal so stark.",
+   "Der Trick: Ihre Pupillen bleiben dauernd weit offen, dadurch steigt der Druck im Auge.",
+   "Dafür sehen sie weniger scharf. Würdest du lieber scharf sehen oder im Dunkeln?"
+  ],
+  "voiceText": [
+   "Warum bekommen Rentiere im Winter blaue Augen?",
+   "Im Sommer schimmert die Spiegelschicht hinter ihrer Netzhaut golden.",
+   "Doch im Winter geht in der Arktis 2 Monate lang die Sonne nicht auf, und die Schicht wird tiefblau.",
+   "In Messungen reagierte ihre Netzhaut dann mehr als 4-mal so stark.",
+   "Der Trick: Ihre Pupillen bleiben dauernd weit offen, dadurch steigt der Druck im Auge.",
+   "Dafür sehen sie weniger scharf. Würdest du lieber scharf sehen oder im Dunkeln?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Rentiere bekommen im Winter **blaue Augen** 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Rentier-Augen wechseln die Farbe: Im Sommer schimmert die Spiegelschicht hinter der Netzhaut golden, im dunklen arktischen Winter wird sie tiefblau 🦌 Forschende der Universität Tromsø fanden heraus: Die Pupillen bleiben im Winter dauernd weit offen, der Druck im Auge steigt, und die Netzhaut reagiert in Messungen deutlich stärker – dafür sehen die Tiere weniger scharf. Vermutlich hilft das, Raubtiere im Dunkeln früher zu entdecken (Proceedings of the Royal Society B, 2013).\n\nWas wäre dir lieber: scharf sehen oder im Dunkeln? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Stokkan et al., Proc. R. Soc. B 2013 · Text und Stimme mit KI erstellt\nVideo: Zachary Richter, NPS Gates of the Arctic („Caribou – The Migration South“, gemeinfrei); Fotos: Doug Suitor, Jake OFlaherty, ainali, Dan Riley (CC BY) und ein iNaturalist-Nutzer (CC0), via iNaturalist\n#rentier #tiere #arktis #winter #wissenschaft"
+}

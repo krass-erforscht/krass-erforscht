@@ -778,5 +778,53 @@
       "max_sprung_db": 17.3
     },
     "schlag": true
+  },
+  {
+    "source": "incompetech",
+    "title": "Eternal Hope",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3",
+    "mood": "staunen",
+    "file": "music/files/incompetech-Kevin_MacLeod-Eternal_Hope.mp3",
+    "seconds": 284,
+    "used": 1,
+    "lastUsed": "2026-12-23T07:18:28.414Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -58.5,
+      "max_sprung_db": 12.3
+    }
+  },
+  {
+    "source": "incompetech",
+    "title": "Song of the Volga Boatmen",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Song%20of%20the%20Volga%20Boatmen.mp3",
+    "mood": "staunen",
+    "file": "music/files/incompetech-Kevin_MacLeod-Song_of_the_Volga_Boatmen.mp3",
+    "seconds": 61,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Blue Feather",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Blue%20Feather.mp3",
+    "mood": "staunen",
+    "file": "music/files/incompetech-Kevin_MacLeod-Blue_Feather.mp3",
+    "seconds": 278,
+    "used": 0,
+    "lastUsed": null
   }
 ]
