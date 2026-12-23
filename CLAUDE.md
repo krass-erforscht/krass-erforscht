@@ -133,7 +133,7 @@ A. **Kommentare beantworten** (bei jedem Lauf, auch wenn heute nicht gepostet wi
      Folien ohne eigenes Foto zeigen automatisch das Titelbild mit wechselndem Ausschnitt. Dasselbe Foto höchstens auf zwei Folien.
 6b. **Video suchen:** Ein echtes Video, das **genau zeigt, was der Post beschreibt** (die Schlange, die rollt; der Planet, um den es geht),
    ist das Spannendste überhaupt. Gründlich suchen:
-   - `node find-video.js "<englischer Begriff>" <post-id>` (NASA, ESA/Webb, ESA/Hubble, ESO, Wikimedia Commons). Mehrere Begriffe probieren.
+   - `node find-video.js "<englischer Begriff>" <post-id>` (NASA, NPS-Nationalparks, ESA/Webb, ESA/Hubble, ESO, Wikimedia Commons). Mehrere Begriffe probieren.
    - Zusätzlich per Websuche nach dem Video der Studie selbst suchen: Open-Access-Studien (z. B. PLOS, eLife, Royal Society, Frontiers,
      Nature Communications, Scientific Reports, Current Biology nur wenn als „open access“ unter CC BY markiert) haben oft Zusatzvideos unter CC BY.
      Die Lizenz muss auf der Seite **ausdrücklich** stehen. Dann: `node find-video.js --url <mp4-adresse> <post-id> --credit "<Urheber>" --license "CC BY 4.0" --page <seite>`.

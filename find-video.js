@@ -2,7 +2,7 @@
 //   node find-video.js "<englischer Suchbegriff>" <post-id>
 //   node find-video.js --url <direkte-mp4-adresse> <post-id> --credit "<Urheber>" --license "<CC BY 4.0 …>" --page <quelle>
 //     (für Videos, die bei der Recherche gefunden wurden, z. B. Zusatzmaterial einer Open-Access-Studie unter CC BY)
-// Quellen: NASA (gemeinfrei), ESA/Webb, ESA/Hubble und ESO (CC BY 4.0), Wikimedia Commons (freie Lizenzen).
+// Quellen: NASA und NPS (gemeinfrei), ESA/Webb, ESA/Hubble und ESO (CC BY 4.0), Wikimedia Commons (freie Lizenzen).
 // Lädt bis zu 5 Kandidaten nach videos/candidates/<post-id>-v<n>.<ext> und legt je einen Bogen mit Standbildern
 // daneben (…-v<n>-frames.jpg, 12 Bilder mit Zeitstempel). Die Standbilder ansehen: Nur ein Video nehmen, das wirklich das Beschriebene zeigt.
 const fs = require('fs'), path = require('path');
@@ -33,6 +33,22 @@ async function nasa(q, max) {
     const assets = await getJson(item.href);
     const url = assets.find(u => /~(medium|mobile)\.mp4$/i.test(u)) || assets.find(u => /~orig\.mp4$/i.test(u));
     if (url) out.push({ url: url.replace('http://', 'https://'), title: d.title, credit: `NASA${d.center ? '/' + d.center : ''}`, license: 'Public Domain (NASA)', page: `https://images.nasa.gov/details/${d.nasa_id}` });
+  }
+  return out;
+}
+
+// US-Nationalparkbehörde (NPS): Tiervideos aus Nationalparks, als Werke der US-Regierung gemeinfrei (seit 23.12.;
+// wichtig, weil Wikimedia oft mit 429 sperrt). Einträge mit ©/„courtesy“ werden übersprungen. Größte Fassung bis 1080p.
+async function nps(q, max) {
+  const r = await getJson(`https://developer.nps.gov/api/v1/multimedia/videos?q=${encodeURIComponent(q)}&limit=25&api_key=${process.env.NPS_API_KEY || 'DEMO_KEY'}`);
+  const words = q.toLowerCase().split(/\s+/).filter(w => w.length > 2);
+  const out = [];
+  for (const v of r.data || []) {
+    if (out.length >= max) break;
+    const text = `${v.title} ${v.description} ${(v.tags || []).join(' ')}`.toLowerCase();
+    if (/©|copyright|courtesy/i.test(`${v.credit} ${v.description}`) || !words.some(w => text.includes(w))) continue;
+    const best = (v.versions || []).filter(x => x.heightPixels <= 1080).sort((a, b) => b.heightPixels - a.heightPixels)[0];
+    if (best) out.push({ url: best.url, title: v.title, credit: `${v.credit ? v.credit + ', ' : ''}National Park Service`, license: 'Public Domain (NPS)', page: v.permalinkUrl });
   }
   return out;
 }
@@ -118,7 +134,7 @@ async function fetchCandidate(c, file) {
     found = [{ url: manual, title: 'manuell', credit, license, page: page || manual }];
   } else {
     const [q] = args; id = args[1];
-    for (const [src, max] of [[nasa, 2], [webb, 2], [hubble, 1], [eso, 1], [commons, 3]]) {
+    for (const [src, max] of [[nasa, 2], [nps, 2], [webb, 2], [hubble, 1], [eso, 1], [commons, 3]]) {
       try { found.push(...await src(q, max)); } catch (e) { console.error(`${src.name}: ${e.message}`); }
     }
   }
