@@ -1329,5 +1329,15 @@
     "publishedAt": "2026-12-23T20:00:00.000Z",
     "ytSlot": "spaet",
     "uploadedAt": "2026-12-23T07:22:12.839Z"
+  },
+  {
+    "id": "2026-12-23-venus",
+    "type": "short",
+    "videoId": "onYY-mMFpKo",
+    "privacy": "private",
+    "publishAt": "2026-12-23T15:00:00.000Z",
+    "publishedAt": "2026-12-23T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2026-12-23T07:40:27.912Z"
   }
 ]

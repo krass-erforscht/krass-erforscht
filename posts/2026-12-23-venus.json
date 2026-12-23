@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-23-venus",
+ "category": "Weltall",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "serie",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 15
+ },
+ "source": {
+  "name": "NASA Science, „Venus: Facts“",
+  "url": "https://science.nasa.gov/venus/venus-facts/"
+ },
+ "image": {
+  "file": "images/2026-12-23-venus.jpg",
+  "credit": "NASA/JPL",
+  "short": "Bilder: NASA (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://images.nasa.gov/details/PIA00104"
+ },
+ "video": {
+  "file": "videos/2026-12-23-venus.mp4",
+  "start": 0,
+  "duration": 33.2,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos und Bilder: NASA („Why is Venus so Hot?“, NASA/JPL-Caltech; Mariner 10 PIA23791; Magellan PIA00104, PIA00254), gemeinfrei",
+  "short": "Videos/Bilder: NASA (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://images.nasa.gov/details/Why%20is%20Venus%20so%20Hot%3F%20-%20Horizontal%20Video",
+  "symbolisch": false,
+  "headline": "Der heißeste Planet ist **nicht** der sonnennächste 🔥",
+  "captions": [
+   "Heißester Planet? 🔥",
+   "Die **Venus** 🪐",
+   "**467 °C** – Blei schmilzt",
+   "Ein **Treibhaus** 🌫️",
+   "**93-facher** Druck",
+   "Wolken aus **Säure**",
+   "Teil 15 der **krassen Rekorde**"
+  ],
+  "voice": [
+   "Der heißeste Planet ist nicht der, der am nächsten an der Sonne liegt.",
+   "Es ist die Venus, unser direkter Nachbar.",
+   "Auf ihrem Boden ist es rund vierhundertsiebenundsechzig Grad heiß, heiß genug, um Blei zu schmelzen.",
+   "Schuld ist ihre dichte Lufthülle, die die Wärme gefangen hält wie ein Treibhaus.",
+   "Der Druck dort ist dreiundneunzigmal so hoch wie bei uns am Meer.",
+   "Und darüber hängen Wolken aus ätzender Säure.",
+   "Das war Teil fünfzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Der heißeste Planet ist nicht der, der am nächsten an der Sonne liegt.",
+   "Es ist die Venus, unser direkter Nachbar.",
+   "Auf ihrem Boden ist es rund 467 Grad heiß, heiß genug, um Blei zu schmelzen.",
+   "Schuld ist ihre dichte Lufthülle, die die Wärme gefangen hält wie ein Treibhaus.",
+   "Der Druck dort ist 93-mal so hoch wie bei uns am Meer.",
+   "Und darüber hängen Wolken aus ätzender Säure.",
+   "Das war Teil 15 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "Der heißeste Planet ist **nicht** der sonnennächste 🔥"
+  },
+  {
+   "type": "cta",
+   "label": "Krasse Rekorde",
+   "title": "Folge, damit du den nächsten Teil nicht verpasst."
+  }
+ ],
+ "caption": "Der heißeste Planet im Sonnensystem ist die Venus – nicht der Planet, der der Sonne am nächsten ist 🔥 Laut NASA ist es auf ihrer Oberfläche rund 467 °C heiß, heiß genug, um Blei zu schmelzen. Ihre dichte Atmosphäre hält die Wärme fest wie ein außer Kontrolle geratenes Treibhaus, der Druck am Boden ist etwa 93-mal so hoch wie auf Meereshöhe bei uns, und darüber liegen Wolken aus ätzender Säure.\n\nWürdest du lieber auf der Venus oder auf dem Mars landen? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\n\nTeil 15 der krassen Rekorde – folge, damit du den nächsten nicht verpasst.\n\nQuelle: NASA Science, Venus Facts · Text und Stimme mit KI erstellt\nVideos und Bilder: NASA („Why is Venus so Hot?“, NASA/JPL-Caltech; Mariner 10 PIA23791; Magellan PIA00104, PIA00254), gemeinfrei\n#venus #weltall #planeten #rekord #wissenschaft"
+}

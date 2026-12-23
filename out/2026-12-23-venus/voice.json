@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Der heißeste Planet ist nicht der, der am nächsten an der Sonne liegt.",
+  "start": 0.0,
+  "end": 4.8,
+  "score": 1.0
+ },
+ {
+  "text": "Es ist die Venus, unser direkter Nachbar.",
+  "start": 5.25,
+  "end": 9.18,
+  "score": 1.0
+ },
+ {
+  "text": "Auf ihrem Boden ist es rund vierhundertsiebenundsechzig Grad heiß, heiß genug, um Blei zu schmelzen.",
+  "start": 9.63,
+  "end": 16.55,
+  "score": 1.0
+ },
+ {
+  "text": "Schuld ist ihre dichte Lufthülle, die die Wärme gefangen hält wie ein Treibhaus.",
+  "start": 17.0,
+  "end": 22.28,
+  "score": 1.0
+ },
+ {
+  "text": "Der Druck dort ist dreiundneunzigmal so hoch wie bei uns am Meer.",
+  "start": 22.73,
+  "end": 27.49,
+  "score": 0.96
+ },
+ {
+  "text": "Und darüber hängen Wolken aus ätzender Säure.",
+  "start": 27.94,
+  "end": 32.18,
+  "score": 1.0
+ },
+ {
+  "text": "Das war Teil fünfzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst.",
+  "start": 32.63,
+  "end": 38.11,
+  "score": 1.0
+ }
+]
