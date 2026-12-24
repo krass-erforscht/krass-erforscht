@@ -1753,5 +1753,14 @@
       "ig_reels_video_view_total_time": 945868
     },
     "statsAt": "2026-12-24T06:46:27.022Z"
+  },
+  {
+    "id": "2026-12-24-weihnachtsbaum",
+    "postedAt": "2026-12-24T11:25:14.273Z",
+    "topic": "weltraum",
+    "tone": "staunen",
+    "sourceUrl": "https://www.eso.org/public/news/eso0848/",
+    "mediaId": "17885956596544940",
+    "format": "video"
   }
 ]
