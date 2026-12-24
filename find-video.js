@@ -43,7 +43,8 @@ async function nps(q, max) {
   const r = await getJson(`https://developer.nps.gov/api/v1/multimedia/videos?q=${encodeURIComponent(q)}&limit=25&api_key=${process.env.NPS_API_KEY || 'DEMO_KEY'}`);
   const words = q.toLowerCase().split(/\s+/).filter(w => w.length > 2);
   const out = [];
-  for (const v of r.data || []) {
+  // Reine Naturaufnahmen (B-Roll, ohne Sprecher/Interview) zuerst – die passen am besten in unsere Szenen
+  for (const v of [...(r.data || [])].sort((a, b) => (b.isBRoll === true) - (a.isBRoll === true))) {
     if (out.length >= max) break;
     const text = `${v.title} ${v.description} ${(v.tags || []).join(' ')}`.toLowerCase();
     if (/©|copyright|courtesy/i.test(`${v.credit} ${v.description}`) || !words.some(w => text.includes(w))) continue;

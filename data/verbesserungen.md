@@ -64,3 +64,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 18.12.: sprechen.py – gleich klingende Schreibweisen „Wahl…“ = „Wal…“ (Walhai wurde als „Wahlhai“ erkannt und fälschlich als unklar gemeldet; getestet).
 - 18.12.: Musik-Rotation wieder aktiv + Vorabprüfung jedes Stücks auf Schläge/Zischen (musikcheck.py; 13 Stücke gesperrt, u. a. Day of Chaos, Voxel Revolution); geprüfte Stücke werden nach Neustart automatisch neu geladen. Anlass: Nutzer – immer dieselbe Musik.
 - **23.12.:** `find-video.js` sucht jetzt auch bei der US-Nationalparkbehörde (NPS, gemeinfrei, API mit DEMO_KEY) – Tiervideos aus Nationalparks, wichtig weil Wikimedia oft mit 429 sperrt (heute Rentier-Video so gefunden). Getestet mit „bison“: 2 Treffer.
+- **24.12.:** `find-video.js` (NPS) liefert reine Naturaufnahmen (B-Roll ohne Sprecher) zuerst – beim Bison waren das die besten Szenen. Getestet mit „moose“.
