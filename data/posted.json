@@ -1762,5 +1762,14 @@
     "sourceUrl": "https://www.eso.org/public/news/eso0848/",
     "mediaId": "17885956596544940",
     "format": "video"
+  },
+  {
+    "id": "2026-12-24-bison",
+    "postedAt": "2026-12-24T17:22:46.476Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://www.nps.gov/yell/learn/nature/bison.htm",
+    "mediaId": "18019855349994338",
+    "format": "video"
   }
 ]
