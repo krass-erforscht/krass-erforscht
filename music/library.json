@@ -850,7 +850,13 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Bent_and_Broken.mp3",
     "seconds": 268,
-    "used": 0,
-    "lastUsed": null
+    "used": 1,
+    "lastUsed": "2026-12-24T07:33:17.274Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -27.1,
+      "max_sprung_db": 40.5
+    }
   }
 ]

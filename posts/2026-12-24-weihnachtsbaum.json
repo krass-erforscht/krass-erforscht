@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-24-weihnachtsbaum",
+ "category": "Weltall",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "saison",
+ "source": {
+  "name": "ESO-Pressemitteilung eso0848, „A Sparkling Spray of Stars“ (NGC 2264, Weihnachtsbaum-Sternhaufen)",
+  "url": "https://www.eso.org/public/news/eso0848/"
+ },
+ "image": {
+  "file": "images/2026-12-24-weihnachtsbaum.jpg",
+  "credit": "ESO",
+  "short": "Bild/Video: ESO (CC BY 4.0)",
+  "license": "CC BY 4.0",
+  "page": "https://www.eso.org/public/images/eso0848a/"
+ },
+ "video": {
+  "file": "videos/2026-12-24-weihnachtsbaum.mp4",
+  "start": 0,
+  "duration": 35.4,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Video: ESO/L. Calçada, ESO/Digitized Sky Survey 2, Dank an D. De Martin, „Zooming in on the Cone Nebula“ (CC BY 4.0); Bild: ESO, „NGC 2264 and the Christmas Tree cluster“ (CC BY 4.0)",
+  "short": "Video/Bild: ESO (CC BY 4.0)",
+  "license": "CC BY 4.0",
+  "page": "https://www.eso.org/public/videos/eso2215a/",
+  "symbolisch": false,
+  "headline": "Im Weltall steht ein **Weihnachtsbaum** aus Sternen 🎄",
+  "captions": [
+   "Ein **Sternen-Baum** 🎄",
+   "**2.600** Lichtjahre weit",
+   "Heißer & **jünger** als die Sonne",
+   "Spitze: **mit bloßem Auge** sichtbar",
+   "Hier entstehen **neue Sterne**",
+   "Entdeckt **1784**",
+   "Schöne Weihnachten! ✨"
+  ],
+  "voice": [
+   "Am Himmel gibt es einen echten Weihnachtsbaum aus Sternen.",
+   "Er heißt Weihnachtsbaum-Haufen und liegt rund zweitausendsechshundert Lichtjahre von uns entfernt.",
+   "Seine Sterne sind heißer, jünger und schwerer als unsere Sonne.",
+   "Und der hellste Stern an der Spitze ist sogar mit bloßem Auge zu sehen.",
+   "Darunter liegt eine dunkle Gaswolke, in deren Nähe gerade neue Sterne entstehen.",
+   "Entdeckt hat den Haufen der Astronom William Herschel im Jahr siebzehnhundertvierundachtzig.",
+   "Schöne Weihnachten, und folge für mehr verrückte Fakten aus der Wissenschaft."
+  ],
+  "voiceText": [
+   "Am Himmel gibt es einen echten Weihnachtsbaum aus Sternen.",
+   "Er heißt Weihnachtsbaum-Haufen und liegt rund 2.600 Lichtjahre von uns entfernt.",
+   "Seine Sterne sind heißer, jünger und schwerer als unsere Sonne.",
+   "Und der hellste Stern an der Spitze ist sogar mit bloßem Auge zu sehen.",
+   "Darunter liegt eine dunkle Gaswolke, in deren Nähe gerade neue Sterne entstehen.",
+   "Entdeckt hat den Haufen der Astronom William Herschel im Jahr 1784.",
+   "Schöne Weihnachten, und folge für mehr verrückte Fakten aus der Wissenschaft."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "Im Weltall steht ein **Weihnachtsbaum** aus Sternen 🎄"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Weihnachtsbaum im Weltall: Der Sternhaufen NGC 2264, genannt „Weihnachtsbaum-Haufen“, liegt laut ESO rund 2.600 Lichtjahre entfernt im Sternbild Einhorn 🎄 Seine blauen Sterne sind heißer, jünger und massereicher als unsere Sonne, der hellste Stern an der Spitze ist sogar mit bloßem Auge zu sehen. Unten liegt der dunkle Konusnebel – dazwischen entstehen gerade neue Sterne. Entdeckt hat den Haufen William Herschel im Januar 1784.\n\nSiehst du den Baum auch? Ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: ESO, Pressemitteilung eso0848 · Text und Stimme mit KI erstellt\nVideo: ESO/L. Calçada, ESO/Digitized Sky Survey 2, Dank an D. De Martin, „Zooming in on the Cone Nebula“ (CC BY 4.0); Bild: ESO, „NGC 2264 and the Christmas Tree cluster“ (CC BY 4.0)\n#weihnachten #weltall #sterne #astronomie #wissenschaft"
+}

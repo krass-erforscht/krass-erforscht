@@ -1361,5 +1361,15 @@
     "publishedAt": "2026-12-24T18:00:00.000Z",
     "ytSlot": "abends",
     "uploadedAt": "2026-12-24T07:11:02.512Z"
+  },
+  {
+    "id": "2026-12-24-weihnachtsbaum",
+    "type": "short",
+    "videoId": "QalUjOp7uVw",
+    "privacy": "private",
+    "publishAt": "2026-12-24T11:00:00.000Z",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2026-12-24T07:36:09.473Z"
   }
 ]
