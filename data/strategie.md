@@ -36,6 +36,7 @@ Fakten Punkt 33k: Tier-Rettungsgeschichten). Eigene Daten passen: Hundeblick 949
 | 18.12. | 16 | 32.611 gesamt (+109 in 24 h!) | – | **YouTube spielt seit 16.12. mittags kaum aus** (Grönlandhai 2, Sonnenrekord 0, Planetentag 3) – Nutzer prüft Studio | Würfelqualle 127, Katze 107, Io 43 |
 | 19.12. | **24** (+8) | 35.029 gesamt (+2.400 in 24 h) | ≈ 3,3 (Tag) | Grönlandhai 1.107, Würfelqualle 911, Katze 870/15 Likes, Io 594 – Einbruch 16.–18.12. war nur verzögerte Ausspielung | Säulen 126, Würfelqualle 127, Katze 108 |
 | 23.12. (Prüfpunkt) | **24** (Ziel ≥ 25 knapp verfehlt) | 37.334 gesamt (+2.300 in 4 Tagen) | – | **6 Shorts vom 19./20.12. bei 0–17 Aufrufen nach 3–4 Tagen** (Status öffentlich, keine Sperre, kein madeForKids). Vermutung: Löschen/Ersetzen 16./18.12. → Regel: nichts mehr löschen/ersetzen. Gegenmaßnahme heute: Test „yt-kurz“ (Rentier 30 s). Hochrechnung 50 Abos bis 31.12. unrealistisch, neu ansetzen, wenn Ausspielung zurück ist | Silvesterhund 57, Neptun 107 (Pause 19.–21.12.) |
+| 24.12. | 24 | 38.797 gesamt | – | **Ausspielung zurück:** Rentier (yt-kurz, 30 s) 782 in 10 h, Venus (33 s) 568 in 15 h; die 6 Shorts vom 19./20.12. bleiben bei 1–18 → einzelne Uploads „tot“, Kanal nicht gesperrt | Olympus 127, Rentier 101, Venus 78 |
 
 ## PLAN AB 07.12. (Nutzer: „Plan, der auf Grundlage unserer Daten wirklich funktioniert“ – täglich weiter verbessern)
 
@@ -160,6 +161,7 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
 
+- **24.12.** (Hype): Tiere/Haustier-Clips und Winter-Vogelthemen („Meisenknödel im Netz sind eine Falle“ 6.600/h, Papagei als Haustier 6.800/h); 0–20 s extrem vorn (1.661/h vs. 78/h bei 36–60 s). **Übernehmen:** heute kürzere Shorts (6 Sätze) und nordamerikanische Wildtiere mit NPS-Aufnahmen.
 - **23.12.** (207 Shorts): Tier-Rätsel „Tier tut Seltsames – der Grund ist …“ (Kaninchen reißt sich Fell aus 15.300/h, Igel im Schnee 13.400/h, Schlange mit blauen Augen 9.400/h); 0–20 s weiter klar vorn (873/h vs. 61/h bei 36–60 s). **Übernehmen:** Warum-Rätsel mit Wintertier (Rentier-Augen) und Test „yt-kurz“: ein Short nur mit den 4 Kurz-Sätzen.
 - **18.12.** (168 Shorts): „Echte Tiere, die wie erfunden aussehen“ läuft als Serie (Folge 1: 4.400/h, Folge 2 nach 13 h 2.600/h); Katzen stark („5 traurige Fakten über Katzen“, „Riesen-Hauskatzen“, „Katzenbett“). 0–20 s weiter vorn (266/h). **Übernehmen:** Listen-Video „Echte Meerestiere, die wie erfunden aussehen“ (NOAA-Fakten, echte Aufnahmen) + Haustier-Test weiter.
 

@@ -830,8 +830,14 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Blue_Feather.mp3",
     "seconds": 278,
-    "used": 0,
-    "lastUsed": null
+    "used": 1,
+    "lastUsed": "2026-12-24T07:08:18.991Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -45.7,
+      "max_sprung_db": 18.4
+    }
   },
   {
     "source": "incompetech",

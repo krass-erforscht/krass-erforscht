@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-24-bison",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "yt-kurz",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 16
+ },
+ "source": {
+  "name": "National Park Service, Yellowstone: „Bison“",
+  "url": "https://www.nps.gov/yell/learn/nature/bison.htm"
+ },
+ "image": {
+  "file": "images/2026-12-24-bison.jpg",
+  "credit": "Neal Herbert / NPS",
+  "short": "Videos: NPS (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://www.nps.gov/media/video/view.htm?id=40B0478B-B508-40B9-940E-91A6E3573322"
+ },
+ "video": {
+  "file": "videos/2026-12-24-bison.mp4",
+  "start": 0,
+  "duration": 32.4,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: Neal Herbert / National Park Service (Yellowstone, gemeinfrei); Old Faithful Webcam, NPS (gemeinfrei)",
+  "short": "Videos: NPS (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://www.nps.gov/media/video/view.htm?id=40B0478B-B508-40B9-940E-91A6E3573322",
+  "symbolisch": false,
+  "headline": "Fast **1 Tonne** schwer – und schneller als du 😳",
+  "captions": [
+   "Fast **1 Tonne** 🦬",
+   "Der **Bison**",
+   "**55 km/h** schnell",
+   "Springt **1,5 m** hoch",
+   "Schnee? **Kopf weg!**",
+   "Teil 16 der **krassen Rekorde**"
+  ],
+  "voice": [
+   "Dieses Tier wiegt fast eine Tonne und rennt trotzdem schneller als du.",
+   "Es ist der Bison, das größte Säugetier an Land in Nordamerika.",
+   "Die Männchen wiegen bis zu neunhundert Kilo und laufen bis zu fünfundfünfzig Kilometer pro Stunde.",
+   "Und sie springen über Hindernisse, die anderthalb Meter hoch sind.",
+   "Im Winter schieben sie den Schnee einfach mit dem Kopf zur Seite, um an Gras zu kommen.",
+   "Das war Teil sechzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Dieses Tier wiegt fast eine Tonne und rennt trotzdem schneller als du.",
+   "Es ist der Bison, das größte Säugetier an Land in Nordamerika.",
+   "Die Männchen wiegen bis zu 900 Kilo und laufen bis zu 55 Kilometer pro Stunde.",
+   "Und sie springen über Hindernisse, die 1,5 Meter hoch sind.",
+   "Im Winter schieben sie den Schnee einfach mit dem Kopf zur Seite, um an Gras zu kommen.",
+   "Das war Teil 16 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Fast **1 Tonne** schwer – und schneller als du 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Krasse Rekorde",
+   "title": "Folge, damit du den nächsten Teil nicht verpasst."
+  }
+ ],
+ "caption": "Bison: das größte Landsäugetier Nordamerikas 🦬 Männchen wiegen laut US-Nationalparkbehörde bis zu 900 kg, Weibchen etwa 500 kg – trotzdem rennen Bisons bis zu 55 km/h und springen über Hindernisse von rund 1,5 m Höhe. Im Winter schieben sie mit ihren kräftigen Nacken- und Schultermuskeln den Schnee mit dem Kopf zur Seite, um an Gras zu kommen. Im Yellowstone-Nationalpark waren 1902 nur noch etwa zwei Dutzend Tiere übrig, heute leben dort wieder Tausende.\n\nHättest du gedacht, dass so ein Koloss so schnell ist – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\n\nTeil 16 der krassen Rekorde – folge, damit du den nächsten nicht verpasst.\n\nQuelle: National Park Service, Yellowstone · Text und Stimme mit KI erstellt\nVideos: Neal Herbert / National Park Service (Yellowstone, gemeinfrei); Old Faithful Webcam, NPS (gemeinfrei)\n#bison #tiere #yellowstone #rekord #wissenschaft"
+}

@@ -1,62 +1,43 @@
 {
-  "datum": "2026-12-23T06:47:06.029Z",
+  "datum": "2026-12-24T06:46:57.875Z",
   "themen": [
     {
-      "thema": "sonstiges",
-      "videos": 13,
-      "aufrufe": 1128063
-    },
-    {
       "thema": "tiere",
-      "videos": 6,
-      "aufrufe": 764357
+      "videos": 12,
+      "aufrufe": 847185
     },
     {
       "thema": "physik",
-      "videos": 8,
-      "aufrufe": 602207
+      "videos": 10,
+      "aufrufe": 696634
     },
     {
-      "thema": "technik",
-      "videos": 1,
-      "aufrufe": 470115
+      "thema": "sonstiges",
+      "videos": 10,
+      "aufrufe": 694853
     },
     {
       "thema": "geschichte",
       "videos": 4,
-      "aufrufe": 312776
+      "aufrufe": 316934
     },
     {
       "thema": "natur",
-      "videos": 5,
-      "aufrufe": 303129
+      "videos": 3,
+      "aufrufe": 231659
     },
     {
       "thema": "weltraum",
-      "videos": 2,
-      "aufrufe": 108119
-    },
-    {
-      "thema": "koerper",
       "videos": 1,
-      "aufrufe": 65227
+      "aufrufe": 77413
     }
   ],
   "top": [
     {
-      "title": "Deshalb falten US-Soldaten ihre Kleidung anders! 😳",
-      "channel": "Fakten Licht",
-      "views": 470115,
-      "likes": 2350,
-      "s": 24,
-      "id": "XN6B6f2QfyU",
-      "topic": "technik"
-    },
-    {
       "title": "Fabian Kowallik widerlegt die NASA? Warum die Erde auf Fotos scharf ist",
       "channel": "The Higgs Field",
-      "views": 412066,
-      "likes": 13536,
+      "views": 433302,
+      "likes": 14423,
       "s": 166,
       "id": "lmOYI4tP3_I",
       "topic": "tiere"
@@ -64,44 +45,26 @@
     {
       "title": "Die krassesten unter Wasser Physik Momente vs der Letzte",
       "channel": "Shordinator",
-      "views": 309687,
-      "likes": 4923,
+      "views": 319696,
+      "likes": 5030,
       "s": 34,
       "id": "PB7PYeCz9wo",
       "topic": "physik"
     },
     {
-      "title": "Warum Marines diese Bonbons niemals essen wollen!",
-      "channel": "Militär Prime",
-      "views": 205923,
-      "likes": 1161,
-      "s": 24,
-      "id": "YZ80uSxbtDE",
-      "topic": "sonstiges"
-    },
-    {
-      "title": "Warum verschmilzt dieser Fisch für immer mit seiner Partnerin? 🐟",
-      "channel": "Fakta",
-      "views": 165281,
-      "likes": 2341,
-      "s": 103,
-      "id": "7wiaxGRZQNU",
-      "topic": "tiere"
-    },
-    {
-      "title": "4 Kugeln gegen 1 – was passiert jetzt? 😳",
-      "channel": "Kunos Kopfkino",
-      "views": 162486,
-      "likes": 897,
-      "s": 38,
-      "id": "mabGgE0aC2w",
+      "title": "Wusstest du, dass das **Harry Potter**-Team am Set einige ungewöhnliche Regeln hatte?harrypotter",
+      "channel": "darrovk",
+      "views": 162962,
+      "likes": 2763,
+      "s": 67,
+      "id": "LlTz6iVOYCQ",
       "topic": "sonstiges"
     },
     {
       "title": "Japans Verrückte Methode Gegen Den Schnee!",
       "channel": "Fakten Punkt\n\n",
-      "views": 155707,
-      "likes": 420,
+      "views": 156910,
+      "likes": 422,
       "s": 22,
       "id": "TVk8PA6RwMI",
       "topic": "natur"
@@ -109,116 +72,98 @@
     {
       "title": "Was wäre, wenn du einen Menschen auf ein Pferd setzt?! 😳🐎",
       "channel": "BioBauplan",
-      "views": 153897,
-      "likes": 2477,
+      "views": 154965,
+      "likes": 2492,
       "s": 77,
       "id": "h0WJDj-KIqk",
       "topic": "geschichte"
     },
     {
-      "title": "Wusstest du, dass das **Harry Potter**-Team am Set einige ungewöhnliche Regeln hatte?harrypotter",
-      "channel": "darrovk",
-      "views": 147498,
-      "likes": 2529,
-      "s": 67,
-      "id": "LlTz6iVOYCQ",
-      "topic": "sonstiges"
-    },
-    {
       "title": "In neun Minuten von Berlin nach München? ⚡",
       "channel": "Outta Neugier",
-      "views": 126576,
-      "likes": 1404,
+      "views": 135369,
+      "likes": 1501,
       "s": 70,
       "id": "zV_Kft68jHY",
       "topic": "sonstiges"
     },
     {
-      "title": "5 Traurige Fakten über Pferde…🐴💔 | #traurige #fakten #pferde #sad #facts #shorts #crazy #horse #fy",
-      "channel": "LaLeLu",
-      "views": 96225,
-      "likes": 2176,
-      "s": 27,
-      "id": "LH0aR4LU5FY",
-      "topic": "sonstiges"
-    },
-    {
       "title": "Dieser geniale Magnet macht die ganze Arbeit!",
       "channel": "Fakten Licht",
-      "views": 80022,
-      "likes": 210,
+      "views": 95536,
+      "likes": 251,
       "s": 25,
       "id": "7KH8xdnUehc",
       "topic": "sonstiges"
     },
     {
+      "title": "Diese Tierbabys Sind Einfach Unglaublich Süß! 🥰🤯#shorts",
+      "channel": "Grumps Edits",
+      "views": 79543,
+      "likes": 1387,
+      "s": 37,
+      "id": "mEreXmCTnUg",
+      "topic": "tiere"
+    },
+    {
       "title": "Warum tragen US Soldaten ihre Flagge falsch herum",
       "channel": "Militär Prime",
-      "views": 76796,
-      "likes": 226,
+      "views": 77413,
+      "likes": 227,
       "s": 19,
       "id": "WLGidKAjzf0",
       "topic": "weltraum"
     },
     {
+      "title": "Passt die Erde durchs Nadelöhr? 🪡",
+      "channel": "Quantenschnitt",
+      "views": 73896,
+      "likes": 457,
+      "s": 75,
+      "id": "Y8PaeQia-1A",
+      "topic": "sonstiges"
+    },
+    {
       "title": "Das geheime Rätsel um Aschenputtels Schuh!",
       "channel": "Fakten Licht",
-      "views": 72974,
+      "views": 73047,
       "likes": 385,
       "s": 24,
       "id": "8qPwafWhmlo",
       "topic": "geschichte"
     },
     {
-      "title": "Warum hält ein 20-Tonnen-Anker ein 200.000-Tonnen-Schiff?",
-      "channel": "the ingenium ",
-      "views": 72956,
-      "likes": 1493,
-      "s": 178,
-      "id": "lgEUHjGdIL4",
-      "topic": "sonstiges"
-    },
-    {
       "title": "Dieses kleine Mädchen überraschte alle!",
       "channel": "Fakten Licht",
-      "views": 71336,
-      "likes": 247,
+      "views": 71440,
+      "likes": 248,
       "s": 21,
       "id": "A45eoxbCyjk",
       "topic": "tiere"
     },
     {
-      "title": "Warum Wingsuit-Abstürze fast immer tödlich enden",
-      "channel": "um den Planeten ",
-      "views": 65227,
-      "likes": 382,
-      "s": 44,
-      "id": "TOh5YQjrUB0",
-      "topic": "koerper"
-    },
-    {
-      "title": "Was bringt hochspringen beim Fahrstuhl Absturz?",
-      "channel": "Lisanne",
-      "views": 54899,
-      "likes": 1093,
-      "s": 60,
-      "id": "HInH0MSKRKc",
-      "topic": "physik"
-    },
-    {
       "title": "So Baut Man Eine Perfekte Gebogene Mauer! 😳",
       "channel": "MindFakten",
-      "views": 54779,
-      "likes": 254,
+      "views": 56402,
+      "likes": 261,
       "s": 21,
       "id": "IbSzVAYrvcU",
       "topic": "geschichte"
     },
     {
+      "title": "Was bringt hochspringen beim Fahrstuhl Absturz?",
+      "channel": "Lisanne",
+      "views": 55019,
+      "likes": 1097,
+      "s": 60,
+      "id": "HInH0MSKRKc",
+      "topic": "physik"
+    },
+    {
       "title": "Alle lachten über diesen Vater, doch dann geschah DAS! 😳",
       "channel": "Fakten Licht",
-      "views": 53165,
-      "likes": 502,
+      "views": 53628,
+      "likes": 503,
       "s": 25,
       "id": "V5g-h7FvMEI",
       "topic": "sonstiges"
@@ -226,182 +171,227 @@
     {
       "title": "4. Ein unglaublicher Moment zwischen Mensch und Tier! 🥹",
       "channel": "F@ktenFunke",
-      "views": 51615,
-      "likes": 1012,
+      "views": 52976,
+      "likes": 1040,
       "s": 32,
       "id": "d_qNNBanCok",
       "topic": "tiere"
     },
     {
-      "title": "U-Boot gesunken: Warum er absichtlich das Meer hereinließ",
-      "channel": "Wasserbär",
-      "views": 51102,
-      "likes": 293,
-      "s": 41,
-      "id": "2DoB6szSO7I",
-      "topic": "natur"
+      "title": "ChatGPT läuft mit einer Formel von 1868",
+      "channel": "Bit & Boson",
+      "views": 49832,
+      "likes": 1447,
+      "s": 127,
+      "id": "pe5_0gXhrA0",
+      "topic": "physik"
     },
     {
       "title": "Warum baut ein Ingenieur absichtlich eine Straße voller Kurven? #shorts #animation #physik #wissen",
       "channel": "Joni erklärt",
-      "views": 47471,
-      "likes": 438,
+      "views": 48526,
+      "likes": 439,
       "s": 64,
       "id": "R6MNpAgIJNQ",
       "topic": "physik"
     },
     {
-      "title": "Dieser junge Mann unterschätzte seinen Gegner! 😱",
-      "channel": "Fakten Licht",
-      "views": 45963,
-      "likes": 399,
-      "s": 27,
-      "id": "NdzhN-mb9Jc",
-      "topic": "sonstiges"
-    },
-    {
       "title": "Perpetuum Mobile 1648: 130× zu schwach? 🧲 #shorts",
       "channel": "SystemwerkTechnik",
-      "views": 43945,
-      "likes": 96,
+      "views": 47058,
+      "likes": 100,
       "s": 34,
       "id": "rbb361KWcjo",
       "topic": "physik"
     },
     {
+      "title": "Dieser junge Mann unterschätzte seinen Gegner! 😱",
+      "channel": "Fakten Licht",
+      "views": 46234,
+      "likes": 400,
+      "s": 27,
+      "id": "NdzhN-mb9Jc",
+      "topic": "sonstiges"
+    },
+    {
+      "title": "Deshalb solltest du Schuhe eine Nummer größer kaufen! 😳",
+      "channel": "WissenKurz",
+      "views": 42911,
+      "likes": 154,
+      "s": 16,
+      "id": "amL4eOCm1EU",
+      "topic": "natur"
+    },
+    {
       "title": "Welche Kugel kommt unter Wasser weiter? 🤔",
       "channel": "Kniff’s Kenntnis Klub",
-      "views": 41113,
+      "views": 41587,
       "likes": 293,
       "s": 38,
       "id": "umbyVV2GVig",
       "topic": "sonstiges"
     },
     {
-      "title": "Deshalb solltest du Schuhe eine Nummer größer kaufen! 😳",
-      "channel": "WissenKurz",
-      "views": 41022,
-      "likes": 151,
-      "s": 16,
-      "id": "amL4eOCm1EU",
-      "topic": "natur"
-    },
-    {
-      "title": "ChatGPT läuft mit einer Formel von 1868",
-      "channel": "Bit & Boson",
-      "views": 39567,
-      "likes": 1208,
-      "s": 127,
-      "id": "pe5_0gXhrA0",
-      "topic": "physik"
-    },
-    {
-      "title": "Wie kommt das Loch in den Regentropfen?",
-      "channel": "Auf dem Papier",
-      "views": 38378,
-      "likes": 249,
-      "s": 62,
-      "id": "hYhXlVDaJAU",
-      "topic": "sonstiges"
-    },
-    {
       "title": "Humorvoll Wenn die Physik kurz Pause macht 😱🥷☠️",
       "channel": "Mohitfitness ",
-      "views": 38197,
+      "views": 40709,
       "likes": 0,
       "s": 11,
       "id": "UWAiy2dOkbM",
       "topic": "physik"
     },
     {
+      "title": "Könntest du einen Elefanten bauen?",
+      "channel": "This Guy",
+      "views": 40486,
+      "likes": 432,
+      "s": 63,
+      "id": "L5B8e54T9o8",
+      "topic": "tiere"
+    },
+    {
+      "title": "Wie kommt das Loch in den Regentropfen?",
+      "channel": "Auf dem Papier",
+      "views": 39488,
+      "likes": 255,
+      "s": 62,
+      "id": "hYhXlVDaJAU",
+      "topic": "sonstiges"
+    },
+    {
       "title": "Schaffst du es, eine Spaghetti in genau zwei Teile zu brechen? 🍝",
       "channel": "Denkvektor",
-      "views": 36767,
-      "likes": 148,
+      "views": 37573,
+      "likes": 149,
       "s": 20,
       "id": "GYvRNzPjiqk",
       "topic": "physik"
     },
     {
-      "title": "Tiere mit langen Zungen #tiere",
-      "channel": "Veiled Truth",
-      "views": 34055,
-      "likes": 1045,
-      "s": 33,
-      "id": "_2JpUUb1d9s",
-      "topic": "tiere"
-    },
-    {
-      "title": "Minecraft Ragdoll Physik ist absolut wild 😂",
-      "channel": "BinJulez",
-      "views": 31674,
-      "likes": 828,
-      "s": 30,
-      "id": "fOjz1ckrZ7U",
+      "title": "Magie oder Physik?",
+      "channel": "Familie Hoffmann | Lifestyle",
+      "views": 35477,
+      "likes": 176,
+      "s": 15,
+      "id": "h8PRMYjm3ww",
       "topic": "physik"
-    },
-    {
-      "title": "Diese Cousins sind genetisch so eng verwandt wie l",
-      "channel": "WeltDerFakten",
-      "views": 31323,
-      "likes": 432,
-      "s": 23,
-      "id": "fb0EuI7VjC0",
-      "topic": "weltraum"
     },
     {
       "title": "Dieses EINRAD schafft Steigungen, an denen Motorräder scheitern! 😱",
       "channel": "MindFakten",
-      "views": 31126,
-      "likes": 270,
+      "views": 32520,
+      "likes": 280,
       "s": 38,
       "id": "c8BEx7T_CGQ",
       "topic": "geschichte"
     },
     {
-      "title": "Folg mir für mehr KATZEN-FAKTEN! 🐾 #katze  #katzenliebe",
-      "channel": "Lumbio",
-      "views": 30004,
-      "likes": 588,
-      "s": 63,
-      "id": "a_Pau9TTHck",
-      "topic": "tiere"
-    },
-    {
-      "title": "Passt die Erde durchs Nadelöhr? 🪡",
-      "channel": "Quantenschnitt",
-      "views": 29833,
-      "likes": 228,
-      "s": 75,
-      "id": "Y8PaeQia-1A",
-      "topic": "sonstiges"
+      "title": "Minecraft Ragdoll Physik ist absolut wild 😂",
+      "channel": "BinJulez",
+      "views": 31876,
+      "likes": 835,
+      "s": 30,
+      "id": "fOjz1ckrZ7U",
+      "topic": "physik"
     },
     {
       "title": "Diese Schokoladensteine werden einfach zertrümmert! 😱",
       "channel": "WissenKurz",
-      "views": 29052,
-      "likes": 222,
+      "views": 31838,
+      "likes": 237,
       "s": 25,
       "id": "CJvjxj1GGLs",
       "topic": "natur"
     },
     {
-      "title": "Das verrückteste Spiel Vietnams!",
+      "title": "Diese Physik-Momente werden immer krasser 🤯 Level 6 ist unmöglich! #shorts",
+      "channel": "Wissen_auf_Express",
+      "views": 30868,
+      "likes": 39,
+      "s": 26,
+      "id": "er95fd8y0o4",
+      "topic": "physik"
+    },
+    {
+      "title": "Folg mir für mehr KATZEN-FAKTEN! 🐾 #katze  #katzenliebe",
+      "channel": "Lumbio",
+      "views": 30107,
+      "likes": 589,
+      "s": 63,
+      "id": "a_Pau9TTHck",
+      "topic": "tiere"
+    },
+    {
+      "title": "Drei Arbeiter schaffen das ganz ohne Maschine!",
       "channel": "Fakten Licht",
-      "views": 27925,
-      "likes": 153,
-      "s": 24,
-      "id": "KqXpOpUrvzs",
+      "views": 29082,
+      "likes": 79,
+      "s": 23,
+      "id": "YTKGBqBDO10",
+      "topic": "tiere"
+    },
+    {
+      "title": "Dieser geniale Fliesen-Trick wird dich überraschen!",
+      "channel": "Fakten Licht",
+      "views": 25546,
+      "likes": 78,
+      "s": 23,
+      "id": "9UfgVffQvbg",
       "topic": "sonstiges"
     },
     {
-      "title": "Diese Bauweise ist schneller als normales Mauern! 😱",
-      "channel": "WissenKurz",
-      "views": 26246,
-      "likes": 58,
-      "s": 17,
-      "id": "-1kDdphkCdU",
-      "topic": "natur"
+      "title": "Der Hausbesitzer bereute es – bis er das Ergebnis sah!",
+      "channel": "Fakten Licht",
+      "views": 24527,
+      "likes": 66,
+      "s": 24,
+      "id": "V_l6HlwOHJ8",
+      "topic": "tiere"
+    },
+    {
+      "title": "😱🔥 Diese 3 Tiere sehen aus wie echte Dinosaurier! Das letzte ist unglaublich!",
+      "channel": "BZ_SHARTZ",
+      "views": 23313,
+      "likes": 0,
+      "s": 46,
+      "id": "lZYeGqLlN8g",
+      "topic": "tiere"
+    },
+    {
+      "title": "PiA® - Physik im Advent 2026 - Aufgabe 17",
+      "channel": "Physik im Advent",
+      "views": 22444,
+      "likes": 10,
+      "s": 98,
+      "id": "W33CzbuIoQY",
+      "topic": "tiere"
+    },
+    {
+      "title": "Warum ignoriert diese Boxencrew brennende Bremsen?",
+      "channel": "FaktWerk",
+      "views": 20607,
+      "likes": 340,
+      "s": 32,
+      "id": "NOYESMRQwC8",
+      "topic": "sonstiges"
+    },
+    {
+      "title": "PiA® - Physik im Advent 2026 - Aufgabe 20",
+      "channel": "Physik im Advent",
+      "views": 20052,
+      "likes": 8,
+      "s": 114,
+      "id": "tbeGvcqzqJg",
+      "topic": "tiere"
+    },
+    {
+      "title": "Das ist die Schlange die nicht loslassen kann #fakten",
+      "channel": "Venomix",
+      "views": 19913,
+      "likes": 385,
+      "s": 50,
+      "id": "fnIExDNzKI4",
+      "topic": "tiere"
     }
   ]
 }
