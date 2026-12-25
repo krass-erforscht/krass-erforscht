@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-25-elch",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "yt-kurz",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 17
+ },
+ "source": {
+  "name": "National Park Service, Denali: „Moose“",
+  "url": "https://www.nps.gov/dena/learn/nature/moose.htm"
+ },
+ "image": {
+  "file": "images/2026-12-25-elch.jpg",
+  "credit": "NPS/Lombardi",
+  "short": "Videos: NPS (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://www.nps.gov/media/video/view.htm?id=EF236C5E-3492-481C-B778-65792BF42CE2"
+ },
+ "video": {
+  "file": "videos/2026-12-25-elch.mp4",
+  "start": 0,
+  "duration": 28.1,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: National Park Service – Lombardi (Grand Teton, „Scenery of the Moose-Wilson Corridor“), Dale Bohlke (Yellowstone), Glacier National Park („Moose“), alle gemeinfrei",
+  "short": "Videos: NPS (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://www.nps.gov/media/video/view.htm?id=EF236C5E-3492-481C-B778-65792BF42CE2",
+  "symbolisch": false,
+  "headline": "Dieses Tier wirft **jedes Jahr** sein Geweih ab 😳",
+  "captions": [
+   "Jedes Jahr ein **neues Geweih** 🦌",
+   "Der **Elch**",
+   "**600+ kg**, fast **2 m** hoch",
+   "Futter **vom Seegrund**",
+   "Super **Schwimmer** 🌊",
+   "Teil 17 der **krassen Rekorde**"
+  ],
+  "voice": [
+   "Dieses Tier wirft jeden Winter sein riesiges Geweih ab und lässt im Frühling ein neues wachsen.",
+   "Es ist der Elch, die größte Hirschart der Welt.",
+   "Männchen können über sechshundert Kilo wiegen und sind an der Schulter fast zwei Meter hoch.",
+   "Mit ihren langen Beinen laufen sie durch Seen und fressen Pflanzen vom Grund.",
+   "Außerdem sind sie ausgezeichnete Schwimmer.",
+   "Das war Teil siebzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Dieses Tier wirft jeden Winter sein riesiges Geweih ab und lässt im Frühling ein neues wachsen.",
+   "Es ist der Elch, die größte Hirschart der Welt.",
+   "Männchen können über 600 Kilo wiegen und sind an der Schulter fast 2 Meter hoch.",
+   "Mit ihren langen Beinen laufen sie durch Seen und fressen Pflanzen vom Grund.",
+   "Außerdem sind sie ausgezeichnete Schwimmer.",
+   "Das war Teil 17 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dieses Tier wirft **jedes Jahr** sein Geweih ab 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Krasse Rekorde",
+   "title": "Folge, damit du den nächsten Teil nicht verpasst."
+  }
+ ],
+ "caption": "Elch: die größte Hirschart der Welt 🦌 Laut US-Nationalparkbehörde wiegen Männchen 400–635 kg und sind an der Schulter bis zu knapp 2 m hoch. Ihr riesiges Geweih wächst jeden Frühling neu und wird im frühen Winter wieder abgeworfen. Mit ihren langen Beinen laufen Elche durch Seen und fressen Pflanzen vom Grund – und sie sind ausgezeichnete Schwimmer.\n\nHättest du gedacht, dass das Geweih jedes Jahr neu wächst – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\n\nTeil 17 der krassen Rekorde – folge, damit du den nächsten nicht verpasst.\n\nQuelle: National Park Service, Denali · Text und Stimme mit KI erstellt\nVideos: National Park Service – Lombardi (Grand Teton, „Scenery of the Moose-Wilson Corridor“), Dale Bohlke (Yellowstone), Glacier National Park („Moose“), alle gemeinfrei\n#elch #tiere #hirsch #rekord #wissenschaft"
+}
