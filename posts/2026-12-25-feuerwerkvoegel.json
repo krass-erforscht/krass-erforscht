@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-25-feuerwerkvoegel",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "saison",
+ "source": {
+  "name": "„L-band radar quantifies major disturbance of birds by fireworks in an urban area“, Scientific Reports 2023 (Open Access CC BY)",
+  "url": "https://doi.org/10.1038/s41598-023-39223-1"
+ },
+ "image": {
+  "file": "images/2026-12-25-feuerwerkvoegel.jpg",
+  "credit": "Blum, Wells, Wang / NPS",
+  "short": "Videos: NPS (gemeinfrei), Orgio89 (CC BY-SA 3.0)",
+  "license": "Public Domain",
+  "page": "https://www.nps.gov/media/video/view.htm?id=C986A03F-66C4-46F7-BE19-CE852B0F0340"
+ },
+ "video": {
+  "file": "videos/2026-12-25-feuerwerkvoegel.mp4",
+  "start": 0,
+  "duration": 35.3,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: Blum, Wells und Wang / National Park Service (Kondore und Raben am Grand Canyon, gemeinfrei); Feuerwerk: Orgio89 („Fireworks closer view“, CC BY-SA 3.0, via Wikimedia Commons)",
+  "short": "Videos: NPS (gemeinfrei); Feuerwerk: Orgio89 (CC BY-SA 3.0)",
+  "license": "Public Domain / CC BY-SA 3.0",
+  "page": "https://www.nps.gov/media/video/view.htm?id=C986A03F-66C4-46F7-BE19-CE852B0F0340",
+  "symbolisch": true,
+  "headline": "Was machen **Vögel**, wenn das Feuerwerk knallt? 😳",
+  "captions": [
+   "Vögel an **Silvester?** 🎆",
+   "Gemessen mit **Radar** 📡",
+   "**Doppelt so viele** in der Luft",
+   "Und **viel höher**",
+   "Herz: **50 → 170** 💓",
+   "Flucht im **Winter** ❄️",
+   "Ja oder nein? 👇"
+  ],
+  "voice": [
+   "Was machen Vögel eigentlich, wenn um Mitternacht das Feuerwerk losgeht?",
+   "Forschende haben das in einer englischen Großstadt mit einem Radar gemessen.",
+   "In Feuerwerksnächten zeigte das Radar mehr als doppelt so viele fliegende Vögel, mitten in der Nacht, wenn sie sonst schlafen.",
+   "Und sie flogen deutlich höher als sonst, weg vom Lärm.",
+   "Ein Geier bekam beim Feuerwerk sogar Herzrasen, von fünfzig auf hundertsiebzig Schläge pro Minute.",
+   "Und das im Winter, wenn jede Flucht sie viel Energie kostet.",
+   "Wusstest du das? Schreib ja oder nein in die Kommentare."
+  ],
+  "voiceText": [
+   "Was machen Vögel eigentlich, wenn um Mitternacht das Feuerwerk losgeht?",
+   "Forschende haben das in einer englischen Großstadt mit einem Radar gemessen.",
+   "In Feuerwerksnächten zeigte das Radar mehr als doppelt so viele fliegende Vögel, mitten in der Nacht, wenn sie sonst schlafen.",
+   "Und sie flogen deutlich höher als sonst, weg vom Lärm.",
+   "Ein Geier bekam beim Feuerwerk sogar Herzrasen, von 50 auf 170 Schläge pro Minute.",
+   "Und das im Winter, wenn jede Flucht sie viel Energie kostet.",
+   "Wusstest du das? Schreib ja oder nein in die Kommentare."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Was machen **Vögel**, wenn das Feuerwerk knallt? 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Vögel und Silvester-Feuerwerk: Ein Radar in der englischen Großstadt Birmingham zeigte in Feuerwerksnächten deutlich mehr fliegende Vögel als in ruhigen Nächten – und sie flogen höher, mitten in der Zeit, in der sie sonst schlafen 🎆 Die Studie fasst auch frühere Messungen zusammen: Bei einem Gänsegeier stieg der Herzschlag durch Feuerwerk von etwa 50 auf 170 Schläge pro Minute, Gänse verbrauchten an Silvester 1–10 % mehr Energie am Tag. Gerade im kalten Winter kostet jede Flucht viel Kraft (Scientific Reports, 2023).\n\nWusstest du das – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Scientific Reports 2023 (doi:10.1038/s41598-023-39223-1) · Text und Stimme mit KI erstellt · Symbolvideo: Kondore und Raben aus US-Nationalparks\nVideos: Blum, Wells und Wang / National Park Service (Kondore und Raben am Grand Canyon, gemeinfrei); Feuerwerk: Orgio89 („Fireworks closer view“, CC BY-SA 3.0, via Wikimedia Commons)\n#silvester #feuerwerk #vögel #tiere #wissenschaft"
+}

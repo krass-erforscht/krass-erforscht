@@ -129,7 +129,8 @@ function render(L, post, captions, music, tmp, tag, out, voice) {
   let voice = null;
   if (Array.isArray(v.voice) && v.voice.length) {
     const vf = path.join(dir, 'voice.wav'), txt = path.join(dir, 'voice.txt'), body = v.voice.join('\n');
-    const cached = fs.existsSync(vf) && fs.existsSync(txt) && fs.readFileSync(txt, 'utf8') === body;
+    // Vergleich ohne Leerzeilen/Zeilenende am Schluss: sonst wurde eine fertige, von Hand nachgebesserte Aufnahme (NUR=…) jedes Mal neu gesprochen (Befund 25.12.)
+    const cached = fs.existsSync(vf) && fs.existsSync(txt) && fs.readFileSync(txt, 'utf8').trim() === body.trim();
     if (!cached) {
       fs.writeFileSync(txt, body);
       execFileSync(process.env.STIMME_PY || '/tmp/cb/bin/python', [path.join(__dirname, 'stimme/sprechen.py'), txt, vf], { stdio: ['ignore', 'ignore', 'inherit'] });

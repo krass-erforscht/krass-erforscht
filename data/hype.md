@@ -1,60 +1,60 @@
-# Hype-Check 2026-12-24 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
+# Hype-Check 2026-12-25 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
 
-188 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
+190 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
 
 ## Was die Top 25 anders machen als der Rest
 
 | Titel-Muster | Top 25 | Rest |
 |---|---|---|
-| Frage | 24 % | 36 % |
-| Warum | 0 % | 9 % |
-| Liste | 4 % | 9 % |
-| Was-wäre-wenn | 4 % | 4 % |
-| Superlativ | 0 % | 4 % |
-| Neugier-Wort | 12 % | 13 % |
-| Zahl | 28 % | 30 % |
-| Emoji | 48 % | 46 % |
-| GROSS | 24 % | 6 % |
+| Frage | 16 % | 35 % |
+| Warum | 4 % | 4 % |
+| Liste | 0 % | 9 % |
+| Was-wäre-wenn | 0 % | 4 % |
+| Superlativ | 0 % | 3 % |
+| Neugier-Wort | 8 % | 12 % |
+| Zahl | 12 % | 22 % |
+| Emoji | 52 % | 45 % |
+| GROSS | 24 % | 8 % |
 
-Länge (Median): Top 25 28 s, Rest 56 s.
+Länge (Median): Top 25 28 s, Rest 47 s.
 
 | Länge | Shorts | Median Aufrufe/Stunde |
 |---|---|---|
-| 0–20 s | 16 | 1661 |
-| 21–35 s | 40 | 419 |
-| 36–60 s | 50 | 78 |
-| 61–180 s | 82 | 87 |
+| 0–20 s | 23 | 384 |
+| 21–35 s | 44 | 234 |
+| 36–60 s | 49 | 56 |
+| 61–180 s | 74 | 100 |
 
-Häufige Wörter in Top-Titeln: überlebensfähigkeiten (4), clever (4), nützliche (4), ideen (4), tricks (4), wald (4), wusstest (3), tiere (2), diese (2), kinder (2), jahre (2)
+Häufige Wörter in Top-Titeln: überlebensfähigkeiten (5), clever (5), nützliche (5), ideen (5), tricks (5), wald (5), wusstest (2), schon (2), hund (2)
 
 ## Top 25
 
 | # | Aufrufe/h | Aufrufe | Alter | Länge | Likes % | Titel | Kanal |
 |---|---|---|---|---|---|---|---|
-| 1 | 237639 | 13253408 | 56 h | 17 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | giahuy |
-| 2 | 100751 | 5417663 | 54 h | 23 s | 0.5 | Habilidades de sobrevivência:INTELIGENTE e ÚTIL na floresta#Bushcraft #Camping #Outdoor#Surviva | Mr Bom |
-| 3 | 30601 | 1217308 | 40 h | 19 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Leon |
-| 4 | 10734 | 401607 | 37 h | 24 s | 1.5 | Wie hättet ihr reagiert ?😬 #hund #assistenzhund #autismus #tiere #lidl | Assistenzhund Jules |
-| 5 | 8496 | 609828 | 72 h | 20 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Giahuytv |
-| 6 | 8240 | 500771 | 61 h | 92 s | 3.3 | Was passiert, wenn man Tiere anders betrachtet?😂👀#tier#lustigetiere#Puma#katze#shorts | Tierwissen |
-| 7 | 6860 | 299466 | 44 h | 82 s | 3.7 | 22. Dezember 2026 | Isabell Faust |
-| 8 | 6800 | 284115 | 42 h | 62 s | 2.1 | Weißbauchpapagei Der chaotischste Vogel als Haustier | wissensweb |
-| 9 | 6620 | 289769 | 44 h | 74 s | 1.8 | Meisenknödel im grünen Netz sind eine Falle für Meisen #shorts | Jarditips Gartentipps |
-| 10 | 6158 | 239820 | 39 h | 40 s | 2 | Sie wusste: Es ist das letzte Mal… 😢 Mamas letzte Umarmung #shorts | Doch die Wahrheit |
-| 11 | 5604 | 390976 | 70 h | 26 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping  #survival | Suly |
-| 12 | 5372 | 66708 | 12 h | 20 s | 1.9 | Wusstest du das schon? 🤯🍳 / bisbaldrian #shorts | bis baldrian |
-| 13 | 5360 | 250737 | 47 h | 21 s | 0.4 | Kann Ich Diese Qualle Anfassen?!😱 | Rosamuru |
-| 14 | 5138 | 354581 | 69 h | 21 s | 0.3 | Wer hat hier abgebissen? 🥕 Errate alle 10 Tiere! / Kinder Deutsch | Kinder Deutsch |
-| 15 | 4656 | 232063 | 50 h | 38 s | 0.5 | Dieser Mann Wartet 12 Jahre auf Einen Tropfen | Narben der Seele |
-| 16 | 4472 | 269565 | 60 h | 110 s | 2.6 | Stell dein Kaninchen nie auf Gitterboden | Fremdtier |
-| 17 | 4339 | 196435 | 45 h | 28 s | 0.9 | Meilenstein in der Raumfahrt: Mega-Rakete "Starship" von SpaceX startet zu einem Testflug / #spacex | ZDFheute Nachrichten |
-| 18 | 3824 | 168866 | 44 h | 63 s | 3.3 | Ach Schnurrbert 😅🧡 | schnurrbertofficial |
-| 19 | 3806 | 174255 | 46 h | 40 s | 1.7 | Weihnachtsbaum mit Hund: 3 Dinge sind gefährlich 🎄 Nr. 1 glitzert | Nami  |
-| 20 | 3771 | 74403 | 20 h | 7 s | 0 | Sternzeichen-Fakten 💞✨  #sternzeichen #astrology #sternzeichencheck | SternzeichenBaddies1 |
-| 21 | 3003 | 46049 | 15 h | 83 s | 1.4 | Wusstest du, dass Clint Eastwoodsacht Kinder völlig unterschiedlicheLebenswege #fyp #celebrity | Baitera Davis |
-| 22 | 2945 | 72764 | 25 h | 40 s | 2 | Das gruseligste Foto im Weltall🚨🤯  #space #astronaut #shorts | Weltraumjunkie Shorts |
-| 23 | 2823 | 113271 | 40 h | 21 s | 0.3 | Deshalb solltest du Schuhe IMMER 1 Nummer größer kaufen! 👟😳 #shorts | Doch die Wahrheit |
-| 24 | 2477 | 115400 | 47 h | 25 s | 1.9 | Wusstest du, dass 95 Prozent der Feuerwehrleute in Deutschland ehrenamtlich sind? Diese Helden rett | ClipItJuani |
-| 25 | 2436 | 117617 | 48 h | 48 s | 1.9 | Die nächsten 100.000.000 Jahre im Universum😳🚨 #waswärewenn #universum #shorts | Weltraumjunkie Shorts |
+| 1 | 493661 | 27542109 | 56 h | 17 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | giahuy |
+| 2 | 95872 | 4293956 | 45 h | 17 s | 0.6 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
+| 3 | 35434 | 1327879 | 38 h | 24 s | 0.7 | Verfügbar auf stillohr.de 🥹💕 #silvester #hunde #feuerwerk #deutschland | StillOhr |
+| 4 | 20105 | 1282583 | 64 h | 19 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Leon |
+| 5 | 17416 | 832331 | 48 h | 17 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Giahuytv |
+| 6 | 15612 | 729524 | 47 h | 15 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
+| 7 | 9671 | 594072 | 61 h | 24 s | 1.4 | Wie hättet ihr reagiert ?😬 #hund #assistenzhund #autismus #tiere #lidl | Assistenzhund Jules |
+| 8 | 5380 | 364706 | 68 h | 74 s | 1.7 | Meisenknödel im grünen Netz sind eine Falle für Meisen #shorts | Jarditips Gartentipps |
+| 9 | 5379 | 212651 | 40 h | 60 s | 0.7 | Martin SPRACHLOS: Das ist doch der pure IRRSINN! #derviphundeprofi | Tierisch VOX |
+| 10 | 5327 | 350464 | 66 h | 62 s | 2.1 | Weißbauchpapagei Der chaotischste Vogel als Haustier | wissensweb |
+| 11 | 5018 | 355255 | 71 h | 21 s | 0.4 | Kann Ich Diese Qualle Anfassen?!😱 | Rosamuru |
+| 12 | 4800 | 302189 | 63 h | 40 s | 2 | Sie wusste: Es ist das letzte Mal… 😢 Mamas letzte Umarmung #shorts | Doch die Wahrheit |
+| 13 | 4305 | 161627 | 38 h | 25 s | 3.8 | Wer Tiere aufrichtig liebt, boykottiert Böller und Raketen an Silvester🎇🐕🐦‍⬛ | nadjastagtraum |
+| 14 | 4072 | 143708 | 35 h | 140 s | 2.8 | Halte deinen Leopardgecko nie ohne feuchte Höhle | Fremdtier |
+| 15 | 4030 | 122292 | 30 h | 32 s | 1.1 | Warum feiern wir Weihnachten an verschiedenen Tagen   #shorts #weihnachten   #christmas    #fakten | TooShortToLearn |
+| 16 | 4016 | 146318 | 36 h | 20 s | 2 | Wusstest du das schon? 🤯🍳 / bisbaldrian #shorts | bis baldrian |
+| 17 | 3515 | 214832 | 61 h | 28 s | 2.2 | Helft mir, wie erkläre ich diesem Hund das Kommando 😩 #hund #assistenzhund #autismus #tiere | Assistenzhund Jules |
+| 18 | 3468 | 136373 | 39 h | 106 s | 3.6 | Krümel ist zurück… und nicht allein 🦔 | Zoom ins Leben |
+| 19 | 2995 | 207534 | 69 h | 28 s | 0.9 | Meilenstein in der Raumfahrt: Mega-Rakete "Starship" von SpaceX startet zu einem Testflug / #spacex | ZDFheute Nachrichten |
+| 20 | 2849 | 194266 | 68 h | 63 s | 3.1 | Ach Schnurrbert 😅🧡 | schnurrbertofficial |
+| 21 | 2571 | 179409 | 70 h | 40 s | 1.7 | Weihnachtsbaum mit Hund: 3 Dinge sind gefährlich 🎄 Nr. 1 glitzert | Nami  |
+| 22 | 2533 | 57740 | 23 h | 8 s | 0.1 | Helene Fischer: 6 Fakten, die kaum jemand kennt #shorts | Stars Ungeschminkt |
+| 23 | 2138 | 27045 | 13 h | 41 s | 2.2 | Wusstest du das schon? 🦿 #prothesen #lebenmitbehinderung #disabled #amputee | The Angie YT Official  |
+| 24 | 2015 | 88158 | 44 h | 7 s | 0 | Sternzeichen-Fakten 💞✨  #sternzeichen #astrology #sternzeichencheck | SternzeichenBaddies1 |
+| 25 | 1973 | 112490 | 57 h | 66 s | 2.6 | Rottweiler: Türsteher draußen, 50-Kilo-Schoßhund drinnen! 🐾😂 | HUNDECODE  |
 
 **So nutzen:** Hook-Muster, Länge, Thema und Bildaufbau übernehmen, nie Inhalte, Texte oder Bilder kopieren. Fakten immer aus eigener seriöser Quelle.
