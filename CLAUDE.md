@@ -10,6 +10,8 @@ Vor jedem `node`-Befehl: `export NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/
 
 ## Oberste Regel (Nutzer, 2026-11-24): REICHWEITE
 
+**SCHWERPUNKT YOUTUBE (Nutzer, 26.12.: „so machen wir es“):** Auswertung 26.12.: YouTube 27 Abos und ~900–1.000 Aufrufe je Short, Instagram nach ~200 Posts weiter 5 Follower und 0 neue Follows über Posts. Ab jetzt geht die ganze Arbeit in YouTube-Shorts (Tiere, Krasse Rekorde, Hype-Themen). Instagram bekommt dasselbe Video nur noch als Nebenprodukt (`publish.js --video` mit der automatischen Kurzfassung), **keine** Instagram-eigenen Formate mehr (keine gezeichneten Geschichten nur für Instagram, keine Instagram-Uhrzeit-Tests). tagesbild.kompakt ist seit 26.12. pausiert (Nutzer will den Instagram-Account anders nutzen und das Nachrichtenformat auf einem neuen YouTube-Kanal fortführen).
+
 **Nutzer, 06.12.:** „Baue dir einen Plan, der auf der Grundlage unserer Daten wirklich funktioniert, und führe ihn aus“ – und **jeden Tag daran arbeiten,
 dass es immer besser wird**, bis es funktioniert. Bestätigt am 06.12.: „ja mach das und verbessere dich stets selber“ – also jeden Lauf prüfen, was
 besser geht (Inhalt, Code, Ablauf), und es umsetzen, solange die Grundregeln eingehalten werden. Der aktuelle Plan steht oben in `data/strategie.md`; im Morgenlauf die Messtabelle fortschreiben.
