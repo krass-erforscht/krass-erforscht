@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-26-wolf",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "warum-raetsel",
+ "source": {
+  "name": "National Park Service, Yellowstone: „Wolves“",
+  "url": "https://www.nps.gov/yell/learn/nature/wolf.htm"
+ },
+ "image": {
+  "file": "images/2026-12-26-wolf.jpg",
+  "credit": "James Telford, via iNaturalist",
+  "short": "Fotos: iNaturalist (CC BY); Videos: NPS",
+  "license": "CC BY",
+  "page": "https://www.inaturalist.org/observations/168328453"
+ },
+ "video": {
+  "file": "videos/2026-12-26-wolf.mp4",
+  "start": 0,
+  "duration": 37.2,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos: National Park Service – Neal Herbert (Yellowstone), Ethan Crump, L. Ray, Blum/Wells/Wang (gemeinfrei); Fotos via iNaturalist: James Telford, Rob Foster, Norma Malinowski, Isaac Krone, Jacek Pietruszewski, Henrik Kibak, Mila C. (alle CC BY) und ein Nutzer (CC0)",
+  "short": "Fotos: iNaturalist (CC BY/CC0); Videos: NPS (gemeinfrei)",
+  "license": "CC BY / CC0 / Public Domain",
+  "page": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+  "symbolisch": false,
+  "headline": "Warum kommen **Raben**, sobald Wölfe jagen? 🐺",
+  "captions": [
+   "Warum kommen **Raben?** 🐦‍⬛",
+   "Beute für **viele Tiere**",
+   "Im Winter: **große Hirsche**",
+   "Erst **Raben**, dann andere",
+   "**12 Wölfe**, 500 km²",
+   "Nur **41 Wölfe** ausgesetzt",
+   "Ja oder nein? 👇"
+  ],
+  "voice": [
+   "Warum tauchen Raben fast sofort auf, wenn Wölfe ein Tier erlegt haben?",
+   "Weil von der Beute der Wölfe viele andere Tiere mitleben.",
+   "Dort jagen sie im Winter vor allem große Hirsche.",
+   "Kaum ist die Beute erlegt, kommen Raben, kurz danach auch andere Raubtiere.",
+   "Ein Rudel hat dort im Schnitt fast zwölf Tiere und ein Revier von bis zu fünfhundert Quadratkilometern.",
+   "Dabei wurden zwischen neunzehnhundertfünfundneunzig und neunzehnhundertsiebenundneunzig nur einundvierzig Wölfe in den Park gebracht.",
+   "Hättest du gedacht, dass Wölfe so viele Tiere satt machen? Ja oder nein?"
+  ],
+  "voiceText": [
+   "Warum tauchen Raben fast sofort auf, wenn Wölfe ein Tier erlegt haben?",
+   "Weil von der Beute der Wölfe viele andere Tiere mitleben.",
+   "Dort jagen sie im Winter vor allem große Hirsche.",
+   "Kaum ist die Beute erlegt, kommen Raben, kurz danach auch andere Raubtiere.",
+   "Ein Rudel hat dort im Schnitt fast 12 Tiere und ein Revier von bis zu 500 Quadratkilometern.",
+   "Dabei wurden zwischen 1995 und 1997 nur 41 Wölfe in den Park gebracht.",
+   "Hättest du gedacht, dass Wölfe so viele Tiere satt machen? Ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Warum kommen **Raben**, sobald Wölfe jagen? 🐺"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Wolf und Rabe: Wenn Wölfe im Yellowstone-Nationalpark einen Wapiti-Hirsch erlegen, kommen laut US-Nationalparkbehörde fast sofort Raben und Elstern, kurz danach Kojoten 🐺 Im Winter besteht die Beute dort zu 90 % aus Wapitis, ein Rudel hat im Schnitt 11,8 Tiere und ein Revier von 300–500 km². Dabei wurden zwischen 1995 und 1997 nur 41 Wölfe aus Kanada und Montana im Park freigelassen.\n\nHättest du gedacht, dass Wölfe so viele Tiere satt machen – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: National Park Service, Yellowstone · Text und Stimme mit KI erstellt\nVideos: National Park Service – Neal Herbert (Yellowstone), Ethan Crump, L. Ray, Blum/Wells/Wang (gemeinfrei); Fotos via iNaturalist: James Telford, Rob Foster, Norma Malinowski, Isaac Krone, Jacek Pietruszewski, Henrik Kibak, Mila C. (alle CC BY) und ein Nutzer (CC0)\n#wolf #tiere #yellowstone #raben #wissenschaft"
+}

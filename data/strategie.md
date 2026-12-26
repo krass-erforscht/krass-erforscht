@@ -38,6 +38,7 @@ Fakten Punkt 33k: Tier-Rettungsgeschichten). Eigene Daten passen: Hundeblick 949
 | 23.12. (Prüfpunkt) | **24** (Ziel ≥ 25 knapp verfehlt) | 37.334 gesamt (+2.300 in 4 Tagen) | – | **6 Shorts vom 19./20.12. bei 0–17 Aufrufen nach 3–4 Tagen** (Status öffentlich, keine Sperre, kein madeForKids). Vermutung: Löschen/Ersetzen 16./18.12. → Regel: nichts mehr löschen/ersetzen. Gegenmaßnahme heute: Test „yt-kurz“ (Rentier 30 s). Hochrechnung 50 Abos bis 31.12. unrealistisch, neu ansetzen, wenn Ausspielung zurück ist | Silvesterhund 57, Neptun 107 (Pause 19.–21.12.) |
 | 24.12. | 24 | 38.797 gesamt | – | **Ausspielung zurück:** Rentier (yt-kurz, 30 s) 782 in 10 h, Venus (33 s) 568 in 15 h; die 6 Shorts vom 19./20.12. bleiben bei 1–18 → einzelne Uploads „tot“, Kanal nicht gesperrt | Olympus 127, Rentier 101, Venus 78 |
 | 25.12. | – | 40.631 gesamt (+1.800 in 24 h) | – | Bison (yt-kurz, 31 s) 905 in 13 h, Venus 908, Rentier (yt-kurz) 774, Weihnachtsbaum 570 – Ausspielung stabil | Bison 102, Venus 101, Weihnachtsbaum 62 (Heiligabend) |
+| 26.12. | – | 42.187 gesamt (+1.550 in 24 h) | – | Alle 5 Shorts seit 23.12. bei 896–995 Aufrufen; yt-kurz (Rentier 978, Bison 931) ≈ normal (Venus 995) → Länge 28–35 s egal, Thema entscheidet | Elch 111, Feuerwerk-Vögel 101 |
 
 ## PLAN AB 07.12. (Nutzer: „Plan, der auf Grundlage unserer Daten wirklich funktioniert“ – täglich weiter verbessern)
 
@@ -162,6 +163,7 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
 
+- **26.12.** (Hype): Silvester-Hunde weiter oben (23.500/h), „Mondfisch erklärt“ 8.800/h (Tier-Rekord); 0–20 s 312/h vs. 45/h bei 36–60 s. **Übernehmen:** Mondfisch als Krasse Rekorde Teil 18.
 - **25.12.** (Hype): Silvester-Hunde/Feuerwerk (35.400/h, 24 s), Hundevideos, Wintervögel; 0–20 s weiter vorn (384/h vs. 56/h). **Übernehmen:** Silvester-Thema „Was machen Vögel beim Feuerwerk?“ (Studie Sci. Rep. 2023).
 - **24.12.** (Hype): Tiere/Haustier-Clips und Winter-Vogelthemen („Meisenknödel im Netz sind eine Falle“ 6.600/h, Papagei als Haustier 6.800/h); 0–20 s extrem vorn (1.661/h vs. 78/h bei 36–60 s). **Übernehmen:** heute kürzere Shorts (6 Sätze) und nordamerikanische Wildtiere mit NPS-Aufnahmen.
 - **23.12.** (207 Shorts): Tier-Rätsel „Tier tut Seltsames – der Grund ist …“ (Kaninchen reißt sich Fell aus 15.300/h, Igel im Schnee 13.400/h, Schlange mit blauen Augen 9.400/h); 0–20 s weiter klar vorn (873/h vs. 61/h bei 36–60 s). **Übernehmen:** Warum-Rätsel mit Wintertier (Rentier-Augen) und Test „yt-kurz“: ein Short nur mit den 4 Kurz-Sätzen.

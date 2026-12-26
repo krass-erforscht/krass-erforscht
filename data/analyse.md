@@ -1,17 +1,17 @@
-# Algorithmus-Analyse (2026-12-25)
+# Algorithmus-Analyse (2026-12-26)
 
-84 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
-Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
+86 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-10: +0).
+Gesamtreichweite: 14.106 Konten, Median pro Post: 108.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Format: „video“ erreicht im Mittel 110,5 Konten, „bilder“ nur 13 (76 bzw. 3 Posts).
+- Format: „video“ erreicht im Mittel 109,5 Konten, „bilder“ nur 13 (78 bzw. 3 Posts).
 - Thema: „technik“ erreicht im Mittel 211 Konten, „natur“ nur 99 (2 bzw. 3 Posts).
 - Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „witzig“ nur 107 (5 bzw. 10 Posts).
 - Uhrzeit: „21 Uhr“ erreicht im Mittel 130,5 Konten, „7 Uhr“ nur 44 (2 bzw. 5 Posts).
-- Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 107 (8 bzw. 37 Posts).
+- Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 106 (8 bzw. 39 Posts).
 - Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „kurz“ nur 56 (2 bzw. 2 Posts).
-- Zuschau-Anteil und Reichweite: Rangkorrelation 0,2 (schwacher Zusammenhang).
+- Zuschau-Anteil und Reichweite: Rangkorrelation 0,3 (schwacher Zusammenhang).
 
 ## Top 3
 
@@ -31,7 +31,7 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| video | 76 | 110,5 | 6,7 | 1,3 | 7 |
+| video | 78 | 109,5 | 6,7 | 1,2 | 7 |
 | zusammen | 5 | 107 | 35,8 | 0 | 3 |
 | bilder | 3 | 13 | 263,2 | 0 | 3,7 |
 
@@ -41,9 +41,9 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 |---|---|---|---|---|---|
 | technik | 2 | 211 | 9,5 | 0 | 6,8 |
 | kurios | 9 | 124 | 8,3 | 0,9 | 7,8 |
-| weltraum | 30 | 113 | 8,7 | 1,2 | 6,9 |
+| weltraum | 31 | 113 | 8,5 | 1,2 | 6,8 |
 | geschichte | 5 | 109 | 9,5 | 1,9 | 11,1 |
-| tiere | 32 | 106,5 | 4,4 | 0,9 | 5,8 |
+| tiere | 33 | 106 | 4,2 | 0,8 | 5,7 |
 | koerper | 3 | 104 | 15,9 | 0 | 4,5 |
 | natur | 3 | 99 | 23,3 | 0 | 3,7 |
 
@@ -52,7 +52,7 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | nuetzlich | 5 | 175 | 16,1 | 0 | 4,6 |
-| staunen | 69 | 109 | 6,8 | 1,4 | 7,1 |
+| staunen | 71 | 109 | 6,7 | 1,4 | 7,1 |
 | witzig | 10 | 107 | 21,6 | 0 | 3,7 |
 
 ### Uhrzeit
@@ -62,9 +62,9 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 | 16 Uhr | 1 | 217 | 4,6 | 0 | 9,7 |
 | 17 Uhr | 1 | 150 | 0 | 0 | 8,8 |
 | 21 Uhr | 2 | 130,5 | 3,8 | 0 | 9,7 |
-| 12 Uhr | 25 | 113 | 8,5 | 0 | 6 |
 | 20 Uhr | 23 | 113 | 6,2 | 2,6 | 7,2 |
-| 18 Uhr | 22 | 106,5 | 7,7 | 0,4 | 6,9 |
+| 12 Uhr | 26 | 111,5 | 8,3 | 0 | 5,9 |
+| 18 Uhr | 23 | 106 | 7,4 | 0,4 | 6,8 |
 | 8 Uhr | 4 | 105 | 9,1 | 0 | 6,4 |
 | 7 Uhr | 5 | 44 | 10,1 | 1,7 | 3,7 |
 | 15 Uhr | 1 | 6 | 500 | 0 | – |
@@ -78,28 +78,28 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 | Fr | 12 | 112 | 8,4 | 0 | 5,4 |
 | Di | 17 | 109 | 8,8 | 2,1 | 7,3 |
 | Sa | 8 | 107,5 | 8,5 | 1,5 | 8,4 |
-| Do | 13 | 106 | 7,8 | 0,7 | 7,1 |
+| Do | 15 | 106 | 7 | 0,6 | 6,5 |
 | Mo | 10 | 104 | 9,7 | 0 | 7,2 |
 
 ### Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| kurz (≤45 Zeichen) | 35 | 117 | 6,8 | 0,2 | 6,5 |
-| lang (>45 Zeichen) | 49 | 107 | 8,9 | 1,6 | 6,8 |
+| kurz (≤45 Zeichen) | 36 | 115 | 6,6 | 0,2 | 6,1 |
+| lang (>45 Zeichen) | 50 | 107 | 8,8 | 1,6 | 6,8 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| mit Zahl | 23 | 109 | 8,3 | 1,3 | 7,2 |
-| ohne Zahl | 61 | 108 | 8,2 | 1,2 | 6,5 |
+| ohne Zahl | 62 | 108 | 8,1 | 1,2 | 6,4 |
+| mit Zahl | 24 | 108 | 8,2 | 1,2 | 7,2 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 76 | 109,5 | 7,9 | 1,3 | 7 |
+| Aussage | 78 | 109 | 7,8 | 1,3 | 6,8 |
 | Frage | 8 | 102,5 | 13,9 | 0 | 6 |
 
 ### Videolänge
@@ -108,13 +108,13 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 |---|---|---|---|---|---|
 | bis 15 s | 8 | 185,5 | 8,8 | 1,3 | 5,2 |
 | über 25 s | 36 | 119,5 | 5,3 | 1,6 | 8,7 |
-| 16–25 s | 37 | 107 | 8,7 | 0,5 | 5,8 |
+| 16–25 s | 39 | 106 | 8,4 | 0,5 | 5,6 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| echtes Video | 60 | 111 | 7,7 | 1,2 | 6,8 |
+| echtes Video | 62 | 109,5 | 7,6 | 1,2 | 6,6 |
 | Symbolvideo | 9 | 107 | 9,2 | 0 | 5,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
@@ -131,14 +131,15 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 | vollbild | 1 | 113 | 0 | 0 | 7 |
 | frage-titel | 2 | 111,5 | 4,5 | 0 | 6,8 |
 | zahl-im-titel | 5 | 110 | 4,8 | 0 | 6,5 |
-| yt-kurz | 3 | 107 | 9,3 | 0 | 4,7 |
 | serie | 8 | 106,5 | 3,5 | 1,2 | 7,2 |
 | ranking | 1 | 105 | 0 | 0 | 12,1 |
 | teilbar | 10 | 105 | 4,3 | 1,1 | 6,3 |
 | yt-lang | 2 | 105 | 4,8 | 0 | 17,4 |
+| yt-kurz | 4 | 104,5 | 7,1 | 0 | 4,2 |
 | mitmachen | 1 | 103 | 0 | 0 | 5,9 |
 | haustier | 3 | 102 | 3,6 | 0 | 5,4 |
 | psychologie | 2 | 101 | 0 | 5 | 7,6 |
+| saison | 1 | 67 | 0 | 0 | 2,4 |
 | io-fotos | 1 | 60 | 16,7 | 0 | 5,2 |
 | kurz | 2 | 56 | 0 | 0 | 6,6 |
 
@@ -230,14 +231,16 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 | 2026-12-23 | Rentiere bekommen im Winter blaue Augen 😳 | video | 101 | 106 | 0 | 0 | 0 | – | 3,2 s | 17 % |
 | 2026-12-23 | Der heißeste Planet ist nicht der sonnennächs | video | 101 | 120 | 0 | 0 | 0 | – | 6,8 s | 35 % |
 | 2026-12-23 | Der größte Vulkan im Sonnensystem steht auf d | video | 127 | 162 | 0 | 0 | 1 | – | 7,5 s | 48 % |
+| 2026-12-24 | Im Weltall steht ein Weihnachtsbaum aus Stern | video | 67 | 69 | 0 | 0 | 0 | – | 2,4 s | 13 % |
+| 2026-12-24 | Fast 1 Tonne schwer – und schneller als du 😳 | video | 102 | 108 | 0 | 0 | 0 | – | 3,6 s | 18 % |
 
 ## YouTube
 
-87 Videos, 40.631 Aufrufe gesamt (Stand: `node youtube.js statistik`).
+89 Videos, 42.187 Aufrufe gesamt (Stand: `node youtube.js statistik`).
 
 | Art | Videos | Aufrufe (Median) | Likes gesamt |
 |---|---|---|---|
-| Video-Short (echtes Video) | 78 | 579 | 317 |
+| Video-Short (echtes Video) | 80 | 611,5 | 332 |
 | Folien-Reel | 5 | 1 | 0 |
 | Kurz-Doku | 4 | 14,5 | 5 |
 
@@ -245,10 +248,10 @@ Gesamtreichweite: 13.937 Konten, Median pro Post: 108,5.
 |---|---|---|
 | 7 Uhr | 5 | 56 |
 | 8 Uhr | 6 | 1 |
-| 12 Uhr | 14 | 427,5 |
-| 16 Uhr | 22 | 610,5 |
+| 12 Uhr | 14 | 470 |
+| 16 Uhr | 22 | 611,5 |
 | 18 Uhr | 2 | 615 |
-| 19 Uhr | 11 | 513 |
+| 19 Uhr | 12 | 548,5 |
 | 21 Uhr | 27 | 659 |
 
 Top 5:

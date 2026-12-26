@@ -1,50 +1,50 @@
 {
- "datum": "2026-12-25",
+ "datum": "2026-12-26",
  "musterVergleich": [
   {
    "muster": "Frage",
-   "top": 16,
-   "rest": 35
+   "top": 12,
+   "rest": 36
   },
   {
    "muster": "Warum",
-   "top": 4,
-   "rest": 4
+   "top": 8,
+   "rest": 8
   },
   {
    "muster": "Liste",
-   "top": 0,
-   "rest": 9
+   "top": 8,
+   "rest": 6
   },
   {
    "muster": "Was-wäre-wenn",
    "top": 0,
-   "rest": 4
+   "rest": 2
   },
   {
    "muster": "Superlativ",
    "top": 0,
-   "rest": 3
+   "rest": 2
   },
   {
    "muster": "Neugier-Wort",
-   "top": 8,
-   "rest": 12
+   "top": 4,
+   "rest": 15
   },
   {
    "muster": "Zahl",
-   "top": 12,
-   "rest": 22
+   "top": 4,
+   "rest": 24
   },
   {
    "muster": "Emoji",
-   "top": 52,
-   "rest": 45
+   "top": 56,
+   "rest": 53
   },
   {
    "muster": "GROSS",
    "top": 24,
-   "rest": 8
+   "rest": 7
   }
  ],
  "topWoerter": [
@@ -73,83 +73,98 @@
    5
   ],
   [
-   "wusstest",
-   2
-  ],
-  [
-   "schon",
+   "haben",
    2
   ],
   [
    "hund",
    2
+  ],
+  [
+   "warum",
+   2
   ]
  ],
  "laengen": {
-  "top": 28,
-  "rest": 47
+  "top": 42,
+  "rest": 49.5
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 23,
-   "medianProStunde": 384
+   "anzahl": 28,
+   "medianProStunde": 312
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 44,
-   "medianProStunde": 234
+   "anzahl": 37,
+   "medianProStunde": 105
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 49,
-   "medianProStunde": 56
+   "anzahl": 48,
+   "medianProStunde": 45
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 74,
-   "medianProStunde": 100
+   "anzahl": 80,
+   "medianProStunde": 94
   }
  ],
  "top": [
   {
-   "id": "HOVeNMFNk7A",
+   "id": "CIWRSUMs4ow",
    "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
-   "channel": "giahuy",
-   "views": 27542109,
-   "likes": 134086,
-   "h": 55.8,
-   "proStunde": 493661,
+   "channel": "Mr chiến",
+   "views": 4774588,
+   "likes": 21748,
+   "h": 44,
+   "proStunde": 108447,
    "likeQuote": 0.5,
-   "s": 17,
+   "s": 13,
    "muster": [
     "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/HOVeNMFNk7A/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/CIWRSUMs4ow/hqdefault.jpg"
   },
   {
-   "id": "xTJo7OqrJ_k",
+   "id": "axGSAHXn7-M",
    "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
    "channel": "PNamvaryo88",
-   "views": 4293956,
-   "likes": 23682,
-   "h": 44.8,
-   "proStunde": 95872,
+   "views": 892299,
+   "likes": 5617,
+   "h": 20,
+   "proStunde": 44657,
    "likeQuote": 0.6,
-   "s": 17,
+   "s": 18,
    "muster": [
     "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/xTJo7OqrJ_k/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/axGSAHXn7-M/hqdefault.jpg"
+  },
+  {
+   "id": "17VxqXUdKAw",
+   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
+   "channel": "Giahuytv",
+   "views": 1373739,
+   "likes": 6629,
+   "h": 43.8,
+   "proStunde": 31380,
+   "likeQuote": 0.5,
+   "s": 18,
+   "muster": [
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/17VxqXUdKAw/hqdefault.jpg"
   },
   {
    "id": "-X0s2QuR2ZU",
    "title": "Verfügbar auf stillohr.de 🥹💕 #silvester #hunde #feuerwerk #deutschland",
    "channel": "StillOhr",
-   "views": 1327879,
-   "likes": 9646,
-   "h": 37.5,
-   "proStunde": 35434,
+   "views": 1445720,
+   "likes": 10719,
+   "h": 61.5,
+   "proStunde": 23524,
    "likeQuote": 0.7,
    "s": 24,
    "muster": [
@@ -158,43 +173,28 @@
    "thumb": "https://i.ytimg.com/vi/-X0s2QuR2ZU/hqdefault.jpg"
   },
   {
-   "id": "2KDVSq2xoVE",
+   "id": "gleR0JqMb5E",
    "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
-   "channel": "Leon",
-   "views": 1282583,
-   "likes": 6567,
-   "h": 63.8,
-   "proStunde": 20105,
-   "likeQuote": 0.5,
-   "s": 19,
-   "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/2KDVSq2xoVE/hqdefault.jpg"
-  },
-  {
-   "id": "eNzHS_Lz7dc",
-   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
-   "channel": "Giahuytv",
-   "views": 832331,
-   "likes": 3789,
-   "h": 47.8,
-   "proStunde": 17416,
-   "likeQuote": 0.5,
+   "channel": "giahuy",
+   "views": 761559,
+   "likes": 3253,
+   "h": 44,
+   "proStunde": 17300,
+   "likeQuote": 0.4,
    "s": 17,
    "muster": [
     "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/eNzHS_Lz7dc/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/gleR0JqMb5E/hqdefault.jpg"
   },
   {
    "id": "uLvvmZxtvLE",
    "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
    "channel": "PNamvaryo88",
-   "views": 729524,
-   "likes": 3103,
-   "h": 46.7,
-   "proStunde": 15612,
+   "views": 755451,
+   "likes": 3218,
+   "h": 70.7,
+   "proStunde": 10683,
    "likeQuote": 0.4,
    "s": 15,
    "muster": [
@@ -203,101 +203,163 @@
    "thumb": "https://i.ytimg.com/vi/uLvvmZxtvLE/hqdefault.jpg"
   },
   {
-   "id": "Jq1uba2JrUg",
-   "title": "Wie hättet ihr reagiert ?😬 #hund #assistenzhund #autismus #tiere #lidl",
-   "channel": "Assistenzhund Jules",
-   "views": 594072,
-   "likes": 8143,
-   "h": 61.4,
-   "proStunde": 9671,
-   "likeQuote": 1.4,
-   "s": 24,
+   "id": "DISHk9KMB2w",
+   "title": "Ihre heilige Wissenschaft😂 Wissenschaft ist Diskurs!",
+   "channel": "Marc Friedrich",
+   "views": 95877,
+   "likes": 4333,
+   "h": 10.7,
+   "proStunde": 8959,
+   "likeQuote": 4.5,
+   "s": 53,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/DISHk9KMB2w/hqdefault.jpg"
+  },
+  {
+   "id": "vXEyRU4lgcY",
+   "title": "Mondfisch erklärt",
+   "channel": "Querschnitt",
+   "views": 182862,
+   "likes": 876,
+   "h": 20.7,
+   "proStunde": 8840,
+   "likeQuote": 0.5,
+   "s": 65,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/vXEyRU4lgcY/hqdefault.jpg"
+  },
+  {
+   "id": "im_N5Ddy5Rs",
+   "title": "Ich habe Minecraft vier Jahreszeiten gegeben! #minecraft  #minecraftanimation #wusstestdu",
+   "channel": "kubriox",
+   "views": 155280,
+   "likes": 3043,
+   "h": 19.9,
+   "proStunde": 7796,
+   "likeQuote": 2,
+   "s": 100,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/im_N5Ddy5Rs/hqdefault.jpg"
+  },
+  {
+   "id": "MN88QEhPcW4",
+   "title": "Sein eigener Rottweiler erkennt ihn nicht! 😱🐕 #shorts",
+   "channel": "Doch die Wahrheit",
+   "views": 255614,
+   "likes": 2817,
+   "h": 43.8,
+   "proStunde": 5839,
+   "likeQuote": 1.1,
+   "s": 33,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/MN88QEhPcW4/hqdefault.jpg"
+  },
+  {
+   "id": "OudyNzIZHuU",
+   "title": "Drei Männer haben auf diesem Pferd aufgehört. Dann kam sie #Schmied #Pferd #Tiere #Hufschmied",
+   "channel": "Tabdifti Donna",
+   "views": 383916,
+   "likes": 5149,
+   "h": 69.7,
+   "proStunde": 5505,
+   "likeQuote": 1.3,
+   "s": 79,
+   "muster": [
+    "Liste"
+   ],
+   "thumb": "https://i.ytimg.com/vi/OudyNzIZHuU/hqdefault.jpg"
+  },
+  {
+   "id": "4109sj4mOio",
+   "title": "Orcas haben Dialekte",
+   "channel": "Robert Marc Lehmann - Mission Erde",
+   "views": 176366,
+   "likes": 4307,
+   "h": 38,
+   "proStunde": 4638,
+   "likeQuote": 2.4,
+   "s": 61,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/4109sj4mOio/hqdefault.jpg"
+  },
+  {
+   "id": "4ehVzmez6Rc",
+   "title": "🤪🐶 Der bekloppteste Hund im Internet!",
+   "channel": "Rottweiler_Ares",
+   "views": 266223,
+   "likes": 8458,
+   "h": 69.8,
+   "proStunde": 3814,
+   "likeQuote": 3.2,
+   "s": 63,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/4ehVzmez6Rc/hqdefault.jpg"
+  },
+  {
+   "id": "fAkf9wEjFE0",
+   "title": "Mein hund macht den Wolf fertig! Wirklich? 🐺",
+   "channel": "Veiled Truth",
+   "views": 144331,
+   "likes": 1095,
+   "h": 40.1,
+   "proStunde": 3599,
+   "likeQuote": 0.8,
+   "s": 42,
    "muster": [
     "Frage",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/Jq1uba2JrUg/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/fAkf9wEjFE0/hqdefault.jpg"
   },
   {
-   "id": "JzgH7xtySv4",
-   "title": "Meisenknödel im grünen Netz sind eine Falle für Meisen #shorts",
-   "channel": "Jarditips Gartentipps",
-   "views": 364706,
-   "likes": 6112,
-   "h": 67.8,
-   "proStunde": 5380,
-   "likeQuote": 1.7,
-   "s": 74,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/JzgH7xtySv4/hqdefault.jpg"
-  },
-  {
-   "id": "-FJeGkP7rKs",
-   "title": "Martin SPRACHLOS: Das ist doch der pure IRRSINN! #derviphundeprofi",
-   "channel": "Tierisch VOX",
-   "views": 212651,
-   "likes": 1539,
-   "h": 39.5,
-   "proStunde": 5379,
-   "likeQuote": 0.7,
-   "s": 60,
+   "id": "ya4sqCpa7Cg",
+   "title": "Warum gibt es ZWEI Sonnen?! 😱 Eine lügt #shorts",
+   "channel": "Lumo",
+   "views": 67089,
+   "likes": 339,
+   "h": 21.3,
+   "proStunde": 3149,
+   "likeQuote": 0.5,
+   "s": 48,
    "muster": [
+    "Frage",
+    "Warum",
+    "Emoji",
     "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/-FJeGkP7rKs/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/ya4sqCpa7Cg/hqdefault.jpg"
   },
   {
-   "id": "eYXZWdq-eWc",
-   "title": "Weißbauchpapagei Der chaotischste Vogel als Haustier",
-   "channel": "wissensweb",
-   "views": 350464,
-   "likes": 7325,
-   "h": 65.8,
-   "proStunde": 5327,
-   "likeQuote": 2.1,
-   "s": 62,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/eYXZWdq-eWc/hqdefault.jpg"
-  },
-  {
-   "id": "6V25QCpgb8Y",
-   "title": "Kann Ich Diese Qualle Anfassen?!😱",
-   "channel": "Rosamuru",
-   "views": 355255,
-   "likes": 1506,
-   "h": 70.8,
-   "proStunde": 5018,
-   "likeQuote": 0.4,
-   "s": 21,
+   "id": "oZa5RXQHhBc",
+   "title": "7 Körperteile, die du nicht unbedingt zum Überleben brauchst! 😳 | FitFakten",
+   "channel": "Fit Fakten",
+   "views": 67706,
+   "likes": 70,
+   "h": 23.4,
+   "proStunde": 2895,
+   "likeQuote": 0.1,
+   "s": 8,
    "muster": [
-    "Frage",
+    "Liste",
+    "Zahl",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/6V25QCpgb8Y/hqdefault.jpg"
-  },
-  {
-   "id": "2lirAUMIHgQ",
-   "title": "Sie wusste: Es ist das letzte Mal… 😢 Mamas letzte Umarmung #shorts",
-   "channel": "Doch die Wahrheit",
-   "views": 302189,
-   "likes": 6065,
-   "h": 63,
-   "proStunde": 4800,
-   "likeQuote": 2,
-   "s": 40,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/2lirAUMIHgQ/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/oZa5RXQHhBc/hqdefault.jpg"
   },
   {
    "id": "1-zLhr2_jsY",
    "title": "Wer Tiere aufrichtig liebt, boykottiert Böller und Raketen an Silvester🎇🐕🐦‍⬛",
    "channel": "nadjastagtraum",
-   "views": 161627,
-   "likes": 6099,
-   "h": 37.5,
-   "proStunde": 4305,
+   "views": 173542,
+   "likes": 6573,
+   "h": 61.5,
+   "proStunde": 2821,
    "likeQuote": 3.8,
    "s": 25,
    "muster": [
@@ -306,41 +368,13 @@
    "thumb": "https://i.ytimg.com/vi/1-zLhr2_jsY/hqdefault.jpg"
   },
   {
-   "id": "UbN3U_qrn6w",
-   "title": "Halte deinen Leopardgecko nie ohne feuchte Höhle",
-   "channel": "Fremdtier",
-   "views": 143708,
-   "likes": 4008,
-   "h": 35.3,
-   "proStunde": 4072,
-   "likeQuote": 2.8,
-   "s": 140,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/UbN3U_qrn6w/hqdefault.jpg"
-  },
-  {
-   "id": "JDgaG3mm8GM",
-   "title": "Warum feiern wir Weihnachten an verschiedenen Tagen   #shorts #weihnachten   #christmas    #fakten",
-   "channel": "TooShortToLearn",
-   "views": 122292,
-   "likes": 1341,
-   "h": 30.3,
-   "proStunde": 4030,
-   "likeQuote": 1.1,
-   "s": 32,
-   "muster": [
-    "Warum"
-   ],
-   "thumb": "https://i.ytimg.com/vi/JDgaG3mm8GM/hqdefault.jpg"
-  },
-  {
    "id": "0l6kkyD61dI",
    "title": "Wusstest du das schon? 🤯🍳 | bisbaldrian #shorts",
    "channel": "bis baldrian",
-   "views": 146318,
-   "likes": 2909,
-   "h": 36.4,
-   "proStunde": 4016,
+   "views": 158553,
+   "likes": 3181,
+   "h": 60.4,
+   "proStunde": 2624,
    "likeQuote": 2,
    "s": 20,
    "muster": [
@@ -351,29 +385,42 @@
    "thumb": "https://i.ytimg.com/vi/0l6kkyD61dI/hqdefault.jpg"
   },
   {
-   "id": "kdBG_GyktSU",
-   "title": "Helft mir, wie erkläre ich diesem Hund das Kommando 😩 #hund #assistenzhund #autismus #tiere",
-   "channel": "Assistenzhund Jules",
-   "views": 214832,
-   "likes": 4721,
-   "h": 61.1,
-   "proStunde": 3515,
-   "likeQuote": 2.2,
-   "s": 28,
+   "id": "0j0vjPBj4l8",
+   "title": "So selbstlos ist das Leben einer Spinnenmutter 🕷️ #Röhrenspinne #Spinnenmutter",
+   "channel": "AntonsFakten",
+   "views": 105017,
+   "likes": 1167,
+   "h": 40.3,
+   "proStunde": 2608,
+   "likeQuote": 1.1,
+   "s": 64,
    "muster": [
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/kdBG_GyktSU/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/0j0vjPBj4l8/hqdefault.jpg"
+  },
+  {
+   "id": "UbN3U_qrn6w",
+   "title": "Halte deinen Leopardgecko nie ohne feuchte Höhle",
+   "channel": "Fremdtier",
+   "views": 153698,
+   "likes": 4205,
+   "h": 59.3,
+   "proStunde": 2593,
+   "likeQuote": 2.7,
+   "s": 140,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/UbN3U_qrn6w/hqdefault.jpg"
   },
   {
    "id": "uG3KhVnjBaA",
    "title": "Krümel ist zurück… und nicht allein 🦔",
    "channel": "Zoom ins Leben",
-   "views": 136373,
-   "likes": 4844,
-   "h": 39.3,
-   "proStunde": 3468,
-   "likeQuote": 3.6,
+   "views": 160790,
+   "likes": 5697,
+   "h": 63.3,
+   "proStunde": 2540,
+   "likeQuote": 3.5,
    "s": 106,
    "muster": [
     "Emoji"
@@ -381,111 +428,64 @@
    "thumb": "https://i.ytimg.com/vi/uG3KhVnjBaA/hqdefault.jpg"
   },
   {
-   "id": "A1Djxv6ebGM",
-   "title": "Meilenstein in der Raumfahrt: Mega-Rakete \"Starship\" von SpaceX startet zu einem Testflug | #spacex",
-   "channel": "ZDFheute Nachrichten",
-   "views": 207534,
-   "likes": 1809,
-   "h": 69.3,
-   "proStunde": 2995,
-   "likeQuote": 0.9,
-   "s": 28,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/A1Djxv6ebGM/hqdefault.jpg"
-  },
-  {
-   "id": "TtgX7i0L4PQ",
-   "title": "Ach Schnurrbert 😅🧡",
-   "channel": "schnurrbertofficial",
-   "views": 194266,
-   "likes": 6106,
-   "h": 68.2,
-   "proStunde": 2849,
-   "likeQuote": 3.1,
-   "s": 63,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/TtgX7i0L4PQ/hqdefault.jpg"
-  },
-  {
-   "id": "1m8lq6_bN4Y",
-   "title": "Weihnachtsbaum mit Hund: 3 Dinge sind gefährlich 🎄 Nr. 1 glitzert",
-   "channel": "Nami ",
-   "views": 179409,
-   "likes": 3073,
-   "h": 69.8,
-   "proStunde": 2571,
-   "likeQuote": 1.7,
-   "s": 40,
-   "muster": [
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/1m8lq6_bN4Y/hqdefault.jpg"
-  },
-  {
-   "id": "iDDA3ZE672U",
-   "title": "Helene Fischer: 6 Fakten, die kaum jemand kennt #shorts",
-   "channel": "Stars Ungeschminkt",
-   "views": 57740,
-   "likes": 34,
-   "h": 22.8,
-   "proStunde": 2533,
-   "likeQuote": 0.1,
-   "s": 8,
-   "muster": [
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/iDDA3ZE672U/hqdefault.jpg"
-  },
-  {
-   "id": "zFao18z6L30",
-   "title": "Wusstest du das schon? 🦿 #prothesen #lebenmitbehinderung #disabled #amputee",
-   "channel": "The Angie YT Official ",
-   "views": 27045,
-   "likes": 595,
-   "h": 12.6,
-   "proStunde": 2138,
-   "likeQuote": 2.2,
-   "s": 41,
-   "muster": [
-    "Frage",
-    "Neugier-Wort",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/zFao18z6L30/hqdefault.jpg"
-  },
-  {
-   "id": "rufSVFUfuP8",
-   "title": "Sternzeichen-Fakten 💞✨  #sternzeichen #astrology #sternzeichencheck",
+   "id": "KmR-YPjzeEU",
+   "title": "(NEU!) Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie",
    "channel": "SternzeichenBaddies1",
-   "views": 88158,
+   "views": 33085,
    "likes": 0,
-   "h": 43.7,
-   "proStunde": 2015,
+   "h": 13.8,
+   "proStunde": 2402,
    "likeQuote": 0,
-   "s": 7,
+   "s": 6,
    "muster": [
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/rufSVFUfuP8/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/KmR-YPjzeEU/hqdefault.jpg"
   },
   {
-   "id": "BNxJCVhaOuA",
-   "title": "Rottweiler: Türsteher draußen, 50-Kilo-Schoßhund drinnen! 🐾😂",
-   "channel": "HUNDECODE ",
-   "views": 112490,
-   "likes": 2874,
-   "h": 57,
-   "proStunde": 1973,
-   "likeQuote": 2.6,
-   "s": 66,
+   "id": "rn4jlhDyt7o",
+   "title": "Schritt für Schritt zur Scholle 🐠 #Scholle #Clownfisch",
+   "channel": "AntonsFakten",
+   "views": 91340,
+   "likes": 776,
+   "h": 38.8,
+   "proStunde": 2356,
+   "likeQuote": 0.8,
+   "s": 64,
    "muster": [
-    "Zahl",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/BNxJCVhaOuA/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/rn4jlhDyt7o/hqdefault.jpg"
+  },
+  {
+   "id": "lO5mZmhbQe4",
+   "title": "Das passiert mit deinem körper 😦 #fakten #fürdich #fürdichseite #viral #wissen",
+   "channel": "Faktenerklart",
+   "views": 57943,
+   "likes": 1246,
+   "h": 24.8,
+   "proStunde": 2339,
+   "likeQuote": 2.2,
+   "s": 69,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/lO5mZmhbQe4/hqdefault.jpg"
+  },
+  {
+   "id": "JDgaG3mm8GM",
+   "title": "Warum feiern wir Weihnachten an verschiedenen Tagen   #shorts #weihnachten   #christmas    #fakten",
+   "channel": "TooShortToLearn",
+   "views": 122770,
+   "likes": 1341,
+   "h": 54.3,
+   "proStunde": 2260,
+   "likeQuote": 1.1,
+   "s": 32,
+   "muster": [
+    "Warum"
+   ],
+   "thumb": "https://i.ytimg.com/vi/JDgaG3mm8GM/hqdefault.jpg"
   }
  ]
 }

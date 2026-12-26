@@ -1,60 +1,60 @@
-# Hype-Check 2026-12-25 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
+# Hype-Check 2026-12-26 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
 
-190 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
+193 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
 
 ## Was die Top 25 anders machen als der Rest
 
 | Titel-Muster | Top 25 | Rest |
 |---|---|---|
-| Frage | 16 % | 35 % |
-| Warum | 4 % | 4 % |
-| Liste | 0 % | 9 % |
-| Was-wäre-wenn | 0 % | 4 % |
-| Superlativ | 0 % | 3 % |
-| Neugier-Wort | 8 % | 12 % |
-| Zahl | 12 % | 22 % |
-| Emoji | 52 % | 45 % |
-| GROSS | 24 % | 8 % |
+| Frage | 12 % | 36 % |
+| Warum | 8 % | 8 % |
+| Liste | 8 % | 6 % |
+| Was-wäre-wenn | 0 % | 2 % |
+| Superlativ | 0 % | 2 % |
+| Neugier-Wort | 4 % | 15 % |
+| Zahl | 4 % | 24 % |
+| Emoji | 56 % | 53 % |
+| GROSS | 24 % | 7 % |
 
-Länge (Median): Top 25 28 s, Rest 47 s.
+Länge (Median): Top 25 42 s, Rest 49.5 s.
 
 | Länge | Shorts | Median Aufrufe/Stunde |
 |---|---|---|
-| 0–20 s | 23 | 384 |
-| 21–35 s | 44 | 234 |
-| 36–60 s | 49 | 56 |
-| 61–180 s | 74 | 100 |
+| 0–20 s | 28 | 312 |
+| 21–35 s | 37 | 105 |
+| 36–60 s | 48 | 45 |
+| 61–180 s | 80 | 94 |
 
-Häufige Wörter in Top-Titeln: überlebensfähigkeiten (5), clever (5), nützliche (5), ideen (5), tricks (5), wald (5), wusstest (2), schon (2), hund (2)
+Häufige Wörter in Top-Titeln: überlebensfähigkeiten (5), clever (5), nützliche (5), ideen (5), tricks (5), wald (5), haben (2), hund (2), warum (2)
 
 ## Top 25
 
 | # | Aufrufe/h | Aufrufe | Alter | Länge | Likes % | Titel | Kanal |
 |---|---|---|---|---|---|---|---|
-| 1 | 493661 | 27542109 | 56 h | 17 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | giahuy |
-| 2 | 95872 | 4293956 | 45 h | 17 s | 0.6 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
-| 3 | 35434 | 1327879 | 38 h | 24 s | 0.7 | Verfügbar auf stillohr.de 🥹💕 #silvester #hunde #feuerwerk #deutschland | StillOhr |
-| 4 | 20105 | 1282583 | 64 h | 19 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Leon |
-| 5 | 17416 | 832331 | 48 h | 17 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Giahuytv |
-| 6 | 15612 | 729524 | 47 h | 15 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
-| 7 | 9671 | 594072 | 61 h | 24 s | 1.4 | Wie hättet ihr reagiert ?😬 #hund #assistenzhund #autismus #tiere #lidl | Assistenzhund Jules |
-| 8 | 5380 | 364706 | 68 h | 74 s | 1.7 | Meisenknödel im grünen Netz sind eine Falle für Meisen #shorts | Jarditips Gartentipps |
-| 9 | 5379 | 212651 | 40 h | 60 s | 0.7 | Martin SPRACHLOS: Das ist doch der pure IRRSINN! #derviphundeprofi | Tierisch VOX |
-| 10 | 5327 | 350464 | 66 h | 62 s | 2.1 | Weißbauchpapagei Der chaotischste Vogel als Haustier | wissensweb |
-| 11 | 5018 | 355255 | 71 h | 21 s | 0.4 | Kann Ich Diese Qualle Anfassen?!😱 | Rosamuru |
-| 12 | 4800 | 302189 | 63 h | 40 s | 2 | Sie wusste: Es ist das letzte Mal… 😢 Mamas letzte Umarmung #shorts | Doch die Wahrheit |
-| 13 | 4305 | 161627 | 38 h | 25 s | 3.8 | Wer Tiere aufrichtig liebt, boykottiert Böller und Raketen an Silvester🎇🐕🐦‍⬛ | nadjastagtraum |
-| 14 | 4072 | 143708 | 35 h | 140 s | 2.8 | Halte deinen Leopardgecko nie ohne feuchte Höhle | Fremdtier |
-| 15 | 4030 | 122292 | 30 h | 32 s | 1.1 | Warum feiern wir Weihnachten an verschiedenen Tagen   #shorts #weihnachten   #christmas    #fakten | TooShortToLearn |
-| 16 | 4016 | 146318 | 36 h | 20 s | 2 | Wusstest du das schon? 🤯🍳 / bisbaldrian #shorts | bis baldrian |
-| 17 | 3515 | 214832 | 61 h | 28 s | 2.2 | Helft mir, wie erkläre ich diesem Hund das Kommando 😩 #hund #assistenzhund #autismus #tiere | Assistenzhund Jules |
-| 18 | 3468 | 136373 | 39 h | 106 s | 3.6 | Krümel ist zurück… und nicht allein 🦔 | Zoom ins Leben |
-| 19 | 2995 | 207534 | 69 h | 28 s | 0.9 | Meilenstein in der Raumfahrt: Mega-Rakete "Starship" von SpaceX startet zu einem Testflug / #spacex | ZDFheute Nachrichten |
-| 20 | 2849 | 194266 | 68 h | 63 s | 3.1 | Ach Schnurrbert 😅🧡 | schnurrbertofficial |
-| 21 | 2571 | 179409 | 70 h | 40 s | 1.7 | Weihnachtsbaum mit Hund: 3 Dinge sind gefährlich 🎄 Nr. 1 glitzert | Nami  |
-| 22 | 2533 | 57740 | 23 h | 8 s | 0.1 | Helene Fischer: 6 Fakten, die kaum jemand kennt #shorts | Stars Ungeschminkt |
-| 23 | 2138 | 27045 | 13 h | 41 s | 2.2 | Wusstest du das schon? 🦿 #prothesen #lebenmitbehinderung #disabled #amputee | The Angie YT Official  |
-| 24 | 2015 | 88158 | 44 h | 7 s | 0 | Sternzeichen-Fakten 💞✨  #sternzeichen #astrology #sternzeichencheck | SternzeichenBaddies1 |
-| 25 | 1973 | 112490 | 57 h | 66 s | 2.6 | Rottweiler: Türsteher draußen, 50-Kilo-Schoßhund drinnen! 🐾😂 | HUNDECODE  |
+| 1 | 108447 | 4774588 | 44 h | 13 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Mr chiến |
+| 2 | 44657 | 892299 | 20 h | 18 s | 0.6 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
+| 3 | 31380 | 1373739 | 44 h | 18 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Giahuytv |
+| 4 | 23524 | 1445720 | 62 h | 24 s | 0.7 | Verfügbar auf stillohr.de 🥹💕 #silvester #hunde #feuerwerk #deutschland | StillOhr |
+| 5 | 17300 | 761559 | 44 h | 17 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | giahuy |
+| 6 | 10683 | 755451 | 71 h | 15 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
+| 7 | 8959 | 95877 | 11 h | 53 s | 4.5 | Ihre heilige Wissenschaft😂 Wissenschaft ist Diskurs! | Marc Friedrich |
+| 8 | 8840 | 182862 | 21 h | 65 s | 0.5 | Mondfisch erklärt | Querschnitt |
+| 9 | 7796 | 155280 | 20 h | 100 s | 2 | Ich habe Minecraft vier Jahreszeiten gegeben! #minecraft  #minecraftanimation #wusstestdu | kubriox |
+| 10 | 5839 | 255614 | 44 h | 33 s | 1.1 | Sein eigener Rottweiler erkennt ihn nicht! 😱🐕 #shorts | Doch die Wahrheit |
+| 11 | 5505 | 383916 | 70 h | 79 s | 1.3 | Drei Männer haben auf diesem Pferd aufgehört. Dann kam sie #Schmied #Pferd #Tiere #Hufschmied | Tabdifti Donna |
+| 12 | 4638 | 176366 | 38 h | 61 s | 2.4 | Orcas haben Dialekte | Robert Marc Lehmann - Mission Erde |
+| 13 | 3814 | 266223 | 70 h | 63 s | 3.2 | 🤪🐶 Der bekloppteste Hund im Internet! | Rottweiler_Ares |
+| 14 | 3599 | 144331 | 40 h | 42 s | 0.8 | Mein hund macht den Wolf fertig! Wirklich? 🐺 | Veiled Truth |
+| 15 | 3149 | 67089 | 21 h | 48 s | 0.5 | Warum gibt es ZWEI Sonnen?! 😱 Eine lügt #shorts | Lumo |
+| 16 | 2895 | 67706 | 23 h | 8 s | 0.1 | 7 Körperteile, die du nicht unbedingt zum Überleben brauchst! 😳 / FitFakten | Fit Fakten |
+| 17 | 2821 | 173542 | 62 h | 25 s | 3.8 | Wer Tiere aufrichtig liebt, boykottiert Böller und Raketen an Silvester🎇🐕🐦‍⬛ | nadjastagtraum |
+| 18 | 2624 | 158553 | 60 h | 20 s | 2 | Wusstest du das schon? 🤯🍳 / bisbaldrian #shorts | bis baldrian |
+| 19 | 2608 | 105017 | 40 h | 64 s | 1.1 | So selbstlos ist das Leben einer Spinnenmutter 🕷️ #Röhrenspinne #Spinnenmutter | AntonsFakten |
+| 20 | 2593 | 153698 | 59 h | 140 s | 2.7 | Halte deinen Leopardgecko nie ohne feuchte Höhle | Fremdtier |
+| 21 | 2540 | 160790 | 63 h | 106 s | 3.5 | Krümel ist zurück… und nicht allein 🦔 | Zoom ins Leben |
+| 22 | 2402 | 33085 | 14 h | 6 s | 0 | (NEU!) Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie | SternzeichenBaddies1 |
+| 23 | 2356 | 91340 | 39 h | 64 s | 0.8 | Schritt für Schritt zur Scholle 🐠 #Scholle #Clownfisch | AntonsFakten |
+| 24 | 2339 | 57943 | 25 h | 69 s | 2.2 | Das passiert mit deinem körper 😦 #fakten #fürdich #fürdichseite #viral #wissen | Faktenerklart |
+| 25 | 2260 | 122770 | 54 h | 32 s | 1.1 | Warum feiern wir Weihnachten an verschiedenen Tagen   #shorts #weihnachten   #christmas    #fakten | TooShortToLearn |
 
 **So nutzen:** Hook-Muster, Länge, Thema und Bildaufbau übernehmen, nie Inhalte, Texte oder Bilder kopieren. Fakten immer aus eigener seriöser Quelle.
