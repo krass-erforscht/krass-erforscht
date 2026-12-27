@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-27-gabelbock",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "yt-kurz",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 18
+ },
+ "source": {
+  "name": "National Park Service, Yellowstone: „Pronghorn“",
+  "url": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
+ },
+ "image": {
+  "file": "images/2026-12-27-gabelbock.jpg",
+  "credit": "Jan Ebr & Ivana Ebrová, via iNaturalist",
+  "short": "Fotos: iNaturalist (CC BY/CC0)",
+  "license": "CC BY",
+  "page": "https://www.inaturalist.org/observations/66825036"
+ },
+ "video": {
+  "file": "videos/2026-12-27-gabelbock.mp4",
+  "start": 0,
+  "duration": 29.8,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Fotos via iNaturalist: John Krampl, Jan Ebr & Ivana Ebrová, Dean Hester, Todd Boland, Barry Langdon-Lassagne, Jackson Meade, Zack Abbey (alle CC BY) und drei Nutzer (CC0)",
+  "short": "Fotos: iNaturalist (CC BY/CC0)",
+  "license": "CC BY / CC0",
+  "page": "https://www.inaturalist.org/taxa/42429",
+  "symbolisch": false,
+  "headline": "Dieses Tier flieht vor einem **ausgestorbenen** Jäger 😳",
+  "captions": [
+   "Bis zu **80 km/h** 💨",
+   "Der **Gabelbock**",
+   "Gegen eine **ausgestorbene** Raubkatze",
+   "**Lange Sprints**",
+   "Hörner: **jedes Jahr neu**",
+   "Teil 18 der **krassen Rekorde**"
+  ],
+  "voice": [
+   "Dieses Tier rennt bis zu achtzig Kilometer pro Stunde, vor einem Jäger, den es gar nicht mehr gibt.",
+   "Es ist der Gabelbock aus Nordamerika.",
+   "Sein Tempo gilt als Anpassung an eine riesige Raubkatze, die dort einst lebte und längst ausgestorben ist.",
+   "Und er kann dieses Tempo in langen Sprints halten.",
+   "Die Hülle seiner Hörner wirft er jedes Jahr ab und lässt sie neu wachsen.",
+   "Das war Teil achtzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Dieses Tier rennt bis zu 80 Kilometer pro Stunde, vor einem Jäger, den es gar nicht mehr gibt.",
+   "Es ist der Gabelbock aus Nordamerika.",
+   "Sein Tempo gilt als Anpassung an eine riesige Raubkatze, die dort einst lebte und längst ausgestorben ist.",
+   "Und er kann dieses Tempo in langen Sprints halten.",
+   "Die Hülle seiner Hörner wirft er jedes Jahr ab und lässt sie neu wachsen.",
+   "Das war Teil 18 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Dieses Tier flieht vor einem **ausgestorbenen** Jäger 😳"
+  },
+  {
+   "type": "cta",
+   "label": "Krasse Rekorde",
+   "title": "Folge, damit du den nächsten Teil nicht verpasst."
+  }
+ ],
+ "caption": "Gabelbock: bis zu 80 km/h schnell 💨 Laut US-Nationalparkbehörde schafft der Gabelbock lange Sprints mit 72–80 km/h – eine Anpassung, um einem längst ausgestorbenen amerikanischen Geparden zu entkommen. Er ist keine echte Antilope, sondern der letzte Vertreter einer Tiergruppe, die sich in Nordamerika in den letzten 20 Millionen Jahren entwickelt hat. Die Hülle seiner Hörner wirft er jedes Jahr ab.\n\nHättest du gedacht, dass ein Tier vor einem ausgestorbenen Jäger davonläuft – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\n\nTeil 18 der krassen Rekorde – folge, damit du den nächsten nicht verpasst.\n\nQuelle: National Park Service, Yellowstone · Text und Stimme mit KI erstellt\nFotos via iNaturalist: John Krampl, Jan Ebr & Ivana Ebrová, Dean Hester, Todd Boland, Barry Langdon-Lassagne, Jackson Meade, Zack Abbey (alle CC BY) und drei Nutzer (CC0)\n#gabelbock #tiere #rekord #nordamerika #wissenschaft"
+}

@@ -1,60 +1,60 @@
-# Hype-Check 2026-12-26 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
+# Hype-Check 2026-12-27 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
 
-193 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
+201 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
 
 ## Was die Top 25 anders machen als der Rest
 
 | Titel-Muster | Top 25 | Rest |
 |---|---|---|
-| Frage | 12 % | 36 % |
-| Warum | 8 % | 8 % |
-| Liste | 8 % | 6 % |
+| Frage | 24 % | 41 % |
+| Warum | 4 % | 10 % |
+| Liste | 0 % | 6 % |
 | Was-wäre-wenn | 0 % | 2 % |
 | Superlativ | 0 % | 2 % |
-| Neugier-Wort | 4 % | 15 % |
-| Zahl | 4 % | 24 % |
-| Emoji | 56 % | 53 % |
-| GROSS | 24 % | 7 % |
+| Neugier-Wort | 0 % | 16 % |
+| Zahl | 4 % | 23 % |
+| Emoji | 36 % | 56 % |
+| GROSS | 28 % | 10 % |
 
-Länge (Median): Top 25 42 s, Rest 49.5 s.
+Länge (Median): Top 25 45 s, Rest 55 s.
 
 | Länge | Shorts | Median Aufrufe/Stunde |
 |---|---|---|
-| 0–20 s | 28 | 312 |
-| 21–35 s | 37 | 105 |
-| 36–60 s | 48 | 45 |
-| 61–180 s | 80 | 94 |
+| 0–20 s | 30 | 992 |
+| 21–35 s | 24 | 117 |
+| 36–60 s | 56 | 65 |
+| 61–180 s | 91 | 81 |
 
-Häufige Wörter in Top-Titeln: überlebensfähigkeiten (5), clever (5), nützliche (5), ideen (5), tricks (5), wald (5), haben (2), hund (2), warum (2)
+Häufige Wörter in Top-Titeln: überlebensfähigkeiten (7), clever (7), nützliche (7), ideen (7), tricks (7), wald (7), verfügbar (2), stillohr (2), mehr (2)
 
 ## Top 25
 
 | # | Aufrufe/h | Aufrufe | Alter | Länge | Likes % | Titel | Kanal |
 |---|---|---|---|---|---|---|---|
-| 1 | 108447 | 4774588 | 44 h | 13 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Mr chiến |
-| 2 | 44657 | 892299 | 20 h | 18 s | 0.6 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
-| 3 | 31380 | 1373739 | 44 h | 18 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Giahuytv |
-| 4 | 23524 | 1445720 | 62 h | 24 s | 0.7 | Verfügbar auf stillohr.de 🥹💕 #silvester #hunde #feuerwerk #deutschland | StillOhr |
-| 5 | 17300 | 761559 | 44 h | 17 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | giahuy |
-| 6 | 10683 | 755451 | 71 h | 15 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
-| 7 | 8959 | 95877 | 11 h | 53 s | 4.5 | Ihre heilige Wissenschaft😂 Wissenschaft ist Diskurs! | Marc Friedrich |
-| 8 | 8840 | 182862 | 21 h | 65 s | 0.5 | Mondfisch erklärt | Querschnitt |
-| 9 | 7796 | 155280 | 20 h | 100 s | 2 | Ich habe Minecraft vier Jahreszeiten gegeben! #minecraft  #minecraftanimation #wusstestdu | kubriox |
-| 10 | 5839 | 255614 | 44 h | 33 s | 1.1 | Sein eigener Rottweiler erkennt ihn nicht! 😱🐕 #shorts | Doch die Wahrheit |
-| 11 | 5505 | 383916 | 70 h | 79 s | 1.3 | Drei Männer haben auf diesem Pferd aufgehört. Dann kam sie #Schmied #Pferd #Tiere #Hufschmied | Tabdifti Donna |
-| 12 | 4638 | 176366 | 38 h | 61 s | 2.4 | Orcas haben Dialekte | Robert Marc Lehmann - Mission Erde |
-| 13 | 3814 | 266223 | 70 h | 63 s | 3.2 | 🤪🐶 Der bekloppteste Hund im Internet! | Rottweiler_Ares |
-| 14 | 3599 | 144331 | 40 h | 42 s | 0.8 | Mein hund macht den Wolf fertig! Wirklich? 🐺 | Veiled Truth |
-| 15 | 3149 | 67089 | 21 h | 48 s | 0.5 | Warum gibt es ZWEI Sonnen?! 😱 Eine lügt #shorts | Lumo |
-| 16 | 2895 | 67706 | 23 h | 8 s | 0.1 | 7 Körperteile, die du nicht unbedingt zum Überleben brauchst! 😳 / FitFakten | Fit Fakten |
-| 17 | 2821 | 173542 | 62 h | 25 s | 3.8 | Wer Tiere aufrichtig liebt, boykottiert Böller und Raketen an Silvester🎇🐕🐦‍⬛ | nadjastagtraum |
-| 18 | 2624 | 158553 | 60 h | 20 s | 2 | Wusstest du das schon? 🤯🍳 / bisbaldrian #shorts | bis baldrian |
-| 19 | 2608 | 105017 | 40 h | 64 s | 1.1 | So selbstlos ist das Leben einer Spinnenmutter 🕷️ #Röhrenspinne #Spinnenmutter | AntonsFakten |
-| 20 | 2593 | 153698 | 59 h | 140 s | 2.7 | Halte deinen Leopardgecko nie ohne feuchte Höhle | Fremdtier |
-| 21 | 2540 | 160790 | 63 h | 106 s | 3.5 | Krümel ist zurück… und nicht allein 🦔 | Zoom ins Leben |
-| 22 | 2402 | 33085 | 14 h | 6 s | 0 | (NEU!) Sternzeichen-Fakten 💞✨  #sternzeichen #astrologie | SternzeichenBaddies1 |
-| 23 | 2356 | 91340 | 39 h | 64 s | 0.8 | Schritt für Schritt zur Scholle 🐠 #Scholle #Clownfisch | AntonsFakten |
-| 24 | 2339 | 57943 | 25 h | 69 s | 2.2 | Das passiert mit deinem körper 😦 #fakten #fürdich #fürdichseite #viral #wissen | Faktenerklart |
-| 25 | 2260 | 122770 | 54 h | 32 s | 1.1 | Warum feiern wir Weihnachten an verschiedenen Tagen   #shorts #weihnachten   #christmas    #fakten | TooShortToLearn |
+| 1 | 138934 | 7574130 | 55 h | 14 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Mr chiến |
+| 2 | 100998 | 2889367 | 29 h | 19 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Mr chiến |
+| 3 | 71905 | 4891624 | 68 h | 13 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Mr chiến |
+| 4 | 32257 | 1734810 | 54 h | 13 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Mr chiến |
+| 5 | 24365 | 1071663 | 44 h | 18 s | 0.6 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | PNamvaryo88 |
+| 6 | 13505 | 468655 | 35 h | 53 s | 3.6 | Ihre heilige Wissenschaft😂 Wissenschaft ist Diskurs! | Marc Friedrich |
+| 7 | 12179 | 828454 | 68 h | 17 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | giahuy |
+| 8 | 12142 | 253879 | 21 h | 45 s | 1.6 | Wem geht es genauso? 😅 #landwirtschaft #lustig #tiere | Stephan Kutscheid  |
+| 9 | 9631 | 422996 | 44 h | 100 s | 2 | Ich habe Minecraft vier Jahreszeiten gegeben! #minecraft  #minecraftanimation #wusstestdu | kubriox |
+| 10 | 8756 | 400816 | 46 h | 20 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | ducphamTV |
+| 11 | 7628 | 137705 | 18 h | 59 s | 1.2 | Radioaktiver Waldweg im Landkreis Zwickau #uran #radioaktivität #wissenschaft | RADiOiNactivity |
+| 12 | 5886 | 263053 | 45 h | 65 s | 0.4 | Mondfisch erklärt | Querschnitt |
+| 13 | 5526 | 81748 | 15 h | 21 s | 0.4 | Wer wohnt hier? 🏡🐾 Errate alle 10 Tiere! / Kinder Deutsch | Kinder Deutsch |
+| 14 | 5351 | 213380 | 40 h | 82 s | 1.2 | Warum dieser Vogel schneller als jedes Tier ist 😮 | 3D Filmo |
+| 15 | 5338 | 235233 | 44 h | 54 s | 2.2 | Damit Streunerkatzen nicht frieren müssen 🥰 @OBI #katzen #obi #diyprojekt | JulianMediaHouse |
+| 16 | 4533 | 246281 | 54 h | 24 s | 1.2 | Verfügbar auf stillohr.de 🥹🎆  #silvester #tierschutz #feuerwerk #deutschland | StillOhr |
+| 17 | 4531 | 207279 | 46 h | 61 s | 1.6 | Deutsche oder Russen? Die Geschichte der Russlanddeutschen | Geo Gustavo |
+| 18 | 4293 | 266311 | 62 h | 61 s | 2.2 | Orcas haben Dialekte | Robert Marc Lehmann - Mission Erde |
+| 19 | 3614 | 143751 | 40 h | 61 s | 2.3 | Kathrin kann sich ein Leben ohne ihren Assistenzhund Jacky gar nicht mehr vorstellen / WDR #shorts | WDR |
+| 20 | 3163 | 63391 | 20 h | 78 s | 2.4 | Wie sieht reines Kalium tatsächlich aus? #chemie #chemistry #wissenschaft #science | Advanced Tinkering DE |
+| 21 | 2794 | 111176 | 40 h | 87 s | 2.6 | Chlorknallgas - Chlor + Wasserstoff  / JJChemistry | JJChemistry |
+| 22 | 2421 | 155212 | 64 h | 42 s | 0.7 | Mein hund macht den Wolf fertig! Wirklich? 🐺 | Veiled Truth |
+| 23 | 2368 | 105320 | 45 h | 75 s | 1 | Diese Katze wird zum Schneeleoparden | leconstructeurfoufortifications |
+| 24 | 2230 | 89270 | 40 h | 18 s | 1.4 | Folg mir für mehr Gehirn-Fakten 🎾 Kannst du so schnell lesen? #speedreading #gehirn | Felix.psychotipps |
+| 25 | 2174 | 85221 | 39 h | 24 s | 1.3 | Verfügbar auf stillohr.de 🤗🎆 #silvester #tierschutz #hunde #feuerwerk #deutschland | StillOhr |
 
 **So nutzen:** Hook-Muster, Länge, Thema und Bildaufbau übernehmen, nie Inhalte, Texte oder Bilder kopieren. Fakten immer aus eigener seriöser Quelle.
