@@ -1862,5 +1862,14 @@
     "sourceUrl": "https://science.nasa.gov/moon/facts/",
     "mediaId": "18112778654636764",
     "format": "video"
+  },
+  {
+    "id": "2026-12-27-gabelbock",
+    "postedAt": "2026-12-27T19:54:08.771Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://www.nps.gov/yell/learn/nature/pronghorn.htm",
+    "mediaId": "18102806960118361",
+    "format": "video"
   }
 ]
