@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-27-mondabstand",
+ "category": "Weltall",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "test": "yt-kurz",
+ "source": {
+  "name": "NASA Science, „Moon: Facts“",
+  "url": "https://science.nasa.gov/moon/facts/"
+ },
+ "image": {
+  "file": "images/2026-12-27-mondabstand.jpg",
+  "credit": "NASA/Goddard/Arizona State University",
+  "short": "Bilder/Videos: NASA (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001939"
+ },
+ "video": {
+  "file": "videos/2026-12-27-mondabstand.mp4",
+  "start": 0,
+  "duration": 29.6,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Videos und Bilder: NASA (Artemis-II-Vorbeiflug-Visualisierung, Orion-Aufnahmen, LRO-Rückseite NASA/Goddard/Arizona State University, DSCOVR/EPIC), gemeinfrei",
+  "short": "Videos/Bilder: NASA (gemeinfrei)",
+  "license": "Public Domain",
+  "page": "https://images.nasa.gov/details/a2_flyby_1min_2160p30",
+  "symbolisch": false,
+  "headline": "Zwischen Erde und Mond passen **30 Erden** 🌕",
+  "captions": [
+   "**30 Erden** dazwischen 🌍",
+   "**384.000 km** entfernt",
+   "Immer **dieselbe Seite**",
+   "Gebundene **Drehung**",
+   "Rückseite erst **1959** gesehen",
+   "Ja oder nein? 👇"
+  ],
+  "voice": [
+   "Zwischen Erde und Mond passen dreißig Erden nebeneinander.",
+   "Im Schnitt ist der Mond dreihundertvierundachtzigtausend Kilometer von uns entfernt.",
+   "Und von hier aus sehen wir immer nur dieselbe Seite von ihm.",
+   "Denn er dreht sich genau so schnell um sich selbst, wie er die Erde umkreist.",
+   "Seine Rückseite sahen Menschen erst neunzehnhundertneunundfünfzig, auf Bildern einer Raumsonde.",
+   "Hättest du gedacht, dass der Mond so weit weg ist? Ja oder nein?"
+  ],
+  "voiceText": [
+   "Zwischen Erde und Mond passen 30 Erden nebeneinander.",
+   "Im Schnitt ist der Mond 384.000 Kilometer von uns entfernt.",
+   "Und von hier aus sehen wir immer nur dieselbe Seite von ihm.",
+   "Denn er dreht sich genau so schnell um sich selbst, wie er die Erde umkreist.",
+   "Seine Rückseite sahen Menschen erst 1959, auf Bildern einer Raumsonde.",
+   "Hättest du gedacht, dass der Mond so weit weg ist? Ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Weltall",
+   "title": "Zwischen Erde und Mond passen **30 Erden** 🌕"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Mond und Erde: Laut NASA ist der Mond im Schnitt 384.400 km entfernt – so weit, dass 30 Erden dazwischen passen würden 🌕 Weil er sich genau so schnell um sich selbst dreht, wie er die Erde umkreist, sehen wir immer nur dieselbe Seite. Seine Rückseite sahen Menschen erst 1959 auf Bildern einer Raumsonde.\n\nHättest du gedacht, dass der Mond so weit weg ist – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: NASA Science, Moon Facts · Text und Stimme mit KI erstellt\nVideos und Bilder: NASA (Artemis-II-Vorbeiflug-Visualisierung, Orion-Aufnahmen, LRO-Rückseite NASA/Goddard/Arizona State University, DSCOVR/EPIC), gemeinfrei\n#mond #weltall #erde #astronomie #wissenschaft"
+}
