@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-28-eule",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "Johns Hopkins Medicine via EurekAlert: „How owls turn their heads without cutting off blood supply“",
+  "url": "https://www.eurekalert.org/news-releases/469762"
+ },
+ "video": {
+  "file": "videos/2026-12-28-eule.mp4",
+  "start": 0,
+  "duration": 28.91,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "NPS/Neal Herbert, National Park Service (Public Domain (NPS)), Bernie Paquette / iNaturalist (CC BY), David Bird / iNaturalist (CC0), Tom Norton / iNaturalist (CC BY), Henggang Cui / iNaturalist (CC0), John Matthew Erickson / iNaturalist (CC BY), Mary Krieger / iNaturalist (CC BY)",
+  "short": "National Park Service / iNaturalist (Public Domain (NPS) / CC BY / CC0)",
+  "license": "Public Domain (NPS) / CC BY / CC0",
+  "page": "https://www.nps.gov/media/video/view.htm?id=5833F17B-409C-4ADC-A94F-EA864DA918C1",
+  "symbolisch": false,
+  "headline": "Diese Eule dreht den Kopf um **270 Grad** – ohne Schaden 😳",
+  "captions": [
+   "Diese Vögel drehen den Kopf so weit, dass es für uns Menschen gefährlich wäre.",
+   "Eulen schaffen bis zu zweihundertsiebzig Grad, und zwar in beide Richtungen.",
+   "Forscher haben zwölf Eulen untersucht und vier Tricks im Hals gefunden.",
+   "Die Löcher für die Ader im Nacken sind etwa zehnmal breiter als die Ader selbst.",
+   "Und unter dem Kopf sammelt sich Blut wie in kleinen Vorratsbecken.",
+   "Hättest du gedacht, dass Eulen vierzehn Halswirbel haben, ja oder nein?"
+  ],
+  "voice": [
+   "Diese Vögel drehen den Kopf so weit, dass es für uns Menschen gefährlich wäre.",
+   "Eulen schaffen bis zu zweihundertsiebzig Grad, und zwar in beide Richtungen.",
+   "Forscher haben zwölf Eulen untersucht und vier Tricks im Hals gefunden.",
+   "Die Löcher für die Ader im Nacken sind etwa zehnmal breiter als die Ader selbst.",
+   "Und unter dem Kopf sammelt sich Blut wie in kleinen Vorratsbecken.",
+   "Hättest du gedacht, dass Eulen vierzehn Halswirbel haben, ja oder nein?"
+  ],
+  "voiceText": [
+   "Diese Vögel drehen den Kopf so weit, dass es für uns Menschen gefährlich wäre.",
+   "Eulen schaffen bis zu 270 Grad, und zwar in beide Richtungen.",
+   "Forscher haben 12 Eulen untersucht und 4 Tricks im Hals gefunden.",
+   "Die Löcher für die Ader im Nacken sind etwa 10-mal breiter als die Ader selbst.",
+   "Und unter dem Kopf sammelt sich Blut wie in kleinen Vorratsbecken.",
+   "Hättest du gedacht, dass Eulen 14 Halswirbel haben, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Diese Eule dreht den Kopf um **270 Grad** – ohne Schaden 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Eule: Sie dreht den Kopf bis zu 270 Grad in jede Richtung, ohne dass die Blutversorgung zum Gehirn abreißt. Forscher fanden dafür vier Anpassungen im Hals, etwa extra breite Kanäle für die Adern und kleine Blutspeicher unter dem Kopf. Hättest du das gewusst?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: Johns Hopkins Medicine (EurekAlert) · Text und Stimme mit KI erstellt\n#eule #tiere #wissen #natur #krasserforscht"
+}

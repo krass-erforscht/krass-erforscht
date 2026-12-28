@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-28-bienentanz",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "NC State Extension: „Honey Bee Dance Language“",
+  "url": "https://content.ces.ncsu.edu/honey-bee-dance-language"
+ },
+ "video": {
+  "file": "videos/2026-12-28-bienentanz.mp4",
+  "start": 0,
+  "duration": 37.28,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Joris Schaap / Wikimedia Commons (CC BY 3.0), NPS video, National Park Service (Public Domain (NPS)), The Nature Box / Wikimedia Commons (CC BY-SA 3.0), Tlee6552 / Wikimedia Commons (CC BY 4.0), Douglas Goldman / iNaturalist (CC BY-SA), Kieran Hanrahan / iNaturalist (CC BY), Violet T. / iNaturalist (CC BY)",
+  "short": "Wikimedia Commons / National Park Service / iNaturalist (CC BY / Public Domain (NPS) / CC BY-SA)",
+  "license": "CC BY 3.0 / Public Domain (NPS) / CC BY-SA 3.0 / CC BY 4.0 / CC BY-SA / CC BY",
+  "page": "https://commons.wikimedia.org/wiki/File:Honey_bee_takes_off_in_ultra_slow_motion.webm",
+  "symbolisch": true,
+  "headline": "Bienen tanzen eine **Acht**, um den Weg zum Futter zu zeigen 😳",
+  "captions": [
+   "Diese Tiere zeigen den anderen den Weg zum Essen, und zwar mit einem Tanz.",
+   "Ist das Futter näher als fünfzig Meter, tanzt die Biene einfach im Kreis.",
+   "Ist es weiter als hundertfünfzig Meter, läuft sie in Form einer Acht und wackelt dabei.",
+   "Dauert das Wackeln zwei Komma fünf Sekunden, sind die Blüten etwa zweitausendsechshundert Meter weg.",
+   "Der Winkel zur Senkrechten im Stock zeigt die Richtung im Vergleich zur Sonne.",
+   "Für diese Entdeckung gab es im Jahr neunzehnhundertdreiundsiebzig sogar den Nobelpreis.",
+   "Hättest du gedacht, dass Bienen so genau tanzen können, ja oder nein?"
+  ],
+  "voice": [
+   "Diese Tiere zeigen den anderen den Weg zum Essen, und zwar mit einem Tanz.",
+   "Ist das Futter näher als fünfzig Meter, tanzt die Biene einfach im Kreis.",
+   "Ist es weiter als hundertfünfzig Meter, läuft sie in Form einer Acht und wackelt dabei.",
+   "Dauert das Wackeln zwei Komma fünf Sekunden, sind die Blüten etwa zweitausendsechshundert Meter weg.",
+   "Der Winkel zur Senkrechten im Stock zeigt die Richtung im Vergleich zur Sonne.",
+   "Für diese Entdeckung gab es im Jahr neunzehnhundertdreiundsiebzig sogar den Nobelpreis.",
+   "Hättest du gedacht, dass Bienen so genau tanzen können, ja oder nein?"
+  ],
+  "voiceText": [
+   "Diese Tiere zeigen den anderen den Weg zum Essen, und zwar mit einem Tanz.",
+   "Ist das Futter näher als 50 Meter, tanzt die Biene einfach im Kreis.",
+   "Ist es weiter als 150 Meter, läuft sie in Form einer Acht und wackelt dabei.",
+   "Dauert das Wackeln 2,5 Sekunden, sind die Blüten etwa 2600 Meter weg.",
+   "Der Winkel zur Senkrechten im Stock zeigt die Richtung im Vergleich zur Sonne.",
+   "Für diese Entdeckung gab es im Jahr 1973 sogar den Nobelpreis.",
+   "Hättest du gedacht, dass Bienen so genau tanzen können, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Bienen tanzen eine **Acht**, um den Weg zum Futter zu zeigen 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Bienentanz: Honigbienen verraten mit ihrem Tanz, wie weit und in welche Richtung das Futter liegt. Unter 50 Metern tanzen sie im Kreis, ab 150 Metern eine Acht, und je länger das Wackeln dauert, desto weiter ist der Flug. Hättest du das gedacht?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: NC State Extension · Text und Stimme mit KI erstellt\n#bienen #honigbiene #tiere #wissen #krasserforscht"
+}
