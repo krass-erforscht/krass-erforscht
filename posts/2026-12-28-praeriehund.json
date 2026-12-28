@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-28-praeriehund",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "National Park Service, Wind Cave National Park: „Black-tailed Prairie Dog“",
+  "url": "https://www.nps.gov/wica/learn/nature/blacktail-prairie-dog-cynomys-ludovicianus.htm"
+ },
+ "video": {
+  "file": "videos/2026-12-28-praeriehund.mp4",
+  "start": 0,
+  "duration": 30.87,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Meghan Cassidy / iNaturalist (CC BY-SA), Shawn Taylor / iNaturalist (CC BY), Cephas / Wikimedia Commons (CC BY-SA 4.0), Judy Ulrich / iNaturalist (CC BY), Eric Kilby / Wikimedia Commons (CC BY-SA 2.0), Alessandro Franchini / iNaturalist (CC BY), Acroterion / Wikimedia Commons (CC BY-SA 4.0)",
+  "short": "iNaturalist / Wikimedia Commons (CC BY-SA / CC BY)",
+  "license": "CC BY-SA / CC BY / CC BY-SA 4.0 / CC BY-SA 2.0",
+  "page": "https://www.inaturalist.org/observations/6137460",
+  "symbolisch": false,
+  "headline": "Diese Tiere begrüßen ihre Nachbarn mit einem **Kuss** 😳",
+  "captions": [
+   "Diese kleinen Nager begrüßen ihre Nachbarn mit einem Kuss.",
+   "Französische Entdecker nannten sie kleine Hunde, dabei gehören sie zur Familie der Eichhörnchen.",
+   "Forscher haben bei ihnen mehr als zehn verschiedene Rufe beschrieben, etwa für Warnung, Angst und Kampf.",
+   "Ein einziger Warnschrei, und alle in der Nähe rennen in ihre Höhlen.",
+   "Diese Höhlen können mehr als drei Meter tief in den Boden reichen.",
+   "Hättest du gedacht, dass diese kleinen Nager mit Eichhörnchen verwandt sind?"
+  ],
+  "voice": [
+   "Diese kleinen Nager begrüßen ihre Nachbarn mit einem Kuss.",
+   "Französische Entdecker nannten sie kleine Hunde, dabei gehören sie zur Familie der Eichhörnchen.",
+   "Forscher haben bei ihnen mehr als zehn verschiedene Rufe beschrieben, etwa für Warnung, Angst und Kampf.",
+   "Ein einziger Warnschrei, und alle in der Nähe rennen in ihre Höhlen.",
+   "Diese Höhlen können mehr als drei Meter tief in den Boden reichen.",
+   "Hättest du gedacht, dass diese kleinen Nager mit Eichhörnchen verwandt sind?"
+  ],
+  "voiceText": [
+   "Diese kleinen Nager begrüßen ihre Nachbarn mit einem Kuss.",
+   "Französische Entdecker nannten sie kleine Hunde, dabei gehören sie zur Familie der Eichhörnchen.",
+   "Forscher haben bei ihnen mehr als 10 verschiedene Rufe beschrieben, etwa für Warnung, Angst und Kampf.",
+   "Ein einziger Warnschrei, und alle in der Nähe rennen in ihre Höhlen.",
+   "Diese Höhlen können mehr als 3 Meter tief in den Boden reichen.",
+   "Hättest du gedacht, dass diese kleinen Nager mit Eichhörnchen verwandt sind?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Diese Tiere begrüßen ihre Nachbarn mit einem **Kuss** 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Präriehund: Laut National Park Service erkennen sich Nachbarn mit einem Kuss, und Forscher haben mehr als 10 verschiedene Rufe beschrieben. Ihre Baue können über 3 Meter tief reichen.\nHättest du gedacht, dass Präriehunde zur Familie der Eichhörnchen gehören?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: National Park Service, Wind Cave National Park: „Black-tailed Prairie Dog“ · Text und Stimme mit KI erstellt\n#präriehund #tiere #natur #wissen #nationalpark"
+}
