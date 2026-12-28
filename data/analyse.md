@@ -9,9 +9,9 @@ Gesamtreichweite: 14.385 Konten, Median pro Post: 108.
 - Thema: „technik“ erreicht im Mittel 211 Konten, „natur“ nur 99 (2 bzw. 3 Posts).
 - Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „witzig“ nur 107 (5 bzw. 10 Posts).
 - Uhrzeit: „21 Uhr“ erreicht im Mittel 131 Konten, „7 Uhr“ nur 44 (2 bzw. 5 Posts).
-- Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 105 (8 bzw. 42 Posts).
+- Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 107 (8 bzw. 8 Posts).
 - Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „kurz“ nur 56 (2 bzw. 2 Posts).
-- Zuschau-Anteil und Reichweite: Rangkorrelation 0,2 (schwacher Zusammenhang).
+- Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
 
@@ -107,8 +107,8 @@ Gesamtreichweite: 14.385 Konten, Median pro Post: 108.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | bis 15 s | 8 | 185,5 | 8,8 | 1,3 | 5,2 |
-| über 25 s | 36 | 119,5 | 5,3 | 1,6 | 8,7 |
-| 16–25 s | 42 | 105 | 7,8 | 0,5 | 5,5 |
+| über 25 s | 54 | 108 | 4,2 | 1,1 | 6,8 |
+| 16–25 s | 8 | 107 | 23,5 | 0 | 4,1 |
 
 ### Echtes Video oder Symbolvideo
 
@@ -167,84 +167,84 @@ Gesamtreichweite: 14.385 Konten, Median pro Post: 108.
 | 2026-11-12 | Platin aus dem All: Preis könnte um 80 % fall | video | 196 | 255 | 0 | 0 | 0 | – | 6,5 s | 59 % |
 | 2026-11-13 | Krähen entscheiden doppelt so schnell wie wir | video | 295 | 324 | 0 | 0 | 0 | – | 6 s | 40 % |
 | 2026-11-15 | Zutat fürs Leben: Kohlenstoff im Marsgestein | video | 211 | 260 | 0 | 0 | 0 | – | 5,2 s | 43 % |
-| 2026-11-16 | Auf der Venus ist ein Tag länger als ein Jahr | video | 152 | 169 | 0 | 0 | 0 | – | 8,9 s | 27 % |
-| 2026-11-17 | Was passiert, wenn du in ein Schwarzes Loch f | video | 124 | 128 | 0 | 0 | 0 | – | 6 s | 20 % |
-| 2026-11-18 | Auf dem Mars sind Sonnenuntergänge blau 🤯 | video | 122 | 134 | 1 | 0 | 0 | – | 6,1 s | 16 % |
-| 2026-11-19 | Dieses winzige Tier überlebt sogar das Weltal | video | 150 | 162 | 0 | 0 | 0 | – | 8,8 s | 21 % |
-| 2026-11-23 | Dieser winzige Krebs knallt lauter als ein Pi | video | 217 | 232 | 1 | 0 | 0 | – | 9,7 s | 25 % |
-| 2026-11-24 | Der Marshmallow-Test hatte einen Haken 😳 | video | 99 | 104 | 1 | 0 | 0 | – | 9,2 s | 12 % |
-| 2026-11-24 | Der kälteste bekannte Ort im Universum ist au | video | 736 | 848 | 8 | 1 | 2 | – | 13,7 s | 36 % |
-| 2026-11-25 | Mehr Auswahl, weniger gekauft 🤯 | video | 119 | 127 | 0 | 0 | 0 | – | 10,3 s | 18 % |
-| 2026-11-25 | Dieses Tier hat drei Herzen und blaues Blut � | video | 112 | 120 | 0 | 0 | 0 | – | 3,2 s | 10 % |
-| 2026-12-01 | Die Hälfte übersieht diesen Gorilla 😳 | video | 130 | 140 | 0 | 0 | 0 | – | 9,4 s | 23 % |
-| 2026-12-01 | Dieser Planet würde in der Badewanne schwimme | video | 151 | 162 | 1 | 0 | 0 | – | 6,5 s | 21 % |
-| 2026-12-01 | Dieser Krebs schlägt schneller zu als jeder B | video | 143 | 152 | 0 | 1 | 0 | – | 7,2 s | 18 % |
-| 2026-12-02 | Dieser Fisch erzeugt 860 Volt 😱 | video | 120 | 126 | 0 | 0 | 0 | – | 4 s | 11 % |
-| 2026-12-02 | Das berühmte Gruppenzwang-Experiment zeigt ei | video | 126 | 142 | 0 | 0 | 0 | – | 7,7 s | 13 % |
-| 2026-12-02 | Ein Stück Zucker von diesem Stern wiegt so vi | video | 134 | 143 | 1 | 0 | 1 | – | 6,7 s | 19 % |
+| 2026-11-16 | Auf der Venus ist ein Tag länger als ein Jahr | video | 152 | 169 | 0 | 0 | 0 | – | 8,9 s | 30 % |
+| 2026-11-17 | Was passiert, wenn du in ein Schwarzes Loch f | video | 124 | 128 | 0 | 0 | 0 | – | 6 s | 13 % |
+| 2026-11-18 | Auf dem Mars sind Sonnenuntergänge blau 🤯 | video | 122 | 134 | 1 | 0 | 0 | – | 6,1 s | 14 % |
+| 2026-11-19 | Dieses winzige Tier überlebt sogar das Weltal | video | 150 | 162 | 0 | 0 | 0 | – | 8,8 s | 23 % |
+| 2026-11-23 | Dieser winzige Krebs knallt lauter als ein Pi | video | 217 | 232 | 1 | 0 | 0 | – | 9,7 s | 24 % |
+| 2026-11-24 | Der Marshmallow-Test hatte einen Haken 😳 | video | 99 | 104 | 1 | 0 | 0 | – | 9,2 s | – |
+| 2026-11-24 | Der kälteste bekannte Ort im Universum ist au | video | 736 | 848 | 8 | 1 | 2 | – | 13,7 s | 33 % |
+| 2026-11-25 | Mehr Auswahl, weniger gekauft 🤯 | video | 119 | 127 | 0 | 0 | 0 | – | 10,3 s | – |
+| 2026-11-25 | Dieses Tier hat drei Herzen und blaues Blut � | video | 112 | 120 | 0 | 0 | 0 | – | 3,2 s | 9 % |
+| 2026-12-01 | Die Hälfte übersieht diesen Gorilla 😳 | video | 130 | 140 | 0 | 0 | 0 | – | 9,4 s | – |
+| 2026-12-01 | Dieser Planet würde in der Badewanne schwimme | video | 151 | 162 | 1 | 0 | 0 | – | 6,5 s | 17 % |
+| 2026-12-01 | Dieser Krebs schlägt schneller zu als jeder B | video | 143 | 152 | 0 | 1 | 0 | – | 7,2 s | 17 % |
+| 2026-12-02 | Dieser Fisch erzeugt 860 Volt 😱 | video | 120 | 126 | 0 | 0 | 0 | – | 4 s | 12 % |
+| 2026-12-02 | Das berühmte Gruppenzwang-Experiment zeigt ei | video | 126 | 142 | 0 | 0 | 0 | – | 7,7 s | – |
+| 2026-12-02 | Ein Stück Zucker von diesem Stern wiegt so vi | video | 134 | 143 | 1 | 0 | 1 | – | 6,7 s | 18 % |
 | 2026-12-03 | Der Mond haut ab: jedes Jahr 3,8 cm weiter we | video | 106 | 118 | 2 | 0 | 0 | – | 8,6 s | 23 % |
-| 2026-12-03 | Auf der ISS geht die Sonne 16-mal am Tag auf  | video | 112 | 124 | 0 | 0 | 0 | – | 7,4 s | 25 % |
-| 2026-12-03 | Ein Schimpanse schlug Studierende im Gedächtn | video | 99 | 113 | 1 | 0 | 1 | – | 12 s | 14 % |
+| 2026-12-03 | Auf der ISS geht die Sonne 16-mal am Tag auf  | video | 112 | 124 | 0 | 0 | 0 | – | 7,4 s | 24 % |
+| 2026-12-03 | Ein Schimpanse schlug Studierende im Gedächtn | video | 99 | 113 | 1 | 0 | 1 | – | 12 s | – |
 | 2026-12-04 | Im All wird eine Flamme zur Kugel 🤯 | video | 140 | 152 | 0 | 0 | 0 | – | 8,7 s | 29 % |
-| 2026-12-04 | Das Herz dieses Vogels schlägt 1.200 Mal pro  | video | 80 | 84 | 1 | 0 | 0 | – | 5,2 s | 15 % |
-| 2026-12-04 | Dieses Pferd konnte angeblich rechnen – die W | video | 123 | 131 | 0 | 0 | 0 | – | 10,2 s | 12 % |
+| 2026-12-04 | Das Herz dieses Vogels schlägt 1.200 Mal pro  | video | 80 | 84 | 1 | 0 | 0 | – | 5,2 s | 14 % |
+| 2026-12-04 | Dieses Pferd konnte angeblich rechnen – die W | video | 123 | 131 | 0 | 0 | 0 | – | 10,2 s | – |
 | 2026-12-05 | Dein Sonnenlicht ist 40.000 Jahre alt 🤯 | video | 110 | 123 | 0 | 0 | 0 | – | 9,7 s | 27 % |
-| 2026-12-05 | Warum schießen diese Blitze nach oben? 😱 | video | 99 | 105 | 1 | 0 | 0 | – | 7,7 s | 22 % |
-| 2026-12-05 | Seit fast 100 Jahren wartet die Welt auf dies | video | 153 | 170 | 2 | 0 | 0 | – | 24 s | 28 % |
-| 2026-12-06 | Dieses Tier muss nur 1× pro Woche aufs Klo 😳 | video | 127 | 129 | 0 | 0 | 0 | – | 4,3 s | 12 % |
+| 2026-12-05 | Warum schießen diese Blitze nach oben? 😱 | video | 99 | 105 | 1 | 0 | 0 | – | 7,7 s | 21 % |
+| 2026-12-05 | Seit fast 100 Jahren wartet die Welt auf dies | video | 153 | 170 | 2 | 0 | 0 | – | 24 s | – |
+| 2026-12-06 | Dieses Tier muss nur 1× pro Woche aufs Klo 😳 | video | 127 | 129 | 0 | 0 | 0 | – | 4,3 s | 11 % |
 | 2026-12-06 | Tischtennis mit einem Ball aus Wasser 🤯 | video | 125 | 133 | 0 | 0 | 0 | – | 7,1 s | 18 % |
-| 2026-12-06 | Er maß die ganze Erde – nur mit einem Stock � | video | 111 | 124 | 1 | 0 | 1 | – | 13,3 s | 17 % |
-| 2026-12-07 | Warum singt dieser Vogel mitten in der Nacht? | video | 9 | 11 | 0 | 0 | 0 | – | 6,8 s | 33 % |
-| 2026-12-07 | Starre 20 Sekunden auf den Punkt – dann passi | video | 103 | 116 | 0 | 0 | 0 | – | 5,9 s | 15 % |
-| 2026-12-07 | Alle lachten den Schüler aus – dann prüfte es | video | 103 | 117 | 1 | 0 | 0 | – | 11,1 s | 21 % |
-| 2026-12-08 | Siehst du die Gesichter? Dein Gehirn macht et | video | 108 | 132 | 0 | 0 | 0 | – | 7,8 s | 36 % |
-| 2026-12-08 | Das schnellste Objekt, das Menschen je gebaut | video | 114 | 136 | 0 | 0 | 0 | – | 7,1 s | 38 % |
-| 2026-12-08 | Schlaue Ratten, dumme Ratten – doch der Fehle | video | 109 | 127 | 1 | 0 | 0 | – | 15,2 s | 30 % |
-| 2026-12-09 | Die 3 kältesten Orte, die wir kennen 🥶 | video | 105 | 149 | 0 | 0 | 0 | – | 12,1 s | 45 % |
-| 2026-12-09 | Das größte Nagetier der Welt frisst seinen ei | video | 103 | 120 | 0 | 0 | 0 | – | 6,4 s | 33 % |
-| 2026-12-09 | 300 Millionen Sterne auf einem einzigen Bild  | video | 113 | 138 | 3 | 0 | 0 | – | 6,8 s | 37 % |
-| 2026-12-10 | Das dichteste Fell aller Säugetiere 🦦 | video | 104 | 107 | 1 | 0 | 0 | – | 5,1 s | 27 % |
-| 2026-12-10 | 100 Meter in 5,95 Sekunden – schneller als Us | video | 106 | 125 | 0 | 0 | 0 | – | 7,1 s | 32 % |
-| 2026-12-10 | Dieser Hund kannte 1.022 Wörter – und dann wu | video | 33 | 36 | 0 | 0 | 0 | – | 7,4 s | 14 % |
-| 2026-12-11 | Elefanten rufen sich beim Namen 😳 | video | 117 | 127 | 2 | 0 | 0 | – | 4,2 s | 21 % |
-| 2026-12-11 | Diesem Tier wächst ein ganzes Bein einfach na | video | 107 | 115 | 0 | 0 | 0 | – | 4,7 s | 21 % |
-| 2026-12-11 | Delfine schlafen mit halbem Gehirn – und du m | video | 107 | 109 | 1 | 0 | 0 | – | 3,4 s | 14 % |
-| 2026-12-12 | Dieses Herz schlägt nur 2× pro Minute 😳 | video | 113 | 130 | 0 | 0 | 0 | – | 7 s | 36 % |
-| 2026-12-12 | Auf diesem Planeten ist ein Tag länger als ei | video | 105 | 119 | 0 | 0 | 0 | – | 16,9 s | 22 % |
-| 2026-12-12 | Warum schlafen Flamingos auf einem Bein? 🦩 | video | 101 | 108 | 0 | 0 | 0 | – | 3,2 s | 16 % |
-| 2026-12-14 | Diesen Blick hat dein Hund nicht zufällig 🥺 | video | 12 | 16 | 0 | 0 | 0 | – | 5,6 s | 27 % |
-| 2026-12-14 | In diesen Sturm passt die ganze Erde 😱 | video | 102 | 122 | 0 | 0 | 0 | – | 7,6 s | 34 % |
-| 2026-12-14 | Auf diesem Planeten springst du über 3 Meter  | video | 105 | 112 | 1 | 0 | 0 | – | 17,9 s | 31 % |
-| 2026-12-15 | In diesen Stern passen 1,3 Millionen Erden 🤯 | video | 124 | 146 | 2 | 0 | 0 | – | 14,7 s | 40 % |
-| 2026-12-15 | So sieht dein Hund diesen roten Ball 😳 | video | 149 | 183 | 0 | 0 | 0 | – | 7,7 s | 37 % |
-| 2026-12-15 | Warum wir Selbstgebautes so lieben 🤯 | video | 94 | 103 | 0 | 1 | 0 | – | 7,5 s | 14 % |
-| 2026-12-16 | Dieser Sturm reichte einmal um den Planeten � | video | 58 | 67 | 0 | 0 | 0 | – | 5,5 s | 27 % |
-| 2026-12-16 | Dieser Pinguin schläft 10.000 Mal am Tag ein  | video | 86 | 104 | 0 | 0 | 1 | – | 7,8 s | 42 % |
-| 2026-12-16 | Dieser Hai wird über 270 Jahre alt 🤯 | video | 110 | 142 | 1 | 0 | 0 | – | 10,6 s | 59 % |
-| 2026-12-17 | Deine Katze kennt ihren Namen 😼 | video | 108 | 137 | 0 | 0 | 0 | – | 7,3 s | 42 % |
-| 2026-12-17 | Das giftigste Tier im Meer ist ein Würfel 😱 | video | 127 | 144 | 0 | 0 | 0 | – | 5,8 s | 31 % |
-| 2026-12-17 | Auf diesem Mond brodeln hunderte Vulkane 🌋 | video | 60 | 67 | 1 | 0 | 0 | – | 5,2 s | 25 % |
-| 2026-12-18 | Der größte Fisch der Welt frisst winzige Tier | video | 104 | 124 | 0 | 0 | 0 | – | 5,4 s | 32 % |
-| 2026-12-18 | Dein Hund riecht, wenn du gestresst bist 🐶 | video | 102 | 111 | 0 | 0 | 0 | – | 5,4 s | 32 % |
-| 2026-12-18 | Licht braucht 4 Jahre durch diese Säule 🌌 | video | 126 | 144 | 1 | 0 | 0 | – | 7,2 s | 34 % |
-| 2026-12-22 | Mehr als jeder 2. Hund hat Angst vor Feuerwer | video | 64 | 69 | 1 | 0 | 0 | – | 3,8 s | 23 % |
-| 2026-12-22 | Auf Neptun ist es mittags wie bei uns in der  | video | 107 | 119 | 0 | 0 | 0 | – | 6,4 s | 33 % |
-| 2026-12-23 | Rentiere bekommen im Winter blaue Augen 😳 | video | 101 | 106 | 0 | 0 | 0 | – | 3,2 s | 17 % |
-| 2026-12-23 | Der heißeste Planet ist nicht der sonnennächs | video | 101 | 120 | 0 | 0 | 0 | – | 6,8 s | 35 % |
-| 2026-12-23 | Der größte Vulkan im Sonnensystem steht auf d | video | 127 | 162 | 0 | 0 | 1 | – | 7,5 s | 47 % |
-| 2026-12-24 | Im Weltall steht ein Weihnachtsbaum aus Stern | video | 67 | 69 | 0 | 0 | 0 | – | 2,4 s | 12 % |
-| 2026-12-24 | Fast 1 Tonne schwer – und schneller als du 😳 | video | 102 | 108 | 0 | 0 | 0 | – | 3,6 s | 17 % |
-| 2026-12-25 | Was machen Vögel, wenn das Feuerwerk knallt?  | video | 101 | 128 | 0 | 0 | 0 | – | 8,2 s | 38 % |
-| 2026-12-25 | Dieses Tier wirft jedes Jahr sein Geweih ab � | video | 111 | 123 | 0 | 0 | 0 | – | 4,2 s | 22 % |
-| 2026-12-26 | Warum kommen Raben, sobald Wölfe jagen? 🐺 | video | 65 | 68 | 0 | 0 | 0 | – | 3,3 s | 18 % |
+| 2026-12-06 | Er maß die ganze Erde – nur mit einem Stock � | video | 111 | 124 | 1 | 0 | 1 | – | 13,3 s | – |
+| 2026-12-07 | Warum singt dieser Vogel mitten in der Nacht? | video | 9 | 11 | 0 | 0 | 0 | – | 6,8 s | 17 % |
+| 2026-12-07 | Starre 20 Sekunden auf den Punkt – dann passi | video | 103 | 116 | 0 | 0 | 0 | – | 5,9 s | – |
+| 2026-12-07 | Alle lachten den Schüler aus – dann prüfte es | video | 103 | 117 | 1 | 0 | 0 | – | 11,1 s | – |
+| 2026-12-08 | Siehst du die Gesichter? Dein Gehirn macht et | video | 108 | 132 | 0 | 0 | 0 | – | 7,8 s | 18 % |
+| 2026-12-08 | Das schnellste Objekt, das Menschen je gebaut | video | 114 | 136 | 0 | 0 | 0 | – | 7,1 s | 17 % |
+| 2026-12-08 | Schlaue Ratten, dumme Ratten – doch der Fehle | video | 109 | 127 | 1 | 0 | 0 | – | 15,2 s | – |
+| 2026-12-09 | Die 3 kältesten Orte, die wir kennen 🥶 | video | 105 | 149 | 0 | 0 | 0 | – | 12,1 s | 30 % |
+| 2026-12-09 | Das größte Nagetier der Welt frisst seinen ei | video | 103 | 120 | 0 | 0 | 0 | – | 6,4 s | 15 % |
+| 2026-12-09 | 300 Millionen Sterne auf einem einzigen Bild  | video | 113 | 138 | 3 | 0 | 0 | – | 6,8 s | 25 % |
+| 2026-12-10 | Das dichteste Fell aller Säugetiere 🦦 | video | 104 | 107 | 1 | 0 | 0 | – | 5,1 s | 17 % |
+| 2026-12-10 | 100 Meter in 5,95 Sekunden – schneller als Us | video | 106 | 125 | 0 | 0 | 0 | – | 7,1 s | 17 % |
+| 2026-12-10 | Dieser Hund kannte 1.022 Wörter – und dann wu | video | 33 | 36 | 0 | 0 | 0 | – | 7,4 s | – |
+| 2026-12-11 | Elefanten rufen sich beim Namen 😳 | video | 117 | 127 | 2 | 0 | 0 | – | 4,2 s | 10 % |
+| 2026-12-11 | Diesem Tier wächst ein ganzes Bein einfach na | video | 107 | 115 | 0 | 0 | 0 | – | 4,7 s | 14 % |
+| 2026-12-11 | Delfine schlafen mit halbem Gehirn – und du m | video | 107 | 109 | 1 | 0 | 0 | – | 3,4 s | 10 % |
+| 2026-12-12 | Dieses Herz schlägt nur 2× pro Minute 😳 | video | 113 | 130 | 0 | 0 | 0 | – | 7 s | 17 % |
+| 2026-12-12 | Auf diesem Planeten ist ein Tag länger als ei | video | 105 | 119 | 0 | 0 | 0 | – | 16,9 s | – |
+| 2026-12-12 | Warum schlafen Flamingos auf einem Bein? 🦩 | video | 101 | 108 | 0 | 0 | 0 | – | 3,2 s | 11 % |
+| 2026-12-14 | Diesen Blick hat dein Hund nicht zufällig 🥺 | video | 12 | 16 | 0 | 0 | 0 | – | 5,6 s | 17 % |
+| 2026-12-14 | In diesen Sturm passt die ganze Erde 😱 | video | 102 | 122 | 0 | 0 | 0 | – | 7,6 s | 19 % |
+| 2026-12-14 | Auf diesem Planeten springst du über 3 Meter  | video | 105 | 112 | 1 | 0 | 0 | – | 17,9 s | – |
+| 2026-12-15 | In diesen Stern passen 1,3 Millionen Erden 🤯 | video | 124 | 146 | 2 | 0 | 0 | – | 14,7 s | – |
+| 2026-12-15 | So sieht dein Hund diesen roten Ball 😳 | video | 149 | 183 | 0 | 0 | 0 | – | 7,7 s | 20 % |
+| 2026-12-15 | Warum wir Selbstgebautes so lieben 🤯 | video | 94 | 103 | 0 | 1 | 0 | – | 7,5 s | – |
+| 2026-12-16 | Dieser Sturm reichte einmal um den Planeten � | video | 58 | 67 | 0 | 0 | 0 | – | 5,5 s | 13 % |
+| 2026-12-16 | Dieser Pinguin schläft 10.000 Mal am Tag ein  | video | 86 | 104 | 0 | 0 | 1 | – | 7,8 s | 26 % |
+| 2026-12-16 | Dieser Hai wird über 270 Jahre alt 🤯 | video | 110 | 142 | 1 | 0 | 0 | – | 10,6 s | 32 % |
+| 2026-12-17 | Deine Katze kennt ihren Namen 😼 | video | 108 | 137 | 0 | 0 | 0 | – | 7,3 s | 22 % |
+| 2026-12-17 | Das giftigste Tier im Meer ist ein Würfel 😱 | video | 127 | 144 | 0 | 0 | 0 | – | 5,8 s | 16 % |
+| 2026-12-17 | Auf diesem Mond brodeln hunderte Vulkane 🌋 | video | 60 | 67 | 1 | 0 | 0 | – | 5,2 s | 15 % |
+| 2026-12-18 | Der größte Fisch der Welt frisst winzige Tier | video | 104 | 124 | 0 | 0 | 0 | – | 5,4 s | 16 % |
+| 2026-12-18 | Dein Hund riecht, wenn du gestresst bist 🐶 | video | 102 | 111 | 0 | 0 | 0 | – | 5,4 s | 18 % |
+| 2026-12-18 | Licht braucht 4 Jahre durch diese Säule 🌌 | video | 126 | 144 | 1 | 0 | 0 | – | 7,2 s | 22 % |
+| 2026-12-22 | Mehr als jeder 2. Hund hat Angst vor Feuerwer | video | 64 | 69 | 1 | 0 | 0 | – | 3,8 s | 12 % |
+| 2026-12-22 | Auf Neptun ist es mittags wie bei uns in der  | video | 107 | 119 | 0 | 0 | 0 | – | 6,4 s | 18 % |
+| 2026-12-23 | Rentiere bekommen im Winter blaue Augen 😳 | video | 101 | 106 | 0 | 0 | 0 | – | 3,2 s | 10 % |
+| 2026-12-23 | Der heißeste Planet ist nicht der sonnennächs | video | 101 | 120 | 0 | 0 | 0 | – | 6,8 s | 21 % |
+| 2026-12-23 | Der größte Vulkan im Sonnensystem steht auf d | video | 127 | 162 | 0 | 0 | 1 | – | 7,5 s | 23 % |
+| 2026-12-24 | Im Weltall steht ein Weihnachtsbaum aus Stern | video | 67 | 69 | 0 | 0 | 0 | – | 2,4 s | 7 % |
+| 2026-12-24 | Fast 1 Tonne schwer – und schneller als du 😳 | video | 102 | 108 | 0 | 0 | 0 | – | 3,6 s | 11 % |
+| 2026-12-25 | Was machen Vögel, wenn das Feuerwerk knallt?  | video | 101 | 128 | 0 | 0 | 0 | – | 8,2 s | 23 % |
+| 2026-12-25 | Dieses Tier wirft jedes Jahr sein Geweih ab � | video | 111 | 123 | 0 | 0 | 0 | – | 4,2 s | 15 % |
+| 2026-12-26 | Warum kommen Raben, sobald Wölfe jagen? 🐺 | video | 65 | 68 | 0 | 0 | 0 | – | 3,3 s | 9 % |
 
 ## YouTube
 
-92 Videos, 45.774 Aufrufe gesamt (Stand: `node youtube.js statistik`).
+96 Videos, 45.901 Aufrufe gesamt (Stand: `node youtube.js statistik`).
 
 | Art | Videos | Aufrufe (Median) | Likes gesamt |
 |---|---|---|---|
-| Video-Short (echtes Video) | 83 | 647 | 355 |
+| Video-Short (echtes Video) | 87 | 589 | 356 |
 | Folien-Reel | 5 | 1 | 0 |
 | Kurz-Doku | 4 | 14,5 | 5 |
 
@@ -252,6 +252,7 @@ Gesamtreichweite: 14.385 Konten, Median pro Post: 108.
 |---|---|---|
 | 7 Uhr | 5 | 56 |
 | 8 Uhr | 6 | 1 |
+| 11 Uhr | 1 | 26 |
 | 12 Uhr | 14 | 470 |
 | 16 Uhr | 24 | 680,5 |
 | 18 Uhr | 2 | 615 |

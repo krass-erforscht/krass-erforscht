@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-28-wanderfalke",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 19
+ },
+ "source": {
+  "name": "National Park Service, Mississippi National River and Recreation Area: „Peregrine Falcon (Falco peregrinus)“",
+  "url": "https://www.nps.gov/miss/learn/nature/birdspere.htm"
+ },
+ "video": {
+  "file": "videos/2026-12-28-wanderfalke.mp4",
+  "start": 0,
+  "duration": 30.28,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Kytabu / Wikimedia Commons (CC BY-SA 4.0), Diego González Dopico / iNaturalist (CC BY), Brooke J. / iNaturalist (CC BY), Sunny Joseph / iNaturalist (CC BY), Luke / iNaturalist (CC BY-SA), National Park Service (Public Domain (NPS)), Paul Hurtado / Wikimedia Commons (CC BY-SA 2.0), Shirley Zundell / iNaturalist (CC BY)",
+  "short": "Wikimedia Commons / iNaturalist / National Park Service (CC BY-SA / CC BY / Public Domain (NPS))",
+  "license": "CC BY-SA 4.0 / CC BY / CC BY-SA / Public Domain (NPS) / CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Peregrine_falcon_(Falco_peregrinus)_in_flight,_Cape_Baily,_Kamay_Botany_Bay_NSW_Jun_2022.jpg",
+  "symbolisch": false,
+  "headline": "Dieser Vogel hat **Bremsen** in der Nase – und braucht sie auch 😳",
+  "captions": [
+   "In der Nase dieses Vogels sitzen kleine Vorsprünge aus Knochen, die beim Fliegen die Atemluft bremsen.",
+   "Der Wanderfalke gilt als schnellstes Tier der Welt.",
+   "Im Sturzflug auf Beute erreicht er bis zu dreihundertzwanzig Kilometer pro Stunde.",
+   "Meist reichen ihm aber rund hundertsechzig Kilometer pro Stunde, schneller als nötig jagt er wohl nicht.",
+   "In Städten jagt er oft Straßentauben.",
+   "Das war Teil neunzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voice": [
+   "In der Nase dieses Vogels sitzen kleine Vorsprünge aus Knochen, die beim Fliegen die Atemluft bremsen.",
+   "Der Wanderfalke gilt als schnellstes Tier der Welt.",
+   "Im Sturzflug auf Beute erreicht er bis zu dreihundertzwanzig Kilometer pro Stunde.",
+   "Meist reichen ihm aber rund hundertsechzig Kilometer pro Stunde, schneller als nötig jagt er wohl nicht.",
+   "In Städten jagt er oft Straßentauben.",
+   "Das war Teil neunzehn der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "In der Nase dieses Vogels sitzen kleine Vorsprünge aus Knochen, die beim Fliegen die Atemluft bremsen.",
+   "Der Wanderfalke gilt als schnellstes Tier der Welt.",
+   "Im Sturzflug auf Beute erreicht er bis zu 320 Kilometer pro Stunde.",
+   "Meist reichen ihm aber rund 160 Kilometer pro Stunde, schneller als nötig jagt er wohl nicht.",
+   "In Städten jagt er oft Straßentauben.",
+   "Das war Teil 19 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Dieser Vogel hat **Bremsen** in der Nase – und braucht sie auch 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Wanderfalke: Im Sturzflug auf Beute erreicht er laut National Park Service bis zu 320 km/h, meist sind es aber eher rund 160. Kleine Knochenvorsprünge in den Nasenlöchern bremsen dabei die einströmende Luft.\nHättest du gedacht, dass ein Vogel so schnell werden kann?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: National Park Service, „Peregrine Falcon (Falco peregrinus)“ · Text und Stimme mit KI erstellt\n#wanderfalke #krasserekorde #tiere #vögel #wissen"
+}

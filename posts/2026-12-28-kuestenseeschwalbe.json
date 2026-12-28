@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-28-kuestenseeschwalbe",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 20
+ },
+ "source": {
+  "name": "University of Texas Marine Science Institute, Science and the Sea: „Arctic Terns“",
+  "url": "https://utmsi.utexas.edu/science-and-the-sea/radio-program/arctic-terns/"
+ },
+ "video": {
+  "file": "videos/2026-12-28-kuestenseeschwalbe.mp4",
+  "start": 0,
+  "duration": 32.98,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Blake Ross / iNaturalist (CC BY), steve b / iNaturalist (CC0), Brian Gratwicke / iNaturalist (CC BY), Алексей Логинов / iNaturalist (CC BY), Afsar Nayakkan / iNaturalist (CC BY), Tomás Tamagno / iNaturalist (CC BY), Anna Stalcup / iNaturalist (CC0)",
+  "short": "iNaturalist (CC BY / CC0)",
+  "license": "CC BY / CC0",
+  "page": "https://www.inaturalist.org/observations/195679642",
+  "symbolisch": false,
+  "headline": "Dieser kleine Vogel fliegt im Leben **dreimal** zum Mond und zurück 😳",
+  "captions": [
+   "Dieser Vogel ist nur dreißig Zentimeter lang und fliegt jedes Jahr von der Arktis zur Antarktis.",
+   "Ein Drittel des Jahres verbringt diese Seeschwalbe nur mit dieser Reise.",
+   "Hin und zurück sind das rund zweiundsiebzigtausend Kilometer, die längste bekannte Strecke aller Vögel.",
+   "Für den Weg nach Süden braucht sie etwa drei Monate, zurück nur halb so lange.",
+   "Sie kann über dreißig Jahre alt werden und fliegt dabei dreimal zum Mond und zurück.",
+   "Das war Teil zwanzig der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voice": [
+   "Dieser Vogel ist nur dreißig Zentimeter lang und fliegt jedes Jahr von der Arktis zur Antarktis.",
+   "Ein Drittel des Jahres verbringt diese Seeschwalbe nur mit dieser Reise.",
+   "Hin und zurück sind das rund zweiundsiebzigtausend Kilometer, die längste bekannte Strecke aller Vögel.",
+   "Für den Weg nach Süden braucht sie etwa drei Monate, zurück nur halb so lange.",
+   "Sie kann über dreißig Jahre alt werden und fliegt dabei dreimal zum Mond und zurück.",
+   "Das war Teil zwanzig der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Dieser Vogel ist nur 30 Zentimeter lang und fliegt jedes Jahr von der Arktis zur Antarktis.",
+   "Ein Drittel des Jahres verbringt diese Seeschwalbe nur mit dieser Reise.",
+   "Hin und zurück sind das rund 72.000 Kilometer, die längste bekannte Strecke aller Vögel.",
+   "Für den Weg nach Süden braucht sie etwa 3 Monate, zurück nur halb so lange.",
+   "Sie kann über 30 Jahre alt werden und fliegt dabei 3-mal zum Mond und zurück.",
+   "Das war Teil 20 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Dieser kleine Vogel fliegt im Leben **dreimal** zum Mond und zurück 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Küstenseeschwalbe: Sie pendelt jedes Jahr zwischen Arktis und Antarktis, fast 45.000 Meilen, also rund 72.000 Kilometer. Laut University of Texas reicht ihre Lebensstrecke für dreimal zum Mond und zurück.\nHättest du gedacht, dass ein so kleiner Vogel so weit fliegt?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: University of Texas Marine Science Institute, „Arctic Terns“ · Text und Stimme mit KI erstellt\n#küstenseeschwalbe #krasserekorde #vögel #tiere #wissen"
+}
