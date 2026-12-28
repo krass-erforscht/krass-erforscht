@@ -40,6 +40,7 @@ Fakten Punkt 33k: Tier-Rettungsgeschichten). Eigene Daten passen: Hundeblick 949
 | 25.12. | – | 40.631 gesamt (+1.800 in 24 h) | – | Bison (yt-kurz, 31 s) 905 in 13 h, Venus 908, Rentier (yt-kurz) 774, Weihnachtsbaum 570 – Ausspielung stabil | Bison 102, Venus 101, Weihnachtsbaum 62 (Heiligabend) |
 | 26.12. | – | 42.187 gesamt (+1.550 in 24 h) | – | Alle 5 Shorts seit 23.12. bei 896–995 Aufrufen; yt-kurz (Rentier 978, Bison 931) ≈ normal (Venus 995) → Länge 28–35 s egal, Thema entscheidet | Elch 111, Feuerwerk-Vögel 101 |
 | 27.12. (So) | **28** | 44.380 gesamt (+2.200 in 24 h) | – | Alle Shorts seit 23.12. bei 880–1.060; Abo-Zuwachs seit 06.12. ≈ 0,8/Tag → Hochrechnung 31.12. ≈ 31, 50 Abos ≈ Ende Januar. Schwerpunkt YouTube seit 26.12. | IG nur Nebenprodukt |
+| 28.12. | – | 45.774 gesamt (+1.400 in 24 h) | – | Shorts 25.–27.12.: 879–1.049; Gabelbock nach 10 h 381 (noch < 48 h) | Mond, Gabelbock auf IG |
 
 ## PLAN AB 07.12. (Nutzer: „Plan, der auf Grundlage unserer Daten wirklich funktioniert“ – täglich weiter verbessern)
 
@@ -164,6 +165,7 @@ Werkzeug: `node nischen.js` (jeden Montag + bei Bedarf) → `data/nischen.md`. G
 
 ## Hype-Tagebuch (täglich `node hype.js`, Aufrufe pro Stunde der letzten 72 h)
 
+- **28.12.** (Hype): „Der Specht ist unglaublich gebaut“ 21.600/h (Tier-Anatomie), Tierbabys/Katzen; 0–20 s 789/h vs. 119/h. Vorbild-Radar: Wortweise (72k Aufrufe/Tag), Ab ins Weltall (65k), WissenVonSeite (59k). **Übernehmen:** Specht-Rätsel (Current Biology 2022).
 - **27.12.** (Hype): Bushcraft-Clips dominieren, sonst Tier-/Bauernhof-Humor (12.100/h); 0–20 s extrem vorn (992/h vs. 65/h). **Übernehmen:** Rekord-Tier (Gabelbock, schnellstes Landtier Nordamerikas) + Weltall (Mond entfernt sich), beide kurz.
 - **26.12.** (Hype): Silvester-Hunde weiter oben (23.500/h), „Mondfisch erklärt“ 8.800/h (Tier-Rekord); 0–20 s 312/h vs. 45/h bei 36–60 s. **Übernehmen:** Mondfisch als Krasse Rekorde Teil 18.
 - **25.12.** (Hype): Silvester-Hunde/Feuerwerk (35.400/h, 24 s), Hundevideos, Wintervögel; 0–20 s weiter vorn (384/h vs. 56/h). **Übernehmen:** Silvester-Thema „Was machen Vögel beim Feuerwerk?“ (Studie Sci. Rep. 2023).

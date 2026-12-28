@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-27T06:46:21.442Z",
+  "aktualisiert": "2026-12-28T06:46:36.275Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -38,9 +38,9 @@
     },
     {
       "gruppe": "uhrzeit:20",
-      "posts": 23,
-      "punkte": 1.75,
-      "reichweite": 153,
+      "posts": 24,
+      "punkte": 1.68,
+      "reichweite": 151,
       "follower": 0
     },
     {
@@ -66,23 +66,16 @@
     },
     {
       "gruppe": "thema:weltraum",
-      "posts": 30,
-      "punkte": 1.11,
-      "reichweite": 140,
+      "posts": 31,
+      "punkte": 1.08,
+      "reichweite": 139,
       "follower": 0
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 71,
-      "punkte": 1.01,
-      "reichweite": 179,
-      "follower": 0
-    },
-    {
-      "gruppe": "format:video",
-      "posts": 79,
-      "punkte": 0.95,
-      "reichweite": 176,
+      "posts": 73,
+      "punkte": 0.98,
+      "reichweite": 177,
       "follower": 0
     },
     {
@@ -90,6 +83,13 @@
       "posts": 3,
       "punkte": 0.95,
       "reichweite": 106,
+      "follower": 0
+    },
+    {
+      "gruppe": "format:video",
+      "posts": 81,
+      "punkte": 0.92,
+      "reichweite": 175,
       "follower": 0
     },
     {
@@ -108,23 +108,16 @@
     },
     {
       "gruppe": "thema:tiere",
-      "posts": 33,
-      "punkte": 0.72,
+      "posts": 34,
+      "punkte": 0.7,
       "reichweite": 115,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:12",
-      "posts": 27,
-      "punkte": 0.7,
-      "reichweite": 118,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:21",
-      "posts": 2,
-      "punkte": 0.46,
-      "reichweite": 131,
+      "posts": 28,
+      "punkte": 0.68,
+      "reichweite": 117,
       "follower": 0
     },
     {
@@ -132,6 +125,13 @@
       "posts": 1,
       "punkte": 0.46,
       "reichweite": 217,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:21",
+      "posts": 2,
+      "punkte": 0.45,
+      "reichweite": 131,
       "follower": 0
     },
     {

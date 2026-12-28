@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-28-specht",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "test": "hype-thema",
+ "source": {
+  "name": "Van Wassenbergh et al., „Woodpeckers minimize cranial absorption of shocks“, Current Biology 2022",
+  "url": "https://doi.org/10.1016/j.cub.2022.05.052"
+ },
+ "image": {
+  "file": "images/2026-12-28-specht.jpg",
+  "credit": "Paolo Zucca, via iNaturalist",
+  "short": "Video: NPS; Fotos: iNaturalist (CC BY)",
+  "license": "CC BY",
+  "page": "https://www.inaturalist.org/observations/8762323"
+ },
+ "video": {
+  "file": "videos/2026-12-28-specht.mp4",
+  "start": 0,
+  "duration": 24.5,
+  "kurz": 4,
+  "vollbild": true,
+  "fokus": 0.5,
+  "credit": "Video: National Park Service, Mount Rainier („Mountain Moment: Hairy Woodpecker“, gemeinfrei); Fotos via iNaturalist: Вячеслав Юсупов, Константин Селивёрстов, Paolo Zucca, katunchik, Mourad Harzallah (alle CC BY)",
+  "short": "Video: NPS (gemeinfrei); Fotos: iNaturalist (CC BY)",
+  "license": "Public Domain / CC BY",
+  "page": "https://www.nps.gov/media/video/view.htm?id=D53F37DC-45A0-4D51-91BD-DD18BB80EBA3",
+  "symbolisch": false,
+  "headline": "Warum bekommt ein **Specht** keine Gehirnerschütterung? 🤯",
+  "captions": [
+   "Keine **Gehirnerschütterung?** 🤯",
+   "Kopf wie ein **Helm?**",
+   "**3 Arten** gemessen",
+   "Ein **steifer Hammer** 🔨",
+   "Kleines Gehirn: **sicher**",
+   "Ja oder nein? 👇"
+  ],
+  "voice": [
+   "Warum bekommt ein Specht keine Gehirnerschütterung?",
+   "Lange dachten Forschende, sein Kopf dämpft die Schläge wie ein Helm.",
+   "Doch Messungen an drei Spechtarten zeigten das Gegenteil.",
+   "Sein Kopf ist ein steifer Hammer, der kaum etwas abfedert.",
+   "Laut Simulationen bleibt sein kleines Gehirn trotzdem unter der Grenze für Gehirnerschütterungen.",
+   "Hättest du das gedacht? Ja oder nein?"
+  ],
+  "voiceText": [
+   "Warum bekommt ein Specht keine Gehirnerschütterung?",
+   "Lange dachten Forschende, sein Kopf dämpft die Schläge wie ein Helm.",
+   "Doch Messungen an 3 Spechtarten zeigten das Gegenteil.",
+   "Sein Kopf ist ein steifer Hammer, der kaum etwas abfedert.",
+   "Laut Simulationen bleibt sein kleines Gehirn trotzdem unter der Grenze für Gehirnerschütterungen.",
+   "Hättest du das gedacht? Ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Tiere",
+   "title": "Warum bekommt ein **Specht** keine Gehirnerschütterung? 🤯"
+  },
+  {
+   "type": "cta",
+   "label": "Täglich ein Wow",
+   "title": "Folge für mehr verrückte Fakten aus der Wissenschaft."
+  }
+ ],
+ "caption": "Specht und Gehirnerschütterung: Lange galt der Spechtschädel als eingebauter Stoßdämpfer – sogar Helme wurden davon inspiriert 🤯 Messungen an drei Spechtarten zeigten aber das Gegenteil: Der Kopf wirkt wie ein steifer Hammer und federt kaum etwas ab. Laut Simulationen bleibt das kleine Gehirn trotzdem unter der Grenze, ab der Gehirnerschütterungen bei Primaten auftreten (Current Biology, 2022).\n\nHättest du das gedacht – ja oder nein? 👇\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\n\nFolge für mehr verrückte Fakten aus der Wissenschaft.\n\nQuelle: Van Wassenbergh et al., Current Biology 2022 · Text und Stimme mit KI erstellt\nVideo: National Park Service, Mount Rainier („Mountain Moment: Hairy Woodpecker“, gemeinfrei); Fotos via iNaturalist: Вячеслав Юсупов, Константин Селивёрстов, Paolo Zucca, katunchik, Mourad Harzallah (alle CC BY)\n#specht #vögel #tiere #biologie #wissenschaft"
+}
