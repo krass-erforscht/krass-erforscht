@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-28-braunbaer",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "National Park Service, Katmai: „Fat Bear Week: Past and Present“",
+  "url": "https://www.nps.gov/katm/learn/nature/fat-bear-week-past-and-present.htm"
+ },
+ "video": {
+  "file": "videos/2026-12-28-braunbaer.mp4",
+  "start": 0,
+  "duration": 28.75,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "Mike's Birds from Riverside, CA, US / Wikimedia Commons (CC BY-SA 2.0), Cody Stricker / iNaturalist (CC BY), Annika Lindqvist / iNaturalist (CC BY), Валерия Ковалева / iNaturalist (CC BY), Nathan Ruser / iNaturalist (CC BY), Fábio Olmos / iNaturalist (CC BY)",
+  "short": "Wikimedia Commons / iNaturalist (CC BY-SA / CC BY)",
+  "license": "CC BY-SA 2.0 / CC BY",
+  "page": "https://commons.wikimedia.org/wiki/File:Brown_bear_fishing_for_salmon_--_Crescent_Lake,_Alaska_-_August_2015.webm",
+  "symbolisch": false,
+  "headline": "Diese Bären verlieren im Winter bis zu **ein Drittel** ihres Gewichts 😳",
+  "captions": [
+   "Diese Bären fressen in etwa sechs Monaten genug für den ganzen Winter.",
+   "Lachs gibt es für sie nur von Ende Juni bis September.",
+   "In ihrer Heimat in Alaska leben sogar mehr Braunbären als Menschen.",
+   "Große Bären legen vor dem Winter mehrere hundert Pfund Fett zu.",
+   "Im Winterschlaf leben sie nur von diesem Fett.",
+   "Dabei verlieren sie bis zu einem Drittel ihres Gewichts.",
+   "Würdest du so einen Winter lieber verschlafen oder wach erleben?"
+  ],
+  "voice": [
+   "Diese Bären fressen in etwa sechs Monaten genug für den ganzen Winter.",
+   "Lachs gibt es für sie nur von Ende Juni bis September.",
+   "In ihrer Heimat in Alaska leben sogar mehr Braunbären als Menschen.",
+   "Große Bären legen vor dem Winter mehrere hundert Pfund Fett zu.",
+   "Im Winterschlaf leben sie nur von diesem Fett.",
+   "Dabei verlieren sie bis zu einem Drittel ihres Gewichts.",
+   "Würdest du so einen Winter lieber verschlafen oder wach erleben?"
+  ],
+  "voiceText": [
+   "Diese Bären fressen in etwa 6 Monaten genug für den ganzen Winter.",
+   "Lachs gibt es für sie nur von Ende Juni bis September.",
+   "In ihrer Heimat in Alaska leben sogar mehr Braunbären als Menschen.",
+   "Große Bären legen vor dem Winter mehrere 100 Pfund Fett zu.",
+   "Im Winterschlaf leben sie nur von diesem Fett.",
+   "Dabei verlieren sie bis zu einem Drittel ihres Gewichts.",
+   "Würdest du so einen Winter lieber verschlafen oder wach erleben?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Diese Bären verlieren im Winter bis zu **ein Drittel** ihres Gewichts 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Braunbär: Die Bären im Katmai-Nationalpark in Alaska fressen sich in etwa sechs Monaten genug Fett für den ganzen Winter an. Im Winterschlaf leben sie nur davon und verlieren bis zu ein Drittel ihres Gewichts. Würdest du so lange schlafen wollen?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: National Park Service, Katmai · Text und Stimme mit KI erstellt\n#braunbär #bären #tiere #wissen #krasserforscht"
+}
