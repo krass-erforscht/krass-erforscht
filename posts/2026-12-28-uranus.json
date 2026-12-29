@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-28-uranus",
+ "category": "Weltall",
+ "topic": "weltraum",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "NASA Science: „Uranus Facts“",
+  "url": "https://science.nasa.gov/uranus/facts/"
+ },
+ "video": {
+  "file": "videos/2026-12-28-uranus.mp4",
+  "start": 0,
+  "duration": 31.9,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "ESA/Webb, NASA & CSA (CC BY 4.0), NASA/JPL (Public Domain (NASA)), NASA/JPL-Caltech / Wikimedia Commons (Public domain), NASA/LaRC (Public Domain (NASA))",
+  "short": "NASA & CSA / NASA/JPL / Wikimedia Commons / NASA/LaRC (CC BY / Public Domain (NASA) / Public domain)",
+  "license": "CC BY 4.0 / Public Domain (NASA) / Public domain",
+  "page": "https://esawebb.org/videos/weic2310a/",
+  "symbolisch": false,
+  "headline": "Auf diesem Planeten dauert der Winter **21 Jahre** 😳",
+  "captions": [
+   "Dieser Planet liegt fast auf der Seite, während er um die Sonne kreist.",
+   "Seine Achse ist um fast achtundneunzig Grad gekippt.",
+   "Ein Jahr dort dauert so lange wie vierundachtzig Jahre bei uns.",
+   "Deshalb hat eine Hälfte einen einundzwanzig Jahre langen, dunklen Winter.",
+   "Dort kann es bis zu minus zweihundertvierundzwanzig Grad Celsius kalt werden.",
+   "Und der Wind weht dort mit bis zu neunhundert Kilometern pro Stunde.",
+   "Würdest du dort einen Winter überstehen, ja oder nein?"
+  ],
+  "voice": [
+   "Dieser Planet liegt fast auf der Seite, während er um die Sonne kreist.",
+   "Seine Achse ist um fast achtundneunzig Grad gekippt.",
+   "Ein Jahr dort dauert so lange wie vierundachtzig Jahre bei uns.",
+   "Deshalb hat eine Hälfte einen einundzwanzig Jahre langen, dunklen Winter.",
+   "Dort kann es bis zu minus zweihundertvierundzwanzig Grad Celsius kalt werden.",
+   "Und der Wind weht dort mit bis zu neunhundert Kilometern pro Stunde.",
+   "Würdest du dort einen Winter überstehen, ja oder nein?"
+  ],
+  "voiceText": [
+   "Dieser Planet liegt fast auf der Seite, während er um die Sonne kreist.",
+   "Seine Achse ist um fast 98 Grad gekippt.",
+   "Ein Jahr dort dauert so lange wie 84 Jahre bei uns.",
+   "Deshalb hat eine Hälfte einen 21 Jahre langen, dunklen Winter.",
+   "Dort kann es bis zu minus 224 Grad Celsius kalt werden.",
+   "Und der Wind weht dort mit bis zu 900 Kilometern pro Stunde.",
+   "Würdest du dort einen Winter überstehen, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Auf diesem Planeten dauert der Winter **21 Jahre** 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Uranus: Der Planet ist um fast 98 Grad gekippt und kreist praktisch auf der Seite um die Sonne. Ein Jahr dort dauert 84 Erdjahre, deshalb steckt eine Hälfte 21 Jahre lang im dunklen Winter. Würdest du das aushalten?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: NASA Science · Text und Stimme mit KI erstellt\n#uranus #weltall #planeten #wissen #krasserforscht"
+}

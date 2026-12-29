@@ -199,8 +199,8 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Confused_State.mp3",
     "seconds": 174,
-    "used": 6,
-    "lastUsed": "2026-12-27T06:58:15.508Z",
+    "used": 7,
+    "lastUsed": "2026-12-29T03:46:30.237Z",
     "musikcheck": {
       "ok": true,
       "spitzen": 0,
@@ -556,8 +556,8 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-The_Descent.mp3",
     "seconds": 192,
-    "used": 4,
-    "lastUsed": "2026-12-25T07:29:04.816Z",
+    "used": 5,
+    "lastUsed": "2026-12-29T03:09:36.666Z",
     "musikcheck": {
       "ok": true,
       "spitzen": 0,
@@ -727,8 +727,8 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Impact_Lento.mp3",
     "seconds": 211,
-    "used": 2,
-    "lastUsed": "2026-12-25T17:32:19.991Z",
+    "used": 3,
+    "lastUsed": "2026-12-29T03:24:21.280Z",
     "musikcheck": {
       "ok": true,
       "spitzen": 0,
@@ -748,8 +748,8 @@
     "mood": "staunen",
     "file": "music/files/incompetech-Kevin_MacLeod-Dark_Hallway_clean_.mp3",
     "seconds": 47,
-    "used": 2,
-    "lastUsed": "2026-12-26T07:21:11.551Z",
+    "used": 3,
+    "lastUsed": "2026-12-29T03:40:32.011Z",
     "musikcheck": {
       "ok": true,
       "spitzen": 0,
@@ -858,5 +858,60 @@
       "max_rel_db": -27.1,
       "max_sprung_db": 40.5
     }
+  },
+  {
+    "source": "incompetech",
+    "title": "Raving Energy",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Raving%20Energy.mp3",
+    "mood": "nuetzlich",
+    "file": "music\\files\\incompetech-Kevin_MacLeod-Raving_Energy.mp3",
+    "seconds": 268,
+    "used": 0,
+    "lastUsed": null,
+    "musikcheck": {
+      "ok": false,
+      "spitzen": 177,
+      "max_rel_db": -12.7,
+      "max_sprung_db": 27.5
+    },
+    "schlag": true
+  },
+  {
+    "source": "incompetech",
+    "title": "Royal Coupling",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Royal%20Coupling.mp3",
+    "mood": "nuetzlich",
+    "file": "music\\files\\incompetech-Kevin_MacLeod-Royal_Coupling.mp3",
+    "seconds": 134,
+    "used": 1,
+    "lastUsed": "2026-12-29T03:19:53.020Z",
+    "musikcheck": {
+      "ok": true,
+      "spitzen": 0,
+      "max_rel_db": -31.7,
+      "max_sprung_db": 30.6
+    }
+  },
+  {
+    "source": "incompetech",
+    "title": "Energizing",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Energizing.mp3",
+    "mood": "nuetzlich",
+    "file": "music\\files\\incompetech-Kevin_MacLeod-Energizing.mp3",
+    "seconds": 133,
+    "used": 0,
+    "lastUsed": null
   }
 ]

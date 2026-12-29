@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-29-wasserschwein",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "wunsch": {
+  "nr": 1,
+  "name": "@juemuri5448",
+  "plattform": "youtube",
+  "art": "idee"
+ },
+ "source": {
+  "name": "Animal Diversity Web, University of Michigan: „Hydrochoerus hydrochaeris“",
+  "url": "https://animaldiversity.org/accounts/Hydrochoerus_hydrochaeris/"
+ },
+ "video": {
+  "file": "videos/2026-12-29-wasserschwein.mp4",
+  "start": 0,
+  "duration": 28.01,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "avocat / iNaturalist (CC BY), Lucas Mantelo Cruz / iNaturalist (CC BY), Dean Hester / iNaturalist (CC BY), Wallace Carneiro Almeida / iNaturalist (CC BY), Antonio W. Salas / iNaturalist (CC BY), Gonzalo González Mora / iNaturalist (CC BY), Diego Carús / iNaturalist (CC0), Rodrigo Cesáreo Pampin / iNaturalist (CC BY)",
+  "short": "iNaturalist (CC BY / CC0)",
+  "license": "CC BY / CC0",
+  "page": "https://www.inaturalist.org/observations/8066919",
+  "symbolisch": false,
+  "headline": "Der riesige Verwandte des **Meerschweinchens** taucht 5 Minuten ab 😳",
+  "captions": [
+   "Dieses Tier gehört zur Familie der Meerschweinchen und ist das größte Nagetier überhaupt.",
+   "Es wird bis zu sechsundsechzig Kilogramm schwer.",
+   "Es kann bis zu fünf Minuten lang komplett unter Wasser bleiben.",
+   "Seine Füße haben sogar teilweise Schwimmhäute.",
+   "Heiße Stunden verbringt es am liebsten im Wasser.",
+   "Warnt eines bei Gefahr, rennt oft die ganze Gruppe ins Wasser.",
+   "Hättest du die Verwandtschaft erkannt, ja oder nein?"
+  ],
+  "voice": [
+   "Dieses Tier gehört zur Familie der Meerschweinchen und ist das größte Nagetier überhaupt.",
+   "Es wird bis zu sechsundsechzig Kilogramm schwer.",
+   "Es kann bis zu fünf Minuten lang komplett unter Wasser bleiben.",
+   "Seine Füße haben sogar teilweise Schwimmhäute.",
+   "Heiße Stunden verbringt es am liebsten im Wasser.",
+   "Warnt eines bei Gefahr, rennt oft die ganze Gruppe ins Wasser.",
+   "Hättest du die Verwandtschaft erkannt, ja oder nein?"
+  ],
+  "voiceText": [
+   "Dieses Tier gehört zur Familie der Meerschweinchen und ist das größte Nagetier überhaupt.",
+   "Es wird bis zu 66 Kilogramm schwer.",
+   "Es kann bis zu 5 Minuten lang komplett unter Wasser bleiben.",
+   "Seine Füße haben sogar teilweise Schwimmhäute.",
+   "Heiße Stunden verbringt es am liebsten im Wasser.",
+   "Warnt eines bei Gefahr, rennt oft die ganze Gruppe ins Wasser.",
+   "Hättest du die Verwandtschaft erkannt, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Der riesige Verwandte des **Meerschweinchens** taucht 5 Minuten ab 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Wasserschwein: Das Capybara gehört zur Familie der Meerschweinchen und ist das größte Nagetier, bis zu 66 Kilogramm schwer. Es kann bis zu 5 Minuten komplett untertauchen und hat teilweise Schwimmhäute an den Füßen. Hättest du die Verwandtschaft erkannt?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: Animal Diversity Web (University of Michigan) · Text und Stimme mit KI erstellt\n#capybara #meerschweinchen #wasserschwein #tiere #krasserforscht"
+}

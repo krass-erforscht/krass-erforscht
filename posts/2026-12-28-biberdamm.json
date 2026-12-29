@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-28-biberdamm",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "serie": {
+  "name": "Krasse Rekorde",
+  "teil": 21
+ },
+ "source": {
+  "name": "Parks Canada, Wood Buffalo National Park: „World’s Largest Beaver Dam“",
+  "url": "https://parks.canada.ca/pn-np/nt/woodbuffalo/nature/beaver_gallery"
+ },
+ "video": {
+  "file": "videos/2026-12-28-biberdamm.mp4",
+  "start": 0,
+  "duration": 32.76,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "National Park Service (Public Domain (NPS)), Humberto / iNaturalist (CC BY-SA), Glacier National Park, National Park Service (Public Domain (NPS)), Natasha Haggard / iNaturalist (CC BY), Tia Offner / iNaturalist (CC BY), Matt Berger / iNaturalist (CC BY), Thomas Koffel / iNaturalist (CC BY)",
+  "short": "National Park Service / iNaturalist (Public Domain (NPS) / CC BY-SA / CC BY)",
+  "license": "Public Domain (NPS) / CC BY-SA / CC BY",
+  "page": "https://www.nps.gov/media/video/view.htm?id=DD5CEF50-0B8A-4B76-8EFE-FB8F3A9A6F8A",
+  "symbolisch": true,
+  "headline": "Diesen **Biberdamm** sieht man sogar auf Bildern aus dem All 😳",
+  "captions": [
+   "Diesen Bau von Tieren kann man sogar auf Bildern aus dem All sehen.",
+   "Es ist der größte Biberdamm der Welt, mitten in einem Nationalpark in Kanada.",
+   "Er ist fast achthundert Meter lang, so lang wie etwa sieben Fußballfelder.",
+   "Der Teich dahinter bedeckt rund sieben Hektar Fläche.",
+   "Darin stecken vermutlich etwa siebzigtausend Kubikmeter Wasser.",
+   "Wer ihn sehen will, muss tagelang durch die Wildnis laufen.",
+   "Das war Teil einundzwanzig der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voice": [
+   "Diesen Bau von Tieren kann man sogar auf Bildern aus dem All sehen.",
+   "Es ist der größte Biberdamm der Welt, mitten in einem Nationalpark in Kanada.",
+   "Er ist fast achthundert Meter lang, so lang wie etwa sieben Fußballfelder.",
+   "Der Teich dahinter bedeckt rund sieben Hektar Fläche.",
+   "Darin stecken vermutlich etwa siebzigtausend Kubikmeter Wasser.",
+   "Wer ihn sehen will, muss tagelang durch die Wildnis laufen.",
+   "Das war Teil einundzwanzig der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ],
+  "voiceText": [
+   "Diesen Bau von Tieren kann man sogar auf Bildern aus dem All sehen.",
+   "Es ist der größte Biberdamm der Welt, mitten in einem Nationalpark in Kanada.",
+   "Er ist fast 800 Meter lang, so lang wie etwa 7 Fußballfelder.",
+   "Der Teich dahinter bedeckt rund 7 Hektar Fläche.",
+   "Darin stecken vermutlich etwa 70.000 Kubikmeter Wasser.",
+   "Wer ihn sehen will, muss tagelang durch die Wildnis laufen.",
+   "Das war Teil 21 der krassen Rekorde, folge, damit du den nächsten nicht verpasst."
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Diesen **Biberdamm** sieht man sogar auf Bildern aus dem All 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Biberdamm: Der größte Biberdamm der Welt liegt im Wood-Buffalo-Nationalpark in Kanada und ist auf Satellitenbildern aus dem All zu sehen. Er ist fast 800 Meter lang und staut einen Teich von rund 70.000 Quadratmetern. Hättest du Bibern das zugetraut?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: Parks Canada · Text und Stimme mit KI erstellt\n#biber #rekord #tiere #wissen #krasserforscht"
+}

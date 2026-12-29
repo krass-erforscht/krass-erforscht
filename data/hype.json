@@ -1,79 +1,59 @@
 {
- "datum": "2026-12-28",
+ "datum": "2026-12-29",
  "musterVergleich": [
   {
    "muster": "Frage",
-   "top": 40,
-   "rest": 40
+   "top": 56,
+   "rest": 36
   },
   {
    "muster": "Warum",
-   "top": 4,
-   "rest": 7
+   "top": 12,
+   "rest": 6
   },
   {
    "muster": "Liste",
    "top": 0,
-   "rest": 7
+   "rest": 3
   },
   {
    "muster": "Was-wäre-wenn",
    "top": 0,
-   "rest": 2
+   "rest": 3
   },
   {
    "muster": "Superlativ",
-   "top": 0,
-   "rest": 2
+   "top": 4,
+   "rest": 1
   },
   {
    "muster": "Neugier-Wort",
-   "top": 8,
-   "rest": 13
+   "top": 12,
+   "rest": 15
   },
   {
    "muster": "Zahl",
-   "top": 12,
-   "rest": 28
+   "top": 20,
+   "rest": 21
   },
   {
    "muster": "Emoji",
-   "top": 32,
-   "rest": 49
+   "top": 56,
+   "rest": 40
   },
   {
    "muster": "GROSS",
-   "top": 16,
-   "rest": 12
+   "top": 12,
+   "rest": 9
   }
  ],
  "topWoerter": [
   [
-   "überlebensfähigkeiten",
-   3
-  ],
-  [
-   "clever",
-   3
-  ],
-  [
-   "nützliche",
-   3
-  ],
-  [
-   "ideen",
-   3
-  ],
-  [
-   "tricks",
-   3
-  ],
-  [
-   "wald",
-   3
-  ],
-  [
    "tiere",
+   3
+  ],
+  [
+   "warum",
    3
   ],
   [
@@ -81,7 +61,11 @@
    2
   ],
   [
-   "geht",
+   "ihre",
+   2
+  ],
+  [
+   "keine",
    2
   ],
   [
@@ -89,49 +73,60 @@
    2
   ],
   [
-   "deine",
-   2
-  ],
-  [
-   "tier",
+   "geht",
    2
   ]
  ],
  "laengen": {
-  "top": 59,
-  "rest": 55
+  "top": 64,
+  "rest": 52
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 28,
-   "medianProStunde": 789
+   "anzahl": 24,
+   "medianProStunde": 386
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 17,
-   "medianProStunde": 128
+   "anzahl": 30,
+   "medianProStunde": 226
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 64,
-   "medianProStunde": 119
+   "anzahl": 58,
+   "medianProStunde": 105
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 91,
-   "medianProStunde": 94
+   "anzahl": 90,
+   "medianProStunde": 117
   }
  ],
  "top": [
   {
+   "id": "zwteI3Gsni0",
+   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICH im Wald #Bushcraft #Camping #Outdoor #Überleben",
+   "channel": "Mrdalziel",
+   "views": 1516135,
+   "likes": 6466,
+   "h": 66.3,
+   "proStunde": 22878,
+   "likeQuote": 0.4,
+   "s": 16,
+   "muster": [
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/zwteI3Gsni0/hqdefault.jpg"
+  },
+  {
    "id": "9tfHUm8Fh2Y",
    "title": "Der Specht ist unglaublich gebaut 😮",
    "channel": "3D Filmo",
-   "views": 720202,
-   "likes": 13807,
-   "h": 33.4,
-   "proStunde": 21589,
+   "views": 762706,
+   "likes": 14443,
+   "h": 57.4,
+   "proStunde": 13299,
    "likeQuote": 1.9,
    "s": 87,
    "muster": [
@@ -141,87 +136,106 @@
    "thumb": "https://i.ytimg.com/vi/9tfHUm8Fh2Y/hqdefault.jpg"
   },
   {
-   "id": "axGSAHXn7-M",
-   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
-   "channel": "PNamvaryo88",
-   "views": 1119866,
-   "likes": 6783,
-   "h": 68,
-   "proStunde": 16472,
-   "likeQuote": 0.6,
-   "s": 18,
-   "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/axGSAHXn7-M/hqdefault.jpg"
-  },
-  {
-   "id": "RVAx-I5k8T4",
-   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
-   "channel": "Mr chiến",
-   "views": 785008,
-   "likes": 4117,
-   "h": 68.8,
-   "proStunde": 11413,
-   "likeQuote": 0.5,
-   "s": 20,
-   "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/RVAx-I5k8T4/hqdefault.jpg"
-  },
-  {
-   "id": "DISHk9KMB2w",
-   "title": "Ihre heilige Wissenschaft😂 Wissenschaft ist Diskurs!",
-   "channel": "Marc Friedrich",
-   "views": 632177,
-   "likes": 22458,
-   "h": 58.7,
-   "proStunde": 10768,
-   "likeQuote": 3.6,
-   "s": 53,
+   "id": "C_leD73vU-4",
+   "title": "Wenn Hunde spüren, dass ihre Zeit gekommen ist💔😢#Hunde#haustier#Abschied#tier#shorts",
+   "channel": "Tierwissen",
+   "views": 808994,
+   "likes": 28413,
+   "h": 66.7,
+   "proStunde": 12131,
+   "likeQuote": 3.5,
+   "s": 71,
    "muster": [
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/DISHk9KMB2w/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/C_leD73vU-4/hqdefault.jpg"
   },
   {
-   "id": "im_N5Ddy5Rs",
-   "title": "Ich habe Minecraft vier Jahreszeiten gegeben! #minecraft  #minecraftanimation #wusstestdu",
-   "channel": "kubriox",
-   "views": 575170,
-   "likes": 11504,
-   "h": 67.9,
-   "proStunde": 8468,
-   "likeQuote": 2,
-   "s": 100,
+   "id": "s-SjiezLGPg",
+   "title": "Mantis Shrimp",
+   "channel": "70 Sekunden Wiki",
+   "views": 387248,
+   "likes": 25000,
+   "h": 39.5,
+   "proStunde": 9802,
+   "likeQuote": 6.5,
+   "s": 59,
    "muster": [],
-   "thumb": "https://i.ytimg.com/vi/im_N5Ddy5Rs/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/s-SjiezLGPg/hqdefault.jpg"
   },
   {
-   "id": "wON-sf5fFR8",
-   "title": "Wem geht es genauso? 😅 #landwirtschaft #lustig #tiere",
-   "channel": "Stephan Kutscheid ",
-   "views": 296776,
-   "likes": 4524,
-   "h": 44.9,
-   "proStunde": 6608,
-   "likeQuote": 1.5,
-   "s": 45,
+   "id": "6KGMKvw6ibo",
+   "title": "Dieser Schmied braucht KEINE teuren Maschinen! 😱",
+   "channel": "F@ktenFunke",
+   "views": 128229,
+   "likes": 227,
+   "h": 17.1,
+   "proStunde": 7489,
+   "likeQuote": 0.2,
+   "s": 21,
+   "muster": [
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/6KGMKvw6ibo/hqdefault.jpg"
+  },
+  {
+   "id": "wu7PRyy-LmU",
+   "title": "Weißer Belag auf der Zunge? Das ist der Grund #mundhygiene #fakten #shorts",
+   "channel": "Lernen mit Ali",
+   "views": 129134,
+   "likes": 867,
+   "h": 17.8,
+   "proStunde": 7268,
+   "likeQuote": 0.7,
+   "s": 38,
+   "muster": [
+    "Frage"
+   ],
+   "thumb": "https://i.ytimg.com/vi/wu7PRyy-LmU/hqdefault.jpg"
+  },
+  {
+   "id": "H-Yx7sHur74",
+   "title": "Was ist die seltenste Augenfarbe der Welt? 👀 #fakten #augenfarbe",
+   "channel": "Klara",
+   "views": 251505,
+   "likes": 2961,
+   "h": 43.5,
+   "proStunde": 5782,
+   "likeQuote": 1.2,
+   "s": 74,
    "muster": [
     "Frage",
+    "Superlativ",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/wON-sf5fFR8/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/H-Yx7sHur74/hqdefault.jpg"
+  },
+  {
+   "id": "lf9P6KkTaH0",
+   "title": "Kaninchen im Schnee gefunden? Gib ihm KEINE Karotte 🥕🐰",
+   "channel": "Zoom ins Leben",
+   "views": 372808,
+   "likes": 9485,
+   "h": 67.6,
+   "proStunde": 5512,
+   "likeQuote": 2.5,
+   "s": 139,
+   "muster": [
+    "Frage",
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/lf9P6KkTaH0/hqdefault.jpg"
   },
   {
    "id": "5dCMSl8_I40",
    "title": "Hättest du gedacht, dass Tiere so hart ins Leben starten? 🦒 #Nonnengans #Meerechse",
    "channel": "AntonsFakten",
-   "views": 83336,
-   "likes": 819,
-   "h": 13.3,
-   "proStunde": 6278,
+   "views": 201954,
+   "likes": 2049,
+   "h": 37.3,
+   "proStunde": 5419,
    "likeQuote": 1,
    "s": 64,
    "muster": [
@@ -231,13 +245,92 @@
    "thumb": "https://i.ytimg.com/vi/5dCMSl8_I40/hqdefault.jpg"
   },
   {
+   "id": "3Dqr5_v13B4",
+   "title": "Motoröl bei -10 °C: Warum Warmlaufen kaum hilft",
+   "channel": "KopfnussTV",
+   "views": 340505,
+   "likes": 2568,
+   "h": 64.4,
+   "proStunde": 5287,
+   "likeQuote": 0.8,
+   "s": 57,
+   "muster": [
+    "Warum",
+    "Zahl"
+   ],
+   "thumb": "https://i.ytimg.com/vi/3Dqr5_v13B4/hqdefault.jpg"
+  },
+  {
+   "id": "zm2XzZ4LUH4",
+   "title": "Wie überlebt ein Skorpion 55°C und den Wüstenfuchs? 🧠",
+   "channel": "Paper & Shadow",
+   "views": 334049,
+   "likes": 638,
+   "h": 66.5,
+   "proStunde": 5020,
+   "likeQuote": 0.2,
+   "s": 35,
+   "muster": [
+    "Frage",
+    "Zahl",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/zm2XzZ4LUH4/hqdefault.jpg"
+  },
+  {
+   "id": "SDP6RwXyb1g",
+   "title": "Katzenmama gegen den fremden Kater 🐱",
+   "channel": "Mind.Glow.",
+   "views": 301847,
+   "likes": 5525,
+   "h": 66.8,
+   "proStunde": 4521,
+   "likeQuote": 1.8,
+   "s": 120,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/SDP6RwXyb1g/hqdefault.jpg"
+  },
+  {
+   "id": "wON-sf5fFR8",
+   "title": "Wem geht es genauso? 😅 #landwirtschaft #lustig #tiere",
+   "channel": "Stephan Kutscheid ",
+   "views": 309778,
+   "likes": 4686,
+   "h": 68.9,
+   "proStunde": 4496,
+   "likeQuote": 1.5,
+   "s": 45,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/wON-sf5fFR8/hqdefault.jpg"
+  },
+  {
+   "id": "d_HUKxZqnmQ",
+   "title": "Wie sieht reines Kalium tatsächlich aus? #chemie #chemistry #wissenschaft #science",
+   "channel": "Advanced Tinkering DE",
+   "views": 263421,
+   "likes": 5212,
+   "h": 68,
+   "proStunde": 3872,
+   "likeQuote": 2,
+   "s": 78,
+   "muster": [
+    "Frage"
+   ],
+   "thumb": "https://i.ytimg.com/vi/d_HUKxZqnmQ/hqdefault.jpg"
+  },
+  {
    "id": "AvXTWtOOZVM",
    "title": "DIY Stern-Knöpfe aus Avocadokernen - wusstest du, dass das geht?",
    "channel": "Kind, Wald und Wiese",
-   "views": 206705,
-   "likes": 2818,
-   "h": 34.1,
-   "proStunde": 6061,
+   "views": 224360,
+   "likes": 3164,
+   "h": 58.1,
+   "proStunde": 3862,
    "likeQuote": 1.4,
    "s": 14,
    "muster": [
@@ -247,71 +340,41 @@
    "thumb": "https://i.ytimg.com/vi/AvXTWtOOZVM/hqdefault.jpg"
   },
   {
-   "id": "SDP6RwXyb1g",
-   "title": "Katzenmama gegen den fremden Kater 🐱",
-   "channel": "Mind.Glow.",
-   "views": 257160,
-   "likes": 4888,
-   "h": 42.8,
-   "proStunde": 6012,
-   "likeQuote": 1.9,
-   "s": 120,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/SDP6RwXyb1g/hqdefault.jpg"
-  },
-  {
-   "id": "R1Fg2NKEnPk",
-   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
-   "channel": "ducphamTV",
-   "views": 409396,
-   "likes": 2071,
-   "h": 69.8,
-   "proStunde": 5867,
-   "likeQuote": 0.5,
-   "s": 20,
-   "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/R1Fg2NKEnPk/hqdefault.jpg"
-  },
-  {
    "id": "nq_oXCGmbWY",
    "title": "Radioaktiver Waldweg im Landkreis Zwickau #uran #radioaktivität #wissenschaft",
    "channel": "RADiOiNactivity",
-   "views": 219679,
-   "likes": 2604,
-   "h": 42.1,
-   "proStunde": 5223,
+   "views": 241671,
+   "likes": 2870,
+   "h": 66,
+   "proStunde": 3659,
    "likeQuote": 1.2,
    "s": 59,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/nq_oXCGmbWY/hqdefault.jpg"
   },
   {
-   "id": "n613D3kM_pk",
-   "title": "Und wie würden deine Tiere reagieren? #ponypantoffeln #haflingerhausen #boxer #puppy #horse #hund",
-   "channel": "ponypantoffeln",
-   "views": 103552,
-   "likes": 433,
-   "h": 20.1,
-   "proStunde": 5158,
-   "likeQuote": 0.4,
-   "s": 15,
+   "id": "U2dsRVinDcA",
+   "title": "Wer hat den Kaiserpinguin gebaut? #pinguin #schöpfung #allah #i̇slam #wunderdernatur #quran #tiere",
+   "channel": "Muhammed Ucar",
+   "views": 218135,
+   "likes": 4287,
+   "h": 60.8,
+   "proStunde": 3586,
+   "likeQuote": 2,
+   "s": 107,
    "muster": [
     "Frage"
    ],
-   "thumb": "https://i.ytimg.com/vi/n613D3kM_pk/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/U2dsRVinDcA/hqdefault.jpg"
   },
   {
    "id": "miuwBbMjXsE",
    "title": "Wer wohnt hier? 🏡🐾 Errate alle 10 Tiere! | Kinder Deutsch",
    "channel": "Kinder Deutsch",
-   "views": 185760,
-   "likes": 692,
-   "h": 38.8,
-   "proStunde": 4788,
+   "views": 186952,
+   "likes": 702,
+   "h": 62.8,
+   "proStunde": 2977,
    "likeQuote": 0.4,
    "s": 21,
    "muster": [
@@ -322,100 +385,44 @@
    "thumb": "https://i.ytimg.com/vi/miuwBbMjXsE/hqdefault.jpg"
   },
   {
-   "id": "jRFtj9DSjE8",
-   "title": "Greifswald: Neue Experimente in der Kernfusionsanlage Wendelstein 7-X  | NDR Info",
-   "channel": "NDR Info",
-   "views": 283842,
-   "likes": 1235,
-   "h": 67.8,
-   "proStunde": 4188,
-   "likeQuote": 0.4,
-   "s": 164,
+   "id": "5GxA83jNYkA",
+   "title": "🫱🏼‍🫲🏻 #nsdtr #hund #novascotiaducktollingretriever #retriever #tiere #hunde",
+   "channel": "Banenenbrot Kiwi",
+   "views": 114436,
+   "likes": 5090,
+   "h": 40.3,
+   "proStunde": 2841,
+   "likeQuote": 4.4,
+   "s": 83,
    "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/5GxA83jNYkA/hqdefault.jpg"
+  },
+  {
+   "id": "CXwfp7GxEXg",
+   "title": "Hochzeit abgesagt & bitterer Set-Streit: 5 schockierende Fakten über Julia Roberts!",
+   "channel": "Story_Flash",
+   "views": 184536,
+   "likes": 1388,
+   "h": 65.8,
+   "proStunde": 2806,
+   "likeQuote": 0.8,
+   "s": 110,
+   "muster": [
+    "Neugier-Wort",
     "Zahl"
    ],
-   "thumb": "https://i.ytimg.com/vi/jRFtj9DSjE8/hqdefault.jpg"
-  },
-  {
-   "id": "vXEyRU4lgcY",
-   "title": "Mondfisch erklärt",
-   "channel": "Querschnitt",
-   "views": 282015,
-   "likes": 1236,
-   "h": 68.7,
-   "proStunde": 4105,
-   "likeQuote": 0.4,
-   "s": 65,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/vXEyRU4lgcY/hqdefault.jpg"
-  },
-  {
-   "id": "pdU_vR1k_wg",
-   "title": "Upcycling Christbaum nach Weihnachten zur Futterstelle für Vögel",
-   "channel": "Silvia Hardt",
-   "views": 278856,
-   "likes": 3192,
-   "h": 70,
-   "proStunde": 3982,
-   "likeQuote": 1.1,
-   "s": 26,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/pdU_vR1k_wg/hqdefault.jpg"
-  },
-  {
-   "id": "9T8eTPoweLc",
-   "title": "Warum dieser Vogel schneller als jedes Tier ist 😮",
-   "channel": "3D Filmo",
-   "views": 252008,
-   "likes": 3027,
-   "h": 63.9,
-   "proStunde": 3945,
-   "likeQuote": 1.2,
-   "s": 82,
-   "muster": [
-    "Warum",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/9T8eTPoweLc/hqdefault.jpg"
-  },
-  {
-   "id": "qdRwNkRe7_o",
-   "title": "Damit Streunerkatzen nicht frieren müssen 🥰 @OBI #katzen #obi #diyprojekt",
-   "channel": "JulianMediaHouse",
-   "views": 262227,
-   "likes": 5981,
-   "h": 68.1,
-   "proStunde": 3852,
-   "likeQuote": 2.3,
-   "s": 54,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/qdRwNkRe7_o/hqdefault.jpg"
-  },
-  {
-   "id": "U2dsRVinDcA",
-   "title": "Wer hat den Kaiserpinguin gebaut? #pinguin #schöpfung #allah #i̇slam #wunderdernatur #quran #tiere",
-   "channel": "Muhammed Ucar",
-   "views": 134943,
-   "likes": 2881,
-   "h": 36.8,
-   "proStunde": 3663,
-   "likeQuote": 2.1,
-   "s": 107,
-   "muster": [
-    "Frage"
-   ],
-   "thumb": "https://i.ytimg.com/vi/U2dsRVinDcA/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/CXwfp7GxEXg/hqdefault.jpg"
   },
   {
    "id": "IcMe49DEcaI",
    "title": "Was, wenn du einen Zentaur baust?",
    "channel": "denkbock",
-   "views": 144275,
-   "likes": 1149,
-   "h": 40.4,
-   "proStunde": 3575,
+   "views": 173682,
+   "likes": 1383,
+   "h": 64.3,
+   "proStunde": 2699,
    "likeQuote": 0.8,
    "s": 63,
    "muster": [
@@ -424,79 +431,69 @@
    "thumb": "https://i.ytimg.com/vi/IcMe49DEcaI/hqdefault.jpg"
   },
   {
+   "id": "9XmyfeoVLec",
+   "title": "Warum Chinesische Bauern Plastik Auf Ihre Felder Legen!🧅",
+   "channel": "F@ktenFunke",
+   "views": 31840,
+   "likes": 305,
+   "h": 13.7,
+   "proStunde": 2316,
+   "likeQuote": 1,
+   "s": 32,
+   "muster": [
+    "Warum",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/9XmyfeoVLec/hqdefault.jpg"
+  },
+  {
+   "id": "gTfI_WPD8zk",
+   "title": "Warum arbeitet der Körper gegen diese Tiere? 🦥 #Faultier #Hirscheber",
+   "channel": "AntonsFakten",
+   "views": 39673,
+   "likes": 507,
+   "h": 17.8,
+   "proStunde": 2232,
+   "likeQuote": 1.3,
+   "s": 64,
+   "muster": [
+    "Frage",
+    "Warum",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/gTfI_WPD8zk/hqdefault.jpg"
+  },
+  {
+   "id": "mMGqUEQiVE4",
+   "title": "Darf die Wissenschaft das mit einem Elefanten? 🐘 #Tusko #1962",
+   "channel": "PaulsWissen",
+   "views": 28259,
+   "likes": 379,
+   "h": 13.3,
+   "proStunde": 2130,
+   "likeQuote": 1.3,
+   "s": 65,
+   "muster": [
+    "Frage",
+    "Zahl",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/mMGqUEQiVE4/hqdefault.jpg"
+  },
+  {
    "id": "QvvFopGWnx8",
    "title": "Welches Tier als Nächstes? Stimme in den Kommentaren ab #dubaust #wissen #tiere #deutsch#viral",
    "channel": "Du Baust",
-   "views": 57212,
-   "likes": 834,
-   "h": 16.6,
-   "proStunde": 3440,
+   "views": 85473,
+   "likes": 1267,
+   "h": 40.6,
+   "proStunde": 2104,
    "likeQuote": 1.5,
    "s": 68,
    "muster": [
     "Frage"
    ],
    "thumb": "https://i.ytimg.com/vi/QvvFopGWnx8/hqdefault.jpg"
-  },
-  {
-   "id": "rYz33zXZztM",
-   "title": "Deutsche oder Russen? Die Geschichte der Russlanddeutschen",
-   "channel": "Geo Gustavo",
-   "views": 225841,
-   "likes": 3563,
-   "h": 69.8,
-   "proStunde": 3238,
-   "likeQuote": 1.6,
-   "s": 61,
-   "muster": [
-    "Frage"
-   ],
-   "thumb": "https://i.ytimg.com/vi/rYz33zXZztM/hqdefault.jpg"
-  },
-  {
-   "id": "d_HUKxZqnmQ",
-   "title": "Wie sieht reines Kalium tatsächlich aus? #chemie #chemistry #wissenschaft #science",
-   "channel": "Advanced Tinkering DE",
-   "views": 135980,
-   "likes": 2865,
-   "h": 44,
-   "proStunde": 3087,
-   "likeQuote": 2.1,
-   "s": 78,
-   "muster": [
-    "Frage"
-   ],
-   "thumb": "https://i.ytimg.com/vi/d_HUKxZqnmQ/hqdefault.jpg"
-  },
-  {
-   "id": "VKAj_N3H1-c",
-   "title": "Die Mutigsten Hunderassen der Welt und Nummer 1 kämpft sogar gegen Bären!#tiere #hunde",
-   "channel": "Relic Echo",
-   "views": 64438,
-   "likes": 1040,
-   "h": 24.8,
-   "proStunde": 2600,
-   "likeQuote": 1.6,
-   "s": 50,
-   "muster": [
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/VKAj_N3H1-c/hqdefault.jpg"
-  },
-  {
-   "id": "IPSeCVqrJBo",
-   "title": "Auf diesem Zwergplaneten trifft dich deine EIGENE Kugel",
-   "channel": "Where It Landed",
-   "views": 87306,
-   "likes": 394,
-   "h": 34.2,
-   "proStunde": 2550,
-   "likeQuote": 0.5,
-   "s": 39,
-   "muster": [
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/IPSeCVqrJBo/hqdefault.jpg"
   }
  ]
 }

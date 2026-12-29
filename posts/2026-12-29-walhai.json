@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-29-walhai",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "wunsch": {
+  "nr": 2,
+  "name": "@Sasch-q9c",
+  "plattform": "youtube",
+  "art": "wunsch"
+ },
+ "source": {
+  "name": "Georgia Aquarium: „Whale Shark“",
+  "url": "https://www.georgiaaquarium.org/animal/whale-shark/"
+ },
+ "video": {
+  "file": "videos/2026-12-29-walhai.mp4",
+  "start": 0,
+  "duration": 30.32,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "David Rojo / Wikimedia Commons (CC BY 3.0), Simon Pierce / MarineMegafauna / Wikimedia Commons (CC BY-SA 4.0), Daniel Benák / iNaturalist (CC BY), Franca Wermuth / iNaturalist (CC BY-SA), Arturo de Frias Marques / Wikimedia Commons (CC BY-SA 4.0), TheMongrelKoi / iNaturalist (CC0), Robin White / iNaturalist (CC BY), Dirk Froebel / iNaturalist (CC BY), Arturo de Frias / Wikimedia Commons (CC BY-SA 3.0), Michael Bear / iNaturalist (CC BY)",
+  "short": "Wikimedia Commons / iNaturalist (CC BY / CC BY-SA / CC0)",
+  "license": "CC BY 3.0 / CC BY-SA 4.0 / CC BY / CC BY-SA / CC0 / CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swimming_with_a_whale_shark_(Rhincodon_typus)_(no_audio).webm",
+  "symbolisch": false,
+  "headline": "Dieser Riese schluckt nur Happen so klein wie eine **Münze** 😳",
+  "captions": [
+   "Dieser riesige Fisch kann nur Happen schlucken, die so klein wie eine Münze sind.",
+   "Dabei wird das Maul vom Walhai über einen Meter breit.",
+   "In jedem Kiefer sitzen rund dreihundert Zahnreihen mit winzigen Zähnen.",
+   "Seine Haut wird beim erwachsenen Tier bis zu zehn Zentimeter dick.",
+   "Die Flecken auf dem Rücken sind bei jedem Tier anders, wie ein Fingerabdruck.",
+   "Und ein Weibchen trug einmal mehr als dreihundert Junge in sich.",
+   "Hättest du das erwartet, ja oder nein?"
+  ],
+  "voice": [
+   "Dieser riesige Fisch kann nur Happen schlucken, die so klein wie eine Münze sind.",
+   "Dabei wird das Maul vom Walhai über einen Meter breit.",
+   "In jedem Kiefer sitzen rund dreihundert Zahnreihen mit winzigen Zähnen.",
+   "Seine Haut wird beim erwachsenen Tier bis zu zehn Zentimeter dick.",
+   "Die Flecken auf dem Rücken sind bei jedem Tier anders, wie ein Fingerabdruck.",
+   "Und ein Weibchen trug einmal mehr als dreihundert Junge in sich.",
+   "Hättest du das erwartet, ja oder nein?"
+  ],
+  "voiceText": [
+   "Dieser riesige Fisch kann nur Happen schlucken, die so klein wie eine Münze sind.",
+   "Dabei wird das Maul vom Walhai über 1 Meter breit.",
+   "In jedem Kiefer sitzen rund 300 Zahnreihen mit winzigen Zähnen.",
+   "Seine Haut wird beim erwachsenen Tier bis zu 10 Zentimeter dick.",
+   "Die Flecken auf dem Rücken sind bei jedem Tier anders, wie ein Fingerabdruck.",
+   "Und ein Weibchen trug einmal mehr als 300 Junge in sich.",
+   "Hättest du das erwartet, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Dieser Riese schluckt nur Happen so klein wie eine **Münze** 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Walhai: Sein Maul wird über einen Meter breit, trotzdem passt durch seinen engen Schlund nur Beute, die etwa so groß wie eine Münze ist. Dazu hat er rund 300 Reihen winziger Zähne und ein Fleckenmuster, das so einmalig ist wie ein Fingerabdruck. Hättest du das gedacht?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: Georgia Aquarium · Text und Stimme mit KI erstellt\n#walhai #hai #meerestiere #tiere #krasserforscht"
+}

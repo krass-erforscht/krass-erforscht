@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-28T10:08:17.870Z",
+  "aktualisiert": "2026-12-29T06:46:24.501Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -30,6 +30,13 @@
       "follower": 0
     },
     {
+      "gruppe": "thema:kurios",
+      "posts": 9,
+      "punkte": 1.86,
+      "reichweite": 120,
+      "follower": 0
+    },
+    {
       "gruppe": "ton:nuetzlich",
       "posts": 5,
       "punkte": 1.83,
@@ -39,15 +46,8 @@
     {
       "gruppe": "uhrzeit:20",
       "posts": 24,
-      "punkte": 1.68,
+      "punkte": 1.77,
       "reichweite": 151,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:kurios",
-      "posts": 9,
-      "punkte": 1.62,
-      "reichweite": 120,
       "follower": 0
     },
     {
@@ -74,14 +74,14 @@
     {
       "gruppe": "ton:staunen",
       "posts": 74,
-      "punkte": 0.97,
+      "punkte": 1,
       "reichweite": 175,
       "follower": 0
     },
     {
       "gruppe": "format:video",
       "posts": 82,
-      "punkte": 0.91,
+      "punkte": 0.94,
       "reichweite": 173,
       "follower": 0
     },
@@ -103,7 +103,7 @@
       "gruppe": "uhrzeit:8",
       "posts": 4,
       "punkte": 0.71,
-      "reichweite": 91,
+      "reichweite": 96,
       "follower": 0
     },
     {

@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-28-quadrantiden",
+ "category": "Weltall",
+ "topic": "weltraum",
+ "tone": "nuetzlich",
+ "format": "video",
+ "source": {
+  "name": "NASA Science: „Quadrantids“",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/"
+ },
+ "video": {
+  "file": "videos/2026-12-28-quadrantiden.mp4",
+  "start": 0,
+  "duration": 31.61,
+  "kurz": 4,
+  "vollbild": true,
+  "credit": "NASA/JPL (Public Domain (NASA)), ESO/P. Horalek / Wikimedia Commons (CC BY 4.0), NASA/HQ (Public Domain (NASA)), David Warrington from England / Wikimedia Commons (CC BY 2.0), Amedee Guillemin / Wikimedia Commons (Public domain)",
+  "short": "NASA/JPL / Wikimedia Commons / NASA/HQ (Public Domain (NASA) / CC BY / Public domain)",
+  "license": "Public Domain (NASA) / CC BY 4.0 / CC BY 2.0 / Public domain",
+  "page": "https://images.nasa.gov/details/JPL-20240101-WHATSUf-0001-Whats_Up_January_2024",
+  "symbolisch": true,
+  "headline": "Sternschnuppen, benannt nach einem **abgeschafften** Sternbild 😳",
+  "captions": [
+   "Diese Sternschnuppen sind nach einem Sternbild benannt, das es gar nicht mehr gibt.",
+   "Am meisten siehst du in der Nacht vom dritten auf den vierten Januar.",
+   "Dann sind bei dunklem Himmel etwa hundertzwanzig Sternschnuppen pro Stunde möglich.",
+   "Aber der Höhepunkt dauert nur wenige Stunden, nicht zwei Tage wie bei anderen.",
+   "Die Teilchen fliegen mit etwa vierzig Kilometern pro Sekunde in unsere Luft.",
+   "Sie stammen von einem Asteroiden, der etwa drei Kilometer groß ist.",
+   "Schaust du in dieser Nacht nach oben, ja oder nein?"
+  ],
+  "voice": [
+   "Diese Sternschnuppen sind nach einem Sternbild benannt, das es gar nicht mehr gibt.",
+   "Am meisten siehst du in der Nacht vom dritten auf den vierten Januar.",
+   "Dann sind bei dunklem Himmel etwa hundertzwanzig Sternschnuppen pro Stunde möglich.",
+   "Aber der Höhepunkt dauert nur wenige Stunden, nicht zwei Tage wie bei anderen.",
+   "Die Teilchen fliegen mit etwa vierzig Kilometern pro Sekunde in unsere Luft.",
+   "Sie stammen von einem Asteroiden, der etwa drei Kilometer groß ist.",
+   "Schaust du in dieser Nacht nach oben, ja oder nein?"
+  ],
+  "voiceText": [
+   "Diese Sternschnuppen sind nach einem Sternbild benannt, das es gar nicht mehr gibt.",
+   "Am meisten siehst du in der Nacht vom 3. auf den 4. Januar.",
+   "Dann sind bei dunklem Himmel etwa 120 Sternschnuppen pro Stunde möglich.",
+   "Aber der Höhepunkt dauert nur wenige Stunden, nicht 2 Tage wie bei anderen.",
+   "Die Teilchen fliegen mit etwa 40 Kilometern pro Sekunde in unsere Luft.",
+   "Sie stammen von einem Asteroiden, der etwa 3 Kilometer groß ist.",
+   "Schaust du in dieser Nacht nach oben, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Sternschnuppen, benannt nach einem **abgeschafften** Sternbild 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Quadrantiden: Der Sternschnuppenstrom ist nach dem Sternbild Quadrans Muralis benannt, das es heute gar nicht mehr gibt. Am meisten siehst du in der Nacht vom 3. auf den 4. Januar, bei dunklem Himmel etwa 120 pro Stunde, aber nur für wenige Stunden. Schaust du hin?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: NASA Science · Text und Stimme mit KI erstellt\n#sternschnuppen #quadrantiden #weltall #nachthimmel #krasserforscht"
+}
