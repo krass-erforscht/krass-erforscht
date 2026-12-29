@@ -1527,5 +1527,35 @@
       "comments": 0
     },
     "statsAt": "2026-12-29T06:46:25.326Z"
+  },
+  {
+    "id": "2026-12-28-braunbaer",
+    "type": "short",
+    "videoId": "oNEbj7XDOl8",
+    "privacy": "private",
+    "publishAt": "2026-12-30T20:00:00.000Z",
+    "publishedAt": "2026-12-30T20:00:00.000Z",
+    "ytSlot": "spaet",
+    "uploadedAt": "2026-12-29T11:24:20.945Z"
+  },
+  {
+    "id": "2026-12-28-bienentanz",
+    "type": "short",
+    "videoId": "wPTQqESGAPc",
+    "privacy": "private",
+    "publishAt": "2026-12-30T15:00:00.000Z",
+    "publishedAt": "2026-12-30T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2026-12-29T11:25:50.777Z"
+  },
+  {
+    "id": "2026-12-28-eule",
+    "type": "short",
+    "videoId": "IRbo9qYQ2Pg",
+    "privacy": "private",
+    "publishAt": "2026-12-30T11:00:00.000Z",
+    "publishedAt": "2026-12-30T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2026-12-29T11:27:03.794Z"
   }
 ]
