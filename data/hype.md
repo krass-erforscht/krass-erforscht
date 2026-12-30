@@ -1,60 +1,60 @@
-# Hype-Check 2026-12-29 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
+# Hype-Check 2026-12-30 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
 
-202 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
+190 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
 
 ## Was die Top 25 anders machen als der Rest
 
 | Titel-Muster | Top 25 | Rest |
 |---|---|---|
-| Frage | 56 % | 36 % |
-| Warum | 12 % | 6 % |
-| Liste | 0 % | 3 % |
+| Frage | 28 % | 41 % |
+| Warum | 4 % | 9 % |
+| Liste | 8 % | 2 % |
 | Was-wäre-wenn | 0 % | 3 % |
-| Superlativ | 4 % | 1 % |
-| Neugier-Wort | 12 % | 15 % |
-| Zahl | 20 % | 21 % |
-| Emoji | 56 % | 40 % |
-| GROSS | 12 % | 9 % |
+| Superlativ | 8 % | 5 % |
+| Neugier-Wort | 4 % | 9 % |
+| Zahl | 28 % | 26 % |
+| Emoji | 56 % | 42 % |
+| GROSS | 12 % | 6 % |
 
-Länge (Median): Top 25 64 s, Rest 52 s.
+Länge (Median): Top 25 58 s, Rest 46 s.
 
 | Länge | Shorts | Median Aufrufe/Stunde |
 |---|---|---|
-| 0–20 s | 24 | 386 |
-| 21–35 s | 30 | 226 |
-| 36–60 s | 58 | 105 |
-| 61–180 s | 90 | 117 |
+| 0–20 s | 28 | 577 |
+| 21–35 s | 36 | 206 |
+| 36–60 s | 53 | 44 |
+| 61–180 s | 73 | 104 |
 
-Häufige Wörter in Top-Titeln: tiere (3), warum (3), gebaut (2), ihre (2), keine (2), gegen (2), geht (2)
+Häufige Wörter in Top-Titeln: tiere (5), über (3), wissenschaft (2), welt (2)
 
 ## Top 25
 
 | # | Aufrufe/h | Aufrufe | Alter | Länge | Likes % | Titel | Kanal |
 |---|---|---|---|---|---|---|---|
-| 1 | 22878 | 1516135 | 66 h | 16 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICH im Wald #Bushcraft #Camping #Outdoor #Überleben | Mrdalziel |
-| 2 | 13299 | 762706 | 57 h | 87 s | 1.9 | Der Specht ist unglaublich gebaut 😮 | 3D Filmo |
-| 3 | 12131 | 808994 | 67 h | 71 s | 3.5 | Wenn Hunde spüren, dass ihre Zeit gekommen ist💔😢#Hunde#haustier#Abschied#tier#shorts | Tierwissen |
-| 4 | 9802 | 387248 | 40 h | 59 s | 6.5 | Mantis Shrimp | 70 Sekunden Wiki |
-| 5 | 7489 | 128229 | 17 h | 21 s | 0.2 | Dieser Schmied braucht KEINE teuren Maschinen! 😱 | F@ktenFunke |
-| 6 | 7268 | 129134 | 18 h | 38 s | 0.7 | Weißer Belag auf der Zunge? Das ist der Grund #mundhygiene #fakten #shorts | Lernen mit Ali |
-| 7 | 5782 | 251505 | 44 h | 74 s | 1.2 | Was ist die seltenste Augenfarbe der Welt? 👀 #fakten #augenfarbe | Klara |
-| 8 | 5512 | 372808 | 68 h | 139 s | 2.5 | Kaninchen im Schnee gefunden? Gib ihm KEINE Karotte 🥕🐰 | Zoom ins Leben |
-| 9 | 5419 | 201954 | 37 h | 64 s | 1 | Hättest du gedacht, dass Tiere so hart ins Leben starten? 🦒 #Nonnengans #Meerechse | AntonsFakten |
-| 10 | 5287 | 340505 | 64 h | 57 s | 0.8 | Motoröl bei -10 °C: Warum Warmlaufen kaum hilft | KopfnussTV |
-| 11 | 5020 | 334049 | 67 h | 35 s | 0.2 | Wie überlebt ein Skorpion 55°C und den Wüstenfuchs? 🧠 | Paper & Shadow |
-| 12 | 4521 | 301847 | 67 h | 120 s | 1.8 | Katzenmama gegen den fremden Kater 🐱 | Mind.Glow. |
-| 13 | 4496 | 309778 | 69 h | 45 s | 1.5 | Wem geht es genauso? 😅 #landwirtschaft #lustig #tiere | Stephan Kutscheid  |
-| 14 | 3872 | 263421 | 68 h | 78 s | 2 | Wie sieht reines Kalium tatsächlich aus? #chemie #chemistry #wissenschaft #science | Advanced Tinkering DE |
-| 15 | 3862 | 224360 | 58 h | 14 s | 1.4 | DIY Stern-Knöpfe aus Avocadokernen - wusstest du, dass das geht? | Kind, Wald und Wiese |
-| 16 | 3659 | 241671 | 66 h | 59 s | 1.2 | Radioaktiver Waldweg im Landkreis Zwickau #uran #radioaktivität #wissenschaft | RADiOiNactivity |
-| 17 | 3586 | 218135 | 61 h | 107 s | 2 | Wer hat den Kaiserpinguin gebaut? #pinguin #schöpfung #allah #i̇slam #wunderdernatur #quran #tiere | Muhammed Ucar |
-| 18 | 2977 | 186952 | 63 h | 21 s | 0.4 | Wer wohnt hier? 🏡🐾 Errate alle 10 Tiere! / Kinder Deutsch | Kinder Deutsch |
-| 19 | 2841 | 114436 | 40 h | 83 s | 4.4 | 🫱🏼‍🫲🏻 #nsdtr #hund #novascotiaducktollingretriever #retriever #tiere #hunde | Banenenbrot Kiwi |
-| 20 | 2806 | 184536 | 66 h | 110 s | 0.8 | Hochzeit abgesagt & bitterer Set-Streit: 5 schockierende Fakten über Julia Roberts! | Story_Flash |
-| 21 | 2699 | 173682 | 64 h | 63 s | 0.8 | Was, wenn du einen Zentaur baust? | denkbock |
-| 22 | 2316 | 31840 | 14 h | 32 s | 1 | Warum Chinesische Bauern Plastik Auf Ihre Felder Legen!🧅 | F@ktenFunke |
-| 23 | 2232 | 39673 | 18 h | 64 s | 1.3 | Warum arbeitet der Körper gegen diese Tiere? 🦥 #Faultier #Hirscheber | AntonsFakten |
-| 24 | 2130 | 28259 | 13 h | 65 s | 1.3 | Darf die Wissenschaft das mit einem Elefanten? 🐘 #Tusko #1962 | PaulsWissen |
-| 25 | 2104 | 85473 | 41 h | 68 s | 1.5 | Welches Tier als Nächstes? Stimme in den Kommentaren ab #dubaust #wissen #tiere #deutsch#viral | Du Baust |
+| 1 | 22889 | 1247008 | 55 h | 19 s | 0.5 | Survival-Fähigkeiten: CLEVER undNÜTZLICH im Wald #Bushcraft #Camping #Outdoor #survival | Chinh Baby |
+| 2 | 15143 | 556847 | 37 h | 28 s | 2.5 | Meer FAKTEN 😭🥀 #gta #memes #shorts | Murmelversus |
+| 3 | 9480 | 215978 | 23 h | 64 s | 2.2 | Ein Frettchen als Haustier? Das musst du wissen!🐾#Frettchen#Haustiere#SüßeTiere#Tiere#shorts | Tierwissen |
+| 4 | 7532 | 270549 | 36 h | 68 s | 3.4 | schreib in die kommentare #animation #deutsch #fakten #story #geschichte #wusstestdu | zkai |
+| 5 | 6427 | 268486 | 42 h | 38 s | 0.6 | Weißer Belag auf der Zunge? Das ist der Grund #mundhygiene #fakten #shorts | Lernen mit Ali |
+| 6 | 5398 | 60946 | 11 h | 59 s | 6 | Für die Wissenschaft #lustig | AaronComedy |
+| 7 | 4590 | 309846 | 68 h | 74 s | 1.1 | Was ist die seltenste Augenfarbe der Welt? 👀 #fakten #augenfarbe | Klara |
+| 8 | 4105 | 43204 | 11 h | 87 s | 4.2 | Diese Weltraum-News hast du dieses Jahr wahrscheinlich verpasst 🤯 #mindblownuniversity | Niklas Kolorz |
+| 9 | 3642 | 149807 | 41 h | 21 s | 0.2 | Dieser Schmied braucht KEINE teuren Maschinen! 😱 | F@ktenFunke |
+| 10 | 3625 | 222095 | 61 h | 64 s | 1 | Hättest du gedacht, dass Tiere so hart ins Leben starten? 🦒 #Nonnengans #Meerechse | AntonsFakten |
+| 11 | 2975 | 191268 | 64 h | 83 s | 4.3 | 🫱🏼‍🫲🏻 #nsdtr #hund #novascotiaducktollingretriever #retriever #tiere #hunde | Banenenbrot Kiwi |
+| 12 | 2919 | 63567 | 22 h | 99 s | 9 | So sehr leiden Tiere und Menschen an Silvester...#Böllerciao | Robert Marc Lehmann - Mission Erde |
+| 13 | 2663 | 69626 | 26 h | 8 s | 0.1 | 6 Fakten über deinen Stuhlgang, die du nicht ignorieren solltest! 😳 | Fit Fakten |
+| 14 | 2169 | 46721 | 22 h | 9 s | 1.4 | Denkt an die Tiere❤️ | finanzenmitercan |
+| 15 | 2166 | 77041 | 36 h | 58 s | 1.2 | Weltall und Raumschiffe in GTA 6 #gta6 #grandtheftauto #gaming | xSquiizyy |
+| 16 | 2089 | 74343 | 36 h | 64 s | 1.4 | 5 Tiere, die du im Islam nicht essen darfst #shorts #islam #halal #hadith #muslim | Islam videos deutsch |
+| 17 | 2077 | 49397 | 24 h | 24 s | 0.6 | Wovor flieht der Orca? 😱 #tiere #shorts | Tierisch Erklärt |
+| 18 | 2001 | 34340 | 17 h | 52 s | 0 | 😱🔥 Die 3 giftigsten Tiere der Welt! Das letzte wird euch schockieren! 🐸🐙 | BZ_SHARTZ |
+| 19 | 1602 | 29936 | 19 h | 33 s | 2.2 | Die traurigen Fakten über SchlangenSnake | Jack Stories  |
+| 20 | 1593 | 36280 | 23 h | 8 s | 0.1 | Loriot: 6 Fakten, die kaum jemand kennt #shorts | Stars Ungeschminkt |
+| 21 | 1483 | 60055 | 41 h | 61 s | 1.3 | Am Freitag, den 13. April 2029 rast ein Asteroid knapp vorbei #shorts | Wissen ist Macht |
+| 22 | 1481 | 15968 | 11 h | 43 s | 1.8 | Vergiss alles über Fettverbrennung 🛑 #fakten #fitness #shorts | Lernen mit Ali |
+| 23 | 1414 | 53394 | 38 h | 32 s | 0.9 | Warum Chinesische Bauern Plastik Auf Ihre Felder Legen!🧅 | F@ktenFunke |
+| 24 | 1399 | 52166 | 37 h | 65 s | 1.2 | Darf die Wissenschaft das mit einem Elefanten? 🐘 #Tusko #1962 | PaulsWissen |
+| 25 | 1361 | 87986 | 65 h | 68 s | 1.5 | Welches Tier als Nächstes? Stimme in den Kommentaren ab #dubaust #wissen #tiere #deutsch#viral | Du Baust |
 
 **So nutzen:** Hook-Muster, Länge, Thema und Bildaufbau übernehmen, nie Inhalte, Texte oder Bilder kopieren. Fakten immer aus eigener seriöser Quelle.
