@@ -1,121 +1,210 @@
 {
- "datum": "2026-12-30",
+ "datum": "2026-12-31",
  "musterVergleich": [
   {
    "muster": "Frage",
-   "top": 28,
-   "rest": 41
+   "top": 24,
+   "rest": 35
   },
   {
    "muster": "Warum",
-   "top": 4,
+   "top": 8,
    "rest": 9
   },
   {
    "muster": "Liste",
-   "top": 8,
-   "rest": 2
+   "top": 0,
+   "rest": 5
   },
   {
    "muster": "Was-wäre-wenn",
    "top": 0,
-   "rest": 3
+   "rest": 2
   },
   {
    "muster": "Superlativ",
-   "top": 8,
+   "top": 4,
    "rest": 5
   },
   {
    "muster": "Neugier-Wort",
-   "top": 4,
-   "rest": 9
+   "top": 0,
+   "rest": 10
   },
   {
    "muster": "Zahl",
-   "top": 28,
-   "rest": 26
+   "top": 8,
+   "rest": 28
   },
   {
    "muster": "Emoji",
    "top": 56,
-   "rest": 42
+   "rest": 48
   },
   {
    "muster": "GROSS",
-   "top": 12,
-   "rest": 6
+   "top": 20,
+   "rest": 9
   }
  ],
  "topWoerter": [
   [
-   "tiere",
-   5
-  ],
-  [
-   "über",
+   "hund",
    3
   ],
   [
-   "wissenschaft",
+   "überlebensfähigkeiten",
    2
   ],
   [
-   "welt",
+   "clever",
+   2
+  ],
+  [
+   "nützliche",
+   2
+  ],
+  [
+   "ideen",
+   2
+  ],
+  [
+   "tricks",
+   2
+  ],
+  [
+   "wald",
+   2
+  ],
+  [
+   "dieses",
+   2
+  ],
+  [
+   "silvester",
+   2
+  ],
+  [
+   "tiere",
+   2
+  ],
+  [
+   "schreib",
+   2
+  ],
+  [
+   "kommentare",
+   2
+  ],
+  [
+   "warum",
+   2
+  ],
+  [
+   "katze",
+   2
+  ],
+  [
+   "baby",
    2
   ]
  ],
  "laengen": {
-  "top": 58,
-  "rest": 46
+  "top": 51,
+  "rest": 55
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 28,
-   "medianProStunde": 577
+   "anzahl": 24,
+   "medianProStunde": 504
   },
   {
    "bereich": "21–35 s",
    "anzahl": 36,
-   "medianProStunde": 206
+   "medianProStunde": 534
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 53,
-   "medianProStunde": 44
+   "anzahl": 48,
+   "medianProStunde": 56
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 73,
-   "medianProStunde": 104
+   "anzahl": 90,
+   "medianProStunde": 154
   }
  ],
  "top": [
   {
-   "id": "J8tRDv9IDQI",
-   "title": "Survival-Fähigkeiten: CLEVER undNÜTZLICH im Wald #Bushcraft #Camping #Outdoor #survival",
-   "channel": "Chinh Baby",
-   "views": 1247008,
-   "likes": 6027,
-   "h": 54.5,
-   "proStunde": 22889,
+   "id": "VpsxpWT3ZbM",
+   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
+   "channel": "Sona Family",
+   "views": 1816210,
+   "likes": 9604,
+   "h": 67.7,
+   "proStunde": 26825,
    "likeQuote": 0.5,
    "s": 19,
    "muster": [
     "GROSS"
    ],
-   "thumb": "https://i.ytimg.com/vi/J8tRDv9IDQI/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/VpsxpWT3ZbM/hqdefault.jpg"
+  },
+  {
+   "id": "Zwe8g55pojg",
+   "title": "Ich bin ein Hund 🤯🤣",
+   "channel": "Léon ",
+   "views": 523178,
+   "likes": 15004,
+   "h": 38.1,
+   "proStunde": 13716,
+   "likeQuote": 2.9,
+   "s": 27,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/Zwe8g55pojg/hqdefault.jpg"
+  },
+  {
+   "id": "tmtfyWLzWDo",
+   "title": "Dieses Loch lässt mich Nachts endlich Schlafen😍 #katzen #katzenklappe",
+   "channel": "die_hauswerkerin",
+   "views": 492364,
+   "likes": 8898,
+   "h": 37.5,
+   "proStunde": 13141,
+   "likeQuote": 1.8,
+   "s": 71,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/tmtfyWLzWDo/hqdefault.jpg"
+  },
+  {
+   "id": "B9CcwL44hm4",
+   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
+   "channel": "giahuy",
+   "views": 765694,
+   "likes": 3232,
+   "h": 68.5,
+   "proStunde": 11185,
+   "likeQuote": 0.4,
+   "s": 17,
+   "muster": [
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/B9CcwL44hm4/hqdefault.jpg"
   },
   {
    "id": "RGX0dsy8ySg",
    "title": "Meer FAKTEN 😭🥀 #gta #memes #shorts",
    "channel": "Murmelversus",
-   "views": 556847,
-   "likes": 13855,
-   "h": 36.8,
-   "proStunde": 15143,
-   "likeQuote": 2.5,
+   "views": 631022,
+   "likes": 16576,
+   "h": 61.2,
+   "proStunde": 10311,
+   "likeQuote": 2.6,
    "s": 28,
    "muster": [
     "Emoji",
@@ -124,13 +213,164 @@
    "thumb": "https://i.ytimg.com/vi/RGX0dsy8ySg/hqdefault.jpg"
   },
   {
+   "id": "KjclJeCWDsU",
+   "title": "Silvester ist der Horror für Tiere #shorts",
+   "channel": "Joris Sava",
+   "views": 184155,
+   "likes": 5359,
+   "h": 19.5,
+   "proStunde": 9457,
+   "likeQuote": 2.9,
+   "s": 8,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/KjclJeCWDsU/hqdefault.jpg"
+  },
+  {
+   "id": "NKTUXwioYbE",
+   "title": "Unsere Routine für ein entspanntes Silvester mit Hund 🐶🎆",
+   "channel": "Kathi & Artur",
+   "views": 366344,
+   "likes": 9590,
+   "h": 39.2,
+   "proStunde": 9345,
+   "likeQuote": 2.6,
+   "s": 34,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/NKTUXwioYbE/hqdefault.jpg"
+  },
+  {
+   "id": "XlqCFusSPKg",
+   "title": "Das sind die Größten Meerestiere der Welt und Nummer 1 passt sicher nicht in dein pool!#tiere",
+   "channel": "Relic Echo",
+   "views": 230922,
+   "likes": 3096,
+   "h": 25.2,
+   "proStunde": 9163,
+   "likeQuote": 1.3,
+   "s": 49,
+   "muster": [
+    "Superlativ",
+    "Zahl"
+   ],
+   "thumb": "https://i.ytimg.com/vi/XlqCFusSPKg/hqdefault.jpg"
+  },
+  {
+   "id": "ic39NcSybCY",
+   "title": "Pacho darf sich was aussuchen ❤️ #hundeliebe #americanbully #pitbull  #hund #tiere #hunde #dog #dogs",
+   "channel": "XXLBALU",
+   "views": 325500,
+   "likes": 13259,
+   "h": 37.1,
+   "proStunde": 8773,
+   "likeQuote": 4.1,
+   "s": 82,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/ic39NcSybCY/hqdefault.jpg"
+  },
+  {
+   "id": "Iv2hRIXQ1Sk",
+   "title": "schreib in die kommentare #animation #deutsch #fakten #story #geschichte #wusstestdu",
+   "channel": "zkai",
+   "views": 466891,
+   "likes": 15684,
+   "h": 60.3,
+   "proStunde": 7737,
+   "likeQuote": 3.4,
+   "s": 68,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/Iv2hRIXQ1Sk/hqdefault.jpg"
+  },
+  {
+   "id": "kUJ3CLVjUVY",
+   "title": "Schreib es in die kommentare #deutsch #animation #fakten #story #space #geschichte #waswärewenn",
+   "channel": "zkai",
+   "views": 252840,
+   "likes": 9573,
+   "h": 35.2,
+   "proStunde": 7191,
+   "likeQuote": 3.8,
+   "s": 85,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/kUJ3CLVjUVY/hqdefault.jpg"
+  },
+  {
+   "id": "6niJaUjWvBo",
+   "title": "🧨🤔 Böllern? Mein Senf dazu!",
+   "channel": "Rottweiler_Ares",
+   "views": 257526,
+   "likes": 13627,
+   "h": 40,
+   "proStunde": 6446,
+   "likeQuote": 5.3,
+   "s": 61,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/6niJaUjWvBo/hqdefault.jpg"
+  },
+  {
+   "id": "8nTBDgUphmc",
+   "title": "Warum Hund und Katze sich nicht verstehen 🐶🐱",
+   "channel": "Nami ",
+   "views": 243652,
+   "likes": 3379,
+   "h": 38.2,
+   "proStunde": 6377,
+   "likeQuote": 1.4,
+   "s": 41,
+   "muster": [
+    "Warum",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/8nTBDgUphmc/hqdefault.jpg"
+  },
+  {
+   "id": "uV3rNzNpyNA",
+   "title": "Warum überlebte Iron Man 22 Tage im Weltall? 😲",
+   "channel": "React Doc.",
+   "views": 112049,
+   "likes": 1341,
+   "h": 18.2,
+   "proStunde": 6155,
+   "likeQuote": 1.2,
+   "s": 33,
+   "muster": [
+    "Frage",
+    "Warum",
+    "Zahl",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/uV3rNzNpyNA/hqdefault.jpg"
+  },
+  {
+   "id": "-QDTj5alHNc",
+   "title": "Wenn dir eine Katze ihr Baby bringt, mach die Tür NICHT zu 🐱",
+   "channel": "Mind.Glow.",
+   "views": 241722,
+   "likes": 4364,
+   "h": 43.2,
+   "proStunde": 5595,
+   "likeQuote": 1.8,
+   "s": 89,
+   "muster": [
+    "Emoji",
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/-QDTj5alHNc/hqdefault.jpg"
+  },
+  {
    "id": "sgKpPFm16XI",
    "title": "Ein Frettchen als Haustier? Das musst du wissen!🐾#Frettchen#Haustiere#SüßeTiere#Tiere#shorts",
    "channel": "Tierwissen",
-   "views": 215978,
-   "likes": 4735,
-   "h": 22.8,
-   "proStunde": 9480,
+   "views": 255549,
+   "likes": 5519,
+   "h": 47.2,
+   "proStunde": 5413,
    "likeQuote": 2.2,
    "s": 64,
    "muster": [
@@ -140,26 +380,43 @@
    "thumb": "https://i.ytimg.com/vi/sgKpPFm16XI/hqdefault.jpg"
   },
   {
-   "id": "Iv2hRIXQ1Sk",
-   "title": "schreib in die kommentare #animation #deutsch #fakten #story #geschichte #wusstestdu",
-   "channel": "zkai",
-   "views": 270549,
-   "likes": 9114,
-   "h": 35.9,
-   "proStunde": 7532,
-   "likeQuote": 3.4,
-   "s": 68,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/Iv2hRIXQ1Sk/hqdefault.jpg"
+   "id": "PM9Eanzcd9g",
+   "title": "WENN DER BÜFFEL DEN LÖWEN TRÄGT – BIOLOGIE EINES EXTREMFALLS IN DER SAVANNE",
+   "channel": "Jan",
+   "views": 343975,
+   "likes": 1451,
+   "h": 64,
+   "proStunde": 5372,
+   "likeQuote": 0.4,
+   "s": 51,
+   "muster": [
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/PM9Eanzcd9g/hqdefault.jpg"
+  },
+  {
+   "id": "ALOB5DJuNhc",
+   "title": "Was ist das Unheimlichste im ganzen Universum? #weltall #universum #physik #wissen",
+   "channel": "Weltall Alarm",
+   "views": 122750,
+   "likes": 2094,
+   "h": 24.9,
+   "proStunde": 4936,
+   "likeQuote": 1.7,
+   "s": 93,
+   "muster": [
+    "Frage"
+   ],
+   "thumb": "https://i.ytimg.com/vi/ALOB5DJuNhc/hqdefault.jpg"
   },
   {
    "id": "wu7PRyy-LmU",
    "title": "Weißer Belag auf der Zunge? Das ist der Grund #mundhygiene #fakten #shorts",
    "channel": "Lernen mit Ali",
-   "views": 268486,
-   "likes": 1587,
-   "h": 41.8,
-   "proStunde": 6427,
+   "views": 317003,
+   "likes": 1767,
+   "h": 66.2,
+   "proStunde": 4788,
    "likeQuote": 0.6,
    "s": 38,
    "muster": [
@@ -168,44 +425,29 @@
    "thumb": "https://i.ytimg.com/vi/wu7PRyy-LmU/hqdefault.jpg"
   },
   {
-   "id": "PIDALN0xJYs",
-   "title": "Für die Wissenschaft #lustig",
-   "channel": "AaronComedy",
-   "views": 60946,
-   "likes": 3649,
-   "h": 11.3,
-   "proStunde": 5398,
-   "likeQuote": 6,
-   "s": 59,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/PIDALN0xJYs/hqdefault.jpg"
-  },
-  {
-   "id": "H-Yx7sHur74",
-   "title": "Was ist die seltenste Augenfarbe der Welt? 👀 #fakten #augenfarbe",
-   "channel": "Klara",
-   "views": 309846,
-   "likes": 3556,
-   "h": 67.5,
-   "proStunde": 4590,
-   "likeQuote": 1.1,
-   "s": 74,
+   "id": "HG4IVWbD-N8",
+   "title": "Wer DAS macht, soll mir entfolgen 😭",
+   "channel": "Hundetussi",
+   "views": 325299,
+   "likes": 5648,
+   "h": 68,
+   "proStunde": 4783,
+   "likeQuote": 1.7,
+   "s": 32,
    "muster": [
-    "Frage",
-    "Superlativ",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/H-Yx7sHur74/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/HG4IVWbD-N8/hqdefault.jpg"
   },
   {
    "id": "v6rJix4rfHo",
    "title": "Diese Weltraum-News hast du dieses Jahr wahrscheinlich verpasst 🤯 #mindblownuniversity",
    "channel": "Niklas Kolorz",
-   "views": 43204,
-   "likes": 1797,
-   "h": 10.5,
-   "proStunde": 4105,
-   "likeQuote": 4.2,
+   "views": 136131,
+   "likes": 3712,
+   "h": 35,
+   "proStunde": 3895,
+   "likeQuote": 2.7,
    "s": 87,
    "muster": [
     "Emoji"
@@ -213,267 +455,62 @@
    "thumb": "https://i.ytimg.com/vi/v6rJix4rfHo/hqdefault.jpg"
   },
   {
-   "id": "6KGMKvw6ibo",
-   "title": "Dieser Schmied braucht KEINE teuren Maschinen! 😱",
-   "channel": "F@ktenFunke",
-   "views": 149807,
-   "likes": 281,
-   "h": 41.1,
-   "proStunde": 3642,
-   "likeQuote": 0.2,
-   "s": 21,
-   "muster": [
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/6KGMKvw6ibo/hqdefault.jpg"
-  },
-  {
-   "id": "5dCMSl8_I40",
-   "title": "Hättest du gedacht, dass Tiere so hart ins Leben starten? 🦒 #Nonnengans #Meerechse",
-   "channel": "AntonsFakten",
-   "views": 222095,
-   "likes": 2300,
-   "h": 61.3,
-   "proStunde": 3625,
-   "likeQuote": 1,
-   "s": 64,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/5dCMSl8_I40/hqdefault.jpg"
-  },
-  {
-   "id": "5GxA83jNYkA",
-   "title": "🫱🏼‍🫲🏻 #nsdtr #hund #novascotiaducktollingretriever #retriever #tiere #hunde",
-   "channel": "Banenenbrot Kiwi",
-   "views": 191268,
-   "likes": 8208,
-   "h": 64.3,
-   "proStunde": 2975,
-   "likeQuote": 4.3,
-   "s": 83,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/5GxA83jNYkA/hqdefault.jpg"
-  },
-  {
-   "id": "iNweSKQ_2uw",
-   "title": "So sehr leiden Tiere und Menschen an Silvester...#Böllerciao",
-   "channel": "Robert Marc Lehmann - Mission Erde",
-   "views": 63567,
-   "likes": 5737,
-   "h": 21.8,
-   "proStunde": 2919,
-   "likeQuote": 9,
-   "s": 99,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/iNweSKQ_2uw/hqdefault.jpg"
-  },
-  {
-   "id": "-qBTVmFwvgM",
-   "title": "6 Fakten über deinen Stuhlgang, die du nicht ignorieren solltest! 😳",
-   "channel": "Fit Fakten",
-   "views": 69626,
-   "likes": 60,
-   "h": 26.1,
-   "proStunde": 2663,
-   "likeQuote": 0.1,
-   "s": 8,
-   "muster": [
-    "Liste",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/-qBTVmFwvgM/hqdefault.jpg"
-  },
-  {
-   "id": "vuJR7rSDe8c",
-   "title": "Denkt an die Tiere❤️",
-   "channel": "finanzenmitercan",
-   "views": 46721,
-   "likes": 659,
-   "h": 21.5,
-   "proStunde": 2169,
-   "likeQuote": 1.4,
-   "s": 9,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/vuJR7rSDe8c/hqdefault.jpg"
-  },
-  {
-   "id": "EceIkQDXzKQ",
-   "title": "Weltall und Raumschiffe in GTA 6 #gta6 #grandtheftauto #gaming",
-   "channel": "xSquiizyy",
-   "views": 77041,
-   "likes": 946,
-   "h": 35.6,
-   "proStunde": 2166,
-   "likeQuote": 1.2,
-   "s": 58,
-   "muster": [
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/EceIkQDXzKQ/hqdefault.jpg"
-  },
-  {
-   "id": "df_uitreA84",
-   "title": "5 Tiere, die du im Islam nicht essen darfst #shorts #islam #halal #hadith #muslim",
-   "channel": "Islam videos deutsch",
-   "views": 74343,
-   "likes": 1017,
-   "h": 35.6,
-   "proStunde": 2089,
-   "likeQuote": 1.4,
-   "s": 64,
-   "muster": [
-    "Liste",
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/df_uitreA84/hqdefault.jpg"
-  },
-  {
-   "id": "FUf1nW5QPZ0",
-   "title": "Wovor flieht der Orca? 😱 #tiere #shorts",
-   "channel": "Tierisch Erklärt",
-   "views": 49397,
-   "likes": 290,
-   "h": 23.8,
-   "proStunde": 2077,
+   "id": "2JqFcExLTYg",
+   "title": "Was, wenn ein Elch und ein Orca ein Baby bekommen?",
+   "channel": "Wetterecho",
+   "views": 265373,
+   "likes": 1710,
+   "h": 71,
+   "proStunde": 3736,
    "likeQuote": 0.6,
-   "s": 24,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/FUf1nW5QPZ0/hqdefault.jpg"
-  },
-  {
-   "id": "HgO0AiflgrA",
-   "title": "😱🔥 Die 3 giftigsten Tiere der Welt! Das letzte wird euch schockieren! 🐸🐙",
-   "channel": "BZ_SHARTZ",
-   "views": 34340,
-   "likes": 0,
-   "h": 17.2,
-   "proStunde": 2001,
-   "likeQuote": 0,
-   "s": 52,
-   "muster": [
-    "Superlativ",
-    "Neugier-Wort",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/HgO0AiflgrA/hqdefault.jpg"
-  },
-  {
-   "id": "nyY9VnZg94Q",
-   "title": "Die traurigen Fakten über SchlangenSnake",
-   "channel": "Jack Stories ",
-   "views": 29936,
-   "likes": 664,
-   "h": 18.7,
-   "proStunde": 1602,
-   "likeQuote": 2.2,
-   "s": 33,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/nyY9VnZg94Q/hqdefault.jpg"
-  },
-  {
-   "id": "6EUmKitillc",
-   "title": "Loriot: 6 Fakten, die kaum jemand kennt #shorts",
-   "channel": "Stars Ungeschminkt",
-   "views": 36280,
-   "likes": 25,
-   "h": 22.8,
-   "proStunde": 1593,
-   "likeQuote": 0.1,
-   "s": 8,
-   "muster": [
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/6EUmKitillc/hqdefault.jpg"
-  },
-  {
-   "id": "mfb4yt3sqiU",
-   "title": "Am Freitag, den 13. April 2029 rast ein Asteroid knapp vorbei #shorts",
-   "channel": "Wissen ist Macht",
-   "views": 60055,
-   "likes": 755,
-   "h": 40.5,
-   "proStunde": 1483,
-   "likeQuote": 1.3,
-   "s": 61,
-   "muster": [
-    "Zahl"
-   ],
-   "thumb": "https://i.ytimg.com/vi/mfb4yt3sqiU/hqdefault.jpg"
-  },
-  {
-   "id": "p46Yrwh7GyM",
-   "title": "Vergiss alles über Fettverbrennung 🛑 #fakten #fitness #shorts",
-   "channel": "Lernen mit Ali",
-   "views": 15968,
-   "likes": 293,
-   "h": 10.8,
-   "proStunde": 1481,
-   "likeQuote": 1.8,
-   "s": 43,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/p46Yrwh7GyM/hqdefault.jpg"
-  },
-  {
-   "id": "9XmyfeoVLec",
-   "title": "Warum Chinesische Bauern Plastik Auf Ihre Felder Legen!🧅",
-   "channel": "F@ktenFunke",
-   "views": 53394,
-   "likes": 482,
-   "h": 37.8,
-   "proStunde": 1414,
-   "likeQuote": 0.9,
-   "s": 32,
-   "muster": [
-    "Warum",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/9XmyfeoVLec/hqdefault.jpg"
-  },
-  {
-   "id": "mMGqUEQiVE4",
-   "title": "Darf die Wissenschaft das mit einem Elefanten? 🐘 #Tusko #1962",
-   "channel": "PaulsWissen",
-   "views": 52166,
-   "likes": 616,
-   "h": 37.3,
-   "proStunde": 1399,
-   "likeQuote": 1.2,
-   "s": 65,
-   "muster": [
-    "Frage",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/mMGqUEQiVE4/hqdefault.jpg"
-  },
-  {
-   "id": "QvvFopGWnx8",
-   "title": "Welches Tier als Nächstes? Stimme in den Kommentaren ab #dubaust #wissen #tiere #deutsch#viral",
-   "channel": "Du Baust",
-   "views": 87986,
-   "likes": 1318,
-   "h": 64.6,
-   "proStunde": 1361,
-   "likeQuote": 1.5,
-   "s": 68,
+   "s": 49,
    "muster": [
     "Frage"
    ],
-   "thumb": "https://i.ytimg.com/vi/QvvFopGWnx8/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/2JqFcExLTYg/hqdefault.jpg"
+  },
+  {
+   "id": "qJmurr19VNI",
+   "title": "كيس شاي يطير 🫪",
+   "channel": "Nomorki Vlogs | يوميات نومركي",
+   "views": 223847,
+   "likes": 3567,
+   "h": 65.8,
+   "proStunde": 3400,
+   "likeQuote": 1.6,
+   "s": 55,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/qJmurr19VNI/hqdefault.jpg"
+  },
+  {
+   "id": "PIDALN0xJYs",
+   "title": "Für die Wissenschaft #lustig",
+   "channel": "AaronComedy",
+   "views": 118795,
+   "likes": 6408,
+   "h": 35.7,
+   "proStunde": 3326,
+   "likeQuote": 5.4,
+   "s": 59,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/PIDALN0xJYs/hqdefault.jpg"
+  },
+  {
+   "id": "vq8dTIShXlg",
+   "title": "Tiere, die sich ins Falsche verlieben 💔 #Prachtkäfer #Trauerschwan",
+   "channel": "AntonsFakten",
+   "views": 59580,
+   "likes": 679,
+   "h": 18.2,
+   "proStunde": 3272,
+   "likeQuote": 1.1,
+   "s": 65,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/vq8dTIShXlg/hqdefault.jpg"
   }
  ]
 }

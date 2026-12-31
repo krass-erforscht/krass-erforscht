@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-31-kauz-schnee",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "Clark, Duncan & Dougherty: Great Gray Owls hunting voles under snow hover to defeat an acoustic mirage, Proceedings of the Royal Society B (2022)",
+  "url": "https://doi.org/10.1098/rspb.2022.1164"
+ },
+ "video": {
+  "file": "tierblick/aus/kauz-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 32.4,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, Schall künstlerisch sichtbar gemacht, Ablenkung vergrößert",
+  "short": "Schall sichtbar gemacht · 3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "So hört eine **Eule** Mäuse unter dem Schnee 🦉",
+  "captions": [
+   "Unter diesem Schnee läuft eine Wühlmaus, und die Eule findet sie nur mit den Ohren.",
+   "Doch der Schnee legt sie herein.",
+   "Er lenkt den Schall ab, und die Maus klingt, als wäre sie an einer anderen Stelle.",
+   "Forschende haben das mit einem Lautsprecher unter dem Schnee gemessen.",
+   "Der Trick der Eule ist einfach: Sie fliegt genau über die Maus und bleibt dort in der Luft stehen.",
+   "Denn von oben wird der Schall am wenigsten abgelenkt.",
+   "Dann stürzt sie sich durch den Schnee.",
+   "Wärst du auf den Trick gekommen, ja oder nein?"
+  ],
+  "voice": [
+   "Unter diesem Schnee läuft eine Wühlmaus, und die Eule findet sie nur mit den Ohren.",
+   "Doch der Schnee legt sie herein.",
+   "Er lenkt den Schall ab, und die Maus klingt, als wäre sie an einer anderen Stelle.",
+   "Forschende haben das mit einem Lautsprecher unter dem Schnee gemessen.",
+   "Der Trick der Eule ist einfach: Sie fliegt genau über die Maus und bleibt dort in der Luft stehen.",
+   "Denn von oben wird der Schall am wenigsten abgelenkt.",
+   "Dann stürzt sie sich durch den Schnee.",
+   "Wärst du auf den Trick gekommen, ja oder nein?"
+  ],
+  "voiceText": [
+   "Unter diesem Schnee läuft eine Wühlmaus, und die Eule findet sie nur mit den Ohren.",
+   "Doch der Schnee legt sie herein.",
+   "Er lenkt den Schall ab, und die Maus klingt, als wäre sie an einer anderen Stelle.",
+   "Forschende haben das mit einem Lautsprecher unter dem Schnee gemessen.",
+   "Der Trick der Eule ist einfach: Sie fliegt genau über die Maus und bleibt dort in der Luft stehen.",
+   "Denn von oben wird der Schall am wenigsten abgelenkt.",
+   "Dann stürzt sie sich durch den Schnee.",
+   "Wärst du auf den Trick gekommen, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "So hört eine **Eule** Mäuse unter dem Schnee 🦉"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Eule auf Mäusejagd: Der Bartkauz findet Wühlmäuse unter dem Schnee allein mit den Ohren 🦉\nWeil Schnee den Schall ablenkt, scheint die Maus an einer falschen Stelle zu sein. Forschende nennen das eine akustische Fata Morgana. Direkt über der Maus ist die Ablenkung am kleinsten, und genau dort bleibt die Eule in der Luft stehen.\n\nWärst du auf den Trick gekommen?\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\nQuelle: Clark, Duncan & Dougherty 2022, Proceedings of the Royal Society B\n3D-Animation, Text und Stimme mit KI erstellt, Schall künstlerisch dargestellt, Ablenkung vergrößert.\n\n#eule #bartkauz #tiere #wissenschaft #tierfakten",
+ "reserve": true
+}

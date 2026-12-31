@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-31-seehund",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "Dehnhardt et al., Science (2001); Wieskotten et al., Journal of Experimental Biology (2010)",
+  "url": "https://doi.org/10.1126/science.1060514"
+ },
+ "video": {
+  "file": "tierblick/aus/seehund-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 35.7,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, Wirbelspur künstlerisch sichtbar gemacht",
+  "short": "Spur sichtbar gemacht · 3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "So findet ein **Seehund** Fische, ohne sie zu sehen 🦭",
+  "captions": [
+   "Dieser Seehund findet einen Fisch, obwohl er ihn gar nicht sehen kann.",
+   "Denn jeder Fisch hinterlässt im Wasser eine unsichtbare Spur aus kleinen Wirbeln.",
+   "Und die kann noch minutenlang bleiben, auch wenn der Fisch schon weg ist.",
+   "Der Seehund spürt sie mit den langen Haaren an seiner Schnauze.",
+   "Forschende haben Seehunden die Augen verbunden und ein kleines U-Boot losgeschickt.",
+   "Die Tiere folgten der Spur trotzdem ganz genau.",
+   "Einer erkannte sogar nach fünfunddreißig Sekunden noch, wohin sich eine künstliche Flosse bewegt hatte.",
+   "Würdest du dich trauen, im Dunkeln nur nach Gefühl zu tauchen, ja oder nein?"
+  ],
+  "voice": [
+   "Dieser Seehund findet einen Fisch, obwohl er ihn gar nicht sehen kann.",
+   "Denn jeder Fisch hinterlässt im Wasser eine unsichtbare Spur aus kleinen Wirbeln.",
+   "Und die kann noch minutenlang bleiben, auch wenn der Fisch schon weg ist.",
+   "Der Seehund spürt sie mit den langen Haaren an seiner Schnauze.",
+   "Forschende haben Seehunden die Augen verbunden und ein kleines U-Boot losgeschickt.",
+   "Die Tiere folgten der Spur trotzdem ganz genau.",
+   "Einer erkannte sogar nach fünfunddreißig Sekunden noch, wohin sich eine künstliche Flosse bewegt hatte.",
+   "Würdest du dich trauen, im Dunkeln nur nach Gefühl zu tauchen, ja oder nein?"
+  ],
+  "voiceText": [
+   "Dieser Seehund findet einen Fisch, obwohl er ihn gar nicht sehen kann.",
+   "Denn jeder Fisch hinterlässt im Wasser eine unsichtbare Spur aus kleinen Wirbeln.",
+   "Und die kann noch minutenlang bleiben, auch wenn der Fisch schon weg ist.",
+   "Der Seehund spürt sie mit den langen Haaren an seiner Schnauze.",
+   "Forschende haben Seehunden die Augen verbunden und ein kleines U-Boot losgeschickt.",
+   "Die Tiere folgten der Spur trotzdem ganz genau.",
+   "Einer erkannte sogar nach 35 Sekunden noch, wohin sich eine künstliche Flosse bewegt hatte.",
+   "Würdest du dich trauen, im Dunkeln nur nach Gefühl zu tauchen, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "So findet ein **Seehund** Fische, ohne sie zu sehen 🦭"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Seehund auf der Jagd: Er folgt der Spur aus Wirbeln, die ein Fisch im Wasser hinterlässt, nur mit seinen Barthaaren 🦭\nForschende haben Seehunden die Augen verbunden, und die Tiere folgten trotzdem genau der Spur eines kleinen U-Boots. Ein Seehund erkannte im Versuch sogar nach bis zu 35 Sekunden noch, in welche Richtung sich eine künstliche Flosse bewegt hatte.\n\nWürdest du dich trauen, im Dunkeln nur nach Gefühl zu tauchen?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuellen: Dehnhardt et al. 2001 (Science), Schulte-Pelkum et al. 2007 und Wieskotten et al. 2010 (Journal of Experimental Biology)\n3D-Animation, Text und Stimme mit KI erstellt, die Wirbelspur ist künstlerisch dargestellt.\n\n#seehund #robbe #tiere #wissenschaft #tierfakten",
+ "reserve": true
+}

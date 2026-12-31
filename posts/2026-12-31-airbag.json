@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-airbag",
+ "category": "Technik",
+ "topic": "Airbag von innen",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "futurezone: Airbag-Funktion erklärt",
+  "url": "https://futurezone.at/produkte/airbag-funkion-erklaert/401894108"
+ },
+ "video": {
+  "file": "tierblick/aus/airbag-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 27.9,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation",
+  "short": "3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "In deinem **Lenkrad** steckt eine Sprengladung 😳",
+  "captions": [
+   "In deinem Lenkrad steckt eine kleine Sprengladung.",
+   "Wenn es kracht, beginnt ein dünner Draht zu glühen.",
+   "Er zündet kleine Tabletten, und schlagartig entsteht Gas.",
+   "Das Gas reißt den Deckel auf, und der Sack schießt heraus.",
+   "Er ist sofort voll, schneller als du blinzeln kannst.",
+   "Durch Löcher auf der Rückseite strömt das Gas gleich wieder raus.",
+   "So landet dein Kopf in einem weichen Kissen.",
+   "Wusstest du das mit der Sprengladung, ja oder nein?"
+  ],
+  "voice": [
+   "In deinem Lenkrad steckt eine kleine Sprengladung.",
+   "Wenn es kracht, beginnt ein dünner Draht zu glühen.",
+   "Er zündet kleine Tabletten, und schlagartig entsteht Gas.",
+   "Das Gas reißt den Deckel auf, und der Sack schießt heraus.",
+   "Er ist sofort voll, schneller als du blinzeln kannst.",
+   "Durch Löcher auf der Rückseite strömt das Gas gleich wieder raus.",
+   "So landet dein Kopf in einem weichen Kissen.",
+   "Wusstest du das mit der Sprengladung, ja oder nein?"
+  ],
+  "voiceText": [
+   "In deinem Lenkrad steckt eine kleine Sprengladung.",
+   "Wenn es kracht, beginnt ein dünner Draht zu glühen.",
+   "Er zündet kleine Tabletten, und schlagartig entsteht Gas.",
+   "Das Gas reißt den Deckel auf, und der Sack schießt heraus.",
+   "Er ist sofort voll, schneller als du blinzeln kannst.",
+   "Durch Löcher auf der Rückseite strömt das Gas gleich wieder raus.",
+   "So landet dein Kopf in einem weichen Kissen.",
+   "Wusstest du das mit der Sprengladung, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "In deinem **Lenkrad** steckt eine Sprengladung 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Airbag von innen: In deinem Lenkrad steckt eine kleine Sprengladung 😳\nBei einem starken Aufprall heizt Strom einen dünnen Draht auf. Der zündet das Treibmittel, und das Gas füllt den Sack. Nach rund 55 Millisekunden ist er voll, ein Lidschlag dauert etwa 100 bis 400. Durch Öffnungen auf der Rückseite entweicht das Gas gleich wieder. Angeschnallt sein musst du trotzdem: Der Airbag ergänzt nur den Gurt.\n\nWusstest du das mit der Sprengladung?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuellen: futurezone, mobile.de Magazin, Harvard BioNumbers\n3D-Animation, Text und Stimme mit KI erstellt, vereinfacht und stark verlangsamt dargestellt.\n\n#airbag #auto #technik #physik #wissen"
+}

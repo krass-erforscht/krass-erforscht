@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-29-silvesterluft",
+ "category": "Datenfrage",
+ "termin": "2026-12-31",
+ "terminYoutube": "2026-12-31T15:30:00+01:00",
+ "topic": "natur",
+ "tone": "staunen",
+ "format": "video",
+ "test": "datenfrage",
+ "source": {
+  "name": "Umweltbundesamt: „Feinstaub durch Silvesterfeuerwerk“ und Luftdaten-Schnittstelle",
+  "url": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk"
+ },
+ "video": {
+  "file": "out/2026-12-29-silvesterluft/video-reel.mp4",
+  "start": 0,
+  "duration": 34.8,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene Grafik, Daten: Umweltbundesamt",
+  "short": "Daten: Umweltbundesamt",
+  "license": "eigene Grafik",
+  "page": "https://www.umweltbundesamt.de/daten/luft/luftdaten",
+  "symbolisch": false,
+  "headline": "Was macht die Luft, wenn **kaum jemand** böllert? 🎆",
+  "captions": [
+   "Was passiert mit der Luft, wenn an Silvester kaum jemand böllert?",
+   "Silvester zweitausendneunzehn steigt der Feinstaub bis Mitternacht nur langsam an.",
+   "Dann springt er innerhalb einer einzigen Stunde auf das Fünffache.",
+   "Ein Jahr später durfte kein Feuerwerk verkauft werden, und der große Ausschlag blieb fast aus.",
+   "Im Jahr darauf war es genauso, nur dreißig statt zweihundertzweiundachtzig Mikrogramm.",
+   "Seitdem kommt der Berg jedes Jahr pünktlich um Mitternacht zurück.",
+   "Bis zum Frühstück ist das meiste davon schon wieder verschwunden.",
+   "Und du, zündest du dieses Jahr etwas an, ja oder nein?"
+  ],
+  "voice": [
+   "Was passiert mit der Luft, wenn an Silvester kaum jemand böllert?",
+   "Silvester zweitausendneunzehn steigt der Feinstaub bis Mitternacht nur langsam an.",
+   "Dann springt er innerhalb einer einzigen Stunde auf das Fünffache.",
+   "Ein Jahr später durfte kein Feuerwerk verkauft werden, und der große Ausschlag blieb fast aus.",
+   "Im Jahr darauf war es genauso, nur dreißig statt zweihundertzweiundachtzig Mikrogramm.",
+   "Seitdem kommt der Berg jedes Jahr pünktlich um Mitternacht zurück.",
+   "Bis zum Frühstück ist das meiste davon schon wieder verschwunden.",
+   "Und du, zündest du dieses Jahr etwas an, ja oder nein?"
+  ],
+  "voiceText": [
+   "Was passiert mit der Luft, wenn an Silvester kaum jemand böllert?",
+   "Silvester 2019 steigt der Feinstaub bis Mitternacht nur langsam an.",
+   "Dann springt er innerhalb einer einzigen Stunde auf das 5-Fache.",
+   "Ein Jahr später durfte kein Feuerwerk verkauft werden, und der große Ausschlag blieb fast aus.",
+   "Im Jahr darauf war es genauso, nur 30 statt 282 Mikrogramm.",
+   "Seitdem kommt der Berg jedes Jahr pünktlich um Mitternacht zurück.",
+   "Bis zum Frühstück ist das meiste davon schon wieder verschwunden.",
+   "Und du, zündest du dieses Jahr etwas an, ja oder nein?"
+  ]
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Was macht die Luft, wenn **kaum jemand** böllert? 🎆"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Silvester und Feinstaub: In der ersten Stunde des Jahres 2020 lag der Mittelwert der deutschen Messstationen bei 282 Mikrogramm pro Kubikmeter. Ein Jahr später, als kein Feuerwerk verkauft werden durfte, waren es 40. Auch das Wetter spielt eine Rolle, doch das Umweltbundesamt führt die fehlenden Spitzen auf die Corona-Maßnahmen zurück. Zündest du dieses Jahr etwas an?\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: Umweltbundesamt, Stundenwerte PM10, eigene Auswertung · Text mit KI erstellt, Stimme echt\n#silvester #feuerwerk #feinstaub #wissen #krasserforscht"
+}

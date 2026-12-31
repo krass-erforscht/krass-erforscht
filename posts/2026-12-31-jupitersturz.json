@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-jupitersturz",
+ "category": "Tiere",
+ "topic": "Sturz in den Jupiter",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "NASA: Galileo Jupiter Atmospheric Probe",
+  "url": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe/"
+ },
+ "video": {
+  "file": "tierblick/aus/jupiter-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 26.8,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation nach der NASA-Sonde Galileo",
+  "short": "3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Diese Sonde stürzte in den **Jupiter** 😱",
+  "captions": [
+   "Diese Sonde stürzt gleich in den Jupiter.",
+   "Sie rast siebenundvierzig Kilometer in einer einzigen Sekunde.",
+   "Vor ihr wird das Gas doppelt so heiß wie die Oberfläche der Sonne.",
+   "Sie hält durch, und der Fallschirm geht auf.",
+   "Jetzt sinkt sie durch Wolken, unter denen kein fester Boden kommt.",
+   "Der Druck steigt auf mehr als das Zwanzigfache.",
+   "Nach achtundfünfzig Minuten verstummt sie für immer.",
+   "Würdest du da mitfliegen, ja oder nein?"
+  ],
+  "voice": [
+   "Diese Sonde stürzt gleich in den Jupiter.",
+   "Sie rast siebenundvierzig Kilometer in einer einzigen Sekunde.",
+   "Vor ihr wird das Gas doppelt so heiß wie die Oberfläche der Sonne.",
+   "Sie hält durch, und der Fallschirm geht auf.",
+   "Jetzt sinkt sie durch Wolken, unter denen kein fester Boden kommt.",
+   "Der Druck steigt auf mehr als das Zwanzigfache.",
+   "Nach achtundfünfzig Minuten verstummt sie für immer.",
+   "Würdest du da mitfliegen, ja oder nein?"
+  ],
+  "voiceText": [
+   "Diese Sonde stürzt gleich in den Jupiter.",
+   "Sie rast siebenundvierzig Kilometer in einer einzigen Sekunde.",
+   "Vor ihr wird das Gas doppelt so heiß wie die Oberfläche der Sonne.",
+   "Sie hält durch, und der Fallschirm geht auf.",
+   "Jetzt sinkt sie durch Wolken, unter denen kein fester Boden kommt.",
+   "Der Druck steigt auf mehr als das Zwanzigfache.",
+   "Nach achtundfünfzig Minuten verstummt sie für immer.",
+   "Würdest du da mitfliegen, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Diese Sonde stürzte in den **Jupiter** 😱"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Sturz in den Jupiter: 1995 schickte die NASA eine Sonde in den größten Planeten unseres Sonnensystems 😱\nMit rund 170.000 km/h traf sie auf die Atmosphäre. Das Gas vor ihrem Hitzeschild wurde mehr als doppelt so heiß wie die Oberfläche der Sonne. Danach sank sie am Fallschirm durch die Wolken und funkte 58 Minuten lang Messwerte, bis Hitze und Druck zu groß wurden.\n\nWürdest du da mitfliegen?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: NASA, Galileo Jupiter Atmospheric Probe\n3D-Animation, Text und Stimme mit KI erstellt, Ablauf gerafft.\n\n#jupiter #weltraum #nasa #wissenschaft #planeten"
+}

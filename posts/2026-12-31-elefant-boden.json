@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-31-elefant-boden",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "O’Connell-Rodwell u. a.: Wild African elephants discriminate between familiar and unfamiliar conspecific seismic alarm calls, Journal of the Acoustical Society of America (2007)",
+  "url": "https://doi.org/10.1121/1.2747161"
+ },
+ "video": {
+  "file": "tierblick/aus/elefant-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 28.7,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, Schwingungen künstlerisch sichtbar gemacht",
+  "short": "Schwingungen sichtbar gemacht · 3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Elefanten spüren **Warnrufe** durch den Boden 🐘",
+  "captions": [
+   "Dieser Elefant bekommt gerade eine Warnung, und zwar durch den Boden.",
+   "Denn die tiefen Rufe der Elefanten laufen auch durch die Erde.",
+   "In ihren Füßen sitzen Sensoren, die feinste Schwingungen spüren.",
+   "Forschende spielten wilden Elefanten Warnrufe nur über den Boden vor.",
+   "Kam der Ruf von einer bekannten Herde, reagierten die Tiere deutlich.",
+   "Bei einer fremden Herde dagegen kaum.",
+   "Offenbar merken sie am Zittern im Boden, wer da ruft.",
+   "Hättest du das gedacht, ja oder nein?"
+  ],
+  "voice": [
+   "Dieser Elefant bekommt gerade eine Warnung, und zwar durch den Boden.",
+   "Denn die tiefen Rufe der Elefanten laufen auch durch die Erde.",
+   "In ihren Füßen sitzen Sensoren, die feinste Schwingungen spüren.",
+   "Forschende spielten wilden Elefanten Warnrufe nur über den Boden vor.",
+   "Kam der Ruf von einer bekannten Herde, reagierten die Tiere deutlich.",
+   "Bei einer fremden Herde dagegen kaum.",
+   "Offenbar merken sie am Zittern im Boden, wer da ruft.",
+   "Hättest du das gedacht, ja oder nein?"
+  ],
+  "voiceText": [
+   "Dieser Elefant bekommt gerade eine Warnung, und zwar durch den Boden.",
+   "Denn die tiefen Rufe der Elefanten laufen auch durch die Erde.",
+   "In ihren Füßen sitzen Sensoren, die feinste Schwingungen spüren.",
+   "Forschende spielten wilden Elefanten Warnrufe nur über den Boden vor.",
+   "Kam der Ruf von einer bekannten Herde, reagierten die Tiere deutlich.",
+   "Bei einer fremden Herde dagegen kaum.",
+   "Offenbar merken sie am Zittern im Boden, wer da ruft.",
+   "Hättest du das gedacht, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Elefanten spüren **Warnrufe** durch den Boden 🐘"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Elefanten spüren Warnrufe durch den Boden 🐘\nForschende spielten wilden Elefanten Warnrufe nur als Schwingung im Boden vor. Auf Rufe bekannter Herden reagierten sie deutlich, auf fremde nicht nachweisbar. In ihren Füßen sitzen Tastkörperchen, die sehr feine Schwingungen wahrnehmen.\n\nHättest du das gedacht?\n\n💬 Kommentiere QUELLE und ich schick dir die Original-Studie per DM.\nQuellen: O’Connell-Rodwell u. a. 2007 (JASA), Bouley u. a. 2007 (Journal of Anatomy)\n3D-Animation, Text und Stimme mit KI erstellt, Schwingungen künstlerisch dargestellt.\n\n#elefant #elefanten #tiere #wissenschaft #tierfakten",
+ "reserve": true
+}

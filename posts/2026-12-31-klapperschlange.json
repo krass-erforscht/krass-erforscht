@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-31-klapperschlange",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "Ebert & Westhoff, Journal of Comparative Physiology A (2006); Bakken & Krochmal, Journal of Experimental Biology (2007)",
+  "url": "https://doi.org/10.1242/jeb.006965"
+ },
+ "video": {
+  "file": "tierblick/aus/schlange-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 33.3,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, Wärme künstlerisch sichtbar gemacht",
+  "short": "Wärme sichtbar gemacht · 3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "So findet eine **Klapperschlange** ihre Beute im Dunkeln 🐍",
+  "captions": [
+   "So findet eine Klapperschlange eine Maus, selbst wenn es stockdunkel ist.",
+   "Zwischen Auge und Nase hat sie auf jeder Seite eine kleine Grube, und die spürt Wärme.",
+   "Das Bild davon ist aber ganz verschwommen, nicht so scharf wie im Film.",
+   "Trotzdem bemerkt sie etwas so Kleines und Warmes wie eine Maus aus einem Meter Entfernung.",
+   "Dafür muss sie laut Berechnung Unterschiede spüren, die tausendmal kleiner sind als ein Grad.",
+   "Im Gehirn trifft die Wärme dann auf das Bild aus den Augen.",
+   "Manche Nervenzellen melden sich sogar nur, wenn beides zusammenkommt.",
+   "Was hättest du lieber: Augen für Wärme oder Ohren wie eine Fledermaus?"
+  ],
+  "voice": [
+   "So findet eine Klapperschlange eine Maus, selbst wenn es stockdunkel ist.",
+   "Zwischen Auge und Nase hat sie auf jeder Seite eine kleine Grube, und die spürt Wärme.",
+   "Das Bild davon ist aber ganz verschwommen, nicht so scharf wie im Film.",
+   "Trotzdem bemerkt sie etwas so Kleines und Warmes wie eine Maus aus einem Meter Entfernung.",
+   "Dafür muss sie laut Berechnung Unterschiede spüren, die tausendmal kleiner sind als ein Grad.",
+   "Im Gehirn trifft die Wärme dann auf das Bild aus den Augen.",
+   "Manche Nervenzellen melden sich sogar nur, wenn beides zusammenkommt.",
+   "Was hättest du lieber: Augen für Wärme oder Ohren wie eine Fledermaus?"
+  ],
+  "voiceText": [
+   "So findet eine Klapperschlange eine Maus, selbst wenn es stockdunkel ist.",
+   "Zwischen Auge und Nase hat sie auf jeder Seite eine kleine Grube, und die spürt Wärme.",
+   "Das Bild davon ist aber ganz verschwommen, nicht so scharf wie im Film.",
+   "Trotzdem bemerkt sie etwas so Kleines und Warmes wie eine Maus aus einem Meter Entfernung.",
+   "Dafür muss sie laut Berechnung Unterschiede spüren, die 1000-mal kleiner sind als ein Grad.",
+   "Im Gehirn trifft die Wärme dann auf das Bild aus den Augen.",
+   "Manche Nervenzellen melden sich sogar nur, wenn beides zusammenkommt.",
+   "Was hättest du lieber: Augen für Wärme oder Ohren wie eine Fledermaus?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "So findet eine **Klapperschlange** ihre Beute im Dunkeln 🐍"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Klapperschlange im Dunkeln: Zwischen Auge und Nase sitzen zwei Gruben, die Wärme spüren 🐍\nIm Versuch bemerkten Klapperschlangen eine Wärmequelle, so groß und warm wie eine Maus, aus bis zu einem Meter Entfernung. Das Wärmebild ist dabei sehr unscharf, das Gehirn verbindet es mit dem, was die Augen sehen.\n\nAugen für Wärme oder Ohren wie eine Fledermaus?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuellen: Ebert & Westhoff 2006, Bakken & Krochmal 2007, Newman & Hartline 1981 (Science)\n3D-Animation, Text und Stimme mit KI erstellt, die Wärme ist künstlerisch dargestellt.\n\n#klapperschlange #schlange #tiere #wissenschaft #tierfakten",
+ "reserve": true
+}

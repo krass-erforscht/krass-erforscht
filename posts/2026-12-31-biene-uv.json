@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-31-biene-uv",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "Todesco et al., eLife (2022)",
+  "url": "https://doi.org/10.7554/eLife.72072"
+ },
+ "video": {
+  "file": "tierblick/aus/biene-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 40,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, UV-Licht künstlerisch sichtbar gemacht",
+  "short": "UV-Licht sichtbar gemacht · 3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "So sieht eine **Biene** eine Sonnenblume 🐝",
+  "captions": [
+   "Diese Sonnenblume trägt eine geheime Zielscheibe, und du kannst sie nicht sehen.",
+   "Für uns ist sie einfach nur gelb.",
+   "Bienen sehen aber auch UV-Licht, und plötzlich ist da ein dunkler Kreis.",
+   "Innen schlucken die Blütenblätter dieses Licht, die hellen Spitzen werfen es zurück.",
+   "So zeigt die Blume genau dorthin, wo es etwas zu holen gibt.",
+   "Bei wilden Sonnenblumen ist der Kreis oft größer, wenn die Luft trocken ist.",
+   "Denn Blütenblätter mit großem Muster trocknen langsamer aus.",
+   "Würdest du gern einen Tag lang sehen wie eine Biene, ja oder nein?"
+  ],
+  "voice": [
+   "Diese Sonnenblume trägt eine geheime Zielscheibe, und du kannst sie nicht sehen.",
+   "Für uns ist sie einfach nur gelb.",
+   "Bienen sehen aber auch UV-Licht, und plötzlich ist da ein dunkler Kreis.",
+   "Innen schlucken die Blütenblätter dieses Licht, die hellen Spitzen werfen es zurück.",
+   "So zeigt die Blume genau dorthin, wo es etwas zu holen gibt.",
+   "Bei wilden Sonnenblumen ist der Kreis oft größer, wenn die Luft trocken ist.",
+   "Denn Blütenblätter mit großem Muster trocknen langsamer aus.",
+   "Würdest du gern einen Tag lang sehen wie eine Biene, ja oder nein?"
+  ],
+  "voiceText": [
+   "Diese Sonnenblume trägt eine geheime Zielscheibe, und du kannst sie nicht sehen.",
+   "Für uns ist sie einfach nur gelb.",
+   "Bienen sehen aber auch UV-Licht, und plötzlich ist da ein dunkler Kreis.",
+   "Innen schlucken die Blütenblätter dieses Licht, die hellen Spitzen werfen es zurück.",
+   "So zeigt die Blume genau dorthin, wo es etwas zu holen gibt.",
+   "Bei wilden Sonnenblumen ist der Kreis oft größer, wenn die Luft trocken ist.",
+   "Denn Blütenblätter mit großem Muster trocknen langsamer aus.",
+   "Würdest du gern einen Tag lang sehen wie eine Biene, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "So sieht eine **Biene** eine Sonnenblume 🐝"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Sonnenblume mit geheimer Zielscheibe: Im UV-Licht haben die gelben Blütenblätter innen einen dunklen Kreis 🐝\nWir sehen davon nichts, die meisten Bestäuber schon. Bei wilden Sonnenblumen ist das Muster in trockeneren Gegenden größer, und solche Blütenblätter trocknen langsamer aus.\n\nWürdest du gern einen Tag lang sehen wie eine Biene?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: Todesco et al. 2022, eLife\n3D-Animation, Text und Stimme mit KI erstellt, das UV-Licht ist künstlerisch dargestellt.\n\n#biene #sonnenblume #tiere #wissenschaft #natur",
+ "reserve": true
+}

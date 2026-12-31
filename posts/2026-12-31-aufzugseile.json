@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-aufzugseile",
+ "category": "Technik",
+ "topic": "Aufzugseile reißen",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "TÜV Nord: Eine kurze Geschichte des Aufzugs",
+  "url": "https://www.tuev-nord.de/de/wissen/explore/eine-kurze-geschichte-des-aufzugs/"
+ },
+ "video": {
+  "file": "tierblick/aus/aufzug-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 27.3,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation",
+  "short": "3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Was passiert, wenn alle **Aufzugseile** reißen? 😱",
+  "captions": [
+   "Du stehst im Aufzug, und plötzlich reißen alle Seile.",
+   "Die Kabine rast nach unten, immer schneller.",
+   "Doch oben im Schacht passt ein Regler auf dein Tempo auf.",
+   "Bist du zu schnell, löst er die Bremse aus.",
+   "Unter der Kabine klemmen sich Keile an die Schienen.",
+   "Schon vor über hundertsiebzig Jahren ließ ein Erfinder sein eigenes Seil kappen.",
+   "Das Publikum staunte, denn er blieb einfach in der Luft stehen.",
+   "Hättest du dich da draufgestellt, ja oder nein?"
+  ],
+  "voice": [
+   "Du stehst im Aufzug, und plötzlich reißen alle Seile.",
+   "Die Kabine rast nach unten, immer schneller.",
+   "Doch oben im Schacht passt ein Regler auf dein Tempo auf.",
+   "Bist du zu schnell, löst er die Bremse aus.",
+   "Unter der Kabine klemmen sich Keile an die Schienen.",
+   "Schon vor über hundertsiebzig Jahren ließ ein Erfinder sein eigenes Seil kappen.",
+   "Das Publikum staunte, denn er blieb einfach in der Luft stehen.",
+   "Hättest du dich da draufgestellt, ja oder nein?"
+  ],
+  "voiceText": [
+   "Du stehst im Aufzug, und plötzlich reißen alle Seile.",
+   "Die Kabine rast nach unten, immer schneller.",
+   "Doch oben im Schacht passt ein Regler auf dein Tempo auf.",
+   "Bist du zu schnell, löst er die Bremse aus.",
+   "Unter der Kabine klemmen sich Keile an die Schienen.",
+   "Schon vor über hundertsiebzig Jahren ließ ein Erfinder sein eigenes Seil kappen.",
+   "Das Publikum staunte, denn er blieb einfach in der Luft stehen.",
+   "Hättest du dich da draufgestellt, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Was passiert, wenn alle **Aufzugseile** reißen? 😱"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Aufzug, alle Seile reißen: Stürzt du dann ab? 😱\nNein, denn dafür gibt es die Fangvorrichtung. Ein Regler überwacht das Tempo der Kabine. Wird sie zu schnell, klemmen sich Bremskeile an die Schienen und halten sie fest. Berühmt gemacht hat die Idee Elisha Otis: Er stellte sich um 1854 in New York auf seinen Aufzug und ließ vor Publikum das Seil kappen.\n\nHättest du dich da draufgestellt?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuellen: TÜV Nord, Guinness World Records\n3D-Animation, Text und Stimme mit KI erstellt, Technik vereinfacht dargestellt.\n\n#aufzug #technik #wissenschaft #erfindung #wissen"
+}

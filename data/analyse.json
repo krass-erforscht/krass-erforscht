@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-30T06:46:54.736Z",
+  "datum": "2026-12-31T07:12:28.836Z",
   "hinweise": [
-    "Format: „video“ erreicht im Mittel 108 Konten, „bilder“ nur 13 (86 bzw. 3 Posts).",
+    "Format: „video“ erreicht im Mittel 107 Konten, „bilder“ nur 13 (89 bzw. 3 Posts).",
     "Thema: „technik“ erreicht im Mittel 211 Konten, „natur“ nur 99 (2 bzw. 3 Posts).",
-    "Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „staunen“ nur 107 (5 bzw. 79 Posts).",
+    "Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „staunen“ nur 107 (5 bzw. 82 Posts).",
     "Uhrzeit: „21 Uhr“ erreicht im Mittel 131 Konten, „7 Uhr“ nur 44 (2 bzw. 5 Posts).",
-    "Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 104 (8 bzw. 11 Posts).",
+    "Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 85,5 (8 bzw. 14 Posts).",
     "Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „kurz“ nur 56 (2 bzw. 2 Posts).",
-    "Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
+    "Zuschau-Anteil und Reichweite: Rangkorrelation 0,4 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.48305485084419564,
+  "watchCorr": 0.43203134641490804,
   "vergleich": [
     {
       "merkmal": "format",
@@ -17,11 +17,11 @@
       "gruppen": [
         {
           "wert": "video",
-          "posts": 86,
-          "reichweite": 108,
-          "likes_pro_1000": 6.370764491739009,
-          "teilen_speichern_pro_1000": 1.1901428171380566,
-          "wiedergabe_s": 6.8405000000000005
+          "posts": 89,
+          "reichweite": 107,
+          "likes_pro_1000": 6.361939008367332,
+          "teilen_speichern_pro_1000": 1.1755756863287463,
+          "wiedergabe_s": 6.811
         },
         {
           "wert": "zusammen",
@@ -79,11 +79,11 @@
         },
         {
           "wert": "tiere",
-          "posts": 40,
-          "reichweite": 105,
-          "likes_pro_1000": 3.7064492216456633,
-          "teilen_speichern_pro_1000": 0.7412898443291327,
-          "wiedergabe_s": 5.444
+          "posts": 43,
+          "reichweite": 104,
+          "likes_pro_1000": 3.787878787878788,
+          "teilen_speichern_pro_1000": 0.7102272727272727,
+          "wiedergabe_s": 5.4405
         },
         {
           "wert": "koerper",
@@ -125,11 +125,11 @@
         },
         {
           "wert": "staunen",
-          "posts": 79,
+          "posts": 82,
           "reichweite": 107,
-          "likes_pro_1000": 6.4259485924112605,
-          "teilen_speichern_pro_1000": 1.3004895960832312,
-          "wiedergabe_s": 6.978
+          "likes_pro_1000": 6.415578534228999,
+          "teilen_speichern_pro_1000": 1.2831157068457997,
+          "wiedergabe_s": 6.8405000000000005
         }
       ]
     },
@@ -163,27 +163,27 @@
         },
         {
           "wert": "20 Uhr",
-          "posts": 24,
-          "reichweite": 112.5,
-          "likes_pro_1000": 6.06227610912097,
-          "teilen_speichern_pro_1000": 2.480022044640397,
+          "posts": 25,
+          "reichweite": 112,
+          "likes_pro_1000": 6.030701754385965,
+          "teilen_speichern_pro_1000": 2.4671052631578947,
           "wiedergabe_s": 7.185
         },
         {
           "wert": "12 Uhr",
-          "posts": 29,
-          "reichweite": 108,
-          "likes_pro_1000": 7.598784194528876,
+          "posts": 30,
+          "reichweite": 107.5,
+          "likes_pro_1000": 7.473841554559043,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.97
+          "wiedergabe_s": 5.8955
         },
         {
           "wert": "18 Uhr",
-          "posts": 25,
-          "reichweite": 106,
-          "likes_pro_1000": 6.947124662292551,
-          "teilen_speichern_pro_1000": 0.38595137012736397,
-          "wiedergabe_s": 6.498
+          "posts": 26,
+          "reichweite": 105.5,
+          "likes_pro_1000": 6.6815144766147,
+          "teilen_speichern_pro_1000": 0.3711952487008166,
+          "wiedergabe_s": 6.4510000000000005
         },
         {
           "wert": "8 Uhr",
@@ -205,9 +205,9 @@
           "wert": "10 Uhr",
           "posts": 1,
           "reichweite": 18,
-          "likes_pro_1000": 0,
+          "likes_pro_1000": 55.55555555555555,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 2.461
+          "wiedergabe_s": 2.614
         },
         {
           "wert": "15 Uhr",
@@ -240,20 +240,20 @@
           "wiedergabe_s": 6.5535
         },
         {
-          "wert": "Di",
-          "posts": 17,
-          "reichweite": 109,
-          "likes_pro_1000": 8.842105263157894,
-          "teilen_speichern_pro_1000": 2.1052631578947367,
-          "wiedergabe_s": 7.4405
-        },
-        {
           "wert": "Fr",
           "posts": 14,
           "reichweite": 109,
           "likes_pro_1000": 7.4200913242009126,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 5.4405
+        },
+        {
+          "wert": "Di",
+          "posts": 20,
+          "reichweite": 107.5,
+          "likes_pro_1000": 8.22884012539185,
+          "teilen_speichern_pro_1000": 1.9592476489028212,
+          "wiedergabe_s": 7.09
         },
         {
           "wert": "Do",
@@ -275,7 +275,7 @@
           "wert": "Mo",
           "posts": 13,
           "reichweite": 103,
-          "likes_pro_1000": 8.665511265164644,
+          "likes_pro_1000": 9.532062391681109,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 5.853
         }
@@ -295,11 +295,11 @@
         },
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 56,
+          "posts": 59,
           "reichweite": 107,
-          "likes_pro_1000": 8.426150121065374,
-          "teilen_speichern_pro_1000": 1.549636803874092,
-          "wiedergabe_s": 6.757
+          "likes_pro_1000": 8.379356313083221,
+          "teilen_speichern_pro_1000": 1.523519329651495,
+          "wiedergabe_s": 6.504
         }
       ]
     },
@@ -309,11 +309,11 @@
       "gruppen": [
         {
           "wert": "ohne Zahl",
-          "posts": 69,
+          "posts": 72,
           "reichweite": 107,
-          "likes_pro_1000": 7.631708517971442,
-          "teilen_speichern_pro_1000": 1.1078286558345642,
-          "wiedergabe_s": 6.226
+          "likes_pro_1000": 7.589447054571739,
+          "teilen_speichern_pro_1000": 1.084206722081677,
+          "wiedergabe_s": 6.04
         },
         {
           "wert": "mit Zahl",
@@ -331,11 +331,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 83,
-          "reichweite": 108,
-          "likes_pro_1000": 7.59845108497114,
-          "teilen_speichern_pro_1000": 1.2420545042741287,
-          "wiedergabe_s": 6.757
+          "posts": 86,
+          "reichweite": 107,
+          "likes_pro_1000": 7.5735718407386035,
+          "teilen_speichern_pro_1000": 1.2261973456433928,
+          "wiedergabe_s": 6.643
         },
         {
           "wert": "Frage",
@@ -369,11 +369,11 @@
         },
         {
           "wert": "16–25 s",
-          "posts": 11,
-          "reichweite": 104,
-          "likes_pro_1000": 20.793950850661627,
+          "posts": 14,
+          "reichweite": 85.5,
+          "likes_pro_1000": 18.62348178137652,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 3.653
+          "wiedergabe_s": 4.2045
         }
       ]
     },
@@ -383,19 +383,19 @@
       "gruppen": [
         {
           "wert": "echtes Video",
-          "posts": 69,
-          "reichweite": 108,
-          "likes_pro_1000": 7.240481614057924,
-          "teilen_speichern_pro_1000": 1.1389521640091116,
-          "wiedergabe_s": 6.404
+          "posts": 71,
+          "reichweite": 107,
+          "likes_pro_1000": 7.228915662650603,
+          "teilen_speichern_pro_1000": 1.1244979919678715,
+          "wiedergabe_s": 6.394
         },
         {
           "wert": "Symbolvideo",
-          "posts": 10,
-          "reichweite": 106.5,
-          "likes_pro_1000": 8.310249307479225,
+          "posts": 11,
+          "reichweite": 106,
+          "likes_pro_1000": 8.166969147005444,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.6325
+          "wiedergabe_s": 5.444
         }
       ]
     },
@@ -577,7 +577,7 @@
           "reichweite": 60,
           "likes_pro_1000": 16.666666666666668,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.159
+          "wiedergabe_s": 5.422
         },
         {
           "wert": "kurz",
@@ -2714,8 +2714,8 @@
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 5.159,
-      "wiedergabe_anteil": 0.1474,
+      "wiedergabe_s": 5.422,
+      "wiedergabe_anteil": 0.1549142857142857,
       "likes_pro_1000": 16.666666666666668,
       "teilen_speichern_pro_1000": 0
     },
@@ -3183,16 +3183,16 @@
       "test": null,
       "symbolvideo": "echtes Video",
       "reichweite": 18,
-      "aufrufe": 18,
-      "likes": 0,
+      "aufrufe": 19,
+      "likes": 1,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 2.461,
-      "wiedergabe_anteil": 0.11393518518518517,
-      "likes_pro_1000": 0,
+      "wiedergabe_s": 2.614,
+      "wiedergabe_anteil": 0.12101851851851851,
+      "likes_pro_1000": 55.55555555555555,
       "teilen_speichern_pro_1000": 0
     },
     {
@@ -3220,6 +3220,90 @@
       "profilbesuche": null,
       "wiedergabe_s": 3.545,
       "wiedergabe_anteil": 0.1584947815425517,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-28-wanderfalke",
+      "datum": "2026-12-29",
+      "titel": "Dieser Vogel hat Bremsen in der Nase – und braucht sie auch 😳",
+      "format": "video",
+      "thema": "tiere",
+      "ton": "staunen",
+      "uhrzeit": "12 Uhr",
+      "wochentag": "Di",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "16–25 s",
+      "test": null,
+      "symbolvideo": "echtes Video",
+      "reichweite": 55,
+      "aufrufe": 60,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 3.959,
+      "wiedergabe_anteil": 0.18882352640980085,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-28-braunbaer",
+      "datum": "2026-12-29",
+      "titel": "Diese Bären verlieren im Winter bis zu ein Drittel ihres Gewichts 😳",
+      "format": "video",
+      "thema": "tiere",
+      "ton": "staunen",
+      "uhrzeit": "18 Uhr",
+      "wochentag": "Di",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "16–25 s",
+      "test": null,
+      "symbolvideo": "echtes Video",
+      "reichweite": 103,
+      "aufrufe": 113,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 5.589,
+      "wiedergabe_anteil": 0.31223463687150843,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-28-bienentanz",
+      "datum": "2026-12-29",
+      "titel": "Bienen tanzen eine Acht, um den Weg zum Futter zu zeigen 😳",
+      "format": "video",
+      "thema": "tiere",
+      "ton": "staunen",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "Di",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "16–25 s",
+      "test": null,
+      "symbolvideo": "Symbolvideo",
+      "reichweite": 19,
+      "aufrufe": 21,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 4.805,
+      "wiedergabe_anteil": 0.22041284403669723,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }

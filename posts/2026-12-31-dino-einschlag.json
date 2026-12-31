@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-dino-einschlag",
+ "category": "Urzeit",
+ "topic": "Dino-Asteroid: erste Minuten",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "Universität Hamburg: Zehn Minuten, die die Welt veränderten",
+  "url": "https://uni-hamburg.de/newsroom/forschung/2018/1025-krater-riller.html"
+ },
+ "video": {
+  "file": "tierblick/aus/dino-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 28.8,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation",
+  "short": "3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Die ersten Minuten nach dem **Dino-Asteroiden** 😱",
+  "captions": [
+   "Ein riesiger Stein rast auf die Dinos zu, höher als jeder Berg.",
+   "Er schlägt ein und verdampft sofort.",
+   "In nur einer Minute reißt er ein Loch, dreißig Kilometer tief.",
+   "Das Gestein wird weich und fließt wie dicker Honig.",
+   "In der Mitte schießt ein Berg nach oben, höher als alle Berge heute.",
+   "Doch er bricht gleich wieder in sich zusammen.",
+   "Danach verdunkelt Staub den Himmel, viele Monate lang.",
+   "Hättest du dir das aus der Ferne angesehen, ja oder nein?"
+  ],
+  "voice": [
+   "Ein riesiger Stein rast auf die Dinos zu, höher als jeder Berg.",
+   "Er schlägt ein und verdampft sofort.",
+   "In nur einer Minute reißt er ein Loch, dreißig Kilometer tief.",
+   "Das Gestein wird weich und fließt wie dicker Honig.",
+   "In der Mitte schießt ein Berg nach oben, höher als alle Berge heute.",
+   "Doch er bricht gleich wieder in sich zusammen.",
+   "Danach verdunkelt Staub den Himmel, viele Monate lang.",
+   "Hättest du dir das aus der Ferne angesehen, ja oder nein?"
+  ],
+  "voiceText": [
+   "Ein riesiger Stein rast auf die Dinos zu, höher als jeder Berg.",
+   "Er schlägt ein und verdampft sofort.",
+   "In nur einer Minute reißt er ein Loch, 30 Kilometer tief.",
+   "Das Gestein wird weich und fließt wie dicker Honig.",
+   "In der Mitte schießt ein Berg nach oben, höher als alle Berge heute.",
+   "Doch er bricht gleich wieder in sich zusammen.",
+   "Danach verdunkelt Staub den Himmel, viele Monate lang.",
+   "Hättest du dir das aus der Ferne angesehen, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Die ersten Minuten nach dem **Dino-Asteroiden** 😱"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Dino-Asteroid: Was in den ersten Minuten nach dem Einschlag passierte 😱\nVor 66 Millionen Jahren traf ein etwa 14 Kilometer großer Brocken die Erde. Er verdampfte, und in etwa einer Minute entstand ein bis zu 30 Kilometer tiefes Loch. Das Gestein verhielt sich kurz wie eine zähe Flüssigkeit, und in der Mitte schoss ein bis zu 20 Kilometer hoher Berg auf, der gleich wieder zusammensackte. Übrig blieb ein rund 200 Kilometer breiter Krater.\n\nHättest du dir das aus der Ferne angesehen?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: Universität Hamburg (Prof. Ulrich Riller, 2018)\n3D-Animation, Text und Stimme mit KI erstellt, vereinfacht und nicht maßstabsgetreu dargestellt.\n\n#dinosaurier #asteroid #urzeit #wissenschaft #wissen"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-schnitt-finger",
+ "category": "Körper",
+ "topic": "Schnitt in den Finger",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "MSD Manual: How Blood Clots",
+  "url": "https://www.msdmanuals.com/home/blood-disorders/blood-clotting-process/how-blood-clots"
+ },
+ "video": {
+  "file": "tierblick/aus/schnitt-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 26.2,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation",
+  "short": "3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Was passiert, wenn du dir in den **Finger** schneidest? 😳",
+  "captions": [
+   "Du schneidest dir in den Finger, und sofort kommt Blut.",
+   "Als Erstes zieht sich die verletzte Ader zusammen.",
+   "Dann werden runde Blutplättchen plötzlich stachelig.",
+   "Sie kleben aneinander fest und stopfen das Loch.",
+   "Jetzt spannen sich lange Fäden wie ein Netz darüber.",
+   "Darin bleiben rote Blutkörperchen hängen, und die Wunde ist dicht.",
+   "Das Ganze trocknet, und fertig ist der Schorf.",
+   "Lässt du ihn in Ruhe, ja oder nein?"
+  ],
+  "voice": [
+   "Du schneidest dir in den Finger, und sofort kommt Blut.",
+   "Als Erstes zieht sich die verletzte Ader zusammen.",
+   "Dann werden runde Blutplättchen plötzlich stachelig.",
+   "Sie kleben aneinander fest und stopfen das Loch.",
+   "Jetzt spannen sich lange Fäden wie ein Netz darüber.",
+   "Darin bleiben rote Blutkörperchen hängen, und die Wunde ist dicht.",
+   "Das Ganze trocknet, und fertig ist der Schorf.",
+   "Lässt du ihn in Ruhe, ja oder nein?"
+  ],
+  "voiceText": [
+   "Du schneidest dir in den Finger, und sofort kommt Blut.",
+   "Als Erstes zieht sich die verletzte Ader zusammen.",
+   "Dann werden runde Blutplättchen plötzlich stachelig.",
+   "Sie kleben aneinander fest und stopfen das Loch.",
+   "Jetzt spannen sich lange Fäden wie ein Netz darüber.",
+   "Darin bleiben rote Blutkörperchen hängen, und die Wunde ist dicht.",
+   "Das Ganze trocknet, und fertig ist der Schorf.",
+   "Lässt du ihn in Ruhe, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Was passiert, wenn du dir in den **Finger** schneidest? 😳"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Papierschnitt im Finger: So stopft dein Blut das Loch von innen 😳\nZuerst zieht sich die verletzte Ader zusammen. Dann werden runde Blutplättchen stachelig, kleben aneinander und bilden einen Pfropf. Fäden aus Fibrin spannen sich wie ein Netz darüber und fangen rote Blutkörperchen ein. Trocknet das Ganze, ist es der Schorf.\n\nLässt du den Schorf in Ruhe?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuellen: MSD Manual, Lernhelfer Biologie\n3D-Animation, Text und Stimme mit KI erstellt, vereinfacht und nicht maßstabsgetreu dargestellt.\n\n#blut #körper #biologie #wissenschaft #wissen"
+}

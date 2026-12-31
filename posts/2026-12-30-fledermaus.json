@@ -1,0 +1,69 @@
+{
+ "id": "2026-12-30-fledermaus",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "Max-Planck-Gesellschaft: Die komplexen Klangwelten der Fledermäuse",
+  "url": "https://www.mpg.de/15111519/fledermaus"
+ },
+ "video": {
+  "file": "tierblick/aus/fledermaus-ohne-stimme.mp4",
+  "musik": "Confused State",
+  "start": 0,
+  "duration": 33.3,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, Schall künstlerisch sichtbar gemacht",
+  "short": "Schall sichtbar gemacht · 3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "So sieht eine **Fledermaus** mit den Ohren 🦇",
+  "captions": [
+   "So sieht eine Fledermaus die Welt: mit den Ohren.",
+   "Sie ruft, und das Echo verrät ihr, was im Dunkeln vor ihr liegt.",
+   "Dabei ist sie unglaublich laut. Manche Rufe sind so laut wie ein Düsenflugzeug.",
+   "Du merkst davon nichts, denn ihre Rufe sind zu hoch für deine Ohren.",
+   "Am Echo erkennt sie sogar, ob etwas glatt ist oder rau.",
+   "Da vorne flattert ein Nachtfalter! Jetzt ruft sie immer schneller.",
+   "Am Ende bis zu hundertneunzig Mal in einer einzigen Sekunde.",
+   "Würdest du dich trauen, nur mit den Ohren zu fliegen?"
+  ],
+  "voice": [
+   "So sieht eine Fledermaus die Welt: mit den Ohren.",
+   "Sie ruft, und das Echo verrät ihr, was im Dunkeln vor ihr liegt.",
+   "Dabei ist sie unglaublich laut. Manche Rufe sind so laut wie ein Düsenflugzeug.",
+   "Du merkst davon nichts, denn ihre Rufe sind zu hoch für deine Ohren.",
+   "Am Echo erkennt sie sogar, ob etwas glatt ist oder rau.",
+   "Da vorne flattert ein Nachtfalter! Jetzt ruft sie immer schneller.",
+   "Am Ende bis zu hundertneunzig Mal in einer einzigen Sekunde.",
+   "Würdest du dich trauen, nur mit den Ohren zu fliegen?"
+  ],
+  "voiceText": [
+   "So sieht eine Fledermaus die Welt: mit den Ohren.",
+   "Sie ruft, und das Echo verrät ihr, was im Dunkeln vor ihr liegt.",
+   "Dabei ist sie unglaublich laut. Manche Rufe sind so laut wie ein Düsenflugzeug.",
+   "Du merkst davon nichts, denn ihre Rufe sind zu hoch für deine Ohren.",
+   "Am Echo erkennt sie sogar, ob etwas glatt ist oder rau.",
+   "Da vorne flattert ein Nachtfalter! Jetzt ruft sie immer schneller.",
+   "Am Ende bis zu 190 Mal in einer einzigen Sekunde.",
+   "Würdest du dich trauen, nur mit den Ohren zu fliegen?"
+  ],
+  "voiceSpeed": 1
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "So sieht eine **Fledermaus** mit den Ohren 🦇"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Fledermaus im Dunkeln: So könnte ihre Welt aussehen, wenn man Schall sehen könnte 🦇\nIhre Rufe erreichen den Pegel von Presslufthämmern oder sogar Düsenjets. Wir hören davon meistens nichts, weil sie zu hoch für uns sind. Kurz vor dem Fang ruft sie bis zu 190 Mal pro Sekunde.\n\nWürdest du dich trauen, nur mit den Ohren zu fliegen?\n\nQuellen: Max-Planck-Gesellschaft (Die komplexen Klangwelten der Fledermäuse), Elemans u. a., Science 2011\n3D-Animation, Text und Stimme mit KI erstellt. Der Schall ist künstlerisch dargestellt, die Rufe sind hörbar gemacht.\n\n#fledermaus #tiere #wissenschaft #natur #tierfakten",
+ "termin": "2026-12-31",
+ "nachholen": true,
+ "terminYoutube": "2026-12-31T18:00:00+01:00"
+}

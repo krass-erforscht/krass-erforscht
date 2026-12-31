@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-30-biberburg-niels",
+ "category": "Tiere",
+ "topic": "natur",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "U.S. National Park Service: Beaver, Nature’s Engineer",
+  "url": "https://www.nps.gov/gaar/learn/nature/beaver-natures-engineer.htm"
+ },
+ "video": {
+  "file": "schnitt3d/biberburg-niels.mp4",
+  "start": 0,
+  "duration": 29.88,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, mit KI nachbearbeitet",
+  "short": "3D-Animation + KI",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Warum der **Biber** keine Angst vor dem Bären hat 🦫",
+  "captions": [
+   "Ein Bär buddelt an diesem Biberbau, und der Biber bleibt ganz ruhig.",
+   "Denn der Schlamm außen friert im Winter hart wie Beton.",
+   "Selbst Bären kommen da kaum durch.",
+   "Und die Tür liegt unter Wasser.",
+   "Meist führen zwei Tunnel hinauf in eine trockene Kammer, gut einen Meter breit.",
+   "Oben bleibt ein kleines Luftloch, aus dem im Winter manchmal Dampf aufsteigt.",
+   "Und sein Futter lagert gleich vor der Tür, tief im kalten Wasser.",
+   "Würdest du da drin überwintern, ja oder nein?"
+  ],
+  "voice": [
+   "Ein Bär buddelt an diesem Biberbau, und der Biber bleibt ganz ruhig.",
+   "Denn der Schlamm außen friert im Winter hart wie Beton.",
+   "Selbst Bären kommen da kaum durch.",
+   "Und die Tür liegt unter Wasser.",
+   "Meist führen zwei Tunnel hinauf in eine trockene Kammer, gut einen Meter breit.",
+   "Oben bleibt ein kleines Luftloch, aus dem im Winter manchmal Dampf aufsteigt.",
+   "Und sein Futter lagert gleich vor der Tür, tief im kalten Wasser.",
+   "Würdest du da drin überwintern, ja oder nein?"
+  ],
+  "voiceText": [
+   "Ein Bär buddelt an diesem Biberbau, und der Biber bleibt ganz ruhig.",
+   "Denn der Schlamm außen friert im Winter hart wie Beton.",
+   "Selbst Bären kommen da kaum durch.",
+   "Und die Tür liegt unter Wasser.",
+   "Meist führen zwei Tunnel hinauf in eine trockene Kammer, gut einen Meter breit.",
+   "Oben bleibt ein kleines Luftloch, aus dem im Winter manchmal Dampf aufsteigt.",
+   "Und sein Futter lagert gleich vor der Tür, tief im kalten Wasser.",
+   "Würdest du da drin überwintern, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "The Descent"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Warum der **Biber** keine Angst vor dem Bären hat 🦫"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Biberburg im Winter: Der Schlamm außen friert hart wie Beton, selbst Bären kommen da kaum durch 🦫\nDer Eingang liegt unter Wasser. Meist führen zwei Tunnel hinauf in eine trockene Kammer mit einem kleinen Luftloch, und das Futter lagert gleich vor der Tür im kalten Wasser.\n\nWürdest du da drin überwintern?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: U.S. National Park Service (Beaver, Nature’s Engineer)\n3D-Animation, Text und Stimme mit KI erstellt.\n\n#biber #tiere #wissenschaft #natur #tierfakten",
+ "reserve": true
+}

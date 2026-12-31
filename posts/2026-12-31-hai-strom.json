@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-31-hai-strom",
+ "category": "Tiere",
+ "topic": "tiere",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "A. J. Kalmijn: The Electric Sense of Sharks and Rays, Journal of Experimental Biology (1971)",
+  "url": "https://doi.org/10.1242/jeb.55.2.371"
+ },
+ "video": {
+  "file": "tierblick/aus/hai-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 31.8,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation, elektrisches Feld künstlerisch sichtbar gemacht",
+  "short": "Feld sichtbar gemacht · 3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "So findet ein **Hai** Fische unter dem Sand 🦈",
+  "captions": [
+   "Unter diesem Sand versteckt sich ein Fisch, doch der Hai findet ihn trotzdem.",
+   "Denn der Körper des Fischs erzeugt ein ganz schwaches elektrisches Feld.",
+   "Und das spürt der Hai mit winzigen Poren an seiner Schnauze.",
+   "Ein Forscher wollte es genau wissen und vergrub statt des Fischs nur zwei Elektroden.",
+   "Die Haie schnappten genauso gezielt danach.",
+   "Selbst als echtes Futter daneben lag, gingen sie meistens auf die Elektroden los.",
+   "So stark lenkt sie das elektrische Feld, wenn sie nah dran sind.",
+   "Hättest du gern einen Sinn für Strom, ja oder nein?"
+  ],
+  "voice": [
+   "Unter diesem Sand versteckt sich ein Fisch, doch der Hai findet ihn trotzdem.",
+   "Denn der Körper des Fischs erzeugt ein ganz schwaches elektrisches Feld.",
+   "Und das spürt der Hai mit winzigen Poren an seiner Schnauze.",
+   "Ein Forscher wollte es genau wissen und vergrub statt des Fischs nur zwei Elektroden.",
+   "Die Haie schnappten genauso gezielt danach.",
+   "Selbst als echtes Futter daneben lag, gingen sie meistens auf die Elektroden los.",
+   "So stark lenkt sie das elektrische Feld, wenn sie nah dran sind.",
+   "Hättest du gern einen Sinn für Strom, ja oder nein?"
+  ],
+  "voiceText": [
+   "Unter diesem Sand versteckt sich ein Fisch, doch der Hai findet ihn trotzdem.",
+   "Denn der Körper des Fischs erzeugt ein ganz schwaches elektrisches Feld.",
+   "Und das spürt der Hai mit winzigen Poren an seiner Schnauze.",
+   "Ein Forscher wollte es genau wissen und vergrub statt des Fischs nur 2 Elektroden.",
+   "Die Haie schnappten genauso gezielt danach.",
+   "Selbst als echtes Futter daneben lag, gingen sie meistens auf die Elektroden los.",
+   "So stark lenkt sie das elektrische Feld, wenn sie nah dran sind.",
+   "Hättest du gern einen Sinn für Strom, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "So findet ein **Hai** Fische unter dem Sand 🦈"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Hai mit sechstem Sinn: Er spürt das schwache elektrische Feld eines Fischs, der sich im Sand versteckt 🦈\nIm Versuch schnappten Katzenhaie genauso gezielt nach zwei vergrabenen Elektroden wie nach einer echten Scholle. Selbst wenn Futter daneben lag, gingen sie meistens auf die Elektroden los.\n\nHättest du gern einen Sinn für Strom?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuelle: A. J. Kalmijn 1971, Journal of Experimental Biology\n3D-Animation, Text und Stimme mit KI erstellt, das elektrische Feld ist künstlerisch dargestellt.\n\n#hai #haie #tiere #wissenschaft #tierfakten",
+ "reserve": true
+}
