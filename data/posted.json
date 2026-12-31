@@ -2042,5 +2042,14 @@
     "sourceUrl": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk",
     "mediaId": "18386462005301158",
     "format": "video"
+  },
+  {
+    "id": "2026-12-30-fledermaus",
+    "postedAt": "2026-12-31T19:54:35.238Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://www.mpg.de/15111519/fledermaus",
+    "mediaId": "18154573324604933",
+    "format": "video"
   }
 ]

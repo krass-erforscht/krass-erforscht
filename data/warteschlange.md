@@ -4,7 +4,6 @@ Im nächsten Posting-Fenster zuerst diese veröffentlichen (`node publish.js <da
 statt einen neuen Post zu bauen. Nach dem Posten die Zeile hier löschen.
 - posts/2026-12-29-walhai.json – fertig, Hörprüfung sauber, Bogen angesehen
 - posts/2026-12-29-meerschweinzucht.json – fertig, Hörprüfung sauber, Bogen angesehen
-- posts/2026-12-30-fledermaus.json – 3D-Video, fester Tag 2026-12-31, Freigabe von Niels 31.12., Hörprüfung sauber
 - posts/2026-12-31-aufzugseile.json – 3D-Video, Dauerfreigabe von Niels 31.12., Hörprüfung sauber, Bogen und Spektrogramm angesehen
 - posts/2026-12-31-schnitt-finger.json – 3D-Video, Dauerfreigabe von Niels 31.12., Hörprüfung sauber, Bogen und Spektrogramm angesehen
 - posts/2026-12-31-dino-einschlag.json – 3D-Video, Dauerfreigabe von Niels 31.12., Hörprüfung sauber, Bogen und Spektrogramm angesehen
