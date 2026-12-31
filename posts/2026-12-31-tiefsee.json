@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-tiefsee",
+ "category": "Natur",
+ "topic": "Tauchgang zum tiefsten Punkt im Meer",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "NOAA: How deep is the ocean?",
+  "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+ },
+ "video": {
+  "file": "tierblick/aus/tiefsee-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 29.0,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation",
+  "short": "3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Was passiert, wenn du bis zum **tiefsten Punkt** im Meer tauchst? 😱",
+  "captions": [
+   "Was passiert, wenn du bis zum tiefsten Punkt im Meer tauchst?",
+   "Nach zweihundert Metern ist fast kein Licht mehr da.",
+   "Ab tausend Metern ist es stockdunkel, nur manche Tiere leuchten noch.",
+   "Das Wasser drückt jetzt so stark, dass ein Becher aus Styropor winzig klein wird.",
+   "Hier unten würde sogar der Mount Everest komplett verschwinden.",
+   "Und es geht immer noch weiter nach unten.",
+   "Erst nach fast elf Kilometern kommt der Boden, und selbst hier leben Tiere.",
+   "Würdest du da runter, ja oder nein?"
+  ],
+  "voice": [
+   "Was passiert, wenn du bis zum tiefsten Punkt im Meer tauchst?",
+   "Nach zweihundert Metern ist fast kein Licht mehr da.",
+   "Ab tausend Metern ist es stockdunkel, nur manche Tiere leuchten noch.",
+   "Das Wasser drückt jetzt so stark, dass ein Becher aus Styropor winzig klein wird.",
+   "Hier unten würde sogar der Mount Everest komplett verschwinden.",
+   "Und es geht immer noch weiter nach unten.",
+   "Erst nach fast elf Kilometern kommt der Boden, und selbst hier leben Tiere.",
+   "Würdest du da runter, ja oder nein?"
+  ],
+  "voiceText": [
+   "Was passiert, wenn du bis zum tiefsten Punkt im Meer tauchst?",
+   "Nach 200 Metern ist fast kein Licht mehr da.",
+   "Ab 1.000 Metern ist es stockdunkel, nur manche Tiere leuchten noch.",
+   "Das Wasser drückt jetzt so stark, dass ein Becher aus Styropor winzig klein wird.",
+   "Hier unten würde sogar der Mount Everest komplett verschwinden.",
+   "Und es geht immer noch weiter nach unten.",
+   "Erst nach fast elf Kilometern kommt der Boden, und selbst hier leben Tiere.",
+   "Würdest du da runter, ja oder nein?"
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Was passiert, wenn du bis zum **tiefsten Punkt** im Meer tauchst? 😱"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Tiefsee: Was passiert, wenn du bis zum tiefsten Punkt im Meer tauchst? 😱\nUnter 200 Metern kommt kaum noch Licht an, ab 1.000 Metern ist es stockdunkel. Alle 10 Meter nimmt der Druck um eine Atmosphäre zu, dabei schrumpft ein Styroporbecher auf einen Bruchteil. Ganz unten, im Challenger-Tief im Marianengraben, sind es rund 10.935 Meter. Der Mount Everest hätte darüber noch gut 2 Kilometer Wasser. Und selbst am Grund haben Kameras eine Seegurke und eine Garnele gefilmt.\n\nWürdest du da runter?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuellen: NOAA Ocean Service, NOAA Ocean Exploration, Wikipedia (Challenger Deep)\n3D-Animation, Text und Stimme mit KI erstellt, vereinfacht und nicht maßstabsgetreu dargestellt.\n\n#tiefsee #meer #marianengraben #ozean #wissen"
+}

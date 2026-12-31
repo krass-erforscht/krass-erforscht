@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-tornado",
+ "category": "Natur",
+ "topic": "Im Inneren eines Tornados",
+ "tone": "staunen",
+ "format": "video",
+ "source": {
+  "name": "NOAA Storm Prediction Center: Tornado FAQ",
+  "url": "https://www.spc.noaa.gov/faq/tornado/"
+ },
+ "video": {
+  "file": "tierblick/aus/tornado-ohne-stimme.mp4",
+  "start": 0,
+  "duration": 28.8,
+  "kurz": 0,
+  "vollbild": true,
+  "credit": "Eigene 3D-Animation",
+  "short": "3D-Animation",
+  "license": "eigene Animation",
+  "symbolisch": false,
+  "headline": "Was passiert, wenn ein **Tornado** genau über dich hinwegzieht? 😱",
+  "captions": [
+   "Was passiert, wenn ein Tornado genau über dich hinwegzieht?",
+   "Zuerst klingt es, als würde ein Güterzug auf dich zufahren.",
+   "Dann kommt der Wind, im stärksten Tornado waren es rund fünfhundert Kilometer pro Stunde.",
+   "Sogar ein Strohhalm kann dann in einer Mauer stecken bleiben.",
+   "Doch in der Mitte wird es plötzlich fast still.",
+   "Ein Bauer hat von dort nach oben geschaut, in eine riesige Röhre voller Blitze.",
+   "Und dann kommt die andere Seite der Wand.",
+   "Hättest du nach oben geschaut? Abonnier für mehr davon."
+  ],
+  "voice": [
+   "Was passiert, wenn ein Tornado genau über dich hinwegzieht?",
+   "Zuerst klingt es, als würde ein Güterzug auf dich zufahren.",
+   "Dann kommt der Wind, im stärksten Tornado waren es rund fünfhundert Kilometer pro Stunde.",
+   "Sogar ein Strohhalm kann dann in einer Mauer stecken bleiben.",
+   "Doch in der Mitte wird es plötzlich fast still.",
+   "Ein Bauer hat von dort nach oben geschaut, in eine riesige Röhre voller Blitze.",
+   "Und dann kommt die andere Seite der Wand.",
+   "Hättest du nach oben geschaut? Abonnier für mehr davon."
+  ],
+  "voiceText": [
+   "Was passiert, wenn ein Tornado genau über dich hinwegzieht?",
+   "Zuerst klingt es, als würde ein Güterzug auf dich zufahren.",
+   "Dann kommt der Wind, im stärksten Tornado waren es rund 500 Kilometer pro Stunde.",
+   "Sogar ein Strohhalm kann dann in einer Mauer stecken bleiben.",
+   "Doch in der Mitte wird es plötzlich fast still.",
+   "Ein Bauer hat von dort nach oben geschaut, in eine riesige Röhre voller Blitze.",
+   "Und dann kommt die andere Seite der Wand.",
+   "Hättest du nach oben geschaut? Abonnier für mehr davon."
+  ],
+  "voiceSpeed": 1,
+  "musik": "Past the Edge"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Was passiert, wenn ein **Tornado** genau über dich hinwegzieht? 😱"
+  },
+  {
+   "type": "cta",
+   "title": "Folge für mehr"
+  }
+ ],
+ "caption": "Tornado: Was passiert, wenn er genau über dich hinwegzieht? 😱\nDie meisten Tornados klingen wie ein dauerndes Grollen, ähnlich wie ein Zug. Im Tornado von Bridge Creek (Oklahoma, 1999) wurden per Radar rund 500 km/h gemessen, der höchste Wert bisher. Solcher Wind kann sogar Stroh in Risse einer Mauer drücken. In der Mitte ist es laut Radarbildern und Augenzeugen bei vielen Tornados dagegen klar und ruhig. Ein Bauer aus Kansas beschrieb 1928, wie er in eine offene Röhre mit ständig zuckenden Blitzen schaute.\n\nWürdest du da hineinschauen?\n\n💬 Kommentiere QUELLE und ich schick dir die Originalquelle per DM.\nQuellen: NOAA Storm Prediction Center, Wikipedia (Tornado, Bridge Creek-Moore), Kansas Historical Society\n3D-Animation, Text und Stimme mit KI erstellt, nach Beschreibungen nachgestellt und vereinfacht.\n\n#tornado #wetter #sturm #natur #wissen"
+}

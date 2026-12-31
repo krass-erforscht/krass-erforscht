@@ -2033,5 +2033,14 @@
       "ig_reels_video_view_total_time": 61375
     },
     "statsAt": "2026-12-31T07:12:27.289Z"
+  },
+  {
+    "id": "2026-12-29-silvesterluft",
+    "postedAt": "2026-12-31T11:25:32.937Z",
+    "topic": "natur",
+    "tone": "staunen",
+    "sourceUrl": "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk",
+    "mediaId": "18386462005301158",
+    "format": "video"
   }
 ]
