@@ -1,60 +1,60 @@
-# Hype-Check 2026-12-31 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
+# Hype-Check 2027-01-01 (deutsche Wissens-Shorts der letzten 72 h, sortiert nach Aufrufen pro Stunde)
 
-198 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
+206 Shorts ausgewertet. Titelbilder der Top 12: `out/hype/titelbilder.jpg` (Nummer = Rang).
 
 ## Was die Top 25 anders machen als der Rest
 
 | Titel-Muster | Top 25 | Rest |
 |---|---|---|
-| Frage | 24 % | 35 % |
-| Warum | 8 % | 9 % |
-| Liste | 0 % | 5 % |
-| Was-wäre-wenn | 0 % | 2 % |
-| Superlativ | 4 % | 5 % |
-| Neugier-Wort | 0 % | 10 % |
-| Zahl | 8 % | 28 % |
-| Emoji | 56 % | 48 % |
-| GROSS | 20 % | 9 % |
+| Frage | 20 % | 41 % |
+| Warum | 16 % | 8 % |
+| Liste | 8 % | 6 % |
+| Was-wäre-wenn | 0 % | 3 % |
+| Superlativ | 0 % | 3 % |
+| Neugier-Wort | 8 % | 12 % |
+| Zahl | 16 % | 22 % |
+| Emoji | 68 % | 52 % |
+| GROSS | 4 % | 9 % |
 
-Länge (Median): Top 25 51 s, Rest 55 s.
+Länge (Median): Top 25 64 s, Rest 53 s.
 
 | Länge | Shorts | Median Aufrufe/Stunde |
 |---|---|---|
-| 0–20 s | 24 | 504 |
-| 21–35 s | 36 | 534 |
-| 36–60 s | 48 | 56 |
-| 61–180 s | 90 | 154 |
+| 0–20 s | 21 | 478 |
+| 21–35 s | 36 | 180 |
+| 36–60 s | 55 | 71 |
+| 61–180 s | 94 | 76 |
 
-Häufige Wörter in Top-Titeln: hund (3), überlebensfähigkeiten (2), clever (2), nützliche (2), ideen (2), tricks (2), wald (2), dieses (2), silvester (2), tiere (2), schreib (2), kommentare (2), warum (2), katze (2), baby (2)
+Häufige Wörter in Top-Titeln: hund (5), warum (4), silvester (3), tiere (3), tage (2), einem (2), dieses (2), katze (2), weltall (2)
 
 ## Top 25
 
 | # | Aufrufe/h | Aufrufe | Alter | Länge | Likes % | Titel | Kanal |
 |---|---|---|---|---|---|---|---|
-| 1 | 26825 | 1816210 | 68 h | 19 s | 0.5 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | Sona Family |
-| 2 | 13716 | 523178 | 38 h | 27 s | 2.9 | Ich bin ein Hund 🤯🤣 | Léon  |
-| 3 | 13141 | 492364 | 38 h | 71 s | 1.8 | Dieses Loch lässt mich Nachts endlich Schlafen😍 #katzen #katzenklappe | die_hauswerkerin |
-| 4 | 11185 | 765694 | 69 h | 17 s | 0.4 | Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors | giahuy |
-| 5 | 10311 | 631022 | 61 h | 28 s | 2.6 | Meer FAKTEN 😭🥀 #gta #memes #shorts | Murmelversus |
-| 6 | 9457 | 184155 | 20 h | 8 s | 2.9 | Silvester ist der Horror für Tiere #shorts | Joris Sava |
-| 7 | 9345 | 366344 | 39 h | 34 s | 2.6 | Unsere Routine für ein entspanntes Silvester mit Hund 🐶🎆 | Kathi & Artur |
-| 8 | 9163 | 230922 | 25 h | 49 s | 1.3 | Das sind die Größten Meerestiere der Welt und Nummer 1 passt sicher nicht in dein pool!#tiere | Relic Echo |
-| 9 | 8773 | 325500 | 37 h | 82 s | 4.1 | Pacho darf sich was aussuchen ❤️ #hundeliebe #americanbully #pitbull  #hund #tiere #hunde #dog #dogs | XXLBALU |
-| 10 | 7737 | 466891 | 60 h | 68 s | 3.4 | schreib in die kommentare #animation #deutsch #fakten #story #geschichte #wusstestdu | zkai |
-| 11 | 7191 | 252840 | 35 h | 85 s | 3.8 | Schreib es in die kommentare #deutsch #animation #fakten #story #space #geschichte #waswärewenn | zkai |
-| 12 | 6446 | 257526 | 40 h | 61 s | 5.3 | 🧨🤔 Böllern? Mein Senf dazu! | Rottweiler_Ares |
-| 13 | 6377 | 243652 | 38 h | 41 s | 1.4 | Warum Hund und Katze sich nicht verstehen 🐶🐱 | Nami  |
-| 14 | 6155 | 112049 | 18 h | 33 s | 1.2 | Warum überlebte Iron Man 22 Tage im Weltall? 😲 | React Doc. |
-| 15 | 5595 | 241722 | 43 h | 89 s | 1.8 | Wenn dir eine Katze ihr Baby bringt, mach die Tür NICHT zu 🐱 | Mind.Glow. |
-| 16 | 5413 | 255549 | 47 h | 64 s | 2.2 | Ein Frettchen als Haustier? Das musst du wissen!🐾#Frettchen#Haustiere#SüßeTiere#Tiere#shorts | Tierwissen |
-| 17 | 5372 | 343975 | 64 h | 51 s | 0.4 | WENN DER BÜFFEL DEN LÖWEN TRÄGT – BIOLOGIE EINES EXTREMFALLS IN DER SAVANNE | Jan |
-| 18 | 4936 | 122750 | 25 h | 93 s | 1.7 | Was ist das Unheimlichste im ganzen Universum? #weltall #universum #physik #wissen | Weltall Alarm |
-| 19 | 4788 | 317003 | 66 h | 38 s | 0.6 | Weißer Belag auf der Zunge? Das ist der Grund #mundhygiene #fakten #shorts | Lernen mit Ali |
-| 20 | 4783 | 325299 | 68 h | 32 s | 1.7 | Wer DAS macht, soll mir entfolgen 😭 | Hundetussi |
-| 21 | 3895 | 136131 | 35 h | 87 s | 2.7 | Diese Weltraum-News hast du dieses Jahr wahrscheinlich verpasst 🤯 #mindblownuniversity | Niklas Kolorz |
-| 22 | 3736 | 265373 | 71 h | 49 s | 0.6 | Was, wenn ein Elch und ein Orca ein Baby bekommen? | Wetterecho |
-| 23 | 3400 | 223847 | 66 h | 55 s | 1.6 | كيس شاي يطير 🫪 | Nomorki Vlogs | يوميات نومركي |
-| 24 | 3326 | 118795 | 36 h | 59 s | 5.4 | Für die Wissenschaft #lustig | AaronComedy |
-| 25 | 3272 | 59580 | 18 h | 65 s | 1.1 | Tiere, die sich ins Falsche verlieben 💔 #Prachtkäfer #Trauerschwan | AntonsFakten |
+| 1 | 24866 | 918560 | 37 h | 38 s | 1.4 | … die Tage vor Silvester mit Hund 🥲😭 #ytshorts | Miloventure |
+| 2 | 11232 | 536536 | 48 h | 76 s | 1.5 | Warum alle Tiere das Capybara lieben | ContentNetGermany |
+| 3 | 9644 | 643974 | 67 h | 76 s | 0.8 | So baust du einem Löwen seine eigene Brücke im Garten 🤯 | kobiarad129 |
+| 4 | 9400 | 573787 | 61 h | 71 s | 1.8 | Dieses Loch lässt mich Nachts endlich Schlafen😍 #katzen #katzenklappe | die_hauswerkerin |
+| 5 | 9070 | 322194 | 36 h | 62 s | 0.9 | Das passiert, wenn du Krokodile in deinen Pool setzt | Selbstgebaut |
+| 6 | 8924 | 550769 | 62 h | 27 s | 2.8 | Ich bin ein Hund 🤯🤣 | Léon  |
+| 7 | 7800 | 335725 | 43 h | 8 s | 2.5 | Silvester ist der Horror für Tiere #shorts | Joris Sava |
+| 8 | 7771 | 487852 | 63 h | 34 s | 2.4 | Unsere Routine für ein entspanntes Silvester mit Hund 🐶🎆 | Kathi & Artur |
+| 9 | 7240 | 306162 | 42 h | 179 s | 3.5 | Die zwei Pferde, die man auf dem Berg zurückließ | Xylon Genesis |
+| 10 | 7006 | 271632 | 39 h | 25 s | 1.1 | Wildschwein-Virus tötet Hunde | SWR Aktuell |
+| 11 | 6761 | 410192 | 61 h | 82 s | 3.9 | Pacho darf sich was aussuchen ❤️ #hundeliebe #americanbully #pitbull  #hund #tiere #hunde #dog #dogs | XXLBALU |
+| 12 | 6184 | 381531 | 62 h | 173 s | 0.9 | 9 unglaubliche Tiermomente, mit denen niemand gerechnet hat! 😳 | Animal Vault |
+| 13 | 5391 | 219330 | 41 h | 51 s | 1.6 | 5 Tiere, die in einer hoffnungslosen Situation gerettet wurden! ❤️ | Schah Shorts |
+| 14 | 5047 | 296444 | 59 h | 85 s | 3.8 | Schreib es in die kommentare #deutsch #animation #fakten #story #space #geschichte #waswärewenn | zkai |
+| 15 | 4840 | 218962 | 45 h | 29 s | 1.7 | Dieses Nest hat eine falsche Tür 😨 | WissenFix3D |
+| 16 | 4617 | 308279 | 67 h | 89 s | 1.7 | Wenn dir eine Katze ihr Baby bringt, mach die Tür NICHT zu 🐱 | Mind.Glow. |
+| 17 | 4507 | 201832 | 45 h | 54 s | 0.5 | Dieser Hund schnappte sich den Hoodie seines Besitzers – aus einem unglaublichen Grund! 🤯💛 | Tierisch Gut! |
+| 18 | 4363 | 269562 | 62 h | 41 s | 1.4 | Warum Hund und Katze sich nicht verstehen 🐶🐱 | Nami  |
+| 19 | 3986 | 148836 | 37 h | 50 s | 0.6 | Warum ist diese Forelle zu groß für ihren Bach? | Wetterecho |
+| 20 | 3720 | 263296 | 71 h | 64 s | 2.2 | Ein Frettchen als Haustier? Das musst du wissen!🐾#Frettchen#Haustiere#SüßeTiere#Tiere#shorts | Tierwissen |
+| 21 | 3708 | 179595 | 48 h | 93 s | 1.7 | Was ist das Unheimlichste im ganzen Universum? #weltall #universum #physik #wissen | Weltall Alarm |
+| 22 | 3596 | 133027 | 37 h | 75 s | 0 | Audi RS6 + linke Spur = Lichthupe bis ins Weltall 🚀😂 #autos | Asphaltrider |
+| 23 | 3574 | 244165 | 68 h | 81 s | 2.1 | Kriegen wir das wieder hin? 😥 | Vanessa & die Streuner |
+| 24 | 3444 | 144627 | 42 h | 65 s | 1.8 | Der unglücklichste Braunbär der Welt! 😱🐻‍❄️ #shorts | Doch die Wahrheit |
+| 25 | 3368 | 140719 | 42 h | 33 s | 1.2 | Warum überlebte Iron Man 22 Tage im Weltall? 😲 | React Doc. |
 
 **So nutzen:** Hook-Muster, Länge, Thema und Bildaufbau übernehmen, nie Inhalte, Texte oder Bilder kopieren. Fakten immer aus eigener seriöser Quelle.

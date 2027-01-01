@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-31T07:12:27.444Z",
+  "aktualisiert": "2027-01-01T06:46:41.445Z",
   "ranking": [
     {
       "gruppe": "format:zusammen",
@@ -23,13 +23,6 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:natur",
-      "posts": 2,
-      "punkte": 1.91,
-      "reichweite": 103,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:kurios",
       "posts": 9,
       "punkte": 1.84,
@@ -44,10 +37,17 @@
       "follower": 0
     },
     {
+      "gruppe": "thema:natur",
+      "posts": 3,
+      "punkte": 1.74,
+      "reichweite": 523,
+      "follower": 0
+    },
+    {
       "gruppe": "uhrzeit:20",
-      "posts": 24,
-      "punkte": 1.76,
-      "reichweite": 151,
+      "posts": 25,
+      "punkte": 1.73,
+      "reichweite": 150,
       "follower": 0
     },
     {
@@ -73,16 +73,16 @@
     },
     {
       "gruppe": "ton:staunen",
-      "posts": 77,
+      "posts": 79,
       "punkte": 0.96,
-      "reichweite": 171,
+      "reichweite": 185,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 85,
-      "punkte": 0.9,
-      "reichweite": 169,
+      "posts": 87,
+      "punkte": 0.91,
+      "reichweite": 183,
       "follower": 0
     },
     {
@@ -108,16 +108,16 @@
     },
     {
       "gruppe": "uhrzeit:12",
-      "posts": 29,
-      "punkte": 0.65,
-      "reichweite": 115,
+      "posts": 30,
+      "punkte": 0.68,
+      "reichweite": 157,
       "follower": 0
     },
     {
       "gruppe": "thema:tiere",
-      "posts": 38,
+      "posts": 39,
       "punkte": 0.63,
-      "reichweite": 109,
+      "reichweite": 110,
       "follower": 0
     },
     {

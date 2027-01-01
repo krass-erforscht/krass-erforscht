@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-31T07:12:28.836Z",
+  "datum": "2027-01-01T06:46:44.062Z",
   "hinweise": [
-    "Format: „video“ erreicht im Mittel 107 Konten, „bilder“ nur 13 (89 bzw. 3 Posts).",
+    "Format: „video“ erreicht im Mittel 107 Konten, „bilder“ nur 13 (90 bzw. 3 Posts).",
     "Thema: „technik“ erreicht im Mittel 211 Konten, „natur“ nur 99 (2 bzw. 3 Posts).",
-    "Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „staunen“ nur 107 (5 bzw. 82 Posts).",
+    "Ton: „nuetzlich“ erreicht im Mittel 175 Konten, „staunen“ nur 107 (5 bzw. 83 Posts).",
     "Uhrzeit: „21 Uhr“ erreicht im Mittel 131 Konten, „7 Uhr“ nur 44 (2 bzw. 5 Posts).",
-    "Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 85,5 (8 bzw. 14 Posts).",
+    "Videolänge: „bis 15 s“ erreicht im Mittel 185,5 Konten, „16–25 s“ nur 68 (8 bzw. 15 Posts).",
     "Getestete Regel (Feld „test“ im Post): „kurzes-video“ erreicht im Mittel 169,5 Konten, „kurz“ nur 56 (2 bzw. 2 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,4 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.43203134641490804,
+  "watchCorr": 0.4011106997408367,
   "vergleich": [
     {
       "merkmal": "format",
@@ -17,11 +17,11 @@
       "gruppen": [
         {
           "wert": "video",
-          "posts": 89,
+          "posts": 90,
           "reichweite": 107,
-          "likes_pro_1000": 6.361939008367332,
-          "teilen_speichern_pro_1000": 1.1755756863287463,
-          "wiedergabe_s": 6.811
+          "likes_pro_1000": 6.353591160220995,
+          "teilen_speichern_pro_1000": 1.1740331491712708,
+          "wiedergabe_s": 6.757
         },
         {
           "wert": "zusammen",
@@ -78,20 +78,20 @@
           "wiedergabe_s": 11.102
         },
         {
-          "wert": "tiere",
-          "posts": 43,
-          "reichweite": 104,
-          "likes_pro_1000": 3.787878787878788,
-          "teilen_speichern_pro_1000": 0.7102272727272727,
-          "wiedergabe_s": 5.4405
-        },
-        {
           "wert": "koerper",
           "posts": 3,
           "reichweite": 104,
           "likes_pro_1000": 15.92356687898089,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 4.45
+        },
+        {
+          "wert": "tiere",
+          "posts": 44,
+          "reichweite": 103.5,
+          "likes_pro_1000": 3.770916804148009,
+          "teilen_speichern_pro_1000": 0.7070469007777516,
+          "wiedergabe_s": 5.437
         },
         {
           "wert": "natur",
@@ -125,11 +125,11 @@
         },
         {
           "wert": "staunen",
-          "posts": 82,
+          "posts": 83,
           "reichweite": 107,
-          "likes_pro_1000": 6.415578534228999,
-          "teilen_speichern_pro_1000": 1.2831157068457997,
-          "wiedergabe_s": 6.8405000000000005
+          "likes_pro_1000": 6.406391317455532,
+          "teilen_speichern_pro_1000": 1.2812782634911064,
+          "wiedergabe_s": 6.836
         }
       ]
     },
@@ -171,11 +171,11 @@
         },
         {
           "wert": "12 Uhr",
-          "posts": 30,
-          "reichweite": 107.5,
-          "likes_pro_1000": 7.473841554559043,
+          "posts": 31,
+          "reichweite": 107,
+          "likes_pro_1000": 7.431629013079667,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.8955
+          "wiedergabe_s": 5.821
         },
         {
           "wert": "18 Uhr",
@@ -233,11 +233,11 @@
         },
         {
           "wert": "Mi",
-          "posts": 18,
-          "reichweite": 112.5,
-          "likes_pro_1000": 6.636038795303726,
-          "teilen_speichern_pro_1000": 1.5313935681470139,
-          "wiedergabe_s": 6.5535
+          "posts": 19,
+          "reichweite": 112,
+          "likes_pro_1000": 6.572295247724975,
+          "teilen_speichern_pro_1000": 1.5166835187057635,
+          "wiedergabe_s": 6.404
         },
         {
           "wert": "Fr",
@@ -295,11 +295,11 @@
         },
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 59,
-          "reichweite": 107,
-          "likes_pro_1000": 8.379356313083221,
-          "teilen_speichern_pro_1000": 1.523519329651495,
-          "wiedergabe_s": 6.504
+          "posts": 60,
+          "reichweite": 106.5,
+          "likes_pro_1000": 8.364223933086208,
+          "teilen_speichern_pro_1000": 1.520767987833856,
+          "wiedergabe_s": 6.5009999999999994
         }
       ]
     },
@@ -317,11 +317,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 25,
+          "posts": 26,
           "reichweite": 107,
-          "likes_pro_1000": 8.04370921232357,
-          "teilen_speichern_pro_1000": 1.214144786765822,
-          "wiedergabe_s": 7.12
+          "likes_pro_1000": 8.020581113801454,
+          "teilen_speichern_pro_1000": 1.2106537530266344,
+          "wiedergabe_s": 7.0489999999999995
         }
       ]
     },
@@ -331,11 +331,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 86,
+          "posts": 87,
           "reichweite": 107,
-          "likes_pro_1000": 7.5735718407386035,
-          "teilen_speichern_pro_1000": 1.2261973456433928,
-          "wiedergabe_s": 6.643
+          "likes_pro_1000": 7.563206799683066,
+          "teilen_speichern_pro_1000": 1.224519196139163,
+          "wiedergabe_s": 6.573499999999999
         },
         {
           "wert": "Frage",
@@ -369,11 +369,11 @@
         },
         {
           "wert": "16–25 s",
-          "posts": 14,
-          "reichweite": 85.5,
-          "likes_pro_1000": 18.62348178137652,
+          "posts": 15,
+          "reichweite": 68,
+          "likes_pro_1000": 18.341307814992028,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.2045
+          "wiedergabe_s": 4.45
         }
       ]
     },
@@ -383,11 +383,11 @@
       "gruppen": [
         {
           "wert": "echtes Video",
-          "posts": 71,
+          "posts": 72,
           "reichweite": 107,
-          "likes_pro_1000": 7.228915662650603,
-          "teilen_speichern_pro_1000": 1.1244979919678715,
-          "wiedergabe_s": 6.394
+          "likes_pro_1000": 7.217900392974577,
+          "teilen_speichern_pro_1000": 1.122784505573823,
+          "wiedergabe_s": 6.226
         },
         {
           "wert": "Symbolvideo",
@@ -497,7 +497,7 @@
           "reichweite": 107,
           "likes_pro_1000": 3.5169988276670576,
           "teilen_speichern_pro_1000": 1.1723329425556857,
-          "wiedergabe_s": 7.138999999999999
+          "wiedergabe_s": 7.1345
         },
         {
           "wert": "ranking",
@@ -545,7 +545,7 @@
           "reichweite": 101.5,
           "likes_pro_1000": 0,
           "teilen_speichern_pro_1000": 4.926108374384237,
-          "wiedergabe_s": 8.861
+          "wiedergabe_s": 8.845500000000001
         },
         {
           "wert": "saison",
@@ -2539,14 +2539,14 @@
       "test": "psychologie",
       "symbolvideo": null,
       "reichweite": 95,
-      "aufrufe": 105,
+      "aufrufe": 106,
       "likes": 0,
       "kommentare": 2,
       "shares": 1,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 9.943,
+      "wiedergabe_s": 9.912,
       "wiedergabe_anteil": null,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 10.526315789473683
@@ -2938,8 +2938,8 @@
       "saves": 1,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 7.467,
-      "wiedergabe_anteil": 0.23481132075471697,
+      "wiedergabe_s": 7.458,
+      "wiedergabe_anteil": 0.23452830188679244,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 7.874015748031496
     },
@@ -3304,6 +3304,34 @@
       "profilbesuche": null,
       "wiedergabe_s": 4.805,
       "wiedergabe_anteil": 0.22041284403669723,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-28-eule",
+      "datum": "2026-12-30",
+      "titel": "Diese Eule dreht den Kopf um 270 Grad – ohne Schaden 😳",
+      "format": "video",
+      "thema": "tiere",
+      "ton": "staunen",
+      "uhrzeit": "12 Uhr",
+      "wochentag": "Mi",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "16–25 s",
+      "test": null,
+      "symbolvideo": "echtes Video",
+      "reichweite": 19,
+      "aufrufe": 21,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 5.213,
+      "wiedergabe_anteil": 0.2584958634959361,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }
