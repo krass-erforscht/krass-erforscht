@@ -2082,5 +2082,14 @@
     "sourceUrl": "https://www.georgiaaquarium.org/animal/whale-shark/",
     "mediaId": "18097592048697251",
     "format": "video"
+  },
+  {
+    "id": "2026-12-29-meerschweinzucht",
+    "postedAt": "2027-01-01T19:53:22.083Z",
+    "topic": "tiere",
+    "tone": "staunen",
+    "sourceUrl": "https://www.britishcavycouncil.org.uk/Resources/Cavy%20Genetics%20Article%20October%202008%20rev%20A.pdf",
+    "mediaId": "17904148974399099",
+    "format": "video"
   }
 ]
