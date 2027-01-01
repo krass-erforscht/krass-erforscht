@@ -1226,7 +1226,7 @@
     "id": "2026-12-18-walhai",
     "type": "short",
     "videoId": "XeAURIvvrhE",
-    "privacy": "public",
+    "privacy": "private",
     "publishAt": "2026-12-19T20:00:00.000Z",
     "publishedAt": "2026-12-19T20:00:00.000Z",
     "ytSlot": "spaet",
@@ -1236,7 +1236,8 @@
       "likes": 0,
       "comments": 0
     },
-    "statsAt": "2027-01-01T06:46:42.221Z"
+    "statsAt": "2027-01-01T06:46:42.221Z",
+    "abgeloest": true
   },
   {
     "id": "2026-12-18-hundstress",
@@ -1672,5 +1673,35 @@
       "comments": 0
     },
     "statsAt": "2027-01-01T06:46:42.304Z"
+  },
+  {
+    "id": "2026-12-31-schnitt-finger",
+    "type": "short",
+    "videoId": "KsYHmQq7XUs",
+    "privacy": "private",
+    "publishAt": "2027-01-02T11:00:00.000Z",
+    "publishedAt": "2027-01-02T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2027-01-01T11:24:31.701Z"
+  },
+  {
+    "id": "2026-12-31-dino-einschlag",
+    "type": "short",
+    "videoId": "JYiy5A8tl-M",
+    "privacy": "private",
+    "publishAt": "2027-01-02T15:00:00.000Z",
+    "publishedAt": "2027-01-02T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2027-01-01T11:25:41.858Z"
+  },
+  {
+    "id": "2026-12-31-airbag",
+    "type": "short",
+    "videoId": "jI46GHGpECQ",
+    "privacy": "private",
+    "publishAt": "2027-01-03T11:00:00.000Z",
+    "publishedAt": "2027-01-03T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2027-01-01T11:26:51.177Z"
   }
 ]
