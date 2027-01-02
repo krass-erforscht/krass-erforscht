@@ -1,5 +1,5 @@
 {
- "datum": "2027-01-01",
+ "datum": "2027-01-02",
  "musterVergleich": [
   {
    "muster": "Frage",
@@ -8,118 +8,131 @@
   },
   {
    "muster": "Warum",
-   "top": 16,
-   "rest": 8
+   "top": 8,
+   "rest": 7
   },
   {
    "muster": "Liste",
-   "top": 8,
+   "top": 0,
    "rest": 6
   },
   {
    "muster": "Was-wäre-wenn",
    "top": 0,
-   "rest": 3
+   "rest": 4
   },
   {
    "muster": "Superlativ",
-   "top": 0,
-   "rest": 3
+   "top": 4,
+   "rest": 1
   },
   {
    "muster": "Neugier-Wort",
-   "top": 8,
-   "rest": 12
+   "top": 0,
+   "rest": 14
   },
   {
    "muster": "Zahl",
-   "top": 16,
-   "rest": 22
+   "top": 8,
+   "rest": 25
   },
   {
    "muster": "Emoji",
-   "top": 68,
-   "rest": 52
+   "top": 36,
+   "rest": 50
   },
   {
    "muster": "GROSS",
    "top": 4,
-   "rest": 9
+   "rest": 10
   }
  ],
  "topWoerter": [
   [
-   "hund",
+   "tiere",
    5
   ],
   [
-   "warum",
+   "silvester",
    4
   ],
   [
-   "silvester",
+   "diese",
    3
   ],
   [
-   "tiere",
+   "passiert",
    3
   ],
   [
-   "tage",
+   "hund",
    2
   ],
   [
-   "einem",
+   "alle",
    2
   ],
   [
-   "dieses",
+   "dein",
    2
   ],
   [
-   "katze",
+   "gott",
    2
   ],
   [
-   "weltall",
+   "erschaffen",
    2
   ]
  ],
  "laengen": {
-  "top": 64,
-  "rest": 53
+  "top": 65,
+  "rest": 54
  },
  "bins": [
   {
    "bereich": "0–20 s",
-   "anzahl": 21,
-   "medianProStunde": 478
+   "anzahl": 19,
+   "medianProStunde": 576
   },
   {
    "bereich": "21–35 s",
-   "anzahl": 36,
-   "medianProStunde": 180
+   "anzahl": 37,
+   "medianProStunde": 68
   },
   {
    "bereich": "36–60 s",
-   "anzahl": 55,
-   "medianProStunde": 71
+   "anzahl": 54,
+   "medianProStunde": 99
   },
   {
    "bereich": "61–180 s",
-   "anzahl": 94,
-   "medianProStunde": 76
+   "anzahl": 98,
+   "medianProStunde": 176
   }
  ],
  "top": [
   {
+   "id": "pPmXBMcmZes",
+   "title": "Für diese Schildkröte wurde ein ganzer See abgelassen",
+   "channel": "tatzeiten",
+   "views": 778464,
+   "likes": 9921,
+   "h": 39.8,
+   "proStunde": 19573,
+   "likeQuote": 1.3,
+   "s": 80,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/pPmXBMcmZes/hqdefault.jpg"
+  },
+  {
    "id": "N8-c-L2g5Bo",
    "title": "… die Tage vor Silvester mit Hund 🥲😭 #ytshorts",
    "channel": "Miloventure",
-   "views": 918560,
-   "likes": 13028,
-   "h": 36.9,
-   "proStunde": 24866,
+   "views": 1001240,
+   "likes": 14108,
+   "h": 60.9,
+   "proStunde": 16430,
    "likeQuote": 1.4,
    "s": 38,
    "muster": [
@@ -131,11 +144,11 @@
    "id": "ZCsyWUEdk4c",
    "title": "Warum alle Tiere das Capybara lieben",
    "channel": "ContentNetGermany",
-   "views": 536536,
-   "likes": 7782,
-   "h": 47.8,
-   "proStunde": 11232,
-   "likeQuote": 1.5,
+   "views": 1037389,
+   "likes": 12915,
+   "h": 71.8,
+   "proStunde": 14455,
+   "likeQuote": 1.2,
    "s": 76,
    "muster": [
     "Warum"
@@ -143,354 +156,321 @@
    "thumb": "https://i.ytimg.com/vi/ZCsyWUEdk4c/hqdefault.jpg"
   },
   {
-   "id": "jZS2pkej0wg",
-   "title": "So baust du einem Löwen seine eigene Brücke im Garten 🤯",
-   "channel": "kobiarad129",
-   "views": 643974,
-   "likes": 5251,
-   "h": 66.8,
-   "proStunde": 9644,
-   "likeQuote": 0.8,
-   "s": 76,
+   "id": "cmkbppFrFk0",
+   "title": "Findest du alle 6 Tiere? 🐯 Teste deine Augen! 👀 #shorts  #quiz #quizlix",
+   "channel": "QuizLix",
+   "views": 264977,
+   "likes": 1748,
+   "h": 19.2,
+   "proStunde": 13776,
+   "likeQuote": 0.7,
+   "s": 18,
    "muster": [
+    "Frage",
+    "Zahl",
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/jZS2pkej0wg/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/cmkbppFrFk0/hqdefault.jpg"
   },
   {
-   "id": "tmtfyWLzWDo",
-   "title": "Dieses Loch lässt mich Nachts endlich Schlafen😍 #katzen #katzenklappe",
-   "channel": "die_hauswerkerin",
-   "views": 573787,
-   "likes": 10069,
-   "h": 61,
-   "proStunde": 9400,
-   "likeQuote": 1.8,
-   "s": 71,
+   "id": "W20pKSf09-Q",
+   "title": "Das passiert, wenn du eine Anakonda um dein Baumhaus schwimmen lässt",
+   "channel": "Selbstgebaut",
+   "views": 569416,
+   "likes": 5452,
+   "h": 42.4,
+   "proStunde": 13415,
+   "likeQuote": 1,
+   "s": 64,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/W20pKSf09-Q/hqdefault.jpg"
+  },
+  {
+   "id": "2mwxESdv7Gw",
+   "title": "🧨🐶 So reagiert Ares auf Böller und Raketen",
+   "channel": "Rottweiler_Ares",
+   "views": 502299,
+   "likes": 14109,
+   "h": 40.5,
+   "proStunde": 12412,
+   "likeQuote": 2.8,
+   "s": 63,
    "muster": [
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/tmtfyWLzWDo/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/2mwxESdv7Gw/hqdefault.jpg"
+  },
+  {
+   "id": "5KkgZrpDgiw",
+   "title": "Das passiert, wenn eine Titanoboa heute im Amazonas lebt 🐍 #Titanoboa #Amazonas",
+   "channel": "AntonsFakten",
+   "views": 402972,
+   "likes": 3514,
+   "h": 38.8,
+   "proStunde": 10393,
+   "likeQuote": 0.9,
+   "s": 65,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/5KkgZrpDgiw/hqdefault.jpg"
+  },
+  {
+   "id": "q27VEpv6VGU",
+   "title": "Diese Krähe verdient Geld für dich 🤔",
+   "channel": "3D Filmo",
+   "views": 235833,
+   "likes": 6350,
+   "h": 23.3,
+   "proStunde": 10134,
+   "likeQuote": 2.7,
+   "s": 57,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/q27VEpv6VGU/hqdefault.jpg"
+  },
+  {
+   "id": "hUqFeLwj12M",
+   "title": "nimmst du die person mit? #deutsch #animation #fakten #story #geschichte",
+   "channel": "zkai",
+   "views": 269343,
+   "likes": 7336,
+   "h": 33.7,
+   "proStunde": 7995,
+   "likeQuote": 2.7,
+   "s": 68,
+   "muster": [
+    "Frage"
+   ],
+   "thumb": "https://i.ytimg.com/vi/hUqFeLwj12M/hqdefault.jpg"
+  },
+  {
+   "id": "-4mTcFvEq1U",
+   "title": "Überlebensfähigkeiten: CLEVER und NÜTZLICHE Ideen und Tricks im Wald #bushcraft #camping #outdoors",
+   "channel": "ducphamTV",
+   "views": 378019,
+   "likes": 1957,
+   "h": 47.8,
+   "proStunde": 7914,
+   "likeQuote": 0.5,
+   "s": 24,
+   "muster": [
+    "GROSS"
+   ],
+   "thumb": "https://i.ytimg.com/vi/-4mTcFvEq1U/hqdefault.jpg"
+  },
+  {
+   "id": "LeXwH-oP8zU",
+   "title": "Ein Blick auf den Rand des Scheins lohnt sich #fakten #lustig",
+   "channel": "WUMBUSS",
+   "views": 156063,
+   "likes": 2483,
+   "h": 20,
+   "proStunde": 7803,
+   "likeQuote": 1.6,
+   "s": 48,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/LeXwH-oP8zU/hqdefault.jpg"
+  },
+  {
+   "id": "tPd1MzsbPeI",
+   "title": "#katzenliebe #cat #allejahrewieder #silvester #katze #tiere",
+   "channel": "😻нⷩeͤjdͩiͥneͤ😻",
+   "views": 246636,
+   "likes": 12588,
+   "h": 36,
+   "proStunde": 6853,
+   "likeQuote": 5.1,
+   "s": 65,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/tPd1MzsbPeI/hqdefault.jpg"
+  },
+  {
+   "id": "YvaGTmMo_0U",
+   "title": "Tipps für Hühner an Silvester",
+   "channel": "Marie Hoffmann",
+   "views": 276381,
+   "likes": 8886,
+   "h": 45.8,
+   "proStunde": 6032,
+   "likeQuote": 3.2,
+   "s": 79,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/YvaGTmMo_0U/hqdefault.jpg"
   },
   {
    "id": "XJQAKUh8Gz0",
    "title": "Das passiert, wenn du Krokodile in deinen Pool setzt",
    "channel": "Selbstgebaut",
-   "views": 322194,
-   "likes": 2854,
-   "h": 35.5,
-   "proStunde": 9070,
+   "views": 357782,
+   "likes": 3184,
+   "h": 59.5,
+   "proStunde": 6011,
    "likeQuote": 0.9,
    "s": 62,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/XJQAKUh8Gz0/hqdefault.jpg"
   },
   {
-   "id": "Zwe8g55pojg",
-   "title": "Ich bin ein Hund 🤯🤣",
-   "channel": "Léon ",
-   "views": 550769,
-   "likes": 15461,
-   "h": 61.7,
-   "proStunde": 8924,
-   "likeQuote": 2.8,
-   "s": 27,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/Zwe8g55pojg/hqdefault.jpg"
-  },
-  {
    "id": "KjclJeCWDsU",
    "title": "Silvester ist der Horror für Tiere #shorts",
    "channel": "Joris Sava",
-   "views": 335725,
-   "likes": 8446,
-   "h": 43,
-   "proStunde": 7800,
-   "likeQuote": 2.5,
+   "views": 375200,
+   "likes": 8997,
+   "h": 67,
+   "proStunde": 5596,
+   "likeQuote": 2.4,
    "s": 8,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/KjclJeCWDsU/hqdefault.jpg"
   },
   {
-   "id": "NKTUXwioYbE",
-   "title": "Unsere Routine für ein entspanntes Silvester mit Hund 🐶🎆",
-   "channel": "Kathi & Artur",
-   "views": 487852,
-   "likes": 11734,
-   "h": 62.8,
-   "proStunde": 7771,
-   "likeQuote": 2.4,
-   "s": 34,
+   "id": "RUZzuzUsZSQ",
+   "title": "Gott beim erschaffen der Tiere 😶‍🌫️",
+   "channel": "ivoryvoid",
+   "views": 124950,
+   "likes": 1811,
+   "h": 22.6,
+   "proStunde": 5520,
+   "likeQuote": 1.4,
+   "s": 80,
    "muster": [
     "Emoji"
    ],
-   "thumb": "https://i.ytimg.com/vi/NKTUXwioYbE/hqdefault.jpg"
+   "thumb": "https://i.ytimg.com/vi/RUZzuzUsZSQ/hqdefault.jpg"
+  },
+  {
+   "id": "tdp7tsbjtR4",
+   "title": "So baust du einen Zaun, den dein Hund nicht überwinden kann 🐕",
+   "channel": "DefCrypt Lab",
+   "views": 274651,
+   "likes": 1325,
+   "h": 50.9,
+   "proStunde": 5391,
+   "likeQuote": 0.5,
+   "s": 49,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/tdp7tsbjtR4/hqdefault.jpg"
+  },
+  {
+   "id": "RAlW2wWO-sM",
+   "title": "Ist das Weltall unendlich oder kommt irgendwann eine Wand?",
+   "channel": "Ab ins Weltall",
+   "views": 68157,
+   "likes": 1438,
+   "h": 12.9,
+   "proStunde": 5303,
+   "likeQuote": 2.1,
+   "s": 116,
+   "muster": [
+    "Frage"
+   ],
+   "thumb": "https://i.ytimg.com/vi/RAlW2wWO-sM/hqdefault.jpg"
+  },
+  {
+   "id": "5spB3glBUTk",
+   "title": "Der seltenste Fisch der Welt...",
+   "channel": "Querschnitt",
+   "views": 114316,
+   "likes": 937,
+   "h": 22.5,
+   "proStunde": 5075,
+   "likeQuote": 0.8,
+   "s": 83,
+   "muster": [
+    "Superlativ"
+   ],
+   "thumb": "https://i.ytimg.com/vi/5spB3glBUTk/hqdefault.jpg"
   },
   {
    "id": "NpnWgI__gak",
    "title": "Die zwei Pferde, die man auf dem Berg zurückließ",
    "channel": "Xylon Genesis",
-   "views": 306162,
-   "likes": 10817,
-   "h": 42.3,
-   "proStunde": 7240,
-   "likeQuote": 3.5,
+   "views": 336131,
+   "likes": 12072,
+   "h": 66.3,
+   "proStunde": 5071,
+   "likeQuote": 3.6,
    "s": 179,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/NpnWgI__gak/hqdefault.jpg"
   },
   {
+   "id": "3H5XgcPnGAA",
+   "title": "Wieso leuchten diese Frauen im Dunklen? #wahregeschichte #chemie #wissenschaft #3danimation #usa",
+   "channel": "Denko3d",
+   "views": 141195,
+   "likes": 1436,
+   "h": 29.6,
+   "proStunde": 4767,
+   "likeQuote": 1,
+   "s": 62,
+   "muster": [
+    "Frage",
+    "Warum",
+    "Zahl"
+   ],
+   "thumb": "https://i.ytimg.com/vi/3H5XgcPnGAA/hqdefault.jpg"
+  },
+  {
+   "id": "Va8SF6pwe6M",
+   "title": "Wenn Gott alles erschaffen hat, wer erschuf dann Gott? 🤔🌌  #weltall #urknall #gott #wissenschaft",
+   "channel": "Weltall Alarm",
+   "views": 103556,
+   "likes": 2440,
+   "h": 21.8,
+   "proStunde": 4744,
+   "likeQuote": 2.4,
+   "s": 97,
+   "muster": [
+    "Frage",
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/Va8SF6pwe6M/hqdefault.jpg"
+  },
+  {
+   "id": "K1_D5rsMNHE",
+   "title": "Hört auf zu Böllern. Ist schlecht für die Tiere, euer Portmonee, die Umwelt und eure Finger",
+   "channel": "artemigrimm",
+   "views": 318832,
+   "likes": 12824,
+   "h": 67.6,
+   "proStunde": 4717,
+   "likeQuote": 4,
+   "s": 85,
+   "muster": [],
+   "thumb": "https://i.ytimg.com/vi/K1_D5rsMNHE/hqdefault.jpg"
+  },
+  {
+   "id": "yNK9GNzGRnA",
+   "title": "Dieses Silvester widme ich den Tieren ❤️",
+   "channel": "JONAS",
+   "views": 170764,
+   "likes": 18813,
+   "h": 36.9,
+   "proStunde": 4627,
+   "likeQuote": 11,
+   "s": 69,
+   "muster": [
+    "Emoji"
+   ],
+   "thumb": "https://i.ytimg.com/vi/yNK9GNzGRnA/hqdefault.jpg"
+  },
+  {
    "id": "gQUO01dQKFI",
    "title": "Wildschwein-Virus tötet Hunde",
    "channel": "SWR Aktuell",
-   "views": 271632,
-   "likes": 3043,
-   "h": 38.8,
-   "proStunde": 7006,
+   "views": 280949,
+   "likes": 3161,
+   "h": 62.8,
+   "proStunde": 4476,
    "likeQuote": 1.1,
    "s": 25,
    "muster": [],
    "thumb": "https://i.ytimg.com/vi/gQUO01dQKFI/hqdefault.jpg"
-  },
-  {
-   "id": "ic39NcSybCY",
-   "title": "Pacho darf sich was aussuchen ❤️ #hundeliebe #americanbully #pitbull  #hund #tiere #hunde #dog #dogs",
-   "channel": "XXLBALU",
-   "views": 410192,
-   "likes": 16028,
-   "h": 60.7,
-   "proStunde": 6761,
-   "likeQuote": 3.9,
-   "s": 82,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/ic39NcSybCY/hqdefault.jpg"
-  },
-  {
-   "id": "NspIzAS3gkI",
-   "title": "9 unglaubliche Tiermomente, mit denen niemand gerechnet hat! 😳",
-   "channel": "Animal Vault",
-   "views": 381531,
-   "likes": 3275,
-   "h": 61.7,
-   "proStunde": 6184,
-   "likeQuote": 0.9,
-   "s": 173,
-   "muster": [
-    "Liste",
-    "Neugier-Wort",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/NspIzAS3gkI/hqdefault.jpg"
-  },
-  {
-   "id": "zoDQXI72G8U",
-   "title": "5 Tiere, die in einer hoffnungslosen Situation gerettet wurden! ❤️",
-   "channel": "Schah Shorts",
-   "views": 219330,
-   "likes": 3424,
-   "h": 40.7,
-   "proStunde": 5391,
-   "likeQuote": 1.6,
-   "s": 51,
-   "muster": [
-    "Liste",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/zoDQXI72G8U/hqdefault.jpg"
-  },
-  {
-   "id": "kUJ3CLVjUVY",
-   "title": "Schreib es in die kommentare #deutsch #animation #fakten #story #space #geschichte #waswärewenn",
-   "channel": "zkai",
-   "views": 296444,
-   "likes": 11279,
-   "h": 58.7,
-   "proStunde": 5047,
-   "likeQuote": 3.8,
-   "s": 85,
-   "muster": [],
-   "thumb": "https://i.ytimg.com/vi/kUJ3CLVjUVY/hqdefault.jpg"
-  },
-  {
-   "id": "VGV1QKBHGQY",
-   "title": "Dieses Nest hat eine falsche Tür 😨",
-   "channel": "WissenFix3D",
-   "views": 218962,
-   "likes": 3754,
-   "h": 45.2,
-   "proStunde": 4840,
-   "likeQuote": 1.7,
-   "s": 29,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/VGV1QKBHGQY/hqdefault.jpg"
-  },
-  {
-   "id": "-QDTj5alHNc",
-   "title": "Wenn dir eine Katze ihr Baby bringt, mach die Tür NICHT zu 🐱",
-   "channel": "Mind.Glow.",
-   "views": 308279,
-   "likes": 5268,
-   "h": 66.8,
-   "proStunde": 4617,
-   "likeQuote": 1.7,
-   "s": 89,
-   "muster": [
-    "Emoji",
-    "GROSS"
-   ],
-   "thumb": "https://i.ytimg.com/vi/-QDTj5alHNc/hqdefault.jpg"
-  },
-  {
-   "id": "eft4RHAeXpg",
-   "title": "Dieser Hund schnappte sich den Hoodie seines Besitzers – aus einem unglaublichen Grund! 🤯💛",
-   "channel": "Tierisch Gut!",
-   "views": 201832,
-   "likes": 1071,
-   "h": 44.8,
-   "proStunde": 4507,
-   "likeQuote": 0.5,
-   "s": 54,
-   "muster": [
-    "Neugier-Wort",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/eft4RHAeXpg/hqdefault.jpg"
-  },
-  {
-   "id": "8nTBDgUphmc",
-   "title": "Warum Hund und Katze sich nicht verstehen 🐶🐱",
-   "channel": "Nami ",
-   "views": 269562,
-   "likes": 3704,
-   "h": 61.8,
-   "proStunde": 4363,
-   "likeQuote": 1.4,
-   "s": 41,
-   "muster": [
-    "Warum",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/8nTBDgUphmc/hqdefault.jpg"
-  },
-  {
-   "id": "Y_9u9IP4CQA",
-   "title": "Warum ist diese Forelle zu groß für ihren Bach?",
-   "channel": "Wetterecho",
-   "views": 148836,
-   "likes": 839,
-   "h": 37.3,
-   "proStunde": 3986,
-   "likeQuote": 0.6,
-   "s": 50,
-   "muster": [
-    "Frage",
-    "Warum"
-   ],
-   "thumb": "https://i.ytimg.com/vi/Y_9u9IP4CQA/hqdefault.jpg"
-  },
-  {
-   "id": "sgKpPFm16XI",
-   "title": "Ein Frettchen als Haustier? Das musst du wissen!🐾#Frettchen#Haustiere#SüßeTiere#Tiere#shorts",
-   "channel": "Tierwissen",
-   "views": 263296,
-   "likes": 5674,
-   "h": 70.8,
-   "proStunde": 3720,
-   "likeQuote": 2.2,
-   "s": 64,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/sgKpPFm16XI/hqdefault.jpg"
-  },
-  {
-   "id": "ALOB5DJuNhc",
-   "title": "Was ist das Unheimlichste im ganzen Universum? #weltall #universum #physik #wissen",
-   "channel": "Weltall Alarm",
-   "views": 179595,
-   "likes": 2995,
-   "h": 48.4,
-   "proStunde": 3708,
-   "likeQuote": 1.7,
-   "s": 93,
-   "muster": [
-    "Frage"
-   ],
-   "thumb": "https://i.ytimg.com/vi/ALOB5DJuNhc/hqdefault.jpg"
-  },
-  {
-   "id": "OHa4ToAoBog",
-   "title": "Audi RS6 + linke Spur = Lichthupe bis ins Weltall 🚀😂 #autos",
-   "channel": "Asphaltrider",
-   "views": 133027,
-   "likes": 0,
-   "h": 37,
-   "proStunde": 3596,
-   "likeQuote": 0,
-   "s": 75,
-   "muster": [
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/OHa4ToAoBog/hqdefault.jpg"
-  },
-  {
-   "id": "1m9Oh1DZb8g",
-   "title": "Kriegen wir das wieder hin? 😥",
-   "channel": "Vanessa & die Streuner",
-   "views": 244165,
-   "likes": 5197,
-   "h": 68.3,
-   "proStunde": 3574,
-   "likeQuote": 2.1,
-   "s": 81,
-   "muster": [
-    "Frage",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/1m9Oh1DZb8g/hqdefault.jpg"
-  },
-  {
-   "id": "DBqZgto1u30",
-   "title": "Der unglücklichste Braunbär der Welt! 😱🐻‍❄️ #shorts",
-   "channel": "Doch die Wahrheit",
-   "views": 144627,
-   "likes": 2675,
-   "h": 42,
-   "proStunde": 3444,
-   "likeQuote": 1.8,
-   "s": 65,
-   "muster": [
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/DBqZgto1u30/hqdefault.jpg"
-  },
-  {
-   "id": "uV3rNzNpyNA",
-   "title": "Warum überlebte Iron Man 22 Tage im Weltall? 😲",
-   "channel": "React Doc.",
-   "views": 140719,
-   "likes": 1755,
-   "h": 41.8,
-   "proStunde": 3368,
-   "likeQuote": 1.2,
-   "s": 33,
-   "muster": [
-    "Frage",
-    "Warum",
-    "Zahl",
-    "Emoji"
-   ],
-   "thumb": "https://i.ytimg.com/vi/uV3rNzNpyNA/hqdefault.jpg"
   }
  ]
 }
