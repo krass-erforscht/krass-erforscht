@@ -1738,5 +1738,35 @@
       "comments": 0
     },
     "statsAt": "2027-01-02T06:46:37.980Z"
+  },
+  {
+    "id": "2026-12-31-tiefsee",
+    "type": "short",
+    "videoId": "MYralgogpd8",
+    "privacy": "private",
+    "publishAt": "2027-01-03T15:00:00.000Z",
+    "publishedAt": "2027-01-03T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2027-01-02T11:25:33.804Z"
+  },
+  {
+    "id": "2026-12-31-jupitersturz",
+    "type": "short",
+    "videoId": "f883V20T4n0",
+    "privacy": "private",
+    "publishAt": "2027-01-04T11:00:00.000Z",
+    "publishedAt": "2027-01-04T11:00:00.000Z",
+    "ytSlot": "mittags",
+    "uploadedAt": "2027-01-02T11:27:08.497Z"
+  },
+  {
+    "id": "2026-12-31-tornado",
+    "type": "short",
+    "videoId": "Rv82wjA753Y",
+    "privacy": "private",
+    "publishAt": "2027-01-04T15:00:00.000Z",
+    "publishedAt": "2027-01-04T15:00:00.000Z",
+    "ytSlot": "nachmittags",
+    "uploadedAt": "2027-01-02T11:28:57.809Z"
   }
 ]
